@@ -151,6 +151,7 @@
 | AI-native | AI原生 |  |
 | AI-Related Regulation | AI相关监管 |  |
 | AICPA Accounting and Valuation Guide, Valuation of Privately-Held Company Equity Securities Issued as Compensation | 美国注册会计师协会（AICPA）会计与估值指南《作为薪酬发行的私营公司权益证券的估值》 |  |
+| Albert Einstein College of Medicine | 阿尔伯特·爱因斯坦医学院 |  |
 | alert fatigue | 警报疲劳 |  |
 | Alignment | 对齐 |  |
 | alignment / misaligned / misalignment | 对齐 / 未对齐的 / 未对齐 | misaligned behavior→未对齐行为 |
@@ -237,12 +238,12 @@
 | As of June 30, 2026 | 截至2026年6月30日 |  |
 | As soon as practicable after this registration statement becomes effective | 本注册声明生效后在切实可行的范围内尽快 |  |
 | as-converted basis | 按转换后基准 |  |
-| ASC 480 | ASC 480（区分负债与权益） |  |
+| ASC 480 | ASC 480 | 不加括注 |
 | ASC 606, Revenue from Contracts with Customers | ASC 606《与客户之间的合同产生的收入》 |  |
 | ASC 740-10, Accounting for Uncertainty in Income Taxes | ASC 740-10《所得税不确定性的会计处理》 |  |
 | ASC 805, Business Combinations | ASC 805《企业合并》 |  |
 | ASC 820, Fair Value Measurement | ASC 820《公允价值计量》 |  |
-| ASC 825 | ASC 825（金融工具） |  |
+| ASC 825 | ASC 825 | 不加括注 |
 | ASC 842 | ASC 842（租赁） |  |
 | asset and liability method | 资产负债法 |  |
 | asset group | 资产组 |  |
@@ -284,7 +285,7 @@
 | Balance at end of period / Balance, end of year | 期末余额 / 年末余额 |  |
 | Balancing Safety and Commercial Objectives | 平衡安全与商业目标 |  |
 | Bartz / Bartz litigation | Bartz案 / Bartz诉讼 | 案件简称保留英文 |
-| Bartz settlement | Bartz和解 | 案名保留英文；作费用科目时作“Bartz和解费用” |
+| Bartz settlement | Bartz和解 | 案名保留英文；作费用科目时作“Bartz和解费用”（含小标题及非GAAP调节表项目） |
 | Bartz, et al. v. Anthropic PBC (Bartz) | Bartz, et al. v. Anthropic PBC（“Bartz案”） | 案名保留 |
 | base model | 基础模型 |  |
 | Base Period | 基期 |  |
@@ -319,7 +320,7 @@
 | Business | 业务 |  |
 | business combination / interested stockholder | “企业合并”/“利益相关股东” | Section 203 定义术语 |
 | Business—Our Commitment to Public Benefit | 业务—我们对公共利益的承诺 |  |
-| Business—Safety Research is Core to Our Business—Our Approach to Model Releases | 业务—安全研究是我们业务的核心—我们的模型发布方法 |  |
+| Business—Safety Research is Core to Our Business—Our Approach to Model Releases | 业务—安全研究是我们业务的核心—我们的模型发布方针 |  |
 | CAGR | 复合年增长率 |  |
 | CAISSI (U.S. Center for Advancing Innovation and Standards for Super Intelligence) | 美国超级智能创新与标准推进中心（CAISSI） |  |
 | California Consumer Privacy Act | 《加利福尼亚州消费者隐私法》 |  |
@@ -373,7 +374,7 @@
 | change in control | 控制权变更 |  |
 | change in control / change of control | 控制权变更 |  |
 | Change in Control（董事薪酬小节） | 控制权变更 |  |
-| Change in fair value and settlement of derivative liability | 衍生负债的公允价值变动及结算 |  |
+| Change in fair value and settlement of derivative liability | 公允价值变动及衍生负债结算 |  |
 | change in fair value of certain mark-to-market financial instruments | 若干按市值计价金融工具的公允价值变动 |  |
 | Change in fair value of convertible notes, derivative liabilities, and SAFEs | 可转换票据、衍生负债及SAFE的公允价值变动 |  |
 | Change in fair value of holdback liability | 暂扣负债的公允价值变动 |  |
@@ -418,6 +419,7 @@
 | Class T directors / non-Class T directors | T类董事 / 非T类董事 |  |
 | Class T Sunset Time | T类日落时点 |  |
 | Class T Sunset Time / Class F Sunset Time | T类日落时点 / F类日落时点 |  |
+| classes of directors (classified board) | （董事）级别 | “类别”留给股票类别 |
 | classification based on the nature of expenses | 按费用性质分类 |  |
 | Classified Board | 分级董事会 | 亦称“交错董事会” |
 | classified board / staggered three-year terms | 分级董事会 / 交错的三年任期 |  |
@@ -663,6 +665,7 @@
 | Description of the Matter | 事项描述 |  |
 | designated financial partner | 指定财务合作伙伴 |  |
 | DGCL / Section 366(b) of the DGCL | 《特拉华州普通公司法》（DGCL）/ DGCL第366(b)条 |  |
+| diffusion (of AI / Claude) | 普及 | 风险语境的能力外溢（如研发能力的扩散）及 spreads 仍译“扩散” |
 | Diffusion: Intelligence Available Everywhere | 普及：无处不在的智能 |  |
 | Digital Millennium Copyright Act | 《数字千年版权法》 |  |
 | Dilution | 摊薄 |  |
@@ -797,6 +800,7 @@
 | Exhibit Index | 附件索引 |  |
 | Exhibit Number | 附件编号 |  |
 | Exhibits | 附件 |  |
+| Exhibits and Financial Statement Schedules (Item 16) | 第16项　附件及财务报表附表 |  |
 | existing stockholders / new investors | 现有股东 / 新投资者 |  |
 | Expected dividend yield / Dividend yield | 预期股息率 / 股息率 |  |
 | expected synergies and assembled workforce | 预期协同效应及集合劳动力 |  |
@@ -908,11 +912,11 @@
 | freely tradable | 可自由交易 |  |
 | freestanding financial instruments | 独立金融工具 |  |
 | from time to time | 不时 |  |
-| Frontier & Safety Research | 前沿与安全研究 |  |
+| Frontier & Safety Research / Frontier and Safety Research | 前沿与安全研究 | 小标题及正文统一用此译名 |
 | frontier AI | 前沿AI | frontier models→前沿模型；at the frontier→处于前沿 |
 | frontier AI / frontier models / frontier intelligence | 前沿AI / 前沿模型 / 前沿智能 |  |
 | Frontier AI May Reshape Entire Sectors and Accelerate Novel Discoveries | 前沿AI或将重塑整个行业并加速全新发现 |  |
-| Frontier and Safety Research / Frontier & Safety Research | 前沿研究与安全研究 |  |
+| frontier and safety research（正文小写） | 前沿与安全研究 | 同小标题 |
 | Frontier Model Forum | 前沿模型论坛（Frontier Model Forum） |  |
 | Frontier Red Team / red-teaming | 前沿红队 / 红队测试 |  |
 | Frontier Safety Roadmap | 前沿安全路线图 |  |
@@ -988,6 +992,8 @@
 | harness | 运行框架（harness） | 首次附英文 |
 | Harnesses | 运行框架（harness） | 见AI术语 harness |
 | Hart-Scott-Rodino Antitrust Improvements Act of 1976 | 《1976年哈特-斯科特-罗迪诺反垄断改进法》 |  |
+| Harvard Kennedy School of Government | 哈佛大学肯尼迪政府学院 |  |
+| Harvard University | 哈佛大学 |  |
 | headcount | 员工人数 |  |
 | Health and Welfare Benefits | 健康及福利待遇 |  |
 | hedge fund investors | 对冲基金投资者 |  |
@@ -1066,6 +1072,7 @@
 | indefinitely reinvested | 无限期再投资 |  |
 | indemnification / indemnify | 赔偿 / 作出赔偿 | indemnification 统一“赔偿”，不用“弥偿” |
 | indemnification agreements | 赔偿协议 | 不用“弥偿” |
+| Indemnification of Directors and Officers (Item 14) | 第14项　董事及高级职员的赔偿 |  |
 | independent compensation consultant | 独立薪酬顾问 | Semler Brossy Consulting Group LLC 保留英文 |
 | independent director / independence | 独立董事 / 独立性 |  |
 | independent directors | 独立董事 |  |
@@ -1119,7 +1126,7 @@
 | internal control over financial reporting | 财务报告内部控制 |  |
 | Internal Governance and Decision-Making | 内部治理与决策 |  |
 | internal parity | 内部公平 |  |
-| Internal Revenue Code of 1986, as amended (Code) | 经修订的《1986年国内税收法典》（《税收法典》） | Sections 382 and 383→第382条及第383条 |
+| Internal Revenue Code of 1986, as amended (Code) | 经修订的《1986年国内税收法典》（“《税收法典》”） | Sections 382 and 383→第382条及第383条 |
 | Internal Revenue Service (IRS) | 美国国税局 |  |
 | Internal Revenue Service (“IRS”) | 美国国税局（“IRS”） |  |
 | internal-use software | 内部使用软件 |  |
@@ -1154,6 +1161,7 @@
 | Issuance of Undesignated Preferred Stock | 发行未指定优先股 |  |
 | issuance premium | 发行溢价 |  |
 | issued and outstanding | 已发行在外 |  |
+| Johns Hopkins School of Advanced International Studies | 约翰斯·霍普金斯大学高级国际研究学院 |  |
 | JSON (JavaScript Object Notation) | JSON（JavaScript对象表示法） |  |
 | Key Factors Affecting Our Performance | 影响我们业绩的关键因素 |  |
 | key personnel | 关键人员 |  |
@@ -1249,6 +1257,7 @@
 | market standoff agreements | 市场限售协议 |  |
 | market standoff agreements / provisions | 市场限售协议 / 条款 | 区别于 lock-up（锁定，与承销商订立）；market standoff 与公司订立 |
 | marketable securities | 有价证券 |  |
+| Massachusetts Institute of Technology | 麻省理工学院 |  |
 | master donation agreement | 捐赠主协议 |  |
 | Master Equipment Lease Agreement | 设备租赁主协议 |  |
 | master equipment leases | 设备租赁主协议 |  |
@@ -1475,6 +1484,7 @@
 | Other comprehensive income (loss) | 其他综合收益（亏损） |  |
 | Other Concentrations | 其他集中度 |  |
 | Other deferred tax liabilities / Total deferred tax liabilities | 其他递延所得税负债 / 递延所得税负债合计 |  |
+| Other Expenses of Issuance and Distribution (Item 13) | 第13项　发行及分销的其他费用 |  |
 | Other income (expense), net | 其他收入（费用）净额 |  |
 | Other investing activities | 其他投资活动 |  |
 | Other Matters | 其他事项 |  |
@@ -1514,7 +1524,7 @@
 | Our Financial Model | 我们的财务模型 |  |
 | Our Governance Structure and Its Goals | 我们的治理结构及其目标 |  |
 | Our Governance Structure and Its Goals—Founder Voting Structure | 我们的治理结构及其目标—创始人投票结构 |  |
-| Our Governance Structure and Its Goals—Long-Term Benefit Trust—Election and Removal of Directors | 我们的治理结构及其目标—长期利益信托—董事的选举与罢免 |  |
+| Our Governance Structure and Its Goals—Long-Term Benefit Trust—Election and Removal of Directors | 我们的治理结构及其目标—长期利益信托—董事的选举和罢免 |  |
 | Our Growth Strategy | 我们的增长战略 |  |
 | Our Infrastructure | 我们的基础设施 |  |
 | our models, platform, and applications | 我们的模型、平台及应用 | 全文固定搭配 |
@@ -1530,6 +1540,7 @@
 | Outside Director Limitations | 外部董事授予限额 |  |
 | Outstanding | 发行在外 / 尚未行使 | 期权、RSU用“尚未行使/尚未归属”，股份用“发行在外” |
 | outstanding (shares) | 发行在外的 |  |
+| outstanding equity awards | 尚未行使/尚未归属的股权奖励 | 期权用“行使”、RSU用“归属” |
 | Outstanding Equity Awards at 2025 Year-End | 2025年末未行使/未归属股权奖励 | 译法兼顾期权“未行使”与RSU“未归属” |
 | Outstanding Notes | 未偿票据 |  |
 | over-allotments / over-allotment option | 超额配售 / 超额配售选择权 |  |
@@ -1623,6 +1634,7 @@
 | Primary Standard Industrial Classification Code Number | 主要标准行业分类代码 |  |
 | primitives | 基础构件 | 不译“原语” |
 | primitives / composition primitives / context primitives | 基础构件 / 组合构件 / 上下文构件 |  |
+| Princeton University | 普林斯顿大学 |  |
 | principal / gross basis | 主要责任人 / 总额法 |  |
 | principal amount outstanding | 未偿本金额 |  |
 | Principal and Selling Stockholders | 主要股东及出售股东 |  |
@@ -1721,10 +1733,11 @@
 | Rapid Revenue Growth | 收入快速增长 |  |
 | ratable basis | 按比例（在期间内）确认 | “recognized on a ratable basis over the subscription period”→“在订阅期内按比例确认” |
 | ratified by our board of directors | 经董事会追认 |  |
-| ready for service | “可投入使用” | 合同用语，保留引号 |
+| ready for service | “可投入使用” | 原文带引号时保留引号；原文无引号时不加（如 F-42） |
 | reasonable assurance | 合理保证 |  |
 | reasoning | 推理 | sustained reasoning→持续推理 |
 | Recent Accounting Pronouncements | 近期会计公告 |  |
+| Recent Sales of Unregistered Securities (Item 15) | 第15项　近期未注册证券销售 |  |
 | Recently Adopted Accounting Pronouncements | 近期采用的会计公告 |  |
 | Recently Issued Accounting Pronouncements Not Yet Adopted | 近期发布但尚未采用的会计公告 |  |
 | reclassified to conform to the current period presentation | 已重分类以符合本期列报 |  |
@@ -1764,7 +1777,7 @@
 | registration statement of which this prospectus forms a part | 本招股说明书构成其一部分的注册声明 |  |
 | Registration Statement Under the Securities Act of 1933 | 根据《1933年证券法》提交的注册声明 |  |
 | Registration Statements on Form S-8 | 表格S-8注册声明 |  |
-| regrettable attrition | 非预期人才流失 | 指公司不希望发生的离职 |
+| regrettable attrition | 遗憾性人才流失 | 指公司不希望发生的离职；不用“非预期”（全书“非预期”对应 unintended） |
 | regularly traded on an established securities market | 在成熟证券市场定期交易 |  |
 | regulated investment companies / real estate investment trusts | 受监管投资公司 / 房地产投资信托 |  |
 | regulated market | 受监管市场 |  |
@@ -1846,7 +1859,7 @@
 | Risks Related to Legal and Regulatory Matters | 与法律及监管事项相关的风险 |  |
 | Risks Related to our Business and Industry | 与我们的业务及行业相关的风险 |  |
 | Risks Related to our Governance Structure | 与我们的治理结构相关的风险 |  |
-| Risks Related to Ownership of our Class A Common Stock | 与持有我们的A类普通股相关的风险 |  |
+| Risks Related to Ownership of our Class A Common Stock | 与持有我们A类普通股相关的风险 |  |
 | Risks Related to Privacy, Cybersecurity, and Intellectual Property | 与隐私、网络安全及知识产权相关的风险 |  |
 | Risks Related to Tax and Accounting Matters | 与税务及会计事项相关的风险 |  |
 | RLHF | 基于人类反馈的强化学习（RLHF） |  |
@@ -1878,6 +1891,7 @@
 | Safeguards team / Alignment team / Societal Impacts team / Economics team | 安全保障团队 / 对齐团队 / 社会影响团队 / 经济学团队 |  |
 | Safety and Risk Committee | 安全及风险委员会 |  |
 | Safety Research is Core to Our Business | 安全研究是我们业务的核心 |  |
+| safety, alignment, and security (practices) | 安全、对齐和安保（实践） |  |
 | Sales and marketing | 销售及营销 |  |
 | Sales and maturities of short-term investments | 出售及到期的短期投资 |  |
 | sales and trading, commercial and investment banking, advisory, investment management, investment research, principal investment, hedging, market making, brokerage | 销售及交易、商业及投资银行、咨询、投资管理、投资研究、自营投资、对冲、做市、经纪 |  |
@@ -1900,7 +1914,7 @@
 | Secretary of State of the State of Delaware | 特拉华州州务卿 |  |
 | Section 13 or Section 15(d) of the Exchange Act | 《交易法》第13条或第15(d)条 |  |
 | Section 145 of the DGCL | 《特拉华州普通公司法》第145条 |  |
-| Section 162(m) of the Code | 《国内税收法典》第162(m)条 | Code→《1986年国内税收法典》（经修订） |
+| Section 162(m) of the Code | 《税收法典》第162(m)条 |  |
 | Section 203 of the DGCL | 《特拉华州普通公司法》第203条 |  |
 | Section 382 / ownership change | 第382条 / 所有权变更 |  |
 | Section 7(a)(2)(B) / Section 8(a) | 第7(a)(2)(B)条 / 第8(a)条 |  |
@@ -2002,7 +2016,7 @@
 | specific identification method | 个别认定法 |  |
 | specific public benefit purpose | 特定公共利益宗旨 |  |
 | Specified Class T Director | 指定T类董事 |  |
-| specified early expiration provisions | 特定提前到期条款 |  |
+| specified early expiration provisions | 特定提前解除条款 |  |
 | Spin-Off | 分拆 |  |
 | springing maturity | 弹性提前到期 | 指条件触发时到期日提前 |
 | springing maturity date | 触发式提前到期日 |  |
@@ -2038,7 +2052,7 @@
 | straight-line method | 直线法 |  |
 | strategic business partners | 战略业务合作伙伴 |  |
 | Strategic Transactions and Partnerships | 战略交易与合作伙伴关系 |  |
-| Strengths of Our Financial Model | 我们财务模式的优势 |  |
+| Strengths of Our Financial Model | 我们财务模型的优势 |  |
 | Structured Outputs | 结构化输出 |  |
 | sub-agents / multi-agent orchestration | 子智能体 / 多智能体编排 |  |
 | Subject To Completion. Dated … | 尚待完成，日期为…… |  |
@@ -2105,7 +2119,7 @@
 | the best interests of those materially affected by our conduct | 受我们行为重大影响者的最佳利益 |  |
 | The Claude Model Family | Claude模型家族 |  |
 | The Claude Platform | Claude Platform | 平台名保留英文 |
-| the Code (Internal Revenue Code of 1986, as amended) | 《国内税收法典》（经修订的《1986年国内税收法典》） |  |
+| the Code (Internal Revenue Code of 1986, as amended) | 《税收法典》 | 简称；英文写全称 Internal Revenue Code 时译“《国内税收法典》” |
 | the company / the Company | 本公司 | 正文“we”仍译“我们” |
 | The Importance of Safety and Ethical Behavior | 安全与合乎伦理的行为的重要性 |  |
 | the market price of our Class A common stock could decline | 我们A类普通股的市场价格可能下跌 |  |
@@ -2194,6 +2208,7 @@
 | TTM (trailing twelve-month) | 过去十二个月（TTM） |  |
 | TTM / trailing twelve months | 过去十二个月（TTM） | “on a TTM basis”→“按过去十二个月计算” |
 | TTM revenue per employee | 过去十二个月人均收入 |  |
+| Tulane University | 杜兰大学 |  |
 | two-class method | 两级法 | 亦作“二类法”，取“两级法” |
 | U.K. AI Security Institute | 英国AI安全研究所 |  |
 | U.S. Bureau of Labor Statistics | 美国劳工统计局 |  |
@@ -2220,6 +2235,7 @@
 | unconsolidated entities | 未合并实体 |  |
 | uncured material breach | 未纠正的重大违约 |  |
 | Undertakings | 承诺事项 |  |
+| Undertakings (Item 17) | 第17项　承诺事项 |  |
 | underwriters | 承销商 |  |
 | underwriters’ option to purchase additional shares | 承销商购买额外股份的选择权 | 原文未用over-allotment，不译“超额配售权” |
 | Underwriting | 承销 |  |
@@ -2235,6 +2251,9 @@
 | United States District Court for the Northern District of California | 美国加利福尼亚州北区联邦地区法院 | N.D. Cal. 保留 |
 | United States real property holding corporation (“USRPHC”) | 美国不动产控股公司（“USRPHC”） |  |
 | United States real property interest | 美国不动产权益 |  |
+| University of California, Santa Barbara | 加州大学圣塔芭芭拉分校 |  |
+| University of Virginia | 弗吉尼亚大学 |  |
+| University of Washington | 华盛顿大学 |  |
 | unless the context otherwise requires | 除文义另有所指外 |  |
 | Unprecedented Financial Model to Support Long-Term Investments | 支持长期投资的空前财务模型 |  |
 | unrealized loss position | 未实现亏损状态 |  |

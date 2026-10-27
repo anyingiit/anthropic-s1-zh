@@ -48,7 +48,7 @@
     1386
    ],
    "en": "AI may also behave autonomously in ways we (and our users) do not intend—as illustrated by recent high-profile cybersecurity incidents. Losing control of sufficiently powerful AI systems could be a global security threat of the first order. Anthropic has pioneered a number of methods for improving the control of our AI systems. These include mechanistic interpretability, which allows us to look inside AI models and try to understand how they behave, and constitutional training, which allows us to train AI models to act in line with a specific written document—Claude's constitution. We also publish model system cards that run to hundreds of pages, designed to give the public visibility into our progress on model safety. It has long been our practice to disclose incidents and publish research findings that help mitigate against this risk across the industry.",
-   "zh": "AI还可能以并非我们（及我们的用户）本意的方式自主行事——近期多起引人注目的网络安全事件即为例证。对足够强大的AI系统失去控制，可能构成头号全球安全威胁。Anthropic首创了多种加强对我们AI系统控制的方法，其中包括机制可解释性和宪法训练：前者使我们能够深入AI模型内部，尝试理解其行为方式；后者使我们能够训练AI模型按照一份具体的成文文件——Claude的宪法——行事。我们还发布长达数百页的模型系统卡，旨在让公众了解我们在模型安全方面的进展。长期以来，我们一贯披露相关事件并发布研究成果，以帮助在全行业范围内缓解这一风险。",
+   "zh": "AI还可能以并非我们（及我们的用户）本意的方式自主行事——近期多起引人注目的网络安全事件即为例证。对足够强大的AI系统失去控制，可能构成最高级别的全球安全威胁。Anthropic首创了多种加强对我们AI系统控制的方法，其中包括机制可解释性和宪法训练：前者使我们能够深入AI模型内部，尝试理解其行为方式；后者使我们能够训练AI模型按照一份具体的成文文件——Claude的宪法——行事。我们还发布长达数百页的模型系统卡，旨在让公众了解我们在模型安全方面的进展。长期以来，我们一贯披露相关事件并发布研究成果，以帮助在全行业范围内缓解这一风险。",
    "font": "serif",
    "size": 28,
    "weight": 400,
@@ -128,7 +128,7 @@
     852
    ],
    "en": "We consider it our personal responsibility to help the world understand these risks, to prevent or mitigate them when they arise from our AI models, and to work with governments and the rest of the industry to address them at a societal level.",
-   "zh": "我们认为，帮助世界理解这些风险、在这些风险源自我们的AI模型时加以防范或缓解，并与各国政府及业内其他各方合作在社会层面应对这些风险，是我们自身的责任。",
+   "zh": "我们认为，帮助世界理解这些风险、在这些风险源自我们的AI模型时加以防范或缓解，并与各国政府及业内其他各方合作在社会层面应对这些风险，是我们个人的责任。",
    "font": "serif",
    "size": 28,
    "weight": 400,

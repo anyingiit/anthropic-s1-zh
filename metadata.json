@@ -36,20 +36,20 @@
     }
   },
   "translation": {
-    "version": "1.0.0",
-    "released": "2026-10-26",
+    "version": "1.1.0",
+    "released": "2026-10-27",
     "language": "zh-Hans",
     "based_on_source_accession": "0001628280-26-067168",
     "official": false,
     "files": {
       "html": {
         "path": "translation/Anthropic S-1 中文译文.html",
-        "sha256": "93ec52c35e40e4c37b746a9cd77c10953e4f2712b0218c77bc3386e7df054793",
+        "sha256": "9ca4999aba6b72a777e2894b9e4bba516f57a01c685add016afda0186700f46c",
         "note": "保留原版绝对定位排版；图片引用 ../source/…_files/，并叠加可复制的中文文字层"
       },
       "markdown": {
         "path": "translation/Anthropic S-1 中文译文.md",
-        "sha256": "1fcb3ae64f96d0980f5ef8a451ded030d432080baad1308e1f5d81150980cfd1",
+        "sha256": "70e79ff164bffc93a89fcc0b2519de0cb18ee8959568724d6b8d50b9c64dc2d9",
         "note": "图片链接 translation/图片中文版/*.jpg（中文渲染图）"
       },
       "translated_images_dir": "translation/图片中文版/"
@@ -59,21 +59,33 @@
       "batches": 52,
       "images_total": 42,
       "images_with_translated_text": 41,
-      "consistency_fixes": 17
+      "consistency_fixes": 17,
+      "review_fixes_v1_1_0": {
+        "text_rules": 69,
+        "strings_changed": 71,
+        "layout_changes": 190
+      }
     },
     "process": "文本：每批初译 → 一审（rev1）→ 终审（rev2）→ 全文术语一致性检查（consist）；图片：初译 → 一审 → 终审。均由多个 AI 代理完成，未经人工逐句校对。",
-    "review_records": "docs/审校记录/"
+    "review_records": "docs/审校记录/；v1.1.0 外部审校处理结果见 docs/v1.1.0/",
+    "previous_versions": [
+      {
+        "version": "1.0.0",
+        "released": "2026-10-26",
+        "git_commit": "795795b"
+      }
+    ]
   },
   "glossary": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "path": "translation/术语表.md",
     "pipeline_copy": "pipeline/text/glossary/GLOSSARY.md",
     "entries_approx": 2300,
-    "sha256": "933a87385a7b8b26244536a825d775a0e25aedaa47515332efafb77d905cd08b"
+    "sha256": "d3f391cd39873af1ec8b64ea2cf9259c372cbe686c17d8e6b9b653f3181be280"
   },
   "translator": "Claude（Anthropic）多代理流水线；维护者 winshyon（GitHub @anyingiit）",
   "build": {
     "script": "pipeline/build.sh",
-    "reproducible": "以本仓库内容重建的译文 HTML/MD 与发布版逐字节一致（2026-10-27 验证）"
+    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 均于 2026-10-27 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
   }
 }

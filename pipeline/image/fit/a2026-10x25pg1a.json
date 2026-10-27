@@ -98,7 +98,7 @@
     1990
    ],
    "en": "In 2020, four of our founders co-wrote a paper that documented the scaling laws of AI. The scaling laws describe how increasing compute, data, model size, and training environments in combination produces a rapid increase in AI's general cognitive capabilities and, in turn, its economic value. To many at the time, the idea that machine intelligence would so strongly",
-   "zh": "2020年，我们的四位创始人合著了一篇论文，记录了AI的规模定律（scaling laws）。规模定律描述了同时增加算力、数据、模型规模和训练环境如何使AI的通用认知能力迅速提升，进而使其经济价值迅速提升。在当时的许多人看来，机器智能会如此高度",
+   "zh": "2020年，我们的创始人中有四位合著了一篇论文，记录了AI的规模定律（scaling laws）。规模定律描述了同时增加算力、数据、模型规模和训练环境如何使AI的通用认知能力迅速提升，进而使其经济价值迅速提升。在当时的许多人看来，机器智能会如此高度",
    "font": "serif",
    "size": 28,
    "weight": 400,
