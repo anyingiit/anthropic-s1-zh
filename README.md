@@ -8,8 +8,8 @@ Anthropic, PBC 于 2026-10-26 向美国证券交易委员会（SEC）递交的 F
 
 | 项目 | 值 |
 |---|---|
-| 译文版本 | **v1.0.0**（2026-10-26） |
-| 术语表版本 | v1.0.0（约 2,300 条） |
+| 译文版本 | **v1.1.0**（2026-10-27；依外部审校清单修订，见 [CHANGELOG](CHANGELOG.md)） |
+| 术语表版本 | v1.1.0（约 2,300 条） |
 | 原文 | Form S-1，首次递交，SEC 申报日 2026-10-26 |
 | EDGAR 提交号 | 0001628280-26-067168（CIK 2130357） |
 | 原文地址 | <https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm> |
@@ -29,6 +29,7 @@ translation/   发布版译文
   图片中文版/                    41 张含文字图片的中文渲染图（MD 版引用）
   术语表.md                      全项目统一术语
 docs/审校记录/  文本 rev1/rev2/一致性检查记录与逐图审校记录
+docs/v1.1.0/    v1.1.0 外部审校问题清单及逐条处理结果
 pipeline/      重建译文所需的全部脚本、提示词与中间数据（见 pipeline/README.md）
 ```
 
@@ -47,7 +48,7 @@ git clone https://github.com/anyingiit/anthropic-s1-zh.git
 
 ## 维护与发版
 
-1. 修改译文：编辑 `pipeline/text/rev2/bNNN.json`（终审稿，优先级最高）或在 `pipeline/text/consist/` 增加 `cNN.fix.json`；术语改 `pipeline/text/glossary/GLOSSARY.md`。
+1. 修改译文：编辑 `pipeline/text/rev2/bNNN.json`（终审稿，优先级最高）或在 `pipeline/text/consist/` 增加 `cNN.fix.json`（批量替换可仿照 `pipeline/text/fixes/` 写规则生成）；不属于翻译单元的文字与版式问题在 `pipeline/text/postfix.py`、`pipeline/text/fix_layout.py` 中处理；术语改 `pipeline/text/glossary/GLOSSARY.md`。
 2. 运行 `pipeline/build.sh` 重建 `translation/`，用 `git diff`（看 MD 的变化）检查。
 3. 按语义化版本递增版本号，同时更新 `metadata.json`（版本、日期、sha256）与 `CHANGELOG.md`，打 tag `vX.Y.Z`。
    - 修订：错译、措辞、格式修正 → PATCH（1.0.1）

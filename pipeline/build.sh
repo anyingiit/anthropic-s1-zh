@@ -2,7 +2,7 @@
 # 从原文 + 译文数据重建 translation/ 下的 HTML、MD 与图片中文版。
 # 用法：pipeline/build.sh [--images]
 #   --images：同时用 image/out/*.png 重新导出 translation/图片中文版/*.jpg（JPEG 重编码会让文件字节变化，故默认不导出）。
-#   清洗 source/ 原文 → 切分 → 合并 tr/rev1/rev2/consist 译文 → 排版 → 叠加图片中文层。
+#   清洗 source/ 原文 → 切分 → 合并 tr/rev1/rev2/consist 译文 → 排版 → 叠加图片中文层 → 版式与定点修正。
 #   measure.json（原文每段文字的版面测量）使用存档；如需重新测量：
 #   node text/measure.js clean.html data/measure.json（需 playwright + Chromium）。
 # 依赖：python3, lxml, Pillow
@@ -22,7 +22,11 @@ python3 merge.py zh_map.json
 python3 rebuild.py zh_map.json text.html
 python3 build_md.py zh_map.json text.md
 mkdir -p final
-python3 integrate_img.py text.html "final/Anthropic S-1 中文译文.html" text.md "final/Anthropic S-1 中文译文.md"
+python3 integrate_img.py text.html img.html text.md "final/Anthropic S-1 中文译文.md"
+# v1.1.0：版式修正（L1–L10 等，见 text/fix_layout.py）与定点修正（G3/W5/W6，见 text/postfix.py）
+mv "final/Anthropic S-1 中文译文.md" img.md
+python3 fix_layout.py img.html layout.html --src "$ROOT/source/Anthropic, PBC - S-1 (Q2).html" --no-g2-text --md img.md layout.md --log layout_changes.tsv
+python3 postfix.py layout.html "final/Anthropic S-1 中文译文.html" layout.md "final/Anthropic S-1 中文译文.md"
 cp "final/Anthropic S-1 中文译文.html" "final/Anthropic S-1 中文译文.md" "$OUT"/
 if [[ "${1:-}" == "--images" ]]; then
   mkdir -p "$OUT/图片中文版"; cp final/图片中文版/*.jpg "$OUT/图片中文版/"
