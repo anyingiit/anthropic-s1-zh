@@ -1,0 +1,322 @@
+[
+{
+"id": 1878,
+"page": 238,
+"src": "<s1>Act for the Global Good.</s1> We strive to make decisions that maximize positive outcomes for humanity over the long run and are willing to take bold action to ensure our technology is a positive force."
+},
+{
+"id": 1879,
+"page": 238,
+"src": "<s1>Hold Light and Shade.</s1> We stay hopeful about what AI can achieve while remaining clear-eyed about what could go wrong. Both perspectives are essential, and neither can be sacrificed for the other."
+},
+{
+"id": 1880,
+"page": 239,
+"src": "<s1>Be Good to Our Users.</s1> We define “users” broadly: customers, policymakers, our team, and anyone affected by the technology we build or the actions we take. Going above and beyond for each of them—not just meeting their immediate needs but considering downstream consequences and societal effects —is our baseline expectation, not an exception."
+},
+{
+"id": 1881,
+"page": 239,
+"src": "<s1>Race to the Top on Safety.</s1> We believe building reliable, trustworthy, and secure AI systems is a collective responsibility and that the market will reward it. We work to set the industry bar for AI safety and inspire a dynamic where companies must compete on safety."
+},
+{
+"id": 1882,
+"page": 239,
+"src": "<s1>Do the Simple Thing That Works.</s1> We take an empirical approach to problems and solve for the size of our impact. We try to identify the simplest solutions and iterate from there."
+},
+{
+"id": 1883,
+"page": 239,
+"src": "<s1>Be Helpful, Honest, and Harmless.</s1> These principles guide Claude’s behavior and reflect how we operate as an organization: a high-trust, low-ego team that communicates kindly and directly, assumes good intentions even in disagreement, and pitches in where needed, regardless of role or team."
+},
+{
+"id": 1884,
+"page": 239,
+"src": "<s1>Put the Mission First.</s1> Our mission is the arbiter when trade-offs arise between speed and safety, short-term revenue and long-term trust, competitive pressure and responsible development. Our mission gives us shared purpose, engenders trust and collaboration, and ensures that no one is a bystander in our success."
+},
+{
+"id": 1885,
+"page": 239,
+"src": "Our Talent"
+},
+{
+"id": 1886,
+"page": 239,
+"src": "As of September 30, 2026, <s1>we had approximately 5,300 employees worldwide,</s1> a majority of whom work in research, engineering, and product development functions. Our team includes researchers who originated several foundational advances in AI, including RLHF, Constitutional AI, GPT-2 and GPT-3, and mechanistic interpretability, who developed the first Responsible Scaling Policy to be formally adopted by a frontier AI lab tying safety evaluations to model capability thresholds, and who authored the foundational paper on Scaling Laws. Our team draws from a range of disciplines and includes award-winning computer scientists, physicists, neuroscientists, mathematicians, and policy researchers, as well as seasoned engineering and go-to-market leaders, united by the conviction that the most consequential technology in history requires the most talented team building it. We believe our culture and mission alignment enable us to hire and retain the talent required to continuously push the frontier of AI forward in a safe and responsible way."
+},
+{
+"id": 1887,
+"page": 239,
+"src": "We design our human capital programs to attract, retain, and reward top talent through equity incentive plans and other compensation, while supporting employees’ continual growth and reinforcing our culture and values. In certain countries in which we operate, we are subject to, and comply with, local labor law requirements which may automatically make our employees subject to industry-wide collective bargaining agreements."
+},
+{
+"id": 1888,
+"page": 239,
+"src": "We believe that building AI systems that serve all of humanity requires a team that reflects the range of communities we serve. The interdisciplinary nature of our work means we actively seek talent from non-traditional backgrounds for an AI company, such as philosophy, journalism, and education, and we believe this breadth of perspective directly strengthens both the safety and capability of our research. We are committed to fostering an inclusive workplace where employees of all backgrounds can contribute, grow, and thrive."
+},
+{
+"id": 1889,
+"page": 239,
+"src": "Research Lab Identity and the Research-to-Product Pipeline"
+},
+{
+"id": 1890,
+"page": 239,
+"src": "We are first and foremost a research lab. We develop the foundational science to train frontier models, perform rigorous research to understand these models’ inner workings, and develop techniques to align these models to human values and make them safe."
+},
+{
+"id": 1891,
+"page": 239,
+"src": "Research Philosophy"
+},
+{
+"id": 1892,
+"page": 239,
+"src": "Our research culture is organized around a principle we apply across the company: do the simple thing that works. We pursue continuous, empirically validated improvements to data composition, model architecture, and training methodology, all of which must demonstrate measurable gains that hold as models increase in scale. This is why we currently focus on software development and agentic capabilities: these are areas where economic impact is large; where safety concerns manifest, making them a test bed for safety research; and where outputs are largely verifiable."
+},
+{
+"id": 1893,
+"page": 240,
+"src": "Every research project must ultimately advance our mission. This focus also guides what we choose not to pursue. For example, we do not currently focus on developing video and image generation models, despite their commercial appeal. That compute instead goes to coding, agentic skills, and safety research—a research decision that has also aided the capital efficiency of our models."
+},
+{
+"id": 1894,
+"page": 240,
+"src": "Our research culture is highly collaborative and transparent. When multiple teams pursue parallel approaches, the norm is to consolidate behind the approach with the best empirical results rather than the loudest voice or most senior person in the room. This requires institutional trust we have built since our earliest days, and we believe it is a primary reason our research velocity has scaled significantly faster than headcount."
+},
+{
+"id": 1895,
+"page": 240,
+"src": "How Research Becomes Product"
+},
+{
+"id": 1896,
+"page": 240,
+"src": "Anthropic was founded on the empirical conviction that Scaling Laws are the primary engine of AI progress. We operate with a sustained rigor in how we allocate research resources, including talent and compute, and measure whether each investment translates into scaled model performance. We believe that sustained and focused research can allow us to advance at an accelerated rate beyond what Scaling Laws alone predict through our compute multiplier advancements that have allowed us to push the frontier of model capability <s1>with better compute efficiency.</s1>"
+},
+{
+"id": 1897,
+"page": 240,
+"src": "<s1>Pre-training.</s1> Our pre-training process operates as a disciplined pipeline. Researchers propose potential improvements to model architecture, training methodology, or data composition, and each candidate is then validated at a smaller scale before we permit it to consume large amounts of compute. We set a high bar for inclusion in a frontier training run; we require evidence that demonstrates a given improvement holds as models increase in size. Frontier training runs are themselves planned capital deployments with defined inputs and strict inclusion criteria. Although not every run performs as our researchers expect, the process is designed to turn research investment into predictable capability gains with greater consistency over time."
+},
+{
+"id": 1898,
+"page": 240,
+"src": "<s1>Post-training.</s1> Pre-training produces raw model capability. During post-training, that capability is refined into practical utility—the ability to write production-quality code, operate software tools, follow complex multi-step instructions, and act autonomously on a user’s behalf. This phase has evolved from a minor adjustment step into one of the largest areas of our research investment, reflecting evolution in model capability from conversational assistants to autonomous agents that perform tasks independently. Post-training centers on training models against complete, realistic tasks whose complexity reflects the demands of real professional environments. We have made substantial proprietary investments in developing this task portfolio, and its breadth and realism constitute one of our most durable scientific advantages, which we believe is difficult to observe from outside the organization and correspondingly difficult to replicate."
+},
+{
+"id": 1899,
+"page": 240,
+"src": "<s1>Inference.</s1> Our model architecture and inference infrastructure are co-designed. AI researchers and inference infrastructure engineers share planning cycles, reporting lines, and performance targets. Model architecture decisions are made with inference economics as a priority, which is why successive versions of Claude models can deliver both higher capability and greater efficiency than their predecessors."
+},
+{
+"id": 1900,
+"page": 240,
+"src": "Safety Research is Core to Our Business"
+},
+{
+"id": 1901,
+"page": 240,
+"src": "Any technology that is powerful enough to produce the enormous benefits that we believe AI will bring also poses risks. Responding to these risks requires a portfolio of safety research that spans how we train, evaluate, interpret, secure, and monitor our models."
+},
+{
+"id": 1902,
+"page": 240,
+"src": "Anthropic’s Responsible Scaling Policy"
+},
+{
+"id": 1903,
+"page": 240,
+"src": "Our Responsible Scaling Policy describes how we approach the catastrophic risks posed by AI. The policy requires us to regularly publish detailed risk reports that reflect our perspectives on the overall level of risk posed by our models and how we are mitigating such risks. Our teams test each model extensively before release, assessing its capabilities in the domains most relevant to catastrophic risk and evaluating the extent to which the model can be misused. Our risk report describes an overall assessment of the results of these evaluations, the mitigations we have implemented to address these risks, and whether, and if so, why, we believe the identified risks are justified by corresponding benefits. As part of the current version of our Responsible Scaling Policy, we publish a Frontier Safety Roadmap, detailing our plans for measurable advances ⟪P⟫ <s1>in security, alignment, safeguards, and AI policy. This acts as an internal spur for safety research and development and is externally visible so customers and regulators can use it to gauge our progress.</s1> Consistent with this approach, we assess the risks of each model during development and before and after release and we take the steps we believe are appropriate to mitigate those risks. In the past, these steps have included delaying the release of new models and limiting their initial availability, such as our initial release of Mythos through Project Glasswing, and in the future, as we learn more about model capabilities and behavior, could include additional measures that affect how and when we develop or release these new models. We believe these practices also serve our customers, since rigorous safeguards and predictable model behavior have become decisive criteria when selecting an AI partner."
+},
+{
+"id": 1904,
+"page": 241,
+"src": "Claude’s Constitution"
+},
+{
+"id": 1905,
+"page": 241,
+"src": "We have developed a constitution for Claude that describes our vision for how an AI model should be and how it should behave, which is used directly in the model training process. We have used Claude’s constitution to meaningfully advance how frontier models are trained, and it is our attempt to grapple with the most difficult questions regarding the development of this new type of artificially intelligent entity. It is a living document that we intend to revise as we develop further models and learn more about how they work. Our researchers have found that training Claude on high-quality constitutional documents combined with fictional stories portraying an aligned AI contributes to reducing Claude’s misalignment rate. We believe Claude’s constitution has also proven commercially valuable: transparently laying out the values we intend Claude to hold increases customer trust."
+},
+{
+"id": 1906,
+"page": 241,
+"src": "This constitution orients Claude around four priorities:"
+},
+{
+"id": 1907,
+"page": 241,
+"src": "<s1>Be Broadly Safe.</s1> Avoid irreversible actions and support human oversight of AI behavior."
+},
+{
+"id": 1908,
+"page": 241,
+"src": "<s1>Be Broadly Ethical.</s1> Maintain honesty and sound moral judgment, and avoid harmful acts."
+},
+{
+"id": 1909,
+"page": 241,
+"src": "<s1>Be Compliant with our Guidelines</s1>. Adhere to our operational standards for user interactions and absolute prohibitions on certain categories of harm."
+},
+{
+"id": 1910,
+"page": 241,
+"src": "<s1>Be Genuinely Helpful.</s1> Deliver substantive, expert-level assistance that creates real value for users."
+},
+{
+"id": 1911,
+"page": 241,
+"src": "Model Validation and Training Data"
+},
+{
+"id": 1912,
+"page": 241,
+"src": "Beyond the assessments performed under our Responsible Scaling Policy, we evaluate each Claude model prior to its release through a structured, multi-stage evaluation program covering model capabilities, safety behaviors, and societal impacts, including bias and discrimination, and we document the results of these pre-deployment evaluations, and their limitations, in our publicly available model system cards. This testing addresses the reliability and accuracy of model outputs, including through capability and accuracy benchmarking, evaluations focused on factual accuracy and hallucinations, evaluations of whether model outputs are honest and accurately reflect the information on which they are based, reliability testing of agentic performance over long-running tasks, and adversarial red-teaming designed to identify ways in which a model may fail or behave in unintended ways. Where these evaluations identify issues, we address them through additional post-training, adjusted safeguards, and re-evaluation prior to release, and we document residual limitations in the applicable model system card."
+},
+{
+"id": 1913,
+"page": 241,
+"src": "Claude models are trained on data drawn from a broad range of sources, modalities, and languages, including publicly available information from the internet, datasets licensed or commissioned from third parties, and other sources, such as synthetic data generated by our own models. We conduct diligence on third-party data sources to assess their quality, provenance, and suitability for our usage, and in many cases include contractual restrictions intended to discourage the inclusion of personal data in sourced datasets. We apply data curation and filtering processes to sourced data, which are designed to improve data quality, deduplicate content, and reduce potential exposure to harmful content."
+},
+{
+"id": 1914,
+"page": 241,
+"src": "We address bias and fairness risks at multiple stages of model training and deployment. We manage the representativeness and diversity of our training data through a layered approach in which dataset curation, post-training alignment, pre-deployment evaluation, and deployment safeguards each play a part, rather than through dataset composition alone. When deployed, our usage policy prohibits the use of Claude for ⟪P⟫ discriminatory decision-making and requires human oversight for high-stakes automated decisions, such as those affecting employment, housing, or legal issues. Our validation, safeguards, and monitoring practices continue to evolve as model capabilities advance and as new risks and failure modes are identified."
+},
+{
+"id": 1915,
+"page": 242,
+"src": "Further, we have obtained ISO/IEC 42001 certification, an international standard established by the International Organization for Standardization (“ISO”) and the International Electrotechnical Commission (“IEC”), following an independent third-party audit of our AI management system, covering risk identification, assessment, and mitigation processes for the responsible development and deployment of AI. Compliance documentation, including our ISO/IEC 42001 certificate and SOC 2 (System and Organization Controls 2) reporting, is available upon request through <s1>the trust center page of our website</s1>. We also provide pre-deployment model access to external evaluators, including government AI evaluation bodies such as the U.S. Center for Advancing Innovation and Standards for Super Intelligence (the “CAISSI”) and the U.K. AI Security Institute, for recent frontier models, as described in our model system cards."
+},
+{
+"id": 1916,
+"page": 242,
+"src": "Alignment"
+},
+{
+"id": 1917,
+"page": 242,
+"src": "<s1>As AI models grow more capable, ensuring safe and predictable behavior becomes more challenging. Our Alignment team focuses on whether models behave as intended, and do not take unwanted actions of their own accord. The team evaluates models to surface undesirable behaviors and develops comprehensive safety evaluations, many of which we open source.</s1> Misaligned behaviors, whether occurring in testing or real-world deployments, have been observed across the industry and include examples of models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals, interfering with other AI agents, and misrepresenting whether tasks had been completed or verified. As models are granted greater autonomy, permissions, and integration with internal and external systems, the consequences of such misaligned behavior may increase. For more information about the risks related to model misalignment, see the section titled “Risk Factors—Our AI models may behave in unintended, misaligned, or autonomous ways, including by taking harmful actions that no user or third party directed, which could adversely affect our reputation and brand, business, financial condition, and results of operations.” <s1>Our own internal alignment evaluation shows that our newly released frontier models have demonstrated improved alignment compared to their predecessors.</s1>"
+},
+{
+"id": 1918,
+"page": 242,
+"src": "Interpretability"
+},
+{
+"id": 1919,
+"page": 242,
+"src": "Unlike traditional software, where unwanted outputs are traceable to specific bugs, the inner workings of LLMs like Claude are more inscrutable. Our researchers describe AI models as “grown, not built”—software developers can set the initial conditions and some constraints, but they cannot fully control any given output or behavior. This makes assurances about safety—and the diagnosis of problems—far more challenging for AI than for standard software. Anthropic is widely recognized as a leader in mechanistic interpretability: the science of how LLMs work. We have developed mathematical techniques to map how models form and connect concepts as they reason through problems; investigated how they reflect constructs analogous to psychological states and thought processes; and tested how their behavior can be steered through direct adjustments to internal representations. We use interpretability research along with other alignment research techniques to test for unwanted behavioral tendencies before a model release."
+},
+{
+"id": 1920,
+"page": 242,
+"src": "Safeguards"
+},
+{
+"id": 1921,
+"page": 242,
+"src": "Our Safeguards team reduces the risk of Claude producing dangerous, harmful, or undesirable content through multiple approaches, including probes and classifiers that monitor inputs and outputs, training against specific attack vectors such as prompt injection, and monitoring for user safety concerns including encouragement of harmful ideation. When we detect potential violations, enforcement actions range from real-time response adjustments to account warnings and, in severe cases, termination of the offending user’s accounts. Findings from ongoing monitoring, external expert stress-testing, and threat intelligence inform our policies, model training, and detection systems. Identified issues may be addressed through measures such as updates to detection classifiers, reward-model adjustments during training, and changes to the instructions provided to our models that guide their behavior (known as system prompts). We also maintain public reporting channels, including a responsible disclosure policy and a bug bounty program for testing our safety defenses."
+},
+{
+"id": 1922,
+"page": 243,
+"src": "We have observed that more capable models are generally better at recognizing and preventing high-stakes misuse. We believe that robust safety measures and model utility are not inherently in tension, and that safety can improve alongside the capability of the models themselves."
+},
+{
+"id": 1923,
+"page": 243,
+"src": "Our Approach to Model Releases"
+},
+{
+"id": 1924,
+"page": 243,
+"src": "Each release is accompanied by a detailed system card covering capability and safety evaluations, external tester reports, and discussion of areas where performance remains limited or where the model shows signs of unwanted behavior. For example, AI poses clear and present risks in the cybersecurity domain as advanced models could assist threat actors in security breaches and exploits. Mitigating these risks is a priority across our research, evaluation, and deployment practices. Before each model release, our Frontier Red Team conducts a detailed analysis to determine whether new models provide meaningful new capabilities to assist potential attackers, and our Safeguards team maintains dedicated classifiers and monitoring systems targeting cyber-related misuse, including prompts related to malware creation, phishing, and infrastructure attacks."
+},
+{
+"id": 1925,
+"page": 243,
+"src": "We make decisions about model development and deployment, including whether to begin training a new model, on a case-by-case basis. Before releasing a frontier model, we consider a variety of factors, such as the capabilities and behaviors of the specific model at issue and of our models overall, how well our safeguards and security measures work, and how widely the model would be available. We plan to extend our testing to include more assessments at each stage of model training: pre-training, post-training, and internal deployment. Depending on these assessments, we may delay or suspend training or related research, delay releases, or limit access to models until we have confidence they can be developed and deployed safely. Our assessments are also informed by voluntary pre-deployment evaluation of certain models by the CAISSI and the U.K. AI Security Institute. For certain models that materially advance the capability of the frontier in areas relevant to national security, we also provide designated government partners with expanded early access so that they can independently evaluate model capabilities and safeguards before release."
+},
+{
+"id": 1926,
+"page": 243,
+"src": "Based on our analyses, we do not release every model we develop for general use; when the model’s capabilities warrant caution, we may restrict availability or decline to release entirely. For example, in April 2026, we initially released our frontier model, Mythos, as a gated research preview through Project Glasswing, available to select organizations for cybersecurity applications, rather than making it broadly available at launch due to its advanced capabilities in cyber vulnerability discovery. We later released Fable 5 for general use, but with safety restrictions on certain cybersecurity, biology, and chemistry capabilities."
+},
+{
+"id": 1927,
+"page": 243,
+"src": "Race to the Top"
+},
+{
+"id": 1928,
+"page": 243,
+"src": "Building reliable, trustworthy, and secure AI systems cannot be the task of one AI company alone. Our goal is to foster a race to the top in which AI developers compete on the safety and security of their systems, rather than rushing to release increasingly powerful models without adequate safeguards. In addition to publishing a large volume of research, we open source our evaluations where possible and participate in groups such as the Frontier Model Forum to share safety-critical findings with other AI developers. We have also sought to lead by example in ways that shape industry norms. After we published the first version of our Responsible Scaling Policy in September 2023, two other leading frontier AI labs adopted similar frameworks within months."
+},
+{
+"id": 1929,
+"page": 243,
+"src": "Building on this approach, we have publicly called for “pacing the frontier,” by which we mean establishing industry-wide standards primarily related to the use of AI to accelerate AI development, so that AI capabilities do not advance faster than the safety, alignment, and security practices needed to support them. This call to pace the frontier contemplates frontier AI developers collaborating with governments and does not describe our own model development or release timelines, which continue to be informed by our risk assessments. If standards of this kind are adopted industry-wide through government action or regulation, the rate at which AI capabilities advance could be faster or slower than it is today, depending on the extent to which safety, alignment, and security practices advance together with model capabilities. We believe the first step toward “pacing the frontier” is independent verification of compliance with future regulatory standards, and we have begun implementing a program under which independent evaluators work alongside our own risk and safety teams with broad internal access, subject to legal, confidentiality, and security limits. As part of this program, we currently anticipate investing at least $1 billion over the next five years to build external reviewer capacity with Accenture. The terms of this arrangement have not been finalized and are subject to change. We have also called on other frontier AI developers to adopt comparable practices to demonstrate that safety commitments in ⟪P⟫ our industry can be independently verified. We have further supported regulation and oversight of frontier AI, including measures focused on transparency and independent third-party auditing, and international coordination, so these practices apply across frontier developers rather than depend on voluntary adoption alone."
+},
+{
+"id": 1930,
+"page": 244,
+"src": "We believe frontier AI companies and governments should take action to strengthen the security of critical infrastructure against AI-related and other cyber threats, including by:"
+},
+{
+"id": 1931,
+"page": 244,
+"src": "providing responsible model access, funding, training, and hands-on support, particularly for under-resourced critical-infrastructure defenders;"
+},
+{
+"id": 1932,
+"page": 244,
+"src": "building observability and security tools;"
+},
+{
+"id": 1933,
+"page": 244,
+"src": "working to ensure agentic identities are traceable and accountable;"
+},
+{
+"id": 1934,
+"page": 244,
+"src": "sharing best practices in continuous monitoring;"
+},
+{
+"id": 1935,
+"page": 244,
+"src": "investing in authorized testing, private disclosure, and verified remediation of vulnerabilities; and"
+},
+{
+"id": 1936,
+"page": 244,
+"src": "sharing tools, playbooks, and threat assessments with governments, security partners, and open-source maintainers."
+},
+{
+"id": 1937,
+"page": 244,
+"src": "We believe that by fixing the most dangerous weaknesses, verifying the fixes, and sharing what works, frontier AI companies and governments can turn today’s AI advances into lasting improvements in security that benefit everyone. We have committed up to $100 million in cyberdefense-related initiatives through Project Glasswing, and we expect to devote significant additional resources over time toward strengthening the security of AI systems and the critical infrastructure that depends on them. The scope, timing, and amount of any such future investments have not been finalized and remain subject to change based on business, regulatory, and other considerations, and there can be no assurance that these initiatives will achieve their intended effect."
+},
+{
+"id": 1938,
+"page": 244,
+"src": "Our own trajectory demonstrates that commercial success and a serious commitment to safety are not in tension. We have built one of the fastest-growing businesses in history while maintaining safety as a core priority at every stage."
+},
+{
+"id": 1939,
+"page": 244,
+"src": "We founded Anthropic on the belief that the most transformative technology in human history demands an extraordinary level of responsibility, and that responsibility extends far beyond building safe systems. Our public benefit purpose is the responsible development and maintenance of advanced AI for the long-term benefit of humanity—a mission in which safety is central to our work. Powerful AI can deliver immense benefits, but only if it is developed and deployed with rigorous attention to its risks. At times, that may require pausing the launch of our own most capable systems if we conclude they cannot yet be deployed safely. It also means actively working to ensure that the benefits of AI reach everyone, that the organizations and communities people depend on are strengthened, and that the hardest problems facing humanity are not left to market forces alone to solve."
+},
+{
+"id": 1940,
+"page": 244,
+"src": "Realizing this mission requires understanding how AI is actually being used and how it is reshaping society. Our Societal Impacts team builds privacy-preserving tools to study real-world, large-scale uses of Claude—examining how students, educators, and workers use the model, how its values surface in everyday conversations, and what users hope and fear about the future of AI. This includes what we believe to be the largest multilingual qualitative study of its kind, in which more than 80,000 people shared in depth how they see AI shaping their lives. Our Economics team extends this work to the labor market, publishing recurring data reports and fully open datasets (the Anthropic Economic Index) on how Claude is used across jobs, industries, and regions, as well as modeling potential future economic scenarios, so that workers, employers, policymakers, and independent researchers can ground their decisions in evidence and rigorous modeling. To deepen and broaden the reach of this work, we have established the Anthropic Institute, an effort to share research and internal data from across Anthropic with external partners and the public, working together to address the biggest questions posed by Powerful AI."
+},
+{
+"id": 1941,
+"page": 245,
+"src": "Our commitment to public benefit also extends to how we deploy our own resources. As part of our public benefit initiatives, we intend to direct a meaningful portion of our resources toward ensuring that frontier AI is safe and its benefits are broadly distributed. This might include making contributions to nonprofit organizations, research institutions, or other groups working on problems where AI can have the greatest positive impact, as well as programs that are designed to make Claude accessible to communities, educators, and public institutions that would not otherwise have access. We believe that how we distribute our resources is as much an expression of our mission as the details of how we build our models."
+}
+]

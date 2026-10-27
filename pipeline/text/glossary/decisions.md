@@ -1,0 +1,204 @@
+# 术语表合并裁决记录
+
+最终条目 2313 条（merged_raw 2250 条 + 冲突裁决新增 63 条）；冲突裁决 63 条；merged_raw 条目译法修改 115 条。另对部分备注做了精简（删除仅含来源/港股对照等对译者无用的说明）。
+
+## 一、冲突裁决（63 条）
+
+- Accumulated deficit → 累计亏损
+- Adjusted Net Income (Loss) → 经调整净利润（亏损）
+- Adjusted Operating Income (Loss) → 经调整经营利润（亏损）
+- Adjusted Operating Margin → 经调整经营利润率
+- amended and restated bylaws → 经修订及重述的章程细则
+- annual meeting of stockholders → 股东年度大会
+- Anthropic PBC v. Department of War, et al. → Anthropic PBC v. Department of War, et al.
+- Bartz settlement → Bartz和解
+- Black-Scholes-Merton option pricing model → Black-Scholes-Merton期权定价模型
+- capability-cost-speed curve → 能力-成本-速度曲线
+- Class F Stock Issuance → F类股份发行
+- classified board / staggered three-year terms → 分级董事会 / 交错的三年任期
+- Claude’s constitution → Claude的宪法
+- computer use → 计算机使用（computer use）
+- Continuing Founders → 留任创始人
+- CSP marketplaces → CSP云市场
+- customers with $100,000 or more of revenue on a TTM basis → 按过去十二个月计算贡献收入10万美元或以上的客户
+- Department of War / Secretary of War → 美国战争部 / 战争部长
+- exclusive forum → 专属管辖法院
+- executive officers → 高级管理人员
+- Founder LLC → Founder LLC
+- Founder LLC Agreement → Founder LLC协议
+- harness → 运行框架（harness）
+- indemnification agreements → 赔偿协议
+- indispensable party → 必要当事人
+- Infrastructure Partner 2026 NPA → 基础设施合作伙伴2026 NPA
+- Initial Public Benefit Issuance → 首次公益发行
+- irrevocable proxy agreements → 不可撤销投票委托协议
+- letter of credit sublimit / standby letters of credit → 信用证分项限额 / 备用信用证
+- lock-up agreements → 锁定协议
+- Loss before provision for income taxes → 所得税前亏损
+- Material U.S. Federal Income Tax Consequences to Non-U.S. Holders of Our Class A Common Stock → 对我们A类普通股非美国持有人的重大美国联邦所得税后果
+- Model Hardware Standard → Model Hardware Standard（模型硬件标准）
+- Net loss per share attributable to common stockholders, basic and diluted → 归属于普通股股东的每股净亏损（基本及摊薄）
+- Non-Qualifying Member → 不合格成员
+- Other income (expense), net → 其他收入（费用）净额
+- Other operating and administrative → 其他经营及行政
+- pecuniary interests of our stockholders → 股东的金钱利益
+- Personnel → 人员
+- Provision for income taxes → 所得税费用
+- ready for service → “可投入使用”
+- record date → 股权登记日
+- registration statement → 注册声明
+- Responsible Scaling Policy → 负责任扩展政策（Responsible Scaling Policy）
+- restricted payments → 限制性付款
+- Right to receive liquidation distributions → 获得清算分配的权利
+- RSU Settlement → RSU结算
+- safeguards → 安全保障措施
+- Sales, marketing, and partnerships → 销售、营销及合作伙伴
+- selling stockholders → 出售股东
+- Shares Eligible for Future Sale → 未来可供出售的股份
+- Strategic Transactions and Partnerships → 战略交易与合作伙伴关系
+- Summary Consolidated Financial and Other Data → 合并财务及其他数据概要
+- supply-chain risk to national security → “对国家安全构成的供应链风险”
+- tax withholding and remittance obligations → 预扣及代缴税款义务
+- tokens → token
+- Total stockholders’ deficit → 股东亏损合计
+- traditional bifurcation model → 传统分拆模型
+- U.S. Treasury and agency securities → 美国国债及政府机构证券
+- unrecognized compensation cost → 未确认的薪酬成本
+- volume-weighted average price → 成交量加权平均价格
+- voting rights → 表决权
+- Where You Can Find Additional Information → 在何处可以找到更多信息
+
+## 二、统一规则（批量替换，适用于全部条目译文）
+
+- 调整后 → 经调整（含“备考调整后”→“经调整备考”）
+- 禁售 → 锁定；市场禁售 → 市场限售；禁售窗口期 → 交易禁止窗口期
+- 执行官 → 高级管理人员（首席执行官、主要执行官除外）
+- 弥偿 → 赔偿；亏绌 → 亏损
+- 创始人有限责任公司 → Founder LLC
+- 受限制股份单位 → 限制性股票单位
+- 所得税拨备 → 所得税费用；递延税项 → 递延所得税
+- 融资活动（现金流量表）→ 筹资活动
+- 登记声明/登记权/可登记/登记费/未登记 → 注册声明/注册权/可注册/注册费/未注册
+- 受信义务/受信责任 → 信义义务；契约 → 契诺；抵押品 → 担保品；毋须 → 无须
+- 捐赠者建议基金 → 捐赠人建议基金；捐赠配捐计划 → 捐赠匹配计划
+- 无投票权 → 无表决权；市场进入 → 市场推广；售股股东 → 出售股东
+- 不可撤销代理协议 → 不可撤销投票委托协议；普通股等价法 → 普通股等价物法
+- 美国公认会计准则 → 美国公认会计原则；股东周年大会 → 股东年度大会；S-1表格 → 表格S-1；零数据保留 → 零数据留存
+
+## 三、merged_raw 条目修改明细（115 条）
+
+- 10. Redeemable Convertible Preferred Stock, Common Stock and Stockholders’ Deficit：10. 可赎回可转换优先股、普通股及股东亏绌 → 10. 可赎回可转换优先股、普通股及股东亏损（统一用语）
+- A&R Credit Agreement：经修订及重述的信贷协议 → A&R信贷协议（逐条修正）
+- Administrative Agent / Collateral Agent：行政代理人 / 抵押品代理人 → 行政代理人 / 担保品代理人（统一用语）
+- administrative agent and collateral agent：行政代理人及抵押品代理人 → 行政代理人及担保品代理人（统一用语）
+- affirmative and negative covenants / financial covenant：肯定性及否定性契约 / 财务契约 → 肯定性及否定性契诺 / 财务契诺（统一用语）
+- alignment / misaligned / misalignment：对齐 / 未对齐的 / 对齐偏差 → 对齐 / 未对齐的 / 未对齐（逐条修正）
+- All executive officers and directors as a group：全体执行官及董事（作为一个整体） → 全体高级管理人员及董事（作为一个整体）（统一用语）
+- Alternate Base Rate：备用基准利率 → 替代基准利率（逐条修正）
+- Amazon 2023 NPA：Amazon 2023年票据购买协议 → Amazon 2023 NPA（逐条修正）
+- Amazon 2024 NPA：Amazon 2024年票据购买协议 → Amazon 2024 NPA（逐条修正）
+- annual or special meeting of stockholders：股东周年大会或股东特别大会 → 股东年度大会或股东特别大会（统一用语）
+- blackout window：禁售窗口期 → 交易禁止窗口期（统一用语）
+- breach of a fiduciary duty：违反受信责任 → 违反信义义务（统一用语）
+- Cash flows from financing activities：融资活动现金流量 → 筹资活动现金流量（统一用语）
+- Certain Relationships and Related Person Transactions—Irrevocable Proxy Agreements：若干关系及关联人交易—不可撤销代理协议 → 若干关系及关联人交易—不可撤销投票委托协议（统一用语）
+- Changes in related gross deferred tax asset：相关递延税项资产总额变动 → 相关递延所得税资产总额变动（统一用语）
+- Claude Pro / Max plans：Claude Pro和Max套餐 → Claude Pro和Max方案（逐条修正）
+- common stock equivalent (“CSE”) method：普通股等价法（“CSE”） → 普通股等价物法（“CSE法”）（统一用语、逐条修正）
+- company lock-up period：公司禁售期 → 公司锁定期（统一用语）
+- Consolidated Statements of Redeemable Convertible Preferred Stock and Stockholders’ Deficit：合并可赎回可转换优先股及股东亏绌表 → 合并可赎回可转换优先股及股东亏损表（统一用语）
+- Continuing Founders / Continuing Founder：存续创始人 → 留任创始人（逐条修正）
+- covenants / restrictive covenants：契约 / 限制性契约 → 契诺 / 限制性契诺（统一用语）
+- Credit Agreement / A&R Credit Agreement：信贷协议 / 经修订及重述的信贷协议 → 信贷协议 / A&R信贷协议（逐条修正）
+- deferral and blackout provisions：推迟及禁售窗口条款 → 推迟及暂停条款（统一用语、逐条修正）
+- Demand Registration Rights：要求登记权 → 要求注册权（统一用语）
+- Description of Capital Stock—Founder LLC Agreement：股本说明—创始人有限责任公司协议 → 股本说明—Founder LLC协议（统一用语）
+- Description of Capital Stock—Registration Rights：股本说明—登记权 → 股本说明—注册权（统一用语）
+- director and officer liability insurance：董事及高级管理人员责任保险 → 董事及高级职员责任保险（逐条修正）
+- Donation Matching Plan / donation matching program：捐赠配捐计划 → 捐赠匹配计划（统一用语）
+- donor advised funds：捐赠者建议基金 → 捐赠人建议基金（统一用语）
+- donor-advised funds：捐赠者建议基金 → 捐赠人建议基金（统一用语）
+- duty of loyalty / fiduciary duties：忠实义务 / 受信义务 → 忠实义务 / 信义义务（统一用语）
+- Employment Arrangements with Immediate Family Members of Our Executive Officers：与执行官直系亲属的雇佣安排 → 与高级管理人员直系亲属的雇佣安排（统一用语）
+- Enterprise Frontier Safeguards：Enterprise Frontier Safeguards（企业前沿安全保障） → Enterprise Frontier Safeguards（企业前沿安全保障措施）（逐条修正）
+- exculpation, advancement, and indemnification rights：免责、费用垫付及弥偿权利 → 免责、费用垫付及赔偿权利（统一用语）
+- executive officers / officers：执行官 / 高级职员 → 高级管理人员 / 高级职员（统一用语）
+- Executive Officers and Directors：执行官及董事 → 高级管理人员及董事（统一用语）
+- fiduciary duty：受信义务 → 信义义务（统一用语）
+- Form of Indemnification Agreement：弥偿协议格式 → 赔偿协议格式（统一用语）
+- Form S-1：S-1表格 → 表格S-1（统一用语）
+- forward split / reverse split：正向拆股 / 反向拆股 → 正向股票拆分 / 反向股票拆分（逐条修正）
+- GAAP：美国公认会计准则（GAAP） → 美国公认会计原则（GAAP）（统一用语）
+- GAAP (accounting principles generally accepted in the United States)：美国公认会计准则（GAAP） → 美国公认会计原则（GAAP）（统一用语）
+- go-to-market：市场进入（go-to-market） → 市场推广（go-to-market）（统一用语）
+- go-to-market (GTM)：市场推广 → 市场推广（GTM）（逐条修正）
+- Google RRA / Infrastructure Partner RRA：Google登记权协议 / 基础设施合作伙伴登记权协议 → Google注册权协议 / 基础设施合作伙伴注册权协议（统一用语）
+- governing documents：管理文件 → 治理文件（逐条修正）
+- governing documents / organizational documents：管治文件 / 组织文件 → 治理文件 / 组织文件（逐条修正）
+- Guarantee and Collateral Release Date：担保及抵押品解除日 → 担保及担保品解除日（统一用语）
+- indemnification / indemnify：赔偿保障 / 提供赔偿保障 → 赔偿 / 作出赔偿（逐条修正）
+- Irrevocable Proxy Agreement：不可撤销代理协议 → 不可撤销投票委托协议（统一用语）
+- Liabilities, Redeemable Convertible Preferred Stock, and Stockholders’ Deficit：负债、可赎回可转换优先股及股东亏绌 → 负债、可赎回可转换优先股及股东亏损（统一用语）
+- Limitations of Liability and Indemnification：责任限制及弥偿 → 责任限制及赔偿（统一用语）
+- Lock-Up and Market Standoff Agreements：禁售及市场禁售协议 → 锁定及市场限售协议（统一用语）
+- lock-up period / extended 365-day lock-up period：禁售期 / 延长的365天禁售期 → 锁定期 / 延长的365天锁定期（统一用语）
+- lock-up securities / lock-up party：禁售证券 / 禁售方 → 锁定证券 / 锁定方（统一用语）
+- margin over an indexed rate or an adjusted base rate：指数利率或调整后基准利率加成 → 指数利率或经调整基准利率加成（统一用语）
+- market standoff agreements / provisions：市场禁售协议 / 条款 → 市场限售协议 / 条款（统一用语）
+- midpoint of the estimated offering price range：估计发行价格区间的中位数 → 预计发行价格区间的中间值（逐条修正）
+- minimum liquidity covenant：最低流动性契约 → 最低流动性契诺（统一用语）
+- net cash provided by (used in) operating / investing / financing activities：经营 / 投资 / 筹资活动产生（使用）的现金净额 → 经营 / 投资 / 筹资活动提供（使用）的现金净额（逐条修正）
+- Net cash provided by financing activities：融资活动提供的现金净额 → 筹资活动提供的现金净额（统一用语）
+- net cash used in operating and investing activities：经营及投资活动所用现金净额 → 经营及投资活动使用的现金净额（逐条修正）
+- Net deferred tax assets：递延税项资产净额 → 递延所得税资产净额（统一用语）
+- NGC (Nominating and Governance Committee)：提名及治理委员会（NGC） → 提名及公司治理委员会（NGC）（逐条修正）
+- nominating and corporate governance committee (NGC)：提名与公司治理委员会（NGC） → 提名及公司治理委员会（NGC）（逐条修正）
+- non-assessable：毋须追加缴付 → 无须追加缴付（统一用语）
+- non-voting redeemable convertible preferred stock：无投票权可赎回可转换优先股 → 无表决权可赎回可转换优先股（统一用语）
+- Noncash investing and financing activities：非现金投资及融资活动 → 非现金投资及筹资活动（统一用语）
+- operating expenses / total operating expenses：经营费用 / 经营费用总额 → 经营费用 / 经营费用合计（逐条修正）
+- Other deferred tax liabilities / Total deferred tax liabilities：其他递延税项负债 / 递延税项负债合计 → 其他递延所得税负债 / 递延所得税负债合计（统一用语）
+- other operating and administrative expenses：其他运营及行政费用 → 其他经营及行政费用（逐条修正）
+- Our capital structure will concentrate voting power with the LTBT and the Founder LLC for the foreseeable future and will result in the LTBT and the Founder LLC having voting power that is not derived from or proportionate to economic interests in our company.：在可预见的未来，我们的资本结构将使投票权集中于LTBT和创始人有限责任公司，并导致LTBT和创始人有限责任公司所拥有的投票权并非源自其在本公司的经济权益，亦与之不成比例。 → 在可预见的未来，我们的资本结构将使投票权集中于LTBT和Founder LLC，并导致LTBT和Founder LLC所拥有的投票权并非源自其在本公司的经济权益，亦与之不成比例。（统一用语）
+- Paid by us / Paid by the selling stockholders：由我们支付 / 由售股股东支付 → 由我们支付 / 由出售股东支付（统一用语）
+- paid subscriptions / paid plans：付费订阅 / 付费套餐 → 付费订阅 / 付费方案（逐条修正）
+- Piggyback Registration Rights：附带登记权 → 附带注册权（统一用语）
+- primitives：基础组件 → 基础构件（逐条修正）
+- Principal Executive Officer / Principal Financial Officer / Principal Accounting Officer：首席执行官（主要行政人员）/ 主要财务官 / 主要会计官 → 主要执行官 / 主要财务官 / 主要会计官（逐条修正）
+- pro forma as adjusted：备考调整后 → 经调整备考（统一用语）
+- probability-weighted expected return method (PWERM)：概率加权预期回报法 → 概率加权预期回报法（PWERM）（逐条修正）
+- proxy statement / annual report on Form 10-K：委托书 / 10-K表格年度报告 → 委托书 / 表格10-K年度报告（逐条修正）
+- registrable shares / registrable securities：可登记股份 / 可登记证券 → 可注册股份 / 可注册证券（统一用语）
+- registration expenses：登记费用 → 注册费用（统一用语）
+- Registration Rights：登记权 → 注册权（统一用语）
+- registration rights / demand registration rights：登记权 / 要求登记权 → 注册权 / 要求注册权（统一用语）
+- registration rights agreement：登记权协议 → 注册权协议（统一用语）
+- registration rights agreement (Google RRA / Infrastructure Partner RRA)：登记权协议（Google RRA / 基础设施合作伙伴RRA） → 注册权协议（Google RRA / 基础设施合作伙伴RRA）（统一用语）
+- registration rights agreements：登记权协议 → 注册权协议（统一用语）
+- Registration Rights of Broadcom：Broadcom的登记权 → Broadcom的注册权（统一用语）
+- Registration Rights of Google：Google的登记权 → Google的注册权（统一用语）
+- Registration Statements on Form S-8：表格S-8登记声明 → 表格S-8注册声明（统一用语）
+- Restricted Stock Units：受限制股份单位 → 限制性股票单位（统一用语）
+- RSUs：受限制股份单位 → 限制性股票单位（统一用语）
+- S-3 Registration Rights：表格S-3登记权 → 表格S-3注册权（统一用语）
+- SEC registration fee / FINRA filing fee / Exchange listing fee：SEC登记费 / FINRA申报费 / 交易所上市费 → SEC注册费 / FINRA申报费 / 交易所上市费（统一用语）
+- Series C-1 / D-1 / E-1 / F-1 / G-1 / H-1 redeemable convertible preferred stock：C-1系列 / … / H-1系列可赎回可转换优先股 → C-1轮 / … / H-1轮可赎回可转换优先股（逐条修正）
+- shelf registration statement：储架登记声明 → 储架注册声明（统一用语）
+- sole and exclusive forum：唯一及专属诉讼地 → 唯一及专属管辖法院（逐条修正）
+- solicitation of proxies / proxy contest：征集委托书 / 委托书争夺 → 征集委托书 / 代理权争夺（逐条修正）
+- Stock options and restricted stock units outstanding：尚未行使的股票期权及受限制股份单位 → 尚未行使的股票期权及限制性股票单位（统一用语）
+- Stockholders’ deficit：股东亏绌 → 股东亏损（统一用语）
+- stockholders’ equity (deficit) / total stockholders’ equity (deficit)：股东权益（亏绌）/ 股东权益（亏绌）总额 → 股东权益（亏损）/ 股东权益（亏损）合计（统一用语、逐条修正）
+- Supply-Chain Risk to National Security (the “Risk Designation”)：国家安全供应链风险（“风险认定”） → “对国家安全构成的供应链风险”（“风险认定”）（逐条修正）
+- Total assets / Total liabilities：资产总额 / 负债总额 → 资产总计 / 负债合计（逐条修正）
+- Total current provision for income taxes：当期所得税拨备合计 → 当期所得税费用合计（统一用语）
+- Total deferred provision for (benefit from) income taxes：递延所得税拨备（收益）合计 → 递延所得税费用（收益）合计（统一用语）
+- Total deferred tax asset, net：递延税项资产净额合计 → 递延所得税资产净额合计（统一用语）
+- Total liabilities, redeemable convertible preferred stock, and stockholders’ deficit：负债、可赎回可转换优先股及股东亏绌总计 → 负债、可赎回可转换优先股及股东亏损总计（统一用语）
+- Total other income (expense), net：其他收益（费用）净额合计 → 其他收入（费用）净额合计（逐条修正）
+- Total provision for income taxes：所得税拨备合计 → 所得税费用合计（统一用语）
+- Total stockholders’ equity (deficit)：股东权益（亏绌）合计 → 股东权益（亏损）合计（统一用语）
+- unregistered securities：未登记证券 → 未注册证券（统一用语）
+- We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.：我们在当前市场进入战略下的经营历史有限，而我们扩展和改进客户获取、互动及留存模式的努力可能不会成功。 → 我们在当前市场推广战略下的经营历史有限，而我们扩展和改进客户获取、互动及留存模式的努力可能不会成功。（统一用语）
+- We may not have the ability to raise the funds necessary to repay the principal and accrued interest of our outstanding convertible promissory notes or the A&R Credit Agreement in cash when required by the terms of the notes or the A&R Credit Agreement, as applicable, or at their maturity.：在我们发行在外的可转换本票或经修订及重述的信贷协议的条款（如适用）要求时或其到期时，我们可能无法筹集以现金偿还其本金及应计利息所需的资金。 → 在我们发行在外的可转换本票或A&R信贷协议的条款（如适用）要求时或其到期时，我们可能无法筹集以现金偿还其本金及应计利息所需的资金。（逐条修正）
+- Zero Data Retention (ZDR)：零数据保留（ZDR） → 零数据留存（ZDR）（统一用语）

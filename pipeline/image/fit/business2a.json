@@ -1,0 +1,204 @@
+{
+ "w": 1872,
+ "h": 991,
+ "blocks": [
+  {
+   "bbox": [
+    440,
+    192,
+    576,
+    266
+   ],
+   "en": "Better models",
+   "zh": "更优模型",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "#eccece",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1296,
+    192,
+    1432,
+    272
+   ],
+   "en": "Higher growth",
+   "zh": "更高增长",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "#d2cfc6",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    30,
+    510,
+    200,
+    584
+   ],
+   "en": "More use cases",
+   "zh": "更多用例",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "#ecc9b6",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1660,
+    509,
+    1852,
+    585
+   ],
+   "en": "More investment",
+   "zh": "更多投资",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "#c5d3e0",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    425,
+    822,
+    590,
+    896
+   ],
+   "en": "More feedback",
+   "zh": "更多反馈",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "#d2cfc6",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1266,
+    822,
+    1466,
+    900
+   ],
+   "en": "More capabilities",
+   "zh": "更多能力",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "#bcd1ca",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    362,
+    478,
+    656,
+    522
+   ],
+   "en": "Improvement loop",
+   "zh": "改进循环",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#e9e6dd",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1235,
+    476,
+    1497,
+    522
+   ],
+   "en": "Investment loop",
+   "zh": "投资循环",
+   "font": "sans",
+   "size": 32,
+   "weight": 600,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#e9e6dd",
+   "pad": 4,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    840,
+    534,
+    1032,
+    614
+   ],
+   "en": "Frontier Intelligence",
+   "zh": "前沿智能",
+   "font": "sans",
+   "size": 31,
+   "weight": 400,
+   "color": "#72716c",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#f5f5ed",
+   "pad": 3,
+   "size_fit": 31,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "blocks": [
+  {
+   "bbox": [
+    1312,
+    134,
+    1562,
+    173
+   ],
+   "en": "Customer since 2024",
+   "zh": "自2024年起成为客户",
+   "font": "sans",
+   "size": 24,
+   "weight": 600,
+   "color": "#ffffff",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#141414",
+   "pad": 2,
+   "italic": false
+  },
+  {
+   "bbox": [
+    122,
+    272,
+    1560,
+    480
+   ],
+   "en": "Embedding intelligence for millions of merchants with Claude",
+   "zh": "借助Claude为数百万商家\n嵌入智能",
+   "font": "sans",
+   "size": 80,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.27,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    123,
+    543,
+    226,
+    580
+   ],
+   "en": "Results",
+   "zh": "成果",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    122,
+    605,
+    400,
+    662
+   ],
+   "en": "Millions",
+   "zh": "数百万",
+   "font": "sans",
+   "size": 42,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.1,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    432,
+    600,
+    830,
+    672
+   ],
+   "en": "Merchants served by AI",
+   "zh": "由AI提供服务的商家",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    122,
+    708,
+    300,
+    772
+   ],
+   "en": "3x",
+   "zh": "3倍",
+   "font": "sans",
+   "size": 42,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.1,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    432,
+    707,
+    830,
+    790
+   ],
+   "en": "YoY increase in daily active merchants using Sidekick (2026)",
+   "zh": "使用Sidekick的日活跃商家数同比增幅（2026年）",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    432,
+    825,
+    830,
+    905
+   ],
+   "en": "Employees using Claude Code company-wide",
+   "zh": "全公司使用Claude Code的员工",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    940,
+    652,
+    1580,
+    955
+   ],
+   "en": "“Agents now work alongside people on real problems, turning anyone with an idea into a builder. Anthropic is an important part of how we work at Shopify, and how we build for the millions of merchants we serve.”",
+   "zh": "“如今，智能体与人们并肩解决实际问题，让任何有想法的人都能成为构建者。在Shopify，无论是我们的工作方式，还是我们为所服务的数百万商家进行构建的方式，Anthropic都是其中的重要一环。”",
+   "font": "serif",
+   "size": 38,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.29,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    946,
+    978,
+    1530,
+    1022
+   ],
+   "en": "Tobi Lütke, Chief Executive Officer at Shopify",
+   "zh": "Tobi Lütke，Shopify首席执行官",
+   "font": "sans",
+   "size": 24,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    123,
+    950,
+    300,
+    990
+   ],
+   "en": "Background",
+   "zh": "背景",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    123,
+    989,
+    830,
+    1172
+   ],
+   "en": "Shopify powers commerce for millions of businesses worldwide, from first-time entrepreneurs to enterprise brands. The platform makes it simple for anyone to start, run, and grow a business through online stores, brick-and-mortar locations, and everything in between.",
+   "zh": "Shopify为全球数百万家企业的商业活动提供支持，服务对象从首次创业者到企业级品牌不等。该平台让任何人都能轻松地通过线上店铺、实体门店以及介于两者之间的各种形式创立、经营和发展业务。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    123,
+    1196,
+    222,
+    1233
+   ],
+   "en": "Impact",
+   "zh": "成效",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    123,
+    1233,
+    830,
+    1778
+   ],
+   "en": "Shopify built Sidekick, its AI commerce assistant, to make it easier for merchants of all sizes to get more done faster. One of the models the company uses to power Sidekick is Claude, thanks to its reliability and ability to reason through complex merchant problems in a fraction of a second. Sidekick brings that intelligence to millions of merchants, helping them analyze their business, plan promotions, and act on answers that once required an analyst. This helps new merchants reach their first sale in days instead of weeks. Merchants are leaning in: daily active merchants using Sidekick more than tripled year over year, and nearly half of all Shopify Flow automations created in the quarter were built with Sidekick. Sidekick’s capabilities have grown with each version of Claude, from Sonnet 3.5 through Anthropic’s latest versions of Sonnet.",
+   "zh": "Shopify打造了AI商务助手Sidekick，帮助各种规模的商家更快地完成更多工作。Claude是该公司用于驱动Sidekick的模型之一，这得益于其可靠性，以及在不到一秒的时间内对复杂商家问题进行推理的能力。Sidekick将这种智能带给数百万商家，帮助他们分析业务、策划促销活动，并根据过去需要分析师才能得出的答案采取行动。这帮助新商家在数天而非数周内实现首笔销售。商家正积极拥抱这一工具：使用Sidekick的日活跃商家数同比增至三倍以上，当季创建的全部Shopify Flow自动化流程中，近一半是借助Sidekick构建的。Sidekick的能力随Claude的每一次版本迭代而增强，从Sonnet 3.5一直到Anthropic最新版本的Sonnet。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    123,
+    1800,
+    830,
+    1952
+   ],
+   "en": "Claude has also changed how the team at Shopify builds. Claude Code is available company-wide across more than 7,500 employees. Reaching for Claude has become a reflex across the company: engineers and non-engineers alike",
+   "zh": "Claude也改变了Shopify团队的构建方式。Claude Code已在全公司范围内向超过7,500名员工开放。求助于Claude已成为全公司的本能反应：无论是工程师还是非工程师，",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    868,
+    1140,
+    1580,
+    1364
+   ],
+   "en": "build sophisticated internal tools in minutes that used to take days. “Everyone is way more efficient just from using these models, not just in terms of coding but also content creation, email writing, and countless other use cases,” said Andrew McNamara, Vice-President of Applied ML at Shopify.",
+   "zh": "都能在几分钟内构建出过去需耗时数天的复杂内部工具。Shopify应用机器学习副总裁Andrew McNamara表示：“仅仅是使用这些模型，每个人的效率都大幅提升——不仅体现在编程方面，还体现在内容创作、邮件撰写以及无数其他用例中。”",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    868,
+    1385,
+    1580,
+    1535
+   ],
+   "en": "Shopify is also an early access partner for Anthropic’s frontier models, including Claude Fable 5. Shopify evaluates these models in its internal test environments and helps shape how they evolve before they ship.",
+   "zh": "Shopify还是Anthropic前沿模型（包括Claude Fable 5）的早期访问合作伙伴。Shopify在其内部测试环境中评估这些模型，并在模型发布前帮助塑造其演进方向。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  }
+ ],
+ "notes": "保留未译：shopify字标及购物袋logo；大号数字“7,500+”保留原图像素；“Millions”替换为“数百万”、“3x”替换为“3倍”。人名Tobi Lütke、Andrew McNamara，公司/产品/模型名Shopify、Sidekick、Shopify Flow、Anthropic、Claude、Claude Code、Sonnet 3.5、Claude Fable 5保留英文。左栏末段跨栏续接右栏首段，中文在“无论是工程师还是非工程师，”处断开。"
+}

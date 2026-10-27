@@ -1,0 +1,325 @@
+{
+ "blocks": [
+  {
+   "bbox": [
+    60,
+    267,
+    560,
+    377
+   ],
+   "en": "Our core advantages",
+   "zh": "我们的核心优势",
+   "font": "serif",
+   "size": 46,
+   "weight": 400,
+   "color": "#000000",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    700,
+    267,
+    1200,
+    377
+   ],
+   "en": "Enterprise adoption of Claude",
+   "zh": "企业对Claude的采用",
+   "font": "serif",
+   "size": 46,
+   "weight": 400,
+   "color": "#000000",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1340,
+    267,
+    1840,
+    377
+   ],
+   "en": "Our financial model",
+   "zh": "我们的财务模型",
+   "font": "serif",
+   "size": 46,
+   "weight": 400,
+   "color": "#000000",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    61,
+    463,
+    559,
+    505
+   ],
+   "en": "Mission & focus",
+   "zh": "使命与专注",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    61,
+    520,
+    559,
+    562
+   ],
+   "en": "Talent & culture",
+   "zh": "人才与文化",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    61,
+    577,
+    559,
+    619
+   ],
+   "en": "Frontier & safety research",
+   "zh": "前沿与安全研究",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    61,
+    634,
+    559,
+    676
+   ],
+   "en": "Approach to compute",
+   "zh": "算力策略",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    61,
+    691,
+    559,
+    733
+   ],
+   "en": "Enterprise strategy",
+   "zh": "企业战略",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    702,
+    463,
+    1200,
+    505
+   ],
+   "en": "Virtual collaborator",
+   "zh": "虚拟协作者",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    702,
+    520,
+    1200,
+    562
+   ],
+   "en": "Platform and applications",
+   "zh": "平台及应用",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    702,
+    577,
+    1200,
+    619
+   ],
+   "en": "Diffusion of AI",
+   "zh": "AI普及",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1342,
+    463,
+    1840,
+    505
+   ],
+   "en": "Revenue growth",
+   "zh": "收入增长",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1342,
+    520,
+    1840,
+    562
+   ],
+   "en": "Compute efficiency",
+   "zh": "算力效率",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1342,
+    577,
+    1840,
+    619
+   ],
+   "en": "Operating efficiency",
+   "zh": "运营效率",
+   "font": "sans",
+   "size": 30,
+   "weight": 600,
+   "color": "#131311",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    450,
+    868,
+    780,
+    922
+   ],
+   "en": "Improvement loop",
+   "zh": "改进循环",
+   "font": "sans",
+   "size": 36,
+   "weight": 500,
+   "color": "#FFFFFF",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "pad": 4,
+   "italic": false,
+   "bg": "#DA7758"
+  },
+  {
+   "bbox": [
+    1110,
+    933,
+    1405,
+    989
+   ],
+   "en": "Investment loop",
+   "zh": "投资循环",
+   "font": "sans",
+   "size": 36,
+   "weight": 500,
+   "color": "#FFFFFF",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "pad": 4,
+   "italic": false,
+   "bg": "#6B9BCC"
+  }
+ ],
+ "notes": "图中仅含标题、要素列表及两个循环标签，均已翻译；Claude 为产品名保留英文。无未译内容。"
+}

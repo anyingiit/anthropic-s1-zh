@@ -1,0 +1,282 @@
+[
+{
+"id": 1253,
+"page": 150,
+"src": "<s1>Ecosystem Partnerships</s1>. Major global SIs have built dedicated Claude practices with teams trained to deploy our platform and applications. Go-to-market alliances with leading data platforms embed Claude into data infrastructure that enterprises already operate, facilitating adoption of Claude within existing workflows and making it easier for enterprises to realize value from Claude."
+},
+{
+"id": 1254,
+"page": 150,
+"src": "<s1>Ode with Anthropic.</s1> We recently launched an AI services company in partnership with leading private equity firms to bring Claude’s capabilities to mid-sized companies across sectors, building solutions on the Claude Platform and supporting customers over the long term. Ode with Anthropic will partner closely with our Applied AI and go-to-market teams."
+},
+{
+"id": 1255,
+"page": 150,
+"src": "Together, these approaches have led to a structurally efficient approach to facilitating the diffusion of Claude in the economy, with our sales, marketing, and partnerships expenses representing 19% of revenue for the six months ended June 30, 2026."
+},
+{
+"id": 1256,
+"page": 150,
+"src": "Key Factors Affecting Our Performance"
+},
+{
+"id": 1257,
+"page": 150,
+"src": "Remaining at the Frontier of AI"
+},
+{
+"id": 1258,
+"page": 150,
+"src": "We believe enterprises consistently choose the most capable and trustworthy AI systems, making our position at the frontier an important driver of our success. Our ability to rapidly grow our revenue is partially dependent on our continued delivery of more intelligent and capable models. Our experience is that as we deliver models with meaningfully improved capabilities that deliver higher intelligence per dollar spent, customers find new applications for AI across their businesses, accelerating adoption and revenue growth."
+},
+{
+"id": 1259,
+"page": 150,
+"src": "This can be seen in the trajectory of our model family adoption. Successive versions of our most intelligent generally available model have delivered meaningfully greater intelligence and capabilities. With each release, we have seen most customers <s1>utilize</s1> the latest version of our models, reinforcing the direct relationship between frontier model quality and revenue generation. As we deliver more capable models, customers have expanded their usage into new use cases and increased their spending accordingly."
+},
+{
+"id": 1260,
+"page": 150,
+"src": "We expect our ability to deliver innovation in intelligence and capability at the frontier to remain a key driver of revenue growth in future periods, and maintaining a leading position requires continued investment in research and compute, top technical talent, and access to capital sufficient to support our growth trajectory."
+},
+{
+"id": 1261,
+"page": 150,
+"src": "Securing Sufficient Compute and Optimizing its Utilization"
+},
+{
+"id": 1262,
+"page": 150,
+"src": "Our ability to continue advancing intelligence at the frontier depends on securing sufficient compute for research, model development, serving customers, and internal usage of Claude. Our ability to leverage heterogeneous compute helps us to secure compute at sufficient scale and optimal price-performance. If any of our chip partners are unable to deliver committed compute or experience delays, or if we need to procure incremental compute, we benefit from having a range of partners as opposed to being overly reliant on any one partner. The availability, timing, and cost of compute are subject to factors largely outside our control, including the concentration of chip and memory manufacturing among a limited number of suppliers and geographies, constraints on the availability of power and data center capacity, and evolving export controls. We have historically operated in a compute-constrained environment in which demand for compute has exceeded the supply available to us. In addition, certain of the CSPs on which we rely for compute are also strategic investors in us, are our customers, and offer AI models and services that compete with ours. These multifaceted relationships could give rise to conflicts of interest or competitive dynamics that adversely affect our access to compute, its cost, or the prioritization of our workloads."
+},
+{
+"id": 1263,
+"page": 151,
+"src": "As our compute needs have grown substantially, we are shifting from sourcing compute solely through fixed-term cloud agreements to a hybrid model that also includes leasing chips directly and hosting them in dedicated facilities operated on our behalf. We refer to this additional source of compute as Anthropic Direct, which helps to address our scaling compute requirements and provides potential long-term economic advantages of direct hosting. Anthropic Direct provides us with a more flexible use of capital by allowing us to separate our commitments for data center capacity from our commitments for the AI accelerators deployed inside them. Because data centers require longer lead times but represent a smaller fraction of total compute costs, this approach enables us to secure data center capacity early while deferring larger accelerator investments until our specific compute needs are more certain."
+},
+{
+"id": 1264,
+"page": 151,
+"src": "Optimizing the utilization of our compute is equally important to our success in satisfying customer demand. We continuously direct compute to its highest-value use case, balancing the need to advance research and model development with the need to serve our customers and support internal usage of Claude. We rely on compute efficiencies, such as the discovery of compute multipliers, to get the most out of the compute that we procure. Our ability to effectively direct compute and drive compute efficiencies will be an important determinant of both our pace of innovation and our financial results over time."
+},
+{
+"id": 1265,
+"page": 151,
+"src": "Attracting and Retaining Technical Talent"
+},
+{
+"id": 1266,
+"page": 151,
+"src": "Advancing the frontier and maximizing the return on our compute investment require that we attract, hire, and retain top technical talent. Talent attraction and retention start with our seven co-founders, all of whom have remained with the company. We believe our culture and mission alignment enable us to hire and retain the talent required to continuously push the frontier of AI forward in a safe and responsible way. We expect our ability to continue attracting and retaining top technical talent to remain a key determinant of our pace of innovation and our financial results in future periods."
+},
+{
+"id": 1267,
+"page": 151,
+"src": "Our Continued Access to Capital"
+},
+{
+"id": 1268,
+"page": 151,
+"src": "We must make significant investments in compute for research, model development, serving customers, and internal usage of Claude. Our compute requires substantial upfront commitments and ongoing payments as the compute becomes available to us. Our compute commitments will continue to grow as we scale our business. Our ability to secure sufficient compute is directly linked to our ability to access capital on favorable terms, such as through equity or debt financing or cash flow from operations."
+},
+{
+"id": 1269,
+"page": 151,
+"src": "In order to maintain our access to capital, we must continue to demonstrate that we are able to invest that capital in a highly productive way. The best measures of our progress are Claude’s intelligence and capability, and customer adoption of Claude. Our ability to convert compute investment into frontier model performance, and then increase customer adoption, will be a key determinant of our access to capital."
+},
+{
+"id": 1270,
+"page": 151,
+"src": "Our ability to sustain access to capital depends in part on demonstrating a credible trajectory toward profitability. Our revenue growth, compute efficiency, and operating efficiency have significantly improved our operating margin and Adjusted Operating Margin, but we plan to keep investing heavily, which will adversely impact our results of operations. Our compute commitments are substantial and generally must be satisfied regardless of our revenue or utilization, while our access to additional capital depends on a number of conditions, many of which are outside our control, including market conditions and investor demand. In addition, a portion of our compute and infrastructure build-out has been funded or supported by capital or credit support provided or facilitated by certain of our CSPs and chip partners. Our ability to reduce this reliance over time is a function in part of our ability to obtain financing from independent sources on our own credit."
+},
+{
+"id": 1271,
+"page": 151,
+"src": "Our Ability to Diffuse Claude in the Enterprise"
+},
+{
+"id": 1272,
+"page": 151,
+"src": "Our financial performance depends on the pace and breadth at which AI, and in particular Claude, is adopted across the global economy. While Claude’s capabilities already address a wide range of enterprise use cases, we believe that enterprise adoption remains nascent. We believe that our ability to capture this opportunity and drive revenue growth in future periods will depend on three dynamics:"
+},
+{
+"id": 1273,
+"page": 152,
+"src": "First, our ability to translate model improvements into accessible products and platform capabilities."
+},
+{
+"id": 1274,
+"page": 152,
+"src": "In the nine months ended September 30, 2026, we launched an aggregate of 250 new model versions, platform features, and applications, including new capabilities in Claude Code, Claude Cowork, and vertical solutions for key industries. Our growth depends on continuing this pace of product innovation and reducing the friction between Claude’s capabilities and customer workflows. Our growth also depends on how quickly new capabilities reach customers, which in turn depends on the steps we take to assess and mitigate the risks of each model during development and before and after release. In the past, these steps have included delaying the release of new models and limiting their initial availability, such as our initial release of Mythos through Project Glasswing and our later release of Fable 5 as a generally-available model with safety restrictions, and in the future, as we learn more about model capabilities and behavior, could include additional measures that affect whether, how, and when we develop or release new models or capabilities. We evaluate whether to delay or restrict a release based on the results of our pre-release capability and safety evaluations and our assessment of whether available safeguards adequately mitigate the identified risks, and we may also take such steps where those evaluations are inconclusive. For more information, see the section titled “Business—Safety Research is Core to Our Business—Our Approach to Model Releases.” These measures, and any laws, regulations, or standards governing frontier AI development that may be adopted, could cause new use cases to emerge more slowly and slow the enterprise adoption and expansion on which our revenue growth depends. We believe that enterprises prefer models that are safe and aligned, and that our continued investment in safety strengthens customer trust and supports long-term adoption."
+},
+{
+"id": 1275,
+"page": 152,
+"src": "Second, our ability to expand and diversify distribution."
+},
+{
+"id": 1276,
+"page": 152,
+"src": "A large portion of our growth to date has been self-service and organic. As AI adoption extends further into enterprises and more regulated industries, we are investing in direct go-to-market, Applied AI teams, and partnerships across all three major cloud platforms, SIs, consultants, and data platforms. We are also expanding our ability to serve international customers through the growth of regional offices and partnerships in key markets, and we expect international expansion to be a meaningful driver of revenue growth as global demand for AI accelerates. The effectiveness of these investments, and our ability to hire and retain go-to-market talent, will be a meaningful determinant of growth."
+},
+{
+"id": 1277,
+"page": 152,
+"src": "Third, our ability to land new customers and expand within existing accounts."
+},
+{
+"id": 1278,
+"page": 152,
+"src": "The number of customers with $100,000 or more of revenue on a TTM basis grew from approximately 20 as of December 31, 2023, to approximately 200 as of December 31, 2024, to approximately 1,500 as of December 31, 2025, and to more than 11,900 as of September 30, 2026. Total revenue from these customers grew from approximately $37 million to $220 million to $3.5 billion to ${{BLANK}}and represented 90%, 57%, 76%, and{{BLANK}}% of total revenue for the years ended December 31, 2023, 2024, and 2025, and the trailing twelve months ended September 30, 2026, respectively. The remaining{{BLANK}}% of total revenue for the trailing twelve months ended September 30, 2026 was generated by approximately 40 million customers, each with less than $100,000 of revenue on a TTM basis."
+},
+{
+"id": 1279,
+"page": 152,
+"src": "In addition, as of September 30, 2026, we had more than 1,900 customers with $1 million or more of revenue on a TTM basis and approximately 250 customers with $10 million or more of revenue on a TTM basis. Despite this growth, our penetration into the largest enterprises remains early. Over 50% of the Fortune 500 and over 30% of the Global 2000 were customers with $100,000 or more of revenue on a TTM basis as of September 30, 2026. We believe we are in the early stages of our expansion within these customers, with our revenue from these Fortune 500 customers representing, on average, less than 0.1% of their total expenses for the three months ended September 30, 2026."
+},
+{
+"id": 1280,
+"page": 152,
+"src": "We compare this measure against our largest Fortune 500 customers, who are further along in their adoption of AI. For the three months ended September 30, 2026, revenue from our top 10 Fortune 500 customers represented, on average, less than 1% of their total expenses—still a small fraction of their overall spend, but over eight times the average of our Fortune 500 customers with $100,000 or more of revenue on a TTM basis."
+},
+{
+"id": 1281,
+"page": 153,
+"src": "<s1>5</s1> For purposes of this measure, we include only Fortune 500 customers that are publicly traded and calculate the measure using total expenses as reported in their publicly available financial statements."
+},
+{
+"id": 1282,
+"page": 153,
+"src": "We believe the difference reflects the substantial runway we have to deepen adoption, both within our largest customers and within customers earlier in their adoption of Claude.<s1>5</s1>"
+},
+{
+"id": 1283,
+"page": 153,
+"src": "Claude adoption is broad-based. No single customer represented more than 10% of our revenue for the nine months ended September 30, 2026. Approximately 79% of our revenue came from customers outside of our top five customers for the three months ended September 30, 2026, up from approximately 64% for the three months ended March 31, 2026. At the same time, our largest customers continue to expand. For the three months ended September 30, 2026, our revenue from each of our top five customers reached a record high."
+},
+{
+"id": 1284,
+"page": 153,
+"src": "Customer Usage Patterns"
+},
+{
+"id": 1285,
+"page": 153,
+"src": "Our revenue is influenced by customer usage patterns, which are impacted by the frequency and capability of new model version releases, as well as seasonal trends, each of which can create variability in our results from period to period. The continuous and overlapping cadence of new model version releases is inherent to remaining at the frontier of AI development. For example, model versions released in the six months ended September 30, 2026 accounted for over 80% of our revenue for the three months ended September 30, 2026. <s1>As we have released successive versions of Claude models, we have continued to see revenue growth as new capabilities unlock additional use cases, prompting new customers to adopt Claude and existing customers to expand their usage.</s1>"
+},
+{
+"id": 1286,
+"page": 153,
+"src": "Our customer usage patterns have also typically exhibited seasonality, particularly around holiday and vacation periods in the summer and winter, when certain workflows slow down and overall customer activity declines. For example, developer commits and feature launches are typically slower during the code freezes that many companies schedule over holidays. Consistent with this pattern, for the two weeks ended January 2, 2026, total customer spend declined by approximately 20% compared to the prior two weeks ended December 19, 2025. However, our historical growth rates may mask the impact of seasonal trends on our results. These dynamics are inherent aspects of a pay-for-intelligence revenue model and may be important determinants of our financial results in future periods."
+},
+{
+"id": 1287,
+"page": 153,
+"src": "Because of these seasonal patterns, our results of operations have varied, and are expected to continue to vary, from period to period, and our results for any one period may not be indicative of our results for any future period. As our revenue growth rate declines over time, we expect seasonal effects to become more apparent in, and to have a greater effect on, our period-to-period results, and to make it more difficult to forecast our results of operations."
+},
+{
+"id": 1288,
+"page": 153,
+"src": "Our commitment to public benefit extends to how we deploy our resources. We intend to direct a meaningful portion of our resources toward ensuring that frontier AI is safe and its benefits are broadly distributed, which we refer to as our public benefit initiatives. This may include significant contributions to nonprofit organizations, research institutions, and other third parties working on problems where AI can have the greatest positive impact, as well as programs designed to make Claude accessible to underserved communities, educators, and public institutions."
+},
+{
+"id": 1289,
+"page": 153,
+"src": "As part of these initiatives, we contributed 846,840,960 shares of our Class N common stock, representing 5% of our fully diluted shares as of June 30, 2026 (assuming full conversion of the Amazon Notes), to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose, which we refer to as the Initial Public Benefit Issuance. As the value we create grows, we intend for the public benefit to share meaningfully in that growth as well. To that end, our board of directors has approved a framework for additional contributions tied to future increases in our share price. Following this offering, our board of directors, in its discretion, may issue shares of our Class N common stock to the Anthropic Public Benefit Fund (or other designee) representing up to an additional 2% of our then-outstanding shares (plus any shares subject to options, RSUs, and other convertible securities and any shares held by the Anthropic Public Benefit Fund) each time our share price appreciates 50% above the prior share price milestone, beginning with our initial public offering price. A share price milestone is reached only when our closing share price has exceeded the applicable threshold on at least 90 of the trailing 120 consecutive trading days, and our average closing share ⟪P⟫ price over the ten trading days prior to such issuance also exceeds that threshold. Although our board of directors has approved this framework, any future contributions will be made at the discretion of our board of directors. The shares that are contributed to the Anthropic Public Benefit Fund, including the Initial Public Benefit Issuance, may be transferred or donated to a third party, or otherwise sold in a registered public offering or private placement transaction in furtherance of our public benefit initiatives. Our board of directors will determine the allocations and distributions from the Anthropic Public Benefit Fund until it approves a specific governance structure for the entity, at which point decision-making authority is expected to transition to designated managers of the Anthropic Public Benefit Fund operating under that structure. The initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah. The Initial Public Benefit Issuance and the additional share contribution framework represent one of the ways in which we intend to pursue the Company Purpose, but it is not the exclusive means of doing so. We expect to dedicate additional resources, and to make other business and operational decisions, in furtherance of our Company Purpose outside of, and in addition to, these equity contributions."
+},
+{
+"id": 1290,
+"page": 154,
+"src": "In addition, we maintain a d<s1>onation matching program</s1> through which employees can pledge a meaningful portion of their equity awards or equivalent cash proceeds to a donor-advised fund or other nonprofit organization, and we match those donations with shares of our Class N common stock. In the same way the Company Purpose defines how we direct our work as an organization, our donation matching program reflects a parallel commitment by our employees to direct their personal financial value created by that work toward the public good. We view our donation matching program as a meaningful expression of the Company Purpose and a reflection of the values that define our culture. In addition, our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to philanthropic causes, separate from and not eligible for our donation matching program."
+},
+{
+"id": 1291,
+"page": 154,
+"src": "Decisions we make to advance our public benefit initiatives may, in any given period, reduce our revenue, increase our expenses, lower our Adjusted Operating Margin, contribute to dilution, and reduce our profitability on a per share basis relative to what we would otherwise report. <s1>Our public benefit-related expenses, which currently consist primarily of charitable donations under our donation matching program, have not historically been significant. For the year ended December 31, 2025, expenses related to our donation matching program were $541 million, representing approximately 4% of our total operating expenses. However,</s1> we expect the cadence and magnitude of resources directed toward our public benefit initiatives to increase in future periods and remain a factor affecting our results of operations."
+},
+{
+"id": 1292,
+"page": 154,
+"src": "Components of Results of Operations"
+},
+{
+"id": 1293,
+"page": 154,
+"src": "We generate revenue as customers use Claude through our platform and applications, including Claude Code, Claude Cowork, and vertical solutions for key industries. Claude is powered by our proprietary Claude model family, a set of frontier models, each with varying levels of capability, cost, and speed. E<s1>nterprise customers access our intelligence service directly from us or through CSP marketplaces, where we maintain direct contractual relationships with our customers.</s1>"
+},
+{
+"id": 1294,
+"page": 154,
+"src": "Depending on the model, platform, or applications chosen by our customers, they enter into pay-for-intelligence pricing, subscription-based pricing, or both. A growing number of enterprise customers agree to annual or multi-year contracts with minimum spend commitments."
+},
+{
+"id": 1295,
+"page": 154,
+"src": "Revenue is recognized when customers use our intelligence service, based on the quantity of tokens consumed. Subscriptions are generally prepaid on a monthly or annual basis, and are subject to usage limits that reset over short periods, which results in revenue being recognized on a ratable basis over the subscription period, which <s1>is generally 12 months or less.</s1>"
+},
+{
+"id": 1296,
+"page": 154,
+"src": "We expect our revenue growth rate to decline over time and to fluctuate from period to period. Revenue growth in any period may be affected by customer usage patterns, customer adoption, the deployment of our models, platform, and applications, the pricing of our offerings, the timing and success of new model and product releases, measures we decide to implement to safely deploy new capabilities, our ability to continue meeting customer requirements, and other factors affecting demand for our models, platform, and applications, including those described in the section titled “Risk Factors—We are at an early stage of our revenue growth, we ⟪P⟫ have experienced rapid growth in recent periods, and our historical growth rates are not indicative of future performance or our ability to sustain or forecast future revenue growth.”"
+},
+{
+"id": 1297,
+"page": 155,
+"src": "In addition, our revenue has included, and we expect will continue to include, amounts from customers that we subsequently determine are using our models, platform, and applications in violation of our usage policy or commercial terms. We believe this dynamic is common in our industry. Because detection, investigation, and enforcement take time, we recognize revenue from such customers when the related services are provided, before restricting or terminating their access. Based on our detection and review process, we estimate that revenue from such customers represented approximately 5% to 7% of our revenue for the nine months ended September 30, 2026. This estimate requires judgment and may change as our detection methodologies evolve and we identify previously undetected usage. We expect the percentage of revenue from customers using our models, platform, and applications in violation of our usage policy or commercial terms to decline in future periods as we have enhanced our detection and enforcement efforts, in particular in August and September 2026; however, the timing and magnitude of any resulting adverse effect on our revenue and revenue growth are uncertain."
+},
+{
+"id": 1298,
+"page": 155,
+"src": "Operating Expenses"
+},
+{
+"id": 1299,
+"page": 155,
+"src": "Compute and Infrastructure"
+},
+{
+"id": 1300,
+"page": 155,
+"src": "Compute and infrastructure expenses primarily consist of costs attributable to operating our technology infrastructure, which supports the full range of workloads for our models, including research, model development, serving customers, and internal usage of Claude. These costs primarily consist of compute fees paid to CSPs under committed and on-demand arrangements, including storage, networking, and connectivity, and related support costs, infrastructure costs associated with serving customer workloads through partner channels, colocation facility costs, equipment leases and committed power costs associated with our data center operations, and third-party application infrastructure software costs directly related to our compute operations. Beginning in 2026, as our obligations commence under compute and infrastructure leases, these expenses also include operating lease costs, amortization of finance lease assets, variable lease costs, and depreciation and amortization on owned servers, networking equipment, and related data center assets. See Note 8 to our consolidated financial statements included elsewhere in this prospectus for a functional presentation of our operating expenses, including cost of revenue, and a description of the workloads underlying the compute and infrastructure expenses within each functional caption. Within that functional presentation, substantially all of the cost of revenue consists of compute and infrastructure expenses associated with customer-serving workloads. Additionally, cost of revenue includes certain personnel-related costs and allocated overhead costs."
+},
+{
+"id": 1301,
+"page": 155,
+"src": "Customers adopt and retain our technology based on whether our models are at the frontier of AI capability and maintaining that frontier position is essential to revenue generation. Each model release represents continuous intelligence improvements, making ongoing model development a critical factor in revenue generation. We operate an iterative cycle in which compute deployed to model development yields more capable and efficient models. <s1>Those efficiency gains free compute to serve additional customer workloads. In turn, serving our customers at scale generates feedback</s1> that informs research and model development. In this cycle, customer-serving activity and model development are each a direct input that informs the other, and we therefore view compute and infrastructure costs as critical to our ability to generate revenue within a short time of incurring such costs."
+},
+{
+"id": 1302,
+"page": 155,
+"src": "We expect compute and infrastructure expenses to increase in absolute dollars and remain our largest operating expense for the foreseeable future as additional committed compute becomes available to us under multi-year arrangements with CSPs, and as we continue to invest in additional compute. These expenses are paid and recognized as compute becomes available to us, rather than when committed, and are generally fixed in the near term given the majority of our compute <s1>is</s1> contracted under multi-year commitments that we typically <s1>procure</s1> 12 to 18 months in advance of <s1>availability</s1>. We deploy this committed compute as a single, shared resource across all workloads, and thus plan, incur, and assess it on a total basis rather than by individual workload. As a result, compute and infrastructure expenses as a percentage of revenue will depend primarily on how our revenue scales relative to our total committed compute cost base. In addition, as part of our public benefit initiatives, we intend to direct a meaningful portion of our resources, which may include compute, toward ensuring that the benefits of frontier AI are broadly accessible, and we expect to significantly scale these efforts over time."
+},
+{
+"id": 1303,
+"page": 156,
+"src": "Personnel"
+},
+{
+"id": 1304,
+"page": 156,
+"src": "Personnel expenses primarily consist of stock-based compensation, including expense related to stock options, RSUs, and restricted stock awards (“RSAs”), cash compensation, including base salaries and bonuses, employee benefits, including health and welfare benefits, and employer payroll taxes."
+},
+{
+"id": 1305,
+"page": 156,
+"src": "We expect personnel expenses to increase in absolute dollars as we continue to expand our headcount to support the growth of our business. We also expect to incur additional stock-based compensation expense in connection with this offering, including for certain RSUs for which the performance condition will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part. We expect that personnel expenses may fluctuate as a percentage of revenue depending on the timing and magnitude of stock-based compensation expense, and the pace of hiring across our organization."
+},
+{
+"id": 1306,
+"page": 156,
+"src": "Bartz settlement consists of the charge we recorded in 2025 to settle the Bartz litigation. See Note 13 to our consolidated financial statements included elsewhere in this prospectus for additional information."
+},
+{
+"id": 1307,
+"page": 156,
+"src": "Sales, Marketing, and Partnerships"
+},
+{
+"id": 1308,
+"page": 156,
+"src": "Sales, marketing, and partnerships expenses primarily consist of fees paid to channel partners and marketing and advertising costs, including media and public relations spend."
+}
+]

@@ -1,0 +1,412 @@
+[
+{
+"id": 625,
+"page": 69,
+"src": "Our failure to repay any outstanding convertible promissory notes or amounts outstanding under the A&R Credit Agreement, as applicable, at a time when the repayment is required, or to pay cash upon any conversion of outstanding convertible promissory notes, as applicable, as required pursuant to the terms of each note or the applicable NPA, would constitute a default thereunder. A default under an outstanding convertible promissory note and/or the applicable NPA as well as the A&R Credit Agreement could also lead to a default under agreements governing our existing and future indebtedness. If the payment of the related indebtedness were to be accelerated after any applicable notice or grace periods, we may not have sufficient funds to repay ⟪P⟫ such indebtedness and repay the amounts outstanding under the A&R Credit Agreement or outstanding convertible promissory notes at the applicable maturity, or when repayment is otherwise required pursuant to the terms of the note."
+},
+{
+"id": 626,
+"page": 70,
+"src": "Our pricing structures for our models, platform, and applications change from time to time, which could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 627,
+"page": 70,
+"src": "We have in the past changed, and we expect that in the future we may change, our pricing models, including as a result of competition, macroeconomic conditions, compliance with increased regulatory hurdles, the maturation of the market for AI models, platforms, and applications, or changes in how our models, platform, and applications are broadly consumed. As a result, we may be required to reduce our prices, offer shorter contract durations or offer alternative pricing models, such as outcome or task-based pricing, any of which could adversely affect our business. In addition, our agentic offerings are structurally more compute-intensive than our non-agentic offerings. If we are unable to implement pricing models that adequately reflect the higher compute intensity of these agentic workloads, or if competitive dynamics constrain our ability to price these products at levels sufficient to cover their costs, our compute efficiency could deteriorate as agentic usage grows, which could adversely affect our ability to achieve or sustain profitability."
+},
+{
+"id": 628,
+"page": 70,
+"src": "Additionally, as we continue to target selling our models, platform, and applications to our enterprise customers, these customers may demand different pricing structures, price concessions, or additional functionality at the same price levels. If we are unable to modify or develop effective pricing models and strategies that are attractive to existing and prospective customers, our business, financial condition, and results of operations may be adversely affected."
+},
+{
+"id": 629,
+"page": 70,
+"src": "If we are unable to attract, retain, or motivate highly skilled personnel, we may not be able to grow or operate effectively."
+},
+{
+"id": 630,
+"page": 70,
+"src": "Our performance and ability to grow our business depend on the talents and efforts of highly skilled individuals, and our future success depends on our continuing ability to identify, hire, develop, motivate, and retain highly skilled personnel for all areas of our organization. Our business is particularly dependent on a limited pool of researchers, engineers, and technical personnel with specialized experience in designing, training, deploying, and operating frontier models and the underlying infrastructure that supports them. We have from time to time experienced, and we expect to continue to experience, difficulty in hiring and retaining highly skilled employees with appropriate qualifications at the pace that our operations require. Competition in our industry relating to hiring and retaining employees with appropriate qualifications and on competitive economic terms is exceptionally intense and has escalated significantly in recent periods, especially in the San Francisco Bay Area, where our headquarters is located and where we have a substantial presence and need for highly skilled personnel. A small number of well-capitalized AI labs, large technology companies, and new market entrants compete aggressively for a relatively fixed supply of individuals with the requisite expertise. Certain of our competitors have directly solicited, and continue to directly solicit, our employees. Our former employees are also generally able to join or found competing companies immediately following their departure, and, subject to their confidentiality and other legal obligations, use the general skills, know-how, and experience they developed while employed by us. In addition, we have in the past, and may in the future, be subject to claims or disputes relating to the solicitation or hiring of employees, including allegations that such hires violated non-compete, non-solicitation, intellectual property, confidentiality, or other employment-related obligations."
+},
+{
+"id": 631,
+"page": 70,
+"src": "As our company continues to grow and our industry evolves, the incentives to attract, retain, and motivate employees provided by our cash and equity awards or by future arrangements may not be as effective as in the past. Many of the companies with which we compete for highly qualified personnel have greater resources than we have and may be willing to offer more attractive compensation packages. We may need to invest significant amounts of cash and equity to attract and retain employees, resulting in substantial additional share-based compensation expense and dilution to the ownership of our existing stockholders, and we may never realize returns on these investments that are commensurate with the level of our expenditures. If the perceived value of our compensatory package declines or is subject to significant value fluctuations, it may adversely affect our ability to attract and retain highly skilled employees. In addition, we have a number of current employees, including our co-founders, who hold equity in our company or whose equity awards are or will become substantially vested upon the completion of this offering. This may be particularly true for certain of our longer- ⟪P⟫ tenured and early employees, whose equity holdings may represent a significant portion of their personal wealth. As a result, it may be difficult for us to continue to retain and motivate these employees, and the value of their holdings could affect their decisions about whether or not they continue to work for us."
+},
+{
+"id": 632,
+"page": 71,
+"src": "Historically, our ability to successfully attract, retain, and motivate our personnel has in large part been due to our company culture and commitment to safety and responsible scaling and development. If we are unable to maintain our culture, if we make decisions as a company that our employees do not believe align with our values, or if events take place, regardless of fault, that call into question whether we have operated in accordance with our values, our ability to attract, retain, and motivate our personnel may be adversely affected. Rapid growth has also created workforce-planning and execution challenges, including limitations in our ability to accurately forecast headcount needs, periods of accelerated hiring followed by corrective actions that may disrupt operations or reduce morale, and increased reliance on managers operating at greater scale than in their prior experience, which introduces additional operational, legal, reputational, and execution risk as the organization continues to expand. If we move into new geographies, we will need to attract and recruit skilled personnel in those geographic areas, but it may be challenging for us to compete with traditional local employers in these regions for talent. If we fail to attract new personnel or fail to retain and motivate our current personnel who are capable of meeting our growing technical, operational, and managerial requirements, our business may be adversely affected."
+},
+{
+"id": 633,
+"page": 71,
+"src": "In addition, heightened public attention on AI has increased physical and informational security risks, and we have experienced threats to employee safety and attempts to obtain confidential information through physical or digital means, which, despite the security measures we have implemented at certain facilities, may be exacerbated by our global and flexible working arrangements and could adversely affect employee morale, productivity, and our ability to attract, retain, and motivate highly skilled personnel. Addressing these risks also requires us to attract and retain additional specialized security personnel, and difficulties in recruiting qualified security engineers could further exacerbate these challenges."
+},
+{
+"id": 634,
+"page": 71,
+"src": "Further, changes to immigration policies that restrain the flow of professional and technical talent, including but not limited to U.S. immigration policies, may inhibit our ability to recruit and retain highly qualified employees. If we are unable to effectively manage the foregoing risks, our prospects, business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 635,
+"page": 71,
+"src": "We were founded in 2021 and launched our first commercial product, Claude, publicly in the first quarter of 2023. During this time, our business has grown rapidly. We operate in an industry characterized by rapid and unpredictable technological change, evolving safety and regulatory expectations, significant capital and compute requirements, and uncertain commercial adoption patterns. Our limited operating history and our evolving and nascent business and industry make it difficult to evaluate our future prospects and the risks and challenges we may encounter. These risks and challenges include our ability to:"
+},
+{
+"id": 636,
+"page": 71,
+"src": "develop and release new models and products on a timely and cost-effective basis;"
+},
+{
+"id": 637,
+"page": 71,
+"src": "accurately forecast our revenue, operating expenses, and compute requirements in an environment characterized by rapid technological change and usage patterns that may scale in nonlinear or exponential ways;"
+},
+{
+"id": 638,
+"page": 71,
+"src": "secure access to sufficient compute to meet the needs of all our workloads and manage the risks related to securing compute;"
+},
+{
+"id": 639,
+"page": 71,
+"src": "effectively manage our growth, including our cash flows and capital needs;"
+},
+{
+"id": 640,
+"page": 71,
+"src": "accurately predict customer demands, expectations, or requirements;"
+},
+{
+"id": 641,
+"page": 71,
+"src": "maintain and enhance our brand and reputation;"
+},
+{
+"id": 642,
+"page": 71,
+"src": "attract, retain, utilize, and motivate our highly skilled personnel;"
+},
+{
+"id": 643,
+"page": 72,
+"src": "build and maintain our strategic partnerships;"
+},
+{
+"id": 644,
+"page": 72,
+"src": "anticipate and respond to macroeconomic changes and changes in the industry and markets in which we operate;"
+},
+{
+"id": 645,
+"page": 72,
+"src": "anticipate and respond to evolving regulatory requirements and political dynamics;"
+},
+{
+"id": 646,
+"page": 72,
+"src": "maintain our safety-focused approach while meeting market demands;"
+},
+{
+"id": 647,
+"page": 72,
+"src": "successfully monetize our models, platform, and applications; and"
+},
+{
+"id": 648,
+"page": 72,
+"src": "respond effectively to competitive threats."
+},
+{
+"id": 649,
+"page": 72,
+"src": "If we fail to effectively address the risks and challenges we face, including those described elsewhere in this “Risk Factors” section, our business, financial condition, and results of operations could be adversely affected. We have encountered in the past, and will encounter in the future, risks and uncertainties frequently experienced by growing companies with limited operating histories in rapidly changing industries. If our assumptions regarding these risks and uncertainties, which we use to plan and operate our business, are incorrect or change, or if we do not address these risks successfully, our results of operations could differ materially from our expectations and our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 650,
+"page": 72,
+"src": "We have grown rapidly over the last several years, and therefore our recent revenue growth and financial performance should not be considered indicative of our future performance. In 2023, 2024, and 2025, our revenue was $41 million, $386 million, and $4.6 billion, respectively, representing year-over-year growth rates of 841% and 1,088%, respectively. In the six months ended June 30, 2026, our revenue was $16.3 billion, representing a year-over-year growth rate of 1,300%. We do not expect our revenue will continue to grow at comparable rates, and we cannot assure you that it will continue to grow at all<s1>. Our recent growth may reflect early-stage adoption dynamics, the nascency of the AI market, and rapid initial customer expansion that may not be sustainable over time, and it may decline significantly and more rapidly than we anticipate, as our revenue base increases, as the market matures, and as a result of the other factors described below. We expect our revenue growth rate to decline over time. In addition, because the AI industry is very nascent, we have struggled to accurately forecast our revenue in the past and may struggle to do so in the future.</s1>"
+},
+{
+"id": 651,
+"page": 72,
+"src": "We may experience declines in our revenue growth rate as a result of a number of factors, including:"
+},
+{
+"id": 652,
+"page": 72,
+"src": "the slowing or shifting demand for our models, platform, and applications or the market as a whole;"
+},
+{
+"id": 653,
+"page": 72,
+"src": "our inability to secure sufficient compute and direct it efficiently across our organization;"
+},
+{
+"id": 654,
+"page": 72,
+"src": "insufficient growth in the number of users and paying customers of our models, platform, and applications or the failure to increase sales of our models, platform, and applications to existing customers;"
+},
+{
+"id": 655,
+"page": 72,
+"src": "failures, errors, or performance limitations in our models, including unexpected behavior, degraded outputs, outages, or inability to meet customer expectations or use-case requirements;"
+},
+{
+"id": 656,
+"page": 72,
+"src": "increasing competition among existing competitors and new market entrants;"
+},
+{
+"id": 657,
+"page": 72,
+"src": "the safety and risk mitigation measures we implement in developing and releasing our models, including any resulting delays in model development or release, or the adoption of laws, regulations, or standards that affect how and when frontier AI models may be developed or released;"
+},
+{
+"id": 658,
+"page": 72,
+"src": "our failure to continue to capitalize on growth opportunities;"
+},
+{
+"id": 659,
+"page": 73,
+"src": "our ability to collect amounts owed to us from customers, including as a result of customer credit risk, billing disputes, or delays in payment;"
+},
+{
+"id": 660,
+"page": 73,
+"src": "our reliance on, and the terms of, relationships with key partners and distribution channels, and any changes to, or termination of, such arrangements;"
+},
+{
+"id": 661,
+"page": 73,
+"src": "new or more restrictive laws, regulations, or regulatory actions affecting AI development, deployment, or use, including taxes, fees, or other measures specifically applicable to AI companies or AI-related labor displacement; and"
+},
+{
+"id": 662,
+"page": 73,
+"src": "reputational harm, adverse publicity, or heightened scrutiny that reduces customer adoption or expansion."
+},
+{
+"id": 663,
+"page": 73,
+"src": "We expect to continue to make investments in the development and expansion of our business, which may not result in increased revenue or growth. If our revenue or revenue growth rate declines, or our revenue growth rate declines with respect to certain markets or customer categories, our business, results of operations, and investors’ perceptions of our business could be adversely affected, which could in turn negatively impact the market price of our Class A common stock."
+},
+{
+"id": 664,
+"page": 73,
+"src": "If we fail to manage our growth effectively, our brand, business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 665,
+"page": 73,
+"src": "Since 2021, we have experienced rapid growth in our employee headcount, number of customers, geographic reach, and our operations, and we expect this growth to continue. <s1>For example, the number of our employees increased from approximately 940 as of December 31, 2024 to approximately 5,300 as of September 30, 2026,</s1> <s2>and our revenue increased from $197 million for the three months ended December 31, 2024 to ${{BLANK}}</s2> <s2>for the</s2> <s1>three months ended September 30, 2026.</s1> This growth has placed, and may continue to place, a significant strain on our management and <s1>our</s1> operational and financial resources."
+},
+{
+"id": 666,
+"page": 73,
+"src": "Our ability to successfully manage this growth depends on our ability to scale and integrate our operations, workforce, technologies, models, platform, and applications, and any future acquisitions while preserving the beneficial aspects of our company culture. Continued growth may strain our ability to develop and enhance our operational, compliance, technical, financial, and management controls, improve our reporting systems and procedures, recruit, train, and retain highly skilled personnel, and maintain customer satisfaction. If we are unable to do so, our operations, compliance with applicable laws, development and deployment of our models, platform, and applications, and customer experience could be adversely affected."
+},
+{
+"id": 667,
+"page": 73,
+"src": "As we expand, we must also manage an increasing number of relationships with strategic partners, customers, vendors, and other third parties that are critical to our business, including those that provide compute, data center infrastructure, networking, software tools, and other services necessary to develop, train, deploy, and operate our models. If these relationships deteriorate, or if our third-party providers are unable to scale their services in line with our growth, we may experience delays, service disruptions, reduced sales to new customers, or the loss of existing customers, which could adversely affect our revenue growth and reputation. In addition, our ability to manage our growth depends in part on our ability to accurately plan for and efficiently manage the compute required to develop, train, deploy, and operate our models. Any material underinvestment or overinvestment in such resources could result in service limitations, increased costs, operational inefficiencies, or delays in model development, any of which could adversely affect our business."
+},
+{
+"id": 668,
+"page": 73,
+"src": "If we fail to effectively manage the growth of our business and operations, we may be unable to maintain effective internal controls, reporting systems, and compliance processes, may face increased regulatory scrutiny, and may suffer harm to our brand and our ability to attract and retain customers. As a result, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 669,
+"page": 73,
+"src": "We have a history of net losses and may not generate sufficient revenue to achieve or sustain profitability in the future."
+},
+{
+"id": 670,
+"page": 73,
+"src": "<s1>We have incurred net losses in each year since our founding, including a net loss of $1.5 billion, $8.3 billion,</s1> and $42.0 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $80.7 billion for the six months ended June 30, 2026, and we may not achieve or sustain profitability in the future. These net ⟪P⟫ <s1>losses included change in fair value of convertible notes, derivative liabilities, and SAFEs of $1.0 billion, $5.4 billion, and $34.3 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $72.4</s1> <s2>billion</s2> <s2>for the six months ended June 30, 2026</s2><s3>,</s3> <s4>primarily driven by an increase in the fair value of our</s4> outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods. While we have experienced significant revenue growth in recent periods, our business is highly capital intensive, and our ability to remain at the frontier of AI capabilities and secure sufficient compute depends in meaningful part on our ability to generate and sustain substantial revenue and improve our operating efficiencies. Further, our revenue growth may not be sustainable, and our rate of growth may decrease. We expect our costs will increase over time and our losses will continue as we expect to invest significant resources towards growing our business and operating as a public company."
+},
+{
+"id": 671,
+"page": 74,
+"src": "We have expended and expect to continue to expend substantial financial and other resources related to the growth of our business, including:"
+},
+{
+"id": 672,
+"page": 74,
+"src": "investments to enhance our access and ability to secure compute;"
+},
+{
+"id": 673,
+"page": 74,
+"src": "continued investments in research and development to remain at the frontier of AI model development and introduce new features and enhancements to our models, platform, and applications;"
+},
+{
+"id": 674,
+"page": 74,
+"src": "expansion of our sales and marketing activities;"
+},
+{
+"id": 675,
+"page": 74,
+"src": "hiring additional employees;"
+},
+{
+"id": 676,
+"page": 74,
+"src": "expansion of our operations across our multiple geographies;"
+},
+{
+"id": 677,
+"page": 74,
+"src": "investments in our expanding general and administrative organization;"
+},
+{
+"id": 678,
+"page": 74,
+"src": "costs associated with complying with existing and evolving laws, regulations, and industry standards applicable to AI, data protection, privacy, and security, among other things;"
+},
+{
+"id": 679,
+"page": 74,
+"src": "investments in AI safety, risk management, monitoring, evaluation, and mitigation efforts;"
+},
+{
+"id": 680,
+"page": 74,
+"src": "additional expenses associated with operating as a public company; and"
+},
+{
+"id": 681,
+"page": 74,
+"src": "costs related to legal proceedings."
+},
+{
+"id": 682,
+"page": 74,
+"src": "For example, as of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of more than $<s1>{{BLANK}}</s1>, which may substantially increase our operating expenses and cash requirements. These expenditures and investments may be more costly than we expect and may not result in increased revenue or growth in our business. If we are unable to successfully address these risks and challenges as we encounter them, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 683,
+"page": 74,
+"src": "<s1>In addition, we have granted RSUs to our employees and other service providers, which vest upon the satisfaction of both a service-based condition and a performance-based condition. The service-based condition for a majority of such RSUs is satisfied over a period of four years. The performance-based condition of such RSUs will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part. We account for award forfeitures as they occur.</s1> As of June 30, 2026, no stock-based compensation expense had been recognized for such RSUs because a qualifying event as described above was not probable. In the quarter in which this offering is completed, we will begin recording stock-based compensation expense based on the grant-date fair value of the RSUs using the accelerated attribution method. If this offering had been completed on June 30, 2026, we would have recorded $2.9 billion of cumulative stock-based compensation expense related to the RSUs on that date, and an additional $23.7 billion of unrecognized stock-based compensation expense related to the RSUs, would be recognized over a weighted-average period of approximately 2.1 years. In addition to stock-based compensation expense associated with the RSUs, as of June 30, 2026, we had unrecognized stock-based compensation expense of approximately $3.1 billion related to other outstanding equity awards, which we expect to recognize over a weighted-average period of approximately 1.3 years. Subsequent to June 30, 2026, our board of directors approved the grant of{{BLANK}}RSUs, which grants will become effective as of the day prior to the effectiveness of the registration statement of which this prospectus ⟪P⟫ forms a part. The grant-date fair value of each RSU subject to these awards will be equal to the price per share of the shares sold in this offering. These RSUs will vest upon the satisfaction of both a service-based condition and a performance-based condition as described above. Assuming a grant-date fair value of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, we would expect to record stock-based compensation expense of ${{BLANK}}billion related to such RSUs, over a weighted-average period of approximately{{BLANK}}years, commencing in the quarter in which this offering is completed. <s1>Following the completion of this offering, the stock-based compensation expense related to RSUs and other outstanding equity awards will result in increases in our expenses in future periods, in particular, in the quarter in which this offering is completed.</s1>"
+},
+{
+"id": 684,
+"page": 75,
+"src": "If we fail to generate adequate revenue to offset increases in our operating expenses, improve our operating efficiencies, or otherwise manage our costs as we invest in our business, we may continue to incur significant losses in the future and may not be able to achieve or sustain profitability."
+},
+{
+"id": 685,
+"page": 75,
+"src": "Our results of operations may fluctuate significantly on a period-to-period basis, including as a result of strategic investment decisions and substantial compute-related expenditures, which could cause the market price of our Class A common stock to decline."
+},
+{
+"id": 686,
+"page": 75,
+"src": "Our results of operations have historically varied from period to period, and we expect that our results of operations will continue to vary significantly from quarter to quarter and from year to year in the future, such that the results of any one period should not be relied upon as an indication of future performance. In particular, our financial performance may be significantly influenced by strategic decisions we make regarding the allocation of resources and the amount and timing of operating expenses and capital expenditures that we may incur to maintain and expand our business and operations and to remain competitive. We may make significant and, at times, discrete investments in areas such as research and development, compute and related infrastructure, product development, safety and security initiatives, and go-to-market expansion, which may be uneven in size and timing. These investments may materially increase our expenses in a given period and cause our results of operations to fluctuate significantly or vary meaningfully from period to period, and may result in periods of reduced margins or increased losses even if our underlying business trends remain unchanged or continue to improve. As a result, our financial performance may not follow any consistent pattern, and prior or interim periods of improved results of operations should not be viewed as indicative of our future performance."
+},
+{
+"id": 687,
+"page": 75,
+"src": "Our revenue in any period has also included, and we expect will continue to include, amounts from customers that we subsequently determine are using our models, platform, and applications in violation of our usage policy or commercial terms, and whose revenue would not be expected to recur following restriction or termination of their access. We believe this dynamic is common in our industry. Detection, investigation, and enforcement take time, and we cannot assure you that we will identify such usage, or restrict or terminate a customer’s access, on a timely basis or at all. Customers may evade our controls, and customers whose access is restricted or terminated may re-register under new accounts. As a result, revenue from such customers may continue or recur notwithstanding our enforcement efforts. Our continued detection and enforcement efforts, and in particular, the enhancement of such efforts in August and September 2026, and the timing of any resulting restrictions or terminations, are expected to reduce the percentage of revenue from customers using our models, platform, and applications in violation of our usage policy or commercial terms, and may reduce our overall revenue and growth rates in future periods and contribute to variability in our results from period to period."
+},
+{
+"id": 688,
+"page": 75,
+"src": "Our results of operations are also affected by seasonal variations in the usage of our models, platform, and applications. Because our revenue is primarily consumption-based, we have experienced, and expect to continue to experience, lower usage around holiday and vacation periods in the summer and winter, when certain customer workflows slow down and overall customer activity declines. Our results of operations may also vary with the timing and cadence of our model and product releases, which are uneven from period to period and may cause usage, and therefore revenue, to increase or decline between periods. Our historical growth rates may have masked the impact of seasonal trends on our results. As our growth rate declines over time, we expect seasonal effects to become more apparent in, and to have a greater effect on, our period-to-period results. In addition, other seasonal trends may develop, and the seasonal trends that we currently experience may become more pronounced, as we continue to scale."
+},
+{
+"id": 689,
+"page": 76,
+"src": "Our results of operations may also fluctuate due to a variety of additional factors, many of which are outside of our control and difficult to predict, including, but not limited to:"
+},
+{
+"id": 690,
+"page": 76,
+"src": "the level of demand for our models, platform, and applications, and our ability to forecast such demand;"
+},
+{
+"id": 691,
+"page": 76,
+"src": "our ability to forecast required compute and to obtain additional compute as needed, and any increase in costs thereof;"
+},
+{
+"id": 692,
+"page": 76,
+"src": "our ability to expand usage within organizations;"
+},
+{
+"id": 693,
+"page": 76,
+"src": "our ability to attract and retain customers and increase sales of our models, platform, and applications to existing customers;"
+},
+{
+"id": 694,
+"page": 76,
+"src": "our ability to effectively manage our relationships with our third-party service providers and our reliance on such providers for critical infrastructure and services;"
+},
+{
+"id": 695,
+"page": 76,
+"src": "the timing and success of new features, integrations, capabilities, and enhancements by us to our models, platform, and applications, or by our competitors to their products;"
+},
+{
+"id": 696,
+"page": 76,
+"src": "our ability to achieve widespread acceptance and use of our models, platform, and applications;"
+},
+{
+"id": 697,
+"page": 76,
+"src": "changes in the competitive landscape and introduction of competitive companies, models, platforms, and applications;"
+},
+{
+"id": 698,
+"page": 76,
+"src": "security breaches, technical difficulties, or interruptions to our models, platform, or application;"
+},
+{
+"id": 699,
+"page": 76,
+"src": "real or perceived improper or unauthorized use of, disclosure of, or access to confidential, proprietary, personal, or sensitive data;"
+},
+{
+"id": 700,
+"page": 76,
+"src": "pricing pressure as a result of competition or otherwise;"
+},
+{
+"id": 701,
+"page": 76,
+"src": "adverse litigation judgments, other dispute-related settlement payments, or other litigation-related costs;"
+},
+{
+"id": 702,
+"page": 76,
+"src": "the number of employees hired;"
+},
+{
+"id": 703,
+"page": 76,
+"src": "the timing of the grant or vesting of equity awards to employees, directors, or consultants;"
+},
+{
+"id": 704,
+"page": 76,
+"src": "the vesting and settlement of equity awards, including any cash used to remit taxes on behalf of employees in connection with the settlement of RSUs and the recognition of stock-based compensation expense;"
+},
+{
+"id": 705,
+"page": 76,
+"src": "our ability to maintain, protect, and enhance our brand;"
+},
+{
+"id": 706,
+"page": 76,
+"src": "declines in the values of foreign currencies relative to the U.S. dollar;"
+}
+]

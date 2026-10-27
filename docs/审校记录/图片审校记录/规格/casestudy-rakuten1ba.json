@@ -1,0 +1,309 @@
+{
+ "blocks": [
+  {
+   "bbox": [
+    1312,
+    134,
+    1562,
+    173
+   ],
+   "en": "Customer since 2024",
+   "zh": "自2024年起成为客户",
+   "font": "sans",
+   "size": 24,
+   "weight": 600,
+   "color": "#ffffff",
+   "align": "center",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#141414",
+   "pad": 2
+  },
+  {
+   "bbox": [
+    115,
+    272,
+    1560,
+    484
+   ],
+   "en": "Turning every employee into a builder",
+   "zh": "让每一位员工\n都成为构建者",
+   "font": "sans",
+   "size": 80,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.27,
+   "bg": "auto",
+   "pad": 6
+  },
+  {
+   "bbox": [
+    121,
+    543,
+    226,
+    580
+   ],
+   "en": "Results",
+   "zh": "成果",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    432,
+    602,
+    830,
+    672
+   ],
+   "en": "Business units using AI",
+   "zh": "使用AI的业务部门",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    432,
+    708,
+    830,
+    780
+   ],
+   "en": "Code accuracy delivered on complex code modifications",
+   "zh": "复杂代码修改中实现的代码准确率",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    188,
+    828,
+    300,
+    884
+   ],
+   "en": "hrs",
+   "zh": "小时",
+   "font": "sans",
+   "size": 42,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.1,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    432,
+    824,
+    830,
+    866
+   ],
+   "en": "Autonomous coding",
+   "zh": "自主编码",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    249,
+    940,
+    360,
+    998
+   ],
+   "en": "days",
+   "zh": "天",
+   "font": "sans",
+   "size": 42,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.1,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    432,
+    936,
+    830,
+    1004
+   ],
+   "en": "Working days for new feature time to market",
+   "zh": "新功能上市所需的工作日",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    940,
+    652,
+    1580,
+    1052
+   ],
+   "en": "“Agents like Claude Code shine when we work with them to minimize the cost of new innovation—a quick transition from idea to production. Give a capable person agents that hold context and taste, and it lets hidden talent scale their potential 100 times over.”",
+   "zh": "“当我们借助Claude Code这样的智能体，将创新的成本降至最低——实现从构想到投产的快速转化时，它们便能大放异彩。为有能力的人配备能把握上下文、具备品味的智能体，就能让隐藏的人才将潜力放大100倍。”",
+   "font": "serif",
+   "size": 38,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.31,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    948,
+    1080,
+    1580,
+    1150
+   ],
+   "en": "Yusuke Kaji, General Manager, AI for Business at Rakuten",
+   "zh": "Yusuke Kaji，Rakuten的AI业务部门总经理",
+   "font": "sans",
+   "size": 24,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    120,
+    1060,
+    290,
+    1096
+   ],
+   "en": "Background",
+   "zh": "背景",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    118,
+    1098,
+    830,
+    1388
+   ],
+   "en": "Rakuten Group is a global internet and e-commerce company operating more than 70 businesses across 30 countries and regions, serving over 2 billion members worldwide. In 2023, Rakuten launched a company-wide effort to build AI into every part of its business, an initiative it calls “AI-nization.” For its developers, this means AI that can build more ambitious products while holding the company’s high standards of quality and security.",
+   "zh": "Rakuten Group是一家全球性互联网和电子商务公司，在30个国家和地区经营70余项业务，为全球逾20亿会员提供服务。2023年，Rakuten在全公司范围内发起了将AI融入其业务各个环节的行动，并称之为“AI化”（AI-⁠nization）。对其开发人员而言，这意味着AI能够在坚守公司高质量、高安全标准的同时，构建更具雄心的产品。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    120,
+    1414,
+    222,
+    1450
+   ],
+   "en": "Impact",
+   "zh": "成效",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    118,
+    1450,
+    830,
+    1850
+   ],
+   "en": "With Claude Code, Rakuten’s teams could code autonomously for seven hours with limited human guidance, working across complex, multi-language codebases at 99.9% accuracy. It has cut time to market for new features by more than 75%, and Rakuten’s teams now ship major releases every two weeks instead of quarterly. As Claude Code has spread across the company, it has reshaped Rakuten’s teams: roles once split across engineering, design, and reliability have converged, and generalists now take product development from idea to deployment.",
+   "zh": "借助Claude Code，Rakuten的团队能够在有限的人工指导下连续自主编码七小时，在复杂的多语言代码库中实现99.9%的准确率。Claude Code将新功能的上市时间缩短了75%以上，Rakuten的团队如今每两周即可发布一次重大版本，而非每季度一次。随着Claude Code在全公司推广，Rakuten的团队结构也被重塑：原本分属工程、设计和可靠性的岗位已经融合，通才型人员如今能够完成从构想到部署的全流程产品开发。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    868,
+    1274,
+    1580,
+    1926
+   ],
+   "en": "Next, Rakuten deployed Claude Managed Agents across the organization, with specialized agents in product, sales, marketing, and finance, each deployed within a week. Employees give tasks to Claude in Slack or Microsoft Teams and receive finished work, from proposal decks and spreadsheets to working applications. Managers work alongside Claude to clear reviews and triage process bottlenecks. As Claude’s capabilities have expanded, Rakuten’s agents have taken on more autonomy and now complete nuanced, long-running tasks overnight. Rakuten measures every job on task completion and cost per task, routing each to the model where the capability justifies the cost: smaller Claude models handle routine work, while the most demanding tasks run on frontier models at full reasoning effort. “At the highest effort, Fable reflects on and validates its own work. For us, that’s what makes highly autonomous operations possible—the extra thinking pays for itself,” Kaji said.",
+   "zh": "随后，Rakuten在全组织范围内部署了Claude Managed Agents，在产品、销售、营销和财务领域分别配置专门智能体，每个智能体均在一周内完成部署。员工在Slack或Microsoft Teams中向Claude分配任务，即可收到完成的工作成果，从提案演示文稿、电子表格到可运行的应用程序。管理人员与Claude协同工作，完成审核并梳理流程瓶颈。随着Claude能力的扩展，Rakuten的智能体获得了更高的自主性，如今可在夜间完成精细复杂的长时间运行任务。Rakuten按任务完成情况和单任务成本衡量每项工作，并将每项任务分配给能力足以支撑其成本的模型：较小的Claude模型处理常规工作，而要求最高的任务则在前沿模型上以最高推理投入程度运行。“在最高投入程度下，Fable会对自身工作进行反思和验证。对我们而言，这正是高度自主运营得以实现的原因——额外的思考投入足以收回自身成本。”Kaji表示。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4
+  }
+ ],
+ "notes": "保留未译：Rakuten红色字标logo；大号数字70+、99.9%、7+、24→5保留原图像素，仅遮罩单位hrs/days并原位叠加“小时”“天”。人名Yusuke Kaji、Kaji，公司/产品/模型名Rakuten、Rakuten Group、Claude、Claude Code、Claude Managed Agents、Fable、Slack、Microsoft Teams保留英文。"
+}

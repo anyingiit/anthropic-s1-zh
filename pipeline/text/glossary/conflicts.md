@@ -1,0 +1,63 @@
+- **Accumulated deficit**: [A] 累计亏损（） ／ [B] 累计亏损（） ／ [C] 累计亏绌（与“股东亏绌”保持一致；大陆亦作“累计亏损”）
+- **Adjusted Net Income (Loss)**: [A] 调整后净利润（亏损）（） ／ [B] 经调整净利润（亏损）（）
+- **Adjusted Operating Income (Loss)**: [A] 调整后经营利润（亏损）（） ／ [B] 经调整经营利润（亏损）（原文首字母大写的定义指标）
+- **Adjusted Operating Margin**: [A] 调整后经营利润率（） ／ [B] 经调整经营利润率（）
+- **amended and restated bylaws**: [A] 经修订及重述的公司章程细则（bylaws→公司章程细则） ／ [B] 经修订及重述的公司章程细则（bylaws 统一“章程细则”） ／ [C] 经修订及重述的章程细则（大陆亦作“公司章程细则”）
+- **annual meeting of stockholders**: [A] 股东年度大会（） ／ [B] 股东年会（）
+- **Anthropic PBC v. Department of War, et al.**: [A] Anthropic PBC诉美国战争部等（案名可保留英文，括注中文） ／ [B] 保留英文原样（法院简称 N.D. Cal.、D.C. Cir. 原样保留）
+- **Bartz settlement**: [A] Bartz和解（案件名保留英文） ／ [B] Bartz和解（案件名保留英文） ／ [B] Bartz和解费用（作为科目时加“费用”；指事件时译“Bartz和解”） ／ [C] Bartz和解（案名保留英文）
+- **Black-Scholes-Merton option pricing model**: [B] 布莱克-斯科尔斯-默顿期权定价模型（） ／ [C] Black-Scholes-Merton期权定价模型（模型名保留英文）
+- **capability-cost-speed curve**: [A] 能力—成本—速度曲线（） ／ [B] 能力-成本-速度曲线（）
+- **Class F Stock Issuance**: [A] F类股票发行（） ／ [B] F类股票发行（） ／ [C] F类股份发行（）
+- **classified board / staggered three-year terms**: [A] 分类董事会 / 交错的三年任期（） ／ [B] 分级董事会 / 交错三年任期（）
+- **Claude’s constitution**: [A] Claude的宪法（） ／ [B] Claude宪章（） ／ [B] Claude宪章（）
+- **computer use**: [A] 计算机使用（能力名，必要时加引号） ／ [B] 计算机操作（computer use）（首次附英文）
+- **Continuing Founders**: [A] 留任创始人（） ／ [C] 存续创始人（）
+- **CSP marketplaces**: [A] 云服务提供商应用市场（） ／ [C] CSP市场（）
+- **customers with $100,000 or more of revenue on a TTM basis**: [A] 按过去十二个月计贡献收入100,000美元或以上的客户（$1 million→100万美元；$10 million→1,000万美元） ／ [B] 按过去十二个月计算贡献收入10万美元或以上的客户（1 million/10 million 档同此格式）
+- **Department of War / Secretary of War**: [A] 美国战争部 / 战争部长（按原文直译，不改为“国防部”） ／ [B] 战争部 / 战争部长（照原文直译）
+- **exclusive forum**: [A] 专属管辖法院（exclusive forum provisions→专属管辖条款） ／ [C] 专属诉讼地（）
+- **executive officers**: [A] 高级管理人员（） ／ [B] 执行官（港股多作“行政人员”；美股中文译本通行“执行官”）
+- **Founder LLC**: [A] 创始人有限责任公司（首次括注（Founder LLC）） ／ [B] Founder LLC（保留英文（实体名）；如需释义“创始人有限责任公司”）
+- **Founder LLC Agreement**: [A] 创始人有限责任公司协议（） ／ [B] Founder LLC协议（） ／ [B] Founder LLC协议（） ／ [C] 创始人有限责任公司协议（若总术语表保留“Founder LLC”英文，则译“Founder LLC协议”）
+- **harness**: [A] 运行框架（） ／ [B] 运行框架（harness）（首次附英文）
+- **indemnification agreements**: [B] 赔偿协议（港股作“弥偿协议”） ／ [C] 弥偿协议（港股“弥偿”；大陆亦作“赔偿协议”，统一“弥偿”）
+- **indispensable party**: [A] 必要当事人（） ／ [C] 不可或缺的当事方（）
+- **Infrastructure Partner 2026 NPA**: [A] 基础设施合作伙伴2026年票据购买协议（） ／ [B] 基础设施合作伙伴2026 NPA（描述性前缀译中文） ／ [C] 基础设施合作伙伴2026年票据购买协议（）
+- **Initial Public Benefit Issuance**: [A] 首次公益发行（） ／ [B] 首次公益发行（） ／ [C] 初始公共利益发行（）
+- **irrevocable proxy agreements**: [A] 不可撤销代理协议（） ／ [B] 不可撤销投票委托协议（）
+- **letter of credit sublimit / standby letters of credit**: [B] 信用证子额度 / 备用信用证（） ／ [C] 信用证分项限额 / 备用信用证（）
+- **lock-up agreements**: [A] 锁定协议（lock-up releases→锁定期解除） ／ [C] 禁售协议（）
+- **Loss before provision for income taxes**: [A] 所得税前亏损（） ／ [C] 所得税拨备前亏损（）
+- **Material U.S. Federal Income Tax Consequences to Non-U.S. Holders of Our Class A Common Stock**: [A] 对我们A类普通股的非美国持有人的重大美国联邦所得税后果（） ／ [C] 对我们A类普通股非美国持有人的重大美国联邦所得税后果（）
+- **Model Hardware Standard**: [A] Model Hardware Standard（标准名，必要时括注“模型硬件标准”） ／ [B] Model Hardware Standard（模型硬件标准）（首次附中文释义）
+- **Net loss per share attributable to common stockholders, basic and diluted**: [A] 归属于普通股股东的每股净亏损（基本及摊薄）（） ／ [C] 普通股股东应占每股净亏损（基本及摊薄）（）
+- **Non-Qualifying Member**: [A] 不合格成员（） ／ [B] 不合格成员（） ／ [C] 非合格成员（）
+- **Other income (expense), net**: [A] 其他收益（费用）净额（） ／ [B] 其他收入（费用）净额（） ／ [C] 其他收入（费用）净额（）
+- **Other operating and administrative**: [A] 其他经营及管理费用（） ／ [B] 其他运营及行政（） ／ [C] 其他经营及行政（费用类别）
+- **pecuniary interests of our stockholders**: [A] 我们股东的金钱利益（区别于economic interests（经济利益）） ／ [B] 股东的金钱利益（DGCL 用语）
+- **Personnel**: [A] 人员费用（） ／ [B] 人员费用（） ／ [C] 人员（费用类别；全称“人员费用”）
+- **Provision for income taxes**: [A] 所得税拨备（） ／ [B] 所得税费用（港股多作“所得税拨备”；本项目统一用“所得税费用”） ／ [C] 所得税拨备（）
+- **ready for service**: [A] 可投入使用（合同用语，保留引号） ／ [B] “可投入服务”（原文带引号）
+- **record date**: [A] 记录日期（） ／ [B] 股权登记日（） ／ [C] 股权登记日（）
+- **registration statement**: [A] 注册声明（不译作“登记表”；“the registration statement of which this prospectus forms a part”→“本招股说明书构成其一部分的注册声明”） ／ [C] 登记声明（）
+- **Responsible Scaling Policy**: [A] 负责任扩展政策（Responsible Scaling Policy）（政策名：首次中英并列，此后用中文） ／ [B] 负责任扩展政策（业内通行译法）
+- **restricted payments**: [B] 受限付款（） ／ [C] 限制性付款（）
+- **Right to receive liquidation distributions**: [A] 获得清算分配的权利（） ／ [C] 收取清算分配的权利（）
+- **RSU Settlement**: [A] 限制性股票单位结算（） ／ [B] RSU结算（） ／ [C] RSU结算（）
+- **safeguards**: [A] 安全保障措施（） ／ [B] 安全保障（）
+- **Sales, marketing, and partnerships**: [A] 销售、营销及合作伙伴费用（） ／ [B] 销售、营销及合作伙伴关系（费用科目见财务部分） ／ [C] 销售、营销及合作伙伴（费用类别）
+- **selling stockholders**: [A] 出售股东（） ／ [B] 出售股东（） ／ [C] 售股股东（）
+- **Shares Eligible for Future Sale**: [A] 未来可供出售的股份（） ／ [B] 未来可出售股份（） ／ [C] 未来可供出售的股份（）
+- **Strategic Transactions and Partnerships**: [A] 战略交易与合作伙伴关系（） ／ [C] 战略交易及合作（）
+- **Summary Consolidated Financial and Other Data**: [A] 合并财务及其他数据概要（） ／ [B] 合并财务及其他数据摘要（）
+- **supply-chain risk to national security**: [A] 对国家安全构成的供应链风险（原文引语保留引号） ／ [B] 对国家安全构成供应链风险（加引号）
+- **tax withholding and remittance obligations**: [A] 预扣税款及缴付义务（） ／ [B] 预扣及代缴税款义务（）
+- **tokens**: [A] token（词元）（首次“token（词元）”，后文用“token”） ／ [B] token（计量单位保留英文“token”；“token overhead”→“token开销”） ／ [C] token（保留英文或作“token（词元）”）
+- **Total stockholders’ deficit**: [A] 股东亏绌总额（） ／ [C] 股东亏绌合计（）
+- **traditional bifurcation model**: [B] 传统的分拆模型（负债及权益成分分拆） ／ [C] 传统分拆模式（）
+- **U.S. Treasury and agency securities**: [B] 美国国债及机构证券（） ／ [C] 美国国债及政府机构证券（）
+- **unrecognized compensation cost**: [B] 未确认的薪酬成本（） ／ [C] 未确认薪酬成本（）
+- **volume-weighted average price**: [B] 成交量加权平均价格（） ／ [C] 成交量加权平均价（）
+- **voting rights**: [A] 表决权（与voting power区分：rights→表决权，power→投票权） ／ [C] 投票权（）
+- **Where You Can Find Additional Information**: [A] 您可获取更多信息的途径（） ／ [C] 在何处可以找到更多信息（）

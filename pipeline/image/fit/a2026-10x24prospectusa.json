@@ -1,0 +1,29 @@
+{
+ "w": 1700,
+ "h": 2200,
+ "blocks": [
+  {
+   "bbox": [
+    160,
+    520,
+    1060,
+    875
+   ],
+   "en": "Prospectus\nSummary",
+   "zh": "招股说明书\n概要",
+   "font": "sans",
+   "size": 140,
+   "weight": 700,
+   "color": "#141414",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.257,
+   "bg": "#f1eee7",
+   "pad": 8,
+   "italic": false,
+   "size_fit": 140,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

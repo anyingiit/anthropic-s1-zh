@@ -1,0 +1,350 @@
+[
+ {
+  "en": "Adoption of Claude",
+  "zh": "Claude的采用",
+  "items": [
+   {
+    "id": 203,
+    "batch": "b002",
+    "src": "<s1>Claude Cowork.</s1> All digital work is ultimately an expression of code, and Claude’s mastery of it powers Virtual Collaborators capable of handling complex work far beyond software development. Claude Cowork extends the same agentic architecture of Claude Code to knowledge workers broadly by translating a user’s intent into completed work, autonomously reading files, navigating applications, and executing multi-step workflows on a user’s desktop while the underlying code is abstracted away. By extending beyond Claude Code with applications purpose-built for specific professions and industry verticals, we accelerate Claude’s diffusion into new categories of knowledge work and deepen our presence across the enterprise. <s2>As of September 30, 2026, adoption of Claude Cowork, which we made available as a research preview in January 2026, outpaced the adoption Claude Code achieved at the equivalent point following its research preview release in February 2025. In September 2026, we began merging Claude Cowork and Claude.ai, bringing agentic and conversational work into a unified application. Users can now move from a simple question to complex, multi-step tasks in the same conversation.</s2>",
+    "zh": "<s1>Claude Cowork。</s1>所有数字工作归根结底都是代码的一种表达，而Claude对代码的精通，赋能虚拟协作者处理远超软件开发范畴的复杂工作。Claude Cowork将Claude Code的同一智能体架构广泛拓展至知识工作者：它将用户的意图转化为已完成的工作，在用户桌面上自主读取文件、操作应用程序并执行多步骤工作流，而底层代码则被抽象隐藏。通过在Claude Code之外推出专为特定职业和垂直行业打造的应用，我们加速了Claude向新类别知识工作的扩散，并深化了我们在企业中的布局。<s2>截至2026年9月30日，Claude Cowork（我们于2026年1月以研究预览版形式推出）的采用程度，已超过Claude Code在其于2025年2月以研究预览版发布后同等时间点所达到的采用程度。2026年9月，我们开始将Claude Cowork与Claude.ai合并，将智能体工作与对话式工作整合至一个统一的应用中。用户现在可以在同一对话中从一个简单问题过渡到复杂的多步骤任务。</s2>"
+   },
+   {
+    "id": 232,
+    "batch": "b002",
+    "src": "We believe the diffusion of AI through the global economy represents one of the largest opportunities in history to improve how humans live and work, and it is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible. Our core advantages, the speed and scale of enterprise adoption of Claude, and our unprecedented financial model enable us to continue investing aggressively to build an AI-enabled future that benefits humanity broadly. Elements of our growth strategy include:",
+    "zh": "我们相信，AI在全球经济中的扩散代表着历史上改善人类生活和工作方式的最大机遇之一，而这一进程才刚刚开始。我们认为，世界才刚刚开始使用当今前沿模型的能力，Claude能做什么与其被使用的广泛程度之间的差距，与前沿领域的持续进步一道，构成我们最大的增长机遇之一。近年来Claude的能力已显著演进，我们预计其将继续快速进步。这不仅将带来不断扩大的潜在市场，还将带来对世界不断扩大的影响范围。我们致力于确保这种影响尽可能积极。我们的核心优势、企业采用Claude的速度和规模，以及我们前所未有的财务模型，使我们能够继续积极投资，构建一个广泛造福人类的AI赋能的未来。我们增长战略的要素包括："
+   },
+   {
+    "id": 1253,
+    "batch": "b022",
+    "src": "<s1>Ecosystem Partnerships</s1>. Major global SIs have built dedicated Claude practices with teams trained to deploy our platform and applications. Go-to-market alliances with leading data platforms embed Claude into data infrastructure that enterprises already operate, facilitating adoption of Claude within existing workflows and making it easier for enterprises to realize value from Claude.",
+    "zh": "<s1>生态系统合作伙伴关系</s1>。全球主要系统集成商（SI）已建立专门的Claude业务部门，配备经过培训、能够部署我们平台及应用的团队。与领先数据平台建立的市场推广联盟将Claude嵌入企业已在运营的数据基础设施之中，促进Claude在现有工作流中的采用，并使企业更容易从Claude中实现价值。"
+   },
+   {
+    "id": 1282,
+    "batch": "b022",
+    "src": "We believe the difference reflects the substantial runway we have to deepen adoption, both within our largest customers and within customers earlier in their adoption of Claude.<s1>5</s1>",
+    "zh": "我们认为，这一差异反映出我们在深化采用方面拥有巨大的增长空间，无论是在我们最大的客户之中，还是在处于Claude采用较早阶段的客户之中。<s1>5</s1>"
+   },
+   {
+    "id": 1695,
+    "batch": "b027",
+    "src": "All digital work is ultimately an expression of code, and Claude’s mastery of it powers Virtual Collaborators capable of handling complex work far beyond software development. Claude Cowork extends the same agentic architecture of Claude Code to knowledge workers broadly by translating a user’s intent into completed work, autonomously reading files, navigating applications, and executing multi-step workflows on a user’s desktop while the underlying code is abstracted away. By extending beyond Claude Code with applications purpose-built for specific professions and industry verticals, we accelerate Claude’s diffusion into new categories of knowledge work and deepen our presence across the enterprise. <s1>As of September 30, 2026, adoption of Claude Cowork,</s1> ⟪P⟫ which we made available as a research preview in January 2026, outpaced the adoption that Claude Code achieved at the equivalent point following its research preview release in February 2025. In September 2026, we began merging Claude Cowork and Claude.ai, bringing agentic and conversational work into a unified application. Users can now move from a simple question to complex, multi-step tasks in the same conversation.",
+    "zh": "所有数字化工作归根结底都是代码的一种表达，而Claude对代码的精通为能够处理远超软件开发范畴的复杂工作的虚拟协作者提供了动力。Claude Cowork将Claude Code同样的智能体架构广泛扩展至知识工作者，将用户的意图转化为已完成的工作，在用户桌面上自主读取文件、浏览应用程序并执行多步骤工作流，同时将底层代码抽象化。通过在Claude Code之外拓展专为特定职业和垂直行业打造的应用，我们加速Claude向新的知识工作类别普及，并深化我们在整个企业中的布局。<s1>截至2026年9月30日，Claude Cowork的采用情况</s1>⟪P⟫（我们于2026年1月以研究预览版形式推出Claude Cowork）已超过Claude Code在2025年2月发布研究预览版后同等时间点所达到的采用水平。2026年9月，我们开始将Claude Cowork与Claude.ai合并，将智能体工作与对话式工作整合到一个统一的应用中。用户现在可以在同一对话中从简单的问题过渡到复杂的多步骤任务。"
+   },
+   {
+    "id": 1723,
+    "batch": "b028",
+    "src": "<s1>Ecosystem Partnerships</s1>. Major global SIs have built dedicated Claude practices with teams trained to deploy our platform and applications. Go-to-market alliances with leading data platforms embed Claude into data infrastructure that enterprises already operate, facilitating adoption of Claude within existing workflows and making it easier for enterprises to realize value from Claude. To accelerate the growth and capability of this ecosystem, in March 2026, we launched the Claude Partner Network, committing an initial $100 million in 2026 to fund partner training, technical certification, and joint market development with the firms that bring Claude into enterprise environments. As of September 30, 2026, this network comprises over 150,000 practitioners across over 4,000 organizations who have received certifications through our Claude Certification Program. Certifications represent role-specific",
+    "zh": "<s1>生态系统合作伙伴关系</s1>。全球主要系统集成商（SI）已建立专门的Claude业务部门，配备经过培训、能够部署我们平台及应用的团队。与领先数据平台建立的市场推广联盟将Claude嵌入企业已在运营的数据基础设施之中，促进Claude在现有工作流中的采用，并使企业更容易从Claude中实现价值。为加速这一生态系统的发展和能力提升，我们于2026年3月推出了Claude Partner Network（Claude合作伙伴网络），承诺在2026年首期投入1亿美元，用于资助合作伙伴培训、技术认证，以及与将Claude引入企业环境的公司开展联合市场开发。截至2026年9月30日，该网络涵盖逾4,000家组织的超过150,000名从业人员，他们均已通过我们的Claude Certification Program（Claude认证计划）获得认证。认证代表针对特定角色的"
+   },
+   {
+    "id": 1858,
+    "batch": "b029",
+    "src": "The adoption of Claude Code began with individual software developers who noticed the potential of autonomous coding agents before enterprise procurement teams had considered the category; Claude Code is now becoming the default choice inside many enterprise engineering organizations.",
+    "zh": "Claude Code的采用始于个人软件开发者，他们在企业采购团队考虑这一类别之前便已注意到自主编程智能体的潜力；Claude Code如今正成为许多企业工程组织内部的默认选择。"
+   },
+   {
+    "id": 1862,
+    "batch": "b029",
+    "src": "<s1>More Productive Employees.</s1> Adoption most often begins here. An individual experiences the impact that a frontier AI model can have on their own output—for instance, hours of financial analysis or code review completed in minutes—and that conviction spreads from the first user to their team, and from one team to the entire company. This happens for Claude Code in software development; Claude Cowork delivers this for knowledge workers more broadly. Our Claude Enterprise plan provides the governance, security, and administration to support adoption of Claude at organizational scale.",
+    "zh": "<s1>员工更高效。</s1>采用最常从这里开始。个人亲身体验到前沿AI模型对其自身产出可能产生的影响——例如，在数分钟内完成需要数小时的财务分析或代码审查——这种信念从第一位用户扩散至其团队，再从一个团队扩散至整个公司。这一过程在软件开发领域通过Claude Code发生；Claude Cowork则为更广泛的知识工作者实现这一点。我们的Claude Enterprise方案提供治理、安全和管理功能，以支持在组织规模上采用Claude。"
+   }
+  ]
+ },
+ {
+  "en": "The Offering",
+  "zh": "本次发行",
+  "items": [
+   {
+    "id": 2465,
+    "batch": "b037",
+    "src": "<s1>Offerings.</s1> Our ESPP is implemented through offerings pursuant to which participants are granted rights to purchase shares of our Class A common stock on specified dates during such offerings. Under our ESPP, we may specify offerings with durations of not more than 27 months and may specify shorter purchase periods within each offering. Each offering will have one or more purchase dates on which shares of our Class A common stock will be purchased by participants in the offering. An offering under our ESPP may be terminated under certain circumstances. The administrator will have the discretion to structure an offering so that if the fair market value of a share of our Class A common stock on the first trading day of a new purchase period within that offering is less than or equal to the fair market value of a share of our Class A common stock on the offering date for that offering, then that offering will terminate immediately as of that first trading day, and the participants in such terminated offering will be automatically enrolled in a new offering beginning on the first trading day of such new offering.",
+    "zh": "<s1>认购期。</s1>我们的ESPP通过认购期实施，参与者据此获授在该等认购期内的指定日期购买我们A类普通股的权利。根据我们的ESPP，我们可指定期限不超过27个月的认购期，并可在每个认购期内指定较短的购买期。每个认购期将设有一个或多个购买日，参与该认购期的参与者将在购买日购买我们的A类普通股。在若干情况下，我们ESPP项下的认购期可能被终止。管理人将有权酌情安排认购期结构，使得如该认购期内新购买期第一个交易日的我们A类普通股每股公允市场价值低于或等于该认购期的认购期起始日的我们A类普通股每股公允市场价值，则该认购期将自该第一个交易日起立即终止，且该已终止认购期的参与者将自动登记参加于新认购期第一个交易日开始的新认购期。"
+   },
+   {
+    "id": 2469,
+    "batch": "b037",
+    "src": "<s1>Dissolution or Liquidation.</s1> In the event of a dissolution or liquidation of the company, any offering then in progress will be shortened by setting a new purchase date prior to the consummation of such proposed dissolution or liquidation. The board of directors will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+    "zh": "<s1>解散或清算。</s1>如本公司解散或清算，任何当时正在进行的认购期将通过在该拟议解散或清算完成前设定新的购买日而予以缩短。董事会将通知每位参与者购买日已变更，且参与者的购买权将于新的购买日自动行使，除非参与者在该日期之前已退出该认购期。"
+   },
+   {
+    "id": 2470,
+    "batch": "b037",
+    "src": "<s1>Corporate Transactions.</s1> Our ESPP provides that in the event of certain significant corporate transactions, including: (1) a transfer of all or substantially all of our assets; (2) a merger, consolidation, or other capital, reorganization or business combination transaction of the company with or into another corporation, entity, or person; or (3) the consummation of a transaction, or series of related transactions, in which any person becomes the beneficial owner, directly or indirectly, of more than 50% of our then outstanding capital stock, a successor corporation may assume, continue, or substitute each outstanding purchase right. If the successor corporation does not assume, continue, or substitute the purchase right, the participants’ accumulated contributions will be used to purchase shares prior to the corporate transaction and the purchase rights will terminate immediately after such purchase. The administrator will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+    "zh": "<s1>公司交易。</s1>我们的ESPP规定，如发生若干重大公司交易，包括：(1)转让我们的全部或几乎全部资产；(2)本公司与另一公司、实体或个人进行合并、整合或其他资本重组或企业合并交易，或本公司并入另一公司、实体或个人；或(3)完成一项交易或一系列相关交易，而任何人士因此直接或间接成为我们当时已发行股本50%以上的实益拥有人，则继承公司可承继、继续维持或替代每项尚未行使的购买权。如继承公司未承继、继续维持或替代购买权，参与者的累计缴款将用于在公司交易前购买股份，且购买权将在该次购买后立即终止。管理人将通知每位参与者购买日已变更，且参与者的购买权将于新的购买日自动行使，除非参与者在该日期之前已退出该认购期。"
+   },
+   {
+    "id": 2870,
+    "batch": "b042",
+    "src": "We will grant to the underwriters an option, exercisable for 30 days from the date of this prospectus, to purchase up to an additional <s1>{{BLANK}}</s1> shares of Class A common stock at the public offering price listed on the cover page of this prospectus, less underwriting discounts and commissions. The underwriters may exercise this option solely for the purpose of covering over-allotments, if any, made in connection with the offering of the shares of common stock offered by this prospectus. If any shares are purchased pursuant to this option, the underwriters will severally purchase shares in approximately the same proportion as set forth in the table above. The underwriters do not expect sales to discretionary accounts to exceed five percent of the total number of shares of Class A common stock offered.",
+    "zh": "我们将向承销商授予一项选择权，该选择权可自本招股说明书日期起30天内行使，据此承销商可按本招股说明书封面所列的公开发行价格减去承销折扣及佣金，额外购买最多<s1>{{BLANK}}</s1>股A类普通股。承销商仅可为补足与本招股说明书所发售普通股股份的发售有关的超额配售（如有）之目的而行使该选择权。如果根据该选择权购买了任何股份，承销商将按与上表所列大致相同的比例各自购买股份。承销商预计向全权委托账户的销售不会超过所发售A类普通股股份总数的百分之五。"
+   },
+   {
+    "id": 2900,
+    "batch": "b042",
+    "src": "Shares of Class A common stock sold by the underwriters to the public will initially be offered at the initial public offering price set forth on the cover of this prospectus. Any shares sold by the underwriters to securities dealers may be sold at a discount of up to $<s1>{{BLANK}}</s1> per share from the initial public offering price. After the initial offering of the shares, the representatives may change the offering price and the other selling terms. The offering of the shares by the underwriters is subject to receipt and acceptance and subject to the underwriters’ right to reject any order in whole or in part.",
+    "zh": "承销商向公众出售的A类普通股股份最初将按本招股说明书封面所载的首次公开发行价格发售。承销商向证券交易商出售的任何股份，可按较首次公开发行价格最多每股<s1>{{BLANK}}</s1>美元的折扣出售。在股份首次发售后，承销商代表可更改发行价格及其他销售条款。承销商发售股份须以收到并接受为前提，并受限于承销商全部或部分拒绝任何订单的权利。"
+   },
+   {
+    "id": 2975,
+    "batch": "b044",
+    "src": "This prospectus has not been and will not be registered as a prospectus with any registrar of companies in India. This prospectus has not been and will not be reviewed or approved by any regulatory authority in India, including the Securities and Exchange Board of India, any registrar of companies in India or any stock exchange in India. This prospectus and this offering of the shares of Class A common stock are not and should not be construed as an invitation, offer or sale of any securities to the public in India. Other than in compliance with the private placement exemptions under applicable laws and regulations in India, including the Companies Act, 2013, as amended, the shares of Class A common stock have not been, and will not be, offered or sold to the ⟪P⟫ public or any member of the public in India. This prospectus is strictly personal to the recipient and neither this prospectus nor the offering of the shares of Class A common stock is calculated to result, directly or indirectly, in the shares of Class A common stock becoming available for subscription or purchase by persons other than those receiving the invitation or offer. Each investor is deemed to have acknowledged, represented and agreed that it is eligible to invest in the shares of Class A common stock under applicable laws, rules and regulations in India, without the requirement to obtain any prior approval, and that it is not prohibited or prevented under any law, rule or regulation in India from acquiring, owning or selling the shares of Class A common stock.",
+    "zh": "本招股说明书未曾且将不会作为招股说明书在印度的任何公司注册处注册。本招股说明书未曾且将不会经印度任何监管机构（包括印度证券交易委员会、印度任何公司注册处或印度任何证券交易所）审查或批准。本招股说明书及本次A类普通股股份发行不是且不应被解释为向印度公众发出的任何证券的邀请、要约或出售。除遵守印度适用法律法规（包括经修订的《2013年公司法》）项下的私募配售豁免外，A类普通股股份未曾且将不会向印度公众⟪P⟫或任何公众成员发售或出售。本招股说明书严格仅供收件人个人使用，本招股说明书及A类普通股股份的发行均无意直接或间接导致A类普通股股份可供接收邀请或要约的人士以外的人士认购或购买。每名投资者均被视为已确认、声明并同意，其根据印度适用法律、规则和法规有资格投资A类普通股股份，无需取得任何事先批准，且其不受印度任何法律、规则或法规禁止或阻止购入、拥有或出售A类普通股股份。"
+   },
+   {
+    "id": 3022,
+    "batch": "b045",
+    "src": "The shares of Class A common stock have not been and will not be registered with the Financial Supervisory Commission of Taiwan pursuant to relevant securities laws and regulations and may not be sold, issued or offered within Taiwan through a public offering or in circumstances which constitute an offer within the meaning of the Securities and Exchange Act of Taiwan that requires a registration or approval of the Financial Supervisory Commission of Taiwan. No person or entity in Taiwan has been authorized to offer, sell, give advice regarding or otherwise intermediate the offering and sale of the shares of Class A common stock in Taiwan.",
+    "zh": "A类普通股股份未曾且将不会根据相关证券法律法规在台湾金融监督管理委员会注册，且不得在台湾境内通过公开发售或在构成台湾《证券交易法》所指的须经台湾金融监督管理委员会注册或批准的要约的情况下出售、发行或要约。台湾境内的任何人士或实体均未获授权在台湾境内要约、出售A类普通股股份、就A类普通股股份的发售和出售提供建议或以其他方式担任中介。"
+   },
+   {
+    "id": 3960,
+    "batch": "b052",
+    "src": "For the purpose of determining any liability under the Securities Act, each post-effective amendment that contains a form of prospectus shall be deemed to be a new registration statement relating to the securities offered therein, and the offering of such securities at that time shall be deemed to be the initial bona fide offering thereof.",
+    "zh": "为确定《证券法》项下的任何责任，每一份包含招股说明书格式的生效后修订，均应被视为与其中所发售证券相关的新注册声明，且该等证券在当时的发售应被视为其首次善意发售。"
+   }
+  ]
+ },
+ {
+  "en": "underwriters’ option to purchase additional shares",
+  "zh": "承销商购买额外股份的选择权",
+  "items": [
+   {
+    "id": 323,
+    "batch": "b003",
+    "src": "Underwriters’ option to purchase additional shares of Class A common stock from us",
+    "zh": "承销商向我们购买额外A类普通股股份的选择权"
+   },
+   {
+    "id": 334,
+    "batch": "b003",
+    "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering will be approximately ${{BLANK}}(or approximately ${{BLANK}}if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "按照每股{{BLANK}}美元的假定首次公开发行价格（即本招股说明书封面所载预计发行价格区间的中间值）计算，并扣除预计承销折扣及佣金以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份的所得款项净额约为{{BLANK}}美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为{{BLANK}}美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1132,
+    "batch": "b020",
+    "src": "We estimate that the net proceeds to us from the sale of shares of our Class A common stock in this offering will be approximately $<s1>{{BLANK}}</s1>, based upon the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us, or approximately $<s1>{{BLANK}}</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "基于假定首次公开发行价格每股<s1>{{BLANK}}</s1>美元（即本招股说明书封面所载预计发行价格区间的中间值），并在扣除估计承销折扣及佣金以及由我们支付的估计发行费用后，我们估计本次发行中出售A类普通股股份给我们带来的所得款项净额约为<s1>{{BLANK}}</s1>美元；如承销商向我们购买额外A类普通股股份的选择权获全额行使，则约为<s1>{{BLANK}}</s1>美元。我们将不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1163,
+    "batch": "b020",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us were exercised in full, pro forma as adjusted cash, cash equivalents, and short-term investments; additional paid-in capital; total stockholders’ equity (deficit); total capitalization; and shares of Class A common stock outstanding as of September 30, 2026 would be $<s1>{{BLANK}}</s1>, $<s1>{{BLANK}}</s1>, $<s1>{{BLANK}}</s1>, $<s1>{{BLANK}}</s1> and <s1>{{BLANK}}</s1> shares of Class A common stock, respectively.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则截至2026年9月30日经调整备考的现金、现金等价物及短期投资、额外实收资本、股东权益（亏损）合计、资本总额以及发行在外A类普通股股份将分别为<s1>{{BLANK}}</s1>美元、<s1>{{BLANK}}</s1>美元、<s1>{{BLANK}}</s1>美元、<s1>{{BLANK}}</s1>美元及<s1>{{BLANK}}</s1>股A类普通股。"
+   },
+   {
+    "id": 1182,
+    "batch": "b020",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full, the pro forma net tangible book value per share of our Class A common stock, as adjusted to give effect to this offering, would be $<s1>{{BLANK}}</s1> per share, and the dilution in pro forma net tangible book value per share to new investors purchasing shares of Class A common stock in this offering would be $<s1>{{BLANK}}</s1> per share.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则经调整以反映本次发行的A类普通股每股备考有形账面净值将为每股<s1>{{BLANK}}</s1>美元，而在本次发行中购买A类普通股股份的新投资者的每股备考有形账面净值摊薄将为每股<s1>{{BLANK}}</s1>美元。"
+   },
+   {
+    "id": 1186,
+    "batch": "b021",
+    "src": "Except as otherwise indicated, the above discussion and tables assume no exercise of the underwriters’ option to purchase additional shares of our Class A common stock from us. If the underwriters’ option to purchase additional shares of our Class A common stock were exercised in full, our existing stockholders would own <s1>{{BLANK}}</s1>% and our new investors would own <s1>{{BLANK}}</s1>% of the total number of shares of our Class A common stock outstanding upon completion of this offering.",
+    "zh": "除另有说明外，上述讨论及表格均假设承销商未行使向我们购买额外A类普通股的选择权。如承销商全额行使购买额外A类普通股的选择权，我们的现有股东将会持有本次发行完成后我们发行在外的A类普通股总数的<s1>{{BLANK}}</s1>%，我们的新投资者将会持有<s1>{{BLANK}}</s1>%。"
+   },
+   {
+    "id": 1231,
+    "batch": "b021",
+    "src": "We intend to fund these investments through the revenue we generate and the capital that we raise. As of September 30, 2026, and prior to taking into account the net proceeds to us from this offering, we had ${{BLANK}}of liquidity, comprised of ${{BLANK}}of cash and cash equivalents, ${{BLANK}}of short-term investments, and ${{BLANK}}of availability under our A&R Credit Facility (as defined below). We also maintain significant funding support from our strategic partners, including up to ${{BLANK}}in available financing capacity under our note purchase agreements and up to ${{BLANK}}in equity commitments. In addition, we estimate that the net proceeds to us from this offering will be approximately ${{BLANK}}, based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us, or approximately ${{BLANK}}if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full.",
+    "zh": "我们拟以我们产生的收入和我们筹集的资本为这些投资提供资金。截至2026年9月30日，在未计入本次发行给我们带来的所得款项净额之前，我们拥有{{BLANK}}美元的流动性，包括{{BLANK}}美元的现金及现金等价物、{{BLANK}}美元的短期投资，以及我们的A&R信贷融资（定义见下文）项下{{BLANK}}美元的可用额度。我们还获得了来自战略合作伙伴的大量资金支持，包括我们的票据购买协议项下最高{{BLANK}}美元的可用融资额度，以及最高{{BLANK}}美元的股权承诺。此外，基于假定首次公开发行价格每股{{BLANK}}美元（即本招股说明书封面所载预计发行价格区间的中间值），并扣除预计承销折扣及佣金以及预计由我们支付的发行费用后，我们估计本次发行给我们带来的所得款项净额约为{{BLANK}}美元；如承销商全额行使向我们购买额外A类普通股的选择权，则约为{{BLANK}}美元。"
+   },
+   {
+    "id": 2551,
+    "batch": "b038",
+    "src": "The following table sets forth certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026 and as adjusted to reflect the sale of our Class A common stock offered by us and the selling stockholders in this offering assuming no exercise of the underwriters’ option to purchase additional shares of our Class A common stock, for:",
+    "zh": "下表列示截至2026年9月30日，以及经调整以反映我们和出售股东在本次发行中出售所发售的A类普通股后（假设承销商未行使购买额外A类普通股的选择权），下列人士对我们股本的实益所有权的若干信息："
+   }
+  ]
+ },
+ {
+  "en": "net tangible book value per share",
+  "zh": "每股有形账面净值",
+  "items": [
+   {
+    "id": 1174,
+    "batch": "b020",
+    "src": "<s1>The dilution information discussed above is illustrative only and may change based on the actual initial public offering price and other terms of this offering.</s1> Each $1.00 increase or decrease in the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, would increase or decrease, as applicable, our pro forma as adjusted net tangible book value per share to new investors by $<s1>{{BLANK}}</s1>, and would increase or decrease, as applicable, dilution per share to new investors purchasing shares of Class A common stock in this offering by $<s1>{{BLANK}}</s1>, assuming that the number of shares offered by us, as set forth on the cover page of this prospectus, remains the same and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. Similarly, each increase or decrease of 1.0 million shares in the number of shares of our Class A common stock offered by us would increase or decrease, as applicable, our pro forma as adjusted net tangible book value by approximately $<s1>{{BLANK}}</s1> per share and increase or decrease, as applicable, the dilution to new investors ⟪P⟫ purchasing shares of Class A common stock in this offering by $<s1>{{BLANK}}</s1> per share, assuming the assumed initial public offering price remains the same, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us.",
+    "zh": "<s1>上述摊薄信息仅供说明之用，可能会根据实际首次公开发行价格及本次发行的其他条款而变化。</s1>假定首次公开发行价格每股<s1>{{BLANK}}</s1>美元（即本招股说明书封面所载预计发行价格区间的中间值）每增加或减少1.00美元，将会使新投资者对应的每股经调整备考有形账面净值增加或减少（如适用）<s1>{{BLANK}}</s1>美元，并将会使在本次发行中购买A类普通股股份的新投资者的每股摊薄增加或减少（如适用）<s1>{{BLANK}}</s1>美元，前提是本招股说明书封面所载由我们发售的股份数量保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。同样，由我们发售的A类普通股股份数量每增加或减少100万股，将会使我们的经调整备考有形账面净值增加或减少（如适用）约每股<s1>{{BLANK}}</s1>美元，并使对在本次发行中购买A类普通股股份的新投资者的摊薄增加或减少（如适用）每股<s1>{{BLANK}}</s1>美元，⟪P⟫前提是假定首次公开发行价格保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。"
+   },
+   {
+    "id": 1176,
+    "batch": "b020",
+    "src": "Historical net tangible book value per share as of September 30, 2026",
+    "zh": "截至2026年9月30日每股历史有形账面净值"
+   },
+   {
+    "id": 1178,
+    "batch": "b020",
+    "src": "Pro forma net tangible book value per share as of September 30, 2026",
+    "zh": "截至2026年9月30日每股备考有形账面净值"
+   },
+   {
+    "id": 1179,
+    "batch": "b020",
+    "src": "Increase in pro forma net tangible book value per share attributable to new investors purchasing shares of Class A common stock in this offering",
+    "zh": "在本次发行中购买A类普通股股份的新投资者导致的每股备考有形账面净值增加额"
+   },
+   {
+    "id": 1180,
+    "batch": "b020",
+    "src": "Pro forma as adjusted net tangible book value per share immediately after this offering",
+    "zh": "紧接本次发行后每股经调整备考有形账面净值"
+   },
+   {
+    "id": 1181,
+    "batch": "b020",
+    "src": "Dilution in pro forma as adjusted net tangible book value per share to new investors in this offering",
+    "zh": "本次发行中新投资者的每股经调整备考有形账面净值摊薄"
+   },
+   {
+    "id": 1182,
+    "batch": "b020",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full, the pro forma net tangible book value per share of our Class A common stock, as adjusted to give effect to this offering, would be $<s1>{{BLANK}}</s1> per share, and the dilution in pro forma net tangible book value per share to new investors purchasing shares of Class A common stock in this offering would be $<s1>{{BLANK}}</s1> per share.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则经调整以反映本次发行的A类普通股每股备考有形账面净值将为每股<s1>{{BLANK}}</s1>美元，而在本次发行中购买A类普通股股份的新投资者的每股备考有形账面净值摊薄将为每股<s1>{{BLANK}}</s1>美元。"
+   }
+  ]
+ },
+ {
+  "en": "offering expenses payable by us",
+  "zh": "由我们支付的发行费用",
+  "items": [
+   {
+    "id": 334,
+    "batch": "b003",
+    "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering will be approximately ${{BLANK}}(or approximately ${{BLANK}}if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "按照每股{{BLANK}}美元的假定首次公开发行价格（即本招股说明书封面所载预计发行价格区间的中间值）计算，并扣除预计承销折扣及佣金以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份的所得款项净额约为{{BLANK}}美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为{{BLANK}}美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1132,
+    "batch": "b020",
+    "src": "We estimate that the net proceeds to us from the sale of shares of our Class A common stock in this offering will be approximately $<s1>{{BLANK}}</s1>, based upon the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us, or approximately $<s1>{{BLANK}}</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "基于假定首次公开发行价格每股<s1>{{BLANK}}</s1>美元（即本招股说明书封面所载预计发行价格区间的中间值），并在扣除估计承销折扣及佣金以及由我们支付的估计发行费用后，我们估计本次发行中出售A类普通股股份给我们带来的所得款项净额约为<s1>{{BLANK}}</s1>美元；如承销商向我们购买额外A类普通股股份的选择权获全额行使，则约为<s1>{{BLANK}}</s1>美元。我们将不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1133,
+    "batch": "b020",
+    "src": "Each $1.00 increase or decrease in the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, would increase or decrease, as applicable, the net proceeds that we receive from this offering by approximately $<s1>{{BLANK}}</s1>, assuming that the number of shares offered by us, as set forth on the cover page of this prospectus, remains the same and after deducting the estimated underwriting discounts and commissions and estimated offering expenses payable by us. Similarly, each increase or decrease of 1.0 million in the number of shares of our Class A common stock offered by us would increase or decrease, as applicable, the net proceeds that we receive from this offering by approximately $<s1>{{BLANK}}</s1>, assuming the assumed initial public offering price remains the same and after deducting the estimated underwriting discounts and commissions and estimated offering expenses payable by us.",
+    "zh": "假定首次公开发行价格每股<s1>{{BLANK}}</s1>美元（即本招股说明书封面所载预计发行价格区间的中间值）每增加或减少1.00美元，将会使我们从本次发行中获得的所得款项净额增加或减少（如适用）约<s1>{{BLANK}}</s1>美元，前提是本招股说明书封面所载由我们发售的股份数量保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。同样，由我们发售的A类普通股股份数量每增加或减少100万股，将会使我们从本次发行中获得的所得款项净额增加或减少（如适用）约<s1>{{BLANK}}</s1>美元，前提是假定首次公开发行价格保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。"
+   },
+   {
+    "id": 1144,
+    "batch": "b020",
+    "src": "on a pro forma as adjusted basis, giving effect to (i) the pro forma adjustments set forth above, (ii) the sale and issuance by us of{{BLANK}}shares of our Class A common stock in this offering, based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us, and (iii) the use of net proceeds from this offering, together with existing cash and cash equivalents, if necessary, to satisfy the estimated tax withholding and remittance obligations related to the RSU Settlement. We will not receive any proceeds from the sale of shares of our Class A common stock by any of the selling stockholders.",
+    "zh": "按经调整备考基准，使以下事项生效：(i)上述备考调整；(ii)基于假定首次公开发行价格每股{{BLANK}}美元（即本招股说明书封面所载预计发行价格区间的中间值），并在扣除估计承销折扣及佣金以及由我们支付的估计发行费用后，我们在本次发行中出售和发行{{BLANK}}股A类普通股；及(iii)使用本次发行的所得款项净额，连同现有现金及现金等价物（如有必要），履行与RSU结算相关的估计预扣及代缴税款义务。我们将不会从任何出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1162,
+    "batch": "b020",
+    "src": "Each $1.00 increase or decrease in the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, would increase or decrease, as applicable, the amount of our pro forma as adjusted cash, cash equivalents, and short-term investments, additional paid-in capital, total stockholders’ equity (deficit), and total capitalization by ${{BLANK}}, assuming that the number of shares offered by us, as set forth on the cover page of this prospectus, remains the same and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. An increase or decrease of 1.0 million shares in the number of shares offered by us would increase or decrease, as applicable, the amount of our pro forma as adjusted cash, cash equivalents, and short-term investments, additional paid-in capital, total stockholders’ equity (deficit), and total capitalization by ${{BLANK}}, assuming the assumed initial public offering price remains the same, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us.",
+    "zh": "假定首次公开发行价格每股{{BLANK}}美元（即本招股说明书封面所载预计发行价格区间的中间值）每增加或减少1.00美元，将会使我们经调整备考的现金、现金等价物及短期投资、额外实收资本、股东权益（亏损）合计以及资本总额增加或减少（如适用）{{BLANK}}美元，前提是本招股说明书封面所载由我们发售的股份数量保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。由我们发售的股份数量每增加或减少100万股，将会使我们经调整备考的现金、现金等价物及短期投资、额外实收资本、股东权益（亏损）合计以及资本总额增加或减少（如适用）{{BLANK}}美元，前提是假定首次公开发行价格保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。"
+   },
+   {
+    "id": 1173,
+    "batch": "b020",
+    "src": "After giving <s1>effect to</s1> (i) the pro forma adjustments set forth above and (ii) the sale by <s1>us of{{BLANK}}shares of our Class A common stock in this offering at the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us and the use of net proceeds from this offering, together with existing cash and cash equivalents, if necessary, to satisfy the estimated tax withholding and remittance obligations related to the RSU Settlement,</s1> our pro forma as adjusted net tangible book value as of September 30, 2026 would have been $<s1>{{BLANK}}</s1>, or $<s1>{{BLANK}}</s1> per share. This represents an immediate increase in pro forma as adjusted net tangible book value of $<s1>{{BLANK}}</s1> per share to our existing stockholders and an immediate dilution in pro forma as adjusted net tangible book value of $<s1>{{BLANK}}</s1> per share to investors purchasing shares of our Class A common stock in this offering at the assumed initial public offering price. The following table illustrates this dilution on a per share basis:",
+    "zh": "在<s1>使</s1>(i)上述备考调整及(ii)<s1>我们按假定首次公开发行价格每股{{BLANK}}美元（即本招股说明书封面所载预计发行价格区间的中间值）在本次发行中出售{{BLANK}}股A类普通股，并在扣除估计承销折扣及佣金以及由我们支付的估计发行费用后，以及使用本次发行的所得款项净额连同现有现金及现金等价物（如有必要）履行与RSU结算相关的估计预扣及代缴税款义务生效后，</s1>截至2026年9月30日，我们的经调整备考有形账面净值将为<s1>{{BLANK}}</s1>美元，即每股<s1>{{BLANK}}</s1>美元。这意味着现有股东的经调整备考有形账面净值立即增加每股<s1>{{BLANK}}</s1>美元，而按假定首次公开发行价格在本次发行中购买A类普通股股份的投资者的经调整备考有形账面净值立即摊薄每股<s1>{{BLANK}}</s1>美元。下表按每股基准说明该摊薄情况："
+   },
+   {
+    "id": 1174,
+    "batch": "b020",
+    "src": "<s1>The dilution information discussed above is illustrative only and may change based on the actual initial public offering price and other terms of this offering.</s1> Each $1.00 increase or decrease in the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, would increase or decrease, as applicable, our pro forma as adjusted net tangible book value per share to new investors by $<s1>{{BLANK}}</s1>, and would increase or decrease, as applicable, dilution per share to new investors purchasing shares of Class A common stock in this offering by $<s1>{{BLANK}}</s1>, assuming that the number of shares offered by us, as set forth on the cover page of this prospectus, remains the same and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. Similarly, each increase or decrease of 1.0 million shares in the number of shares of our Class A common stock offered by us would increase or decrease, as applicable, our pro forma as adjusted net tangible book value by approximately $<s1>{{BLANK}}</s1> per share and increase or decrease, as applicable, the dilution to new investors ⟪P⟫ purchasing shares of Class A common stock in this offering by $<s1>{{BLANK}}</s1> per share, assuming the assumed initial public offering price remains the same, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us.",
+    "zh": "<s1>上述摊薄信息仅供说明之用，可能会根据实际首次公开发行价格及本次发行的其他条款而变化。</s1>假定首次公开发行价格每股<s1>{{BLANK}}</s1>美元（即本招股说明书封面所载预计发行价格区间的中间值）每增加或减少1.00美元，将会使新投资者对应的每股经调整备考有形账面净值增加或减少（如适用）<s1>{{BLANK}}</s1>美元，并将会使在本次发行中购买A类普通股股份的新投资者的每股摊薄增加或减少（如适用）<s1>{{BLANK}}</s1>美元，前提是本招股说明书封面所载由我们发售的股份数量保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。同样，由我们发售的A类普通股股份数量每增加或减少100万股，将会使我们的经调整备考有形账面净值增加或减少（如适用）约每股<s1>{{BLANK}}</s1>美元，并使对在本次发行中购买A类普通股股份的新投资者的摊薄增加或减少（如适用）每股<s1>{{BLANK}}</s1>美元，⟪P⟫前提是假定首次公开发行价格保持不变，并已扣除估计承销折扣及佣金以及由我们支付的估计发行费用。"
+   }
+  ]
+ },
+ {
+  "en": "Our Infrastructure",
+  "zh": "我们的基础设施",
+  "items": [
+   {
+    "id": 490,
+    "batch": "b006",
+    "src": "Our collective data center infrastructure is currently concentrated primarily in the United States, which exposes us to risks associated with regional regulatory changes, power grid constraints or failures, disruptions to network connectivity between facilities, natural disasters, physical attacks—including those motivated by geopolitical events, opposition to AI, and opposition to data center development—and other disruptions that could affect multiple facilities. Certain state, local, and municipal jurisdictions in the United States are also considering or have approved moratoriums on new data center construction, citing public health, safety, and environmental concerns. Such jurisdictions and other regulators, grid operators, or utilities may also adopt other measures that subject users of large electricity loads, including data centers, to curtailment, interruptions, forced reductions, disconnection, or other restrictions during periods of grid stress, whether through changes in ⟪P⟫ law or policy, market or reliability constraints, limits on transmission and distribution infrastructure, or a preference for protecting other utility customers and the broader grid. New large loads on the electrical grid may be increasingly subject to mandatory curtailment in regions where there is insufficient grid-connected power generation to reliably supply existing and new electricity loads. For example, states such as New York and Texas have recently moved to regulate large-scale data centers, whether by pausing state permitting for new large facilities, as New York has, or by subjecting large electricity loads to curtailment or disconnection during grid emergencies, as Texas has. Such moratoriums, or similar actions, could delay or prevent the construction or expansion of facilities on which we depend for compute. Opposition to data center development has also become more organized and coordinated across jurisdictions and our public profile may draw particular attention to projects associated with us. The loss of, or a significant disruption at, any major facility may not be readily absorbed by our remaining or future infrastructure. We are expanding our data center capacity internationally as part of our efforts to diversify our infrastructure footprint and reduce concentration risks associated with operating a significant portion of our compute infrastructure in the United States and to support our international growth strategy, including by entering into letters of intent and negotiating lease and related agreements for data center facilities in multiple non-U.S. jurisdictions, which exposes us to additional risks related to foreign regulatory requirements and approvals, data sovereignty and localization laws, governmental access or assistance requirements, cross-border data transfer restrictions, foreign tax regimes, and increased operational complexity. Our ability to enter into definitive agreements for data center capacity and operations in non-U.S. jurisdictions depends on the timely formation, registration, and receipt of governmental approval of local subsidiaries, as well as the establishment of local banking arrangements, and any delay or failure in completing these steps could delay or prevent us from mitigating our infrastructure concentration risks, executing our international growth strategy, securing planned compute capacity, or could result in substantial additional taxes, penalties, or other liabilities. In addition, regulatory, legal, and other constraints in many jurisdictions may limit the locations in which we can practically site or contract for data center capacity, which could constrain our ability to diversify our infrastructure footprint as quickly or as broadly as we currently intend.",
+    "zh": "我们的整体数据中心基础设施目前主要集中于美国，这使我们面临与以下事项相关的风险：区域性监管变化、电网限制或故障、设施之间网络连接中断、自然灾害、物理攻击（包括出于地缘政治事件、反对AI以及反对数据中心开发等动机的攻击），以及其他可能影响多个设施的中断事件。美国的若干州、地方及市级司法管辖区亦正在考虑或已批准对新建数据中心实施暂停令，理由是公共健康、安全和环境方面的担忧。该等司法管辖区以及其他监管机构、电网运营商或公用事业公司亦可能采取其他措施，在电网紧张期间使大型电力负荷用户（包括数据中心）受到限电、供电中断、强制削减、断电或其他限制，无论是通过修改⟪P⟫法律或政策、基于市场或可靠性约束、输配电基础设施的限制，还是出于保护其他公用事业客户及更广泛电网的优先考虑。在并网发电量不足以可靠地满足现有及新增电力负荷的地区，电网上新增的大型负荷可能日益受到强制限电的约束。例如，纽约州和得克萨斯州等州近期已着手对大型数据中心进行监管，或如纽约州那样暂停州层面对新建大型设施的许可审批，或如得克萨斯州那样规定大型电力负荷在电网紧急状态期间须接受限电或断电。该等暂停令或类似行动可能延迟或阻止我们赖以获取算力的设施的建设或扩建。反对数据中心开发的行动亦已在各司法管辖区之间变得更有组织、更加协调，而我们的公众知名度可能使与我们相关的项目受到特别关注。任何主要设施的丧失或重大中断，可能无法被我们剩余的或未来的基础设施迅速吸收。我们正在国际范围内扩大数据中心容量，作为我们努力使基础设施布局多元化、降低因在美国运营我们很大一部分算力基础设施而产生的集中风险，以及支持我们国际增长战略的一部分，包括就多个美国境外司法管辖区的数据中心设施签订意向书并协商租赁及相关协议，这使我们面临与以下事项相关的额外风险：外国监管要求和审批、数据主权和本地化法律、政府访问或协助要求、跨境数据传输限制、外国税收制度以及运营复杂性的增加。我们能否就美国境外司法管辖区的数据中心容量和运营订立最终协议，取决于能否及时设立、注册当地子公司并就其取得政府批准，以及能否建立当地银行安排；完成这些步骤的任何延误或失败，均可能延迟或阻碍我们降低基础设施集中风险、执行国际增长战略、确保计划中的算力容量，或可能导致大量额外税款、罚款或其他负债。此外，许多司法管辖区的监管、法律及其他限制可能限制我们实际可选址或可签约获取数据中心容量的地点，这可能制约我们按目前预期的速度或广度使基础设施布局多元化的能力。"
+   },
+   {
+    "id": 500,
+    "batch": "b006",
+    "src": "We may not be able to obtain additional financing on terms favorable to us, if at all. We evaluate financing opportunities from time to time, and our ability to obtain financing will depend, among other things, on our development efforts, business plans, and operating performance and the condition of the capital markets at the time we seek financing. The equity and debt markets may experience extreme volatility and disruption from time to time, which could result in higher credit spreads in such markets and higher funding costs for us. If we are unable to generate sufficient revenue growth or obtain adequate financing or financing on terms satisfactory to us when we require it, our ability to continue to support our business growth, scale our infrastructure, develop new models, platforms, and applications, enhance our existing models, platform, and applications, and respond to business challenges may be impaired, and our business, financial condition, and results of operations may be adversely affected.",
+    "zh": "我们可能无法以对我们有利的条款获得额外融资（如能获得的话）。我们不时评估融资机会，而我们获得融资的能力将取决于（除其他外）我们的开发工作、业务计划和经营业绩，以及我们寻求融资时资本市场的状况。股票和债务市场可能不时出现极端波动和混乱，这可能导致该等市场的信用利差扩大以及我们的融资成本上升。如果我们无法实现足够的收入增长，或无法在需要时获得充足融资或以令我们满意的条款获得融资，我们继续支持业务增长、扩展基础设施、开发新的模型、平台及应用、增强我们现有的模型、平台及应用以及应对业务挑战的能力可能受损，我们的业务、财务状况及经营业绩可能受到不利影响。"
+   },
+   {
+    "id": 803,
+    "batch": "b013",
+    "src": "Our systems and operations are subject to disruptions resulting from changes to our technology infrastructure. We have experienced, and may continue to experience, service interruptions or degraded performance due to software deployments, configuration changes, system updates, and new model introductions. These disruptions may adversely affect our ability to service customers and could result in lost revenue, customer attrition, or reputational harm. Further, our mitigation efforts and processes may be insufficient to prevent or minimize the impact of system changes on service availability, and we may lack adequate testing, rollback procedures, or monitoring capabilities to detect and remediate issues arising from system changes in a timely manner. For example, in March 2026, we experienced a service outage and periods of degraded performance resulting from a combination of factors, including a significant and rapid increase in usage demand, compute constraints in certain components of our infrastructure, and other factors. Although we have taken and continue to take steps to address these issues, including migrating to more scalable infrastructure and enhancing our operational processes, similar incidents may occur in the future.",
+    "zh": "我们的系统和运营易因我们技术基础设施的变更而受到干扰。我们曾经并可能继续因软件部署、配置变更、系统更新和新模型推出而遭遇服务中断或性能下降。这些干扰可能对我们服务客户的能力产生不利影响，并可能导致收入损失、客户流失或声誉损害。此外，我们的缓解措施和流程可能不足以防止系统变更对服务可用性的影响或将该等影响降至最低，且我们可能缺乏足够的测试、回滚程序或监控能力，以及时发现和纠正系统变更引发的问题。例如，2026年3月，由于多种因素共同作用，包括使用需求大幅且快速增长、我们基础设施某些组件的算力受限及其他因素，我们经历了一次服务中断和数段性能下降期。尽管我们已经并将继续采取措施解决这些问题，包括迁移至更具可扩展性的基础设施以及改进我们的运营流程，但类似事件未来仍可能发生。"
+   },
+   {
+    "id": 806,
+    "batch": "b013",
+    "src": "Any transition of the services and infrastructure currently provided by Amazon, Google, and Microsoft to another CSP would require significant time and expense and could further disrupt or degrade delivery of our models, platform, and applications. Such a transition could require us to re-architect portions of our infrastructure, retrain or migrate models and large datasets, incur data transfer and duplication costs, and adapt our systems to new tools and configurations, which could result in operational delays and reduced performance during the transition period. If Amazon, Google, or Microsoft increases pricing terms, terminates or seeks to terminate our contractual relationship, whether for competitive reasons or otherwise, establishes more favorable relationships with our competitors, or changes or interprets its terms of service or policies in a ⟪P⟫ manner that is unfavorable with respect to us, our business, financial condition, and results of operations could be adversely affected.",
+    "zh": "将Amazon、Google和Microsoft目前提供的服务和基础设施转移至其他CSP，将会需要大量时间和费用，并可能进一步干扰我们的模型、平台及应用的交付或降低其交付质量。此类转移可能要求我们重新架构部分基础设施、重新训练或迁移模型和大型数据集、承担数据传输和复制成本，并使我们的系统适应新的工具和配置，这可能在过渡期间导致运营延迟和性能下降。如果Amazon、Google或Microsoft提高定价条款、终止或寻求终止与我们的合同关系（无论是出于竞争原因或其他原因）、与我们的竞争对手建立更有利的关系，或以对我们不利的⟪P⟫方式更改或解释其服务条款或政策，我们的业务、财务状况及经营业绩可能受到不利影响。"
+   },
+   {
+    "id": 807,
+    "batch": "b013",
+    "src": "In addition, an increasing portion of our compute is hosted in dedicated data center facilities that are leased and operated on our behalf by third parties rather than by our CSPs, and we expect this portion to grow. Certain of these operators have a limited operating history, and these facilities may have less geographic redundancy, failover capacity, or operational tooling than those of large-scale cloud environments, such that an equipment failure, cooling or network disruption, or operator error at a single facility could affect a meaningful portion of our available capacity. Moreover, the continuous availability of our models, platform, and applications depends on the reliable supply of electrical power and water to the facilities that host our infrastructure, whether operated by our CSPs or on our behalf. Utility outages, shortages, price increases, or required curtailment of power during periods of peak demand, whether in connection with or outside of natural disasters or other catastrophic events, could interrupt or degrade the provision of our services in the ordinary course of our business. See the sections titled “—Constraints on the critical inputs supporting compute could limit our ability to secure adequate compute.” and “—Our business, financial condition, and results of operations may be adversely affected by war, terrorism, natural disasters, public health crises, political crises, or other unexpected events.”",
+    "zh": "此外，我们越来越多的算力托管于由第三方（而非我们的CSP）租赁并代表我们运营的专用数据中心设施中，且我们预计这一比例将会增长。其中某些运营商的经营历史有限，且这些设施的地理冗余、故障转移能力或运营工具可能不及大规模云环境，因此单一设施发生的设备故障、冷却或网络中断或运营商失误可能影响我们可用容量的相当一部分。此外，我们的模型、平台及应用的持续可用性取决于向托管我们基础设施的设施（无论由我们的CSP运营还是代表我们运营）可靠地供应电力和水。公用事业中断、短缺、价格上涨或在需求高峰期被要求限电，无论是否与自然灾害或其他灾难性事件相关，均可能在我们的日常业务过程中中断我们的服务提供或降低其质量。参见“—支撑算力的关键投入要素受到的约束可能限制我们获得充足算力的能力。”及“—我们的业务、财务状况及经营业绩可能因战争、恐怖主义、自然灾害、公共卫生危机、政治危机或其他意外事件而受到不利影响。”各节。"
+   },
+   {
+    "id": 863,
+    "batch": "b014",
+    "src": "We have faced and expect to face insider threat risks and vulnerabilities related to hiring processes, identity verification, remote work environments, and compromised devices that could enable unauthorized access to sensitive systems or information. We have been and expect that we will continue to be targeted by individuals seeking employment under false identities, or with ulterior or malicious motives for seeking employment with us and the third parties on which we rely. We also face the risk that employees, contractors, or other personnel ⟪P⟫ with authorized access to our systems, model weights, or other sensitive information may be compromised after joining us, including due to efforts by state-sponsored actors, competitors, or others to recruit, bribe, coerce, or otherwise induce such personnel, or to compromise their credentials or devices, in order to misappropriate sensitive information, enable unauthorized access, or introduce vulnerabilities into our systems, models, or products. Because personnel with authorized access to our model weights and other core intellectual property are particularly attractive targets, and because our remote and distributed work environment and our reliance on third-party vendors for certain key processes may limit our visibility into such conduct, we may be unable to prevent or timely detect these insider threats. In addition, in certain jurisdictions in which we operate or in which our vendors or the operators of facilities hosting our infrastructure are located, such personnel, vendors, or operators may be legally compelled to cooperate with government authorities, including intelligence and security agencies, in ways contrary to our interests, such as by providing access to our systems, data, or model weights. The laws of those jurisdictions may prohibit the affected parties from notifying us of such demands and may afford us limited or no ability to challenge them, and because such cooperation may be lawful where it occurs and involves personnel acting within their authorized access, our insider-threat and other security controls may not detect it.",
+    "zh": "我们曾经面临且预计将面临与招聘流程、身份验证、远程工作环境及设备遭入侵相关的内部威胁风险和漏洞，这些风险和漏洞可能使他人得以未经授权访问敏感系统或信息。我们曾经且预计将继续成为以下个人的目标：以虚假身份求职的个人，或怀有不可告人或恶意动机而寻求受雇于我们及我们所依赖的第三方的个人。我们还面临以下风险：有权访问我们的系统、模型权重或其他敏感信息的员工、承包商或其他人员⟪P⟫在加入我们后可能遭到收买或控制，包括由于国家支持的行为者、竞争对手或其他人试图招募、贿赂、胁迫或以其他方式诱使该等人员，或试图入侵其凭证或设备，以盗用敏感信息、实现未经授权的访问，或在我们的系统、模型或产品中植入漏洞。由于有权访问我们的模型权重及其他核心知识产权的人员是特别具有吸引力的目标，且由于我们的远程和分布式工作环境以及我们在某些关键流程上对第三方供应商的依赖可能限制我们对此类行为的了解，我们可能无法防止或及时发现该等内部威胁。此外，在我们运营所在的、或我们的供应商或托管我们基础设施的设施运营方所在的某些司法管辖区，该等人员、供应商或运营方可能依法被强制以违背我们利益的方式与政府机关（包括情报和安全机构）合作，例如向其提供对我们的系统、数据或模型权重的访问权限。该等司法管辖区的法律可能禁止受影响方将该等要求通知我们，且可能使我们仅有有限的能力或完全没有能力对其提出质疑；并且，由于该等合作在其发生地可能是合法的，且涉及人员在其授权访问范围内行事，我们的内部威胁防范措施及其他安全控制措施可能无法发现此类合作。"
+   },
+   {
+    "id": 869,
+    "batch": "b014",
+    "src": "Failures in our internal systems or controls, security breaches, failures to comply with our privacy or data protection commitments, or other incidents, whether resulting from malicious activity, human error, or system limitations, could adversely affect our reputation, brand, and business and impair our ability to attract and retain customers. Our offices and the data centers that host our infrastructure, many of which are operated by third parties, are also exposed to physical threats as well as failures by the operators of those facilities. A physical intrusion could damage equipment, interrupt our services, or provide a path to our systems and data, including our model weights, that bypasses our network defenses.",
+    "zh": "我们的内部系统或控制失效、安全漏洞事件、未能履行我们的隐私或数据保护承诺，或其他事件，无论是由恶意活动、人为错误还是系统局限所导致，均可能对我们的声誉、品牌和业务产生不利影响，并削弱我们吸引和留住客户的能力。我们的办公场所以及托管我们基础设施的数据中心（其中许多由第三方运营）还面临物理威胁以及该等设施运营方的失误。物理入侵可能损坏设备、中断我们的服务，或提供一条绕过我们网络防御、通往我们的系统和数据（包括我们的模型权重）的途径。"
+   }
+  ]
+ },
+ {
+  "en": "Capitalization",
+  "zh": "资本总额",
+  "items": [
+   {
+    "id": 335,
+    "batch": "b003",
+    "src": "The principal purposes of this offering are to increase our capitalization and financial flexibility, create a public market for our Class A common stock, facilitate an orderly distribution of shares for the selling stockholders, and enable access to the public equity markets for us and our stockholders. We intend to use the net proceeds from this offering for general corporate purposes, including working capital, operating expenses, and capital expenditures, including investments in compute and infrastructure, as well as hiring and retention of highly skilled personnel. Additionally, we may use a portion of the net proceeds to acquire or invest in businesses, products, services, or technologies. However, we do not have agreements or commitments for any material acquisitions or investments at this time. We also intend to use a portion of the net proceeds to satisfy our anticipated tax withholding and remittance obligations related to the settlement of certain of our outstanding restricted stock units (“RSUs”). See the section titled “Use of Proceeds” for more information.",
+    "zh": "本次发行的主要目的是增强我们的资本实力和财务灵活性、为我们的A类普通股创建公开市场、便利出售股东有序分销股份，以及使我们和我们的股东能够进入公开股权市场。我们拟将本次发行的所得款项净额用于一般公司用途，包括营运资金、经营费用及资本支出（包括对算力及基础设施的投资），以及招聘和留用高技能人才。此外，我们可能将部分所得款项净额用于收购或投资业务、产品、服务或技术。然而，我们目前并无任何重大收购或投资的协议或承诺。我们亦拟将部分所得款项净额用于履行与结算若干尚未归属的限制性股票单位（“RSU”）相关的预期预扣及代缴税款义务。更多信息参见“所得款项用途”一节。"
+   },
+   {
+    "id": 1134,
+    "batch": "b020",
+    "src": "The principal purposes of this offering are to increase our capitalization and financial flexibility, create a public market for our Class A common stock, facilitate an orderly distribution of shares for the selling stockholders, and enable access to the public equity markets for us and our stockholders.",
+    "zh": "本次发行的主要目的是增强我们的资本实力和财务灵活性，为我们的A类普通股建立公开市场，为出售股东有序分销股份提供便利，并使我们及我们的股东能够进入公开股票市场。"
+   },
+   {
+    "id": 1652,
+    "batch": "b026",
+    "src": "History suggests that transformative technologies expand the markets they enter. For example, information technology spend grew from approximately $1.2 trillion in 2006 to $4.3 trillion in 2025, a CAGR of approximately 7%, as cloud computing spend grew from zero to $1.9 trillion over the same period and expanded information technology budgets.<s1>8</s1> We have seen other technologies, including the personal computer, the internet, and the smartphone, grow their markets as well. The companies that built these technologies grew at a far faster rate than the economy as a whole. Global GDP grew from approximately $34 trillion in 2000 to more than $118 trillion in 2025 according to the World Bank, more than tripling. Over that same period, the ten largest publicly traded technology companies by market capitalization as of September 30, 2026 grew their aggregate revenue from $68 billion to more than $2.5 trillion, an increase of approximately 38 times, or approximately 11 times the rate of global GDP growth.",
+    "zh": "历史表明，变革性技术会扩大其所进入的市场。例如，信息技术支出从2006年的约1.2万亿美元增长至2025年的4.3万亿美元，复合年增长率约为7%，同期云计算支出从零增长至1.9万亿美元，并扩大了信息技术预算。<s1>8</s1>我们也看到其他技术，包括个人电脑、互联网和智能手机，同样扩大了其市场。打造这些技术的公司的增长速度远超整体经济。根据世界银行的数据，全球GDP从2000年的约34万亿美元增长至2025年的超过118万亿美元，增至原来的三倍以上。在同一期间，按截至2026年9月30日的市值计算的十大上市科技公司，其合计收入从680亿美元增长至超过2.5万亿美元，增至原来的约38倍，约为全球GDP增速的11倍。"
+   },
+   {
+    "id": 2454,
+    "batch": "b037",
+    "src": "<s1>Certain Adjustments.</s1> In the event of certain corporate events or changes in our capitalization, to prevent diminution or enlargement of the benefits or potential benefits available under our 2021 Plan, the administrator will make adjustments to one or more of the number, kind, and class of securities that may be delivered under our 2021 Plan and/or the number, kind, class, and price of securities covered by each outstanding award.",
+    "zh": "<s1>若干调整。</s1>如发生若干公司事件或我们的资本结构发生变动，为防止根据我们的2021年计划可获得的利益或潜在利益被减少或扩大，管理人将对根据我们的2021年计划可交付证券的数量、种类和类别，和/或每项尚未行使奖励所涵盖证券的数量、种类、类别和价格中的一项或多项作出调整。"
+   },
+   {
+    "id": 3282,
+    "batch": "b046",
+    "src": "The Company capitalizes qualifying software development costs when (i) management, with relevant authority, has authorized and committed to fund the software project and (ii) it is probable that the project will be completed and the software will be used to perform its intended function. Capitalization ceases when the software is substantially complete and ready for its intended use, including the completion of all significant testing. Software development costs capitalized were not significant for the years presented.",
+    "zh": "本公司在以下情况下将符合条件的软件开发成本资本化：(i) 具有相关权限的管理层已批准并承诺为该软件项目提供资金；以及(ii) 该项目很可能完成且该软件将被用于实现其预定功能。当软件已基本完成并可供预定用途使用（包括完成所有重要测试）时，资本化即停止。所列报年度内资本化的软件开发成本并不重大。"
+   },
+   {
+    "id": 3775,
+    "batch": "b050",
+    "src": "Research and development capitalization",
+    "zh": "研发费用资本化"
+   }
+  ]
+ }
+]

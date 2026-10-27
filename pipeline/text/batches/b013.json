@@ -1,0 +1,257 @@
+[
+{
+"id": 786,
+"page": 88,
+"src": "Enterprise customers are particularly sensitive to our ability to maintain the uptime of our models, platform, and applications, and any degradation in uptime could adversely affect our ability to retain and expand with our enterprise customers. Sustaining the uptime, performance, and scale that enterprise customers expect can place additional demands on our overall compute, and any failure of our capacity management systems to direct sufficient compute to support such demands could adversely affect our ability to serve all workloads. For more information about the foregoing, see the section titled “—If we fail to manage our technical operations infrastructure, or experience service outages, interruptions, or delays in the deployment of our models, platform, and applications, our results of operations may be adversely affected.”"
+},
+{
+"id": 787,
+"page": 88,
+"src": "Our sales strategy for these enterprise customers also depends on our ability to build and maintain an effective sales organization. If we fail to effectively manage these risks associated with sales to enterprises, our business, financial condition, and results of operations could be adversely affected. For additional discussion of our personnel related risks, see the section titled “<s1>—We may not successfully build, expand, and deploy our sales</s1> ⟪P⟫ and marketing organization in a timely manner, or we may not successfully hire, retain, train, and motivate our sales personnel<s1>.”</s1>"
+},
+{
+"id": 788,
+"page": 89,
+"src": "If our marketing strategies, such as our free trials and free tiers, fail to generate the benefits we expect, or if their costs exceed those benefits, our ability to grow our revenue could be adversely affected."
+},
+{
+"id": 789,
+"page": 89,
+"src": "A portion of our users access our models, platform, and applications through free tiers or promotional offerings, and we seek to convert these users into paying customers over time. We may not always be successful in doing so, as free users may be satisfied with the limited functionality available in free tiers, may not have budgets to support paid subscriptions, or may choose to use our free offerings indefinitely without converting to paid plans. The availability of free tiers may cannibalize potential paid subscriptions, as some users who would have otherwise paid for our services may instead rely exclusively on free access. Additionally, providing free access to our models, platform, and applications involves costs, including compute and infrastructure, customer support, and other operational costs. In addition, we offer free access in significant part to build awareness of, familiarity with, and engagement with our products, and as a means of reaching individuals engaged in knowledge work outside of a business or organizational context<s1>.</s1> However, these benefits are inherently difficult to measure, free usage may not generate the awareness or advocacy we expect, and individual adoption of our products may not translate into organizational adoption or expansion. See the section titled “—We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.” If the costs of supporting free users exceed the value we derive from their eventual conversion or other benefits such as network effects and word-of-mouth referrals, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 790,
+"page": 89,
+"src": "If we fail to maintain high-quality customer support, our ability to retain and expand customers could suffer, which may adversely affect our prospects, business, financial condition, and results of operations."
+},
+{
+"id": 791,
+"page": 89,
+"src": "Our customers rely on our customer support services to resolve issues and realize the full benefits that our models, platform, and applications provide. In order to deliver high-quality customer support and engagement, we must successfully assist our customers in deploying and continuing to use our models, platform, and applications, resolve performance issues, discover and deploy our models, platform, and applications in new use cases, provide hands-on technical implementation, customization and solution engineering support, provide training and guidance to help customers effectively adopt and scale their use of our models, platform, and applications, address interoperability challenges, and respond to security threats and cyberattacks and performance and reliability problems that may arise from time to time. The importance of our support function will increase as we expand our business and pursue new customers. Many enterprises have complex internal systems and require high levels of focused support to fully realize the benefits of our models, platform, and applications. If we do not help our customers quickly resolve issues and provide effective ongoing support and enablement, or a market perception develops that we do not maintain high-quality customer support and experience, our ability to maintain and expand our subscriptions to existing and new customers could suffer, particularly with respect to our enterprise customers."
+},
+{
+"id": 792,
+"page": 89,
+"src": "In addition, our growth model depends significantly on driving deeper adoption and expanded use cases within our existing customer base. If we are unable to effectively provide support and integration efforts that enable customers to identify, deploy, and scale additional high-value use cases, demonstrate measurable return on investment, or integrate our models, platform, and applications into their core workflows, customers may limit usage, fail to renew at expected levels, or reduce their spend, which could materially slow our revenue growth."
+},
+{
+"id": 793,
+"page": 89,
+"src": "Further, there can be no assurance that we will be able to hire sufficient support personnel as and when needed, particularly if our sales exceed our internal forecasts. We expect to continue to increase our customer base, and that growth may put additional pressure on our customer support teams, which may require additional personnel to respond to customer demand. We may be unable to respond quickly enough to accommodate short-term increases in customer demand for services. To the extent that we are unsuccessful in hiring, training, and retaining adequate support personnel, our ability to provide high-quality and timely support to our customers will be negatively impacted, and our customers’ satisfaction and their use and subscription of our models, platform, and applications could be adversely affected."
+},
+{
+"id": 794,
+"page": 90,
+"src": "In addition, as we continue to grow our operations and reach a larger and increasingly global customer base, we need to be able to provide efficient services that meet our customers’ needs globally at scale, and our customer support teams may face additional challenges, including those associated with delivering support, training, and documentation in languages other than English and providing services across expanded time-zones. If we are unable to manage the foregoing risks, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 795,
+"page": 90,
+"src": "Our product and investment decisions may not prioritize short-term financial results and may not align with investor expectations or preferences, which could adversely affect the market price of our Class A common stock."
+},
+{
+"id": 796,
+"page": 90,
+"src": "Our product and investment decisions are informed in large part by our commitment to AI safety, expanding our models, platform, and applications securely and responsibly, and providing high quality customer support, all of which, in addition to our status as a PBC, may not necessarily maximize short term financial results. While we generally believe that our product and investment strategy will improve our long-term financial results, we regularly make product and investment decisions that may or may be perceived to negatively impact our short-term revenue or ability to achieve and sustain profitability. For example, we have in the past delayed the release of new models or features, limited their availability, imposed usage restrictions, or constrained certain functionality <s1>until</s1> we determined that sufficient safety testing, evaluations, or mitigations were completed, such as with Mythos through Project Glasswing, which may have had a negative impact on our short-term revenue, and we may do so again in the future."
+},
+{
+"id": 797,
+"page": 90,
+"src": "Our focus on AI safety and responsible deployment may also require us to incur significant additional costs, including increased research and development expenses, additional personnel and infrastructure, and foregone or delayed revenue opportunities relative to competitors that may prioritize speed to market, broader access, or more permissive use of their products. These decisions may reduce customer adoption, limit usage by certain customers or use cases, or make our offerings less attractive, particularly when compared to competitors that do not adopt similar constraints."
+},
+{
+"id": 798,
+"page": 90,
+"src": "In addition, as we focus on responsibly growing our customer base and engagement across our models, platform, and applications, we may make product, pricing, or access decisions that lead to less short-term profits or engagement compared to our competitors. Customers, partners, or investors may not agree with or fully understand these decisions and may perceive them as limiting our competitiveness or commercial potential, which could adversely affect our reputation, customer relationships, market adoption, or valuation. We cannot assure you that our long-term strategy will ultimately result in superior financial performance or that the anticipated long-term benefits of these decisions will be realized on the timeline we expect, or at all. Any of the foregoing risks could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 799,
+"page": 90,
+"src": "Our investments in new products, technologies, and business initiatives may not produce the expected benefits and could adversely affect our business."
+},
+{
+"id": 800,
+"page": 90,
+"src": "We regularly make decisions to invest in new products, technologies, business lines, and strategic initiatives, including in areas outside our current core offerings, and the outcomes of these investments are inherently uncertain. These initiatives often require significant upfront investments of capital, research and development resources, and management attention, and their outcomes may not achieve widespread market adoption, may not generate revenue at anticipated levels, may take longer than expected to mature, or may fail entirely. In addition, reallocating resources from our core offerings to pursue new initiatives could slow growth in existing products, reduce operating efficiency, or weaken our competitive position if those initiatives do not succeed. If our investments in new products or business lines do not produce the long-term benefits we anticipate, our business, financial condition, results of operations, and prospects could be adversely affected."
+},
+{
+"id": 801,
+"page": 90,
+"src": "Certain of these initiatives, including our life sciences research program, which involves operating laboratory facilities, and our research in robotics and physical AI, require us to engage in activities outside our historical experience as a software and research organization, such as handling biological and chemical materials, operating laboratory and robotic equipment, and complying with biosafety, occupational health and safety, environmental, hazardous materials, and, potentially, preclinical and clinical research regulations. These activities expose us to categories of liability, including for workplace injury and environmental contamination, that differ from those associated with our core business, and any drug candidates or other discoveries resulting ⟪P⟫ from these efforts would face the lengthy, costly, and uncertain development and regulatory pathways characteristic of the life sciences industry, and may never generate revenue."
+},
+{
+"id": 802,
+"page": 91,
+"src": "If we fail to manage our technical operations infrastructure, or experience service outages, interruptions, or delays in the deployment of our models, platform, and applications, our results of operations may be adversely affected."
+},
+{
+"id": 803,
+"page": 91,
+"src": "Our systems and operations are subject to disruptions resulting from changes to our technology infrastructure. We have experienced, and may continue to experience, service interruptions or degraded performance due to software deployments, configuration changes, system updates, and new model introductions. These disruptions may adversely affect our ability to service customers and could result in lost revenue, customer attrition, or reputational harm. Further, our mitigation efforts and processes may be insufficient to prevent or minimize the impact of system changes on service availability, and we may lack adequate testing, rollback procedures, or monitoring capabilities to detect and remediate issues arising from system changes in a timely manner. For example, in March 2026, we experienced a service outage and periods of degraded performance resulting from a combination of factors, including a significant and rapid increase in usage demand, compute constraints in certain components of our infrastructure, and other factors. Although we have taken and continue to take steps to address these issues, including migrating to more scalable infrastructure and enhancing our operational processes, similar incidents may occur in the future."
+},
+{
+"id": 804,
+"page": 91,
+"src": "In addition, continued growth in our customer base could place additional demands on our models, platform, and applications and could cause or exacerbate slowdowns or interrupt the availability of our models, platform, and applications. If there is a substantial increase in the volume of usage of our models, platform, and applications, we will be required to further expand and upgrade our technology and infrastructure. Any substantial increase in usage will also require increased compute. Because our compute is procured well in advance based on projected demand across all workloads, a significant acceleration in customer demand could cause aggregate capacity to fall short of the levels required to support all of our workloads concurrently at the scale we intend. If our committed compute proves insufficient, or the composition of our committed compute portfolio differs materially from our demand forecasts, we may experience service disruptions, degraded response times, or limitations on customer and user access to our models, platform, and applications, while also experiencing constraints on the compute available to support ongoing model development. There can be no assurance that we will be able to accurately project the rate or timing of increases, if any, in the use of our models, platform, and applications or expand and upgrade our systems and infrastructure to accommodate such increases on a timely basis. If our users are not able to access our models, platform, and applications or encounter slowdowns, we may lose customers or partners. In order to remain competitive, we must continue to enhance and improve the responsiveness, functionality, and features of our models, platform, and applications and the underlying compute infrastructure supporting them. Our disaster recovery plan may not be sufficient to address all aspects or any unanticipated consequence or incidents, and our insurance may not be sufficient to compensate us for the losses that could occur."
+},
+{
+"id": 805,
+"page": 91,
+"src": "Moreover, Amazon, Google, and Microsoft provide substantial portions of the compute infrastructure that we use to host our models, platform, and applications and many of the internal tools we use to operate our business. Any significant disruption of, limitation of our access to, or other interference with this infrastructure would negatively impact our operations, degrade the availability and performance of our models, platform, and applications, and could cause us to lose customers who are unable to access or experience difficulties accessing our models, platform, and applications. Even absent a full disruption, the level of service provided by Amazon, Google, and Microsoft could affect the availability or speed of our models, platform, and applications, which may also impact the usage of, and our customers’ satisfaction with, our models, platform, and applications and could seriously harm our business and reputation."
+},
+{
+"id": 806,
+"page": 91,
+"src": "Any transition of the services and infrastructure currently provided by Amazon, Google, and Microsoft to another CSP would require significant time and expense and could further disrupt or degrade delivery of our models, platform, and applications. Such a transition could require us to re-architect portions of our infrastructure, retrain or migrate models and large datasets, incur data transfer and duplication costs, and adapt our systems to new tools and configurations, which could result in operational delays and reduced performance during the transition period. If Amazon, Google, or Microsoft increases pricing terms, terminates or seeks to terminate our contractual relationship, whether for competitive reasons or otherwise, establishes more favorable relationships with our competitors, or changes or interprets its terms of service or policies in a ⟪P⟫ manner that is unfavorable with respect to us, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 807,
+"page": 92,
+"src": "In addition, an increasing portion of our compute is hosted in dedicated data center facilities that are leased and operated on our behalf by third parties rather than by our CSPs, and we expect this portion to grow. Certain of these operators have a limited operating history, and these facilities may have less geographic redundancy, failover capacity, or operational tooling than those of large-scale cloud environments, such that an equipment failure, cooling or network disruption, or operator error at a single facility could affect a meaningful portion of our available capacity. Moreover, the continuous availability of our models, platform, and applications depends on the reliable supply of electrical power and water to the facilities that host our infrastructure, whether operated by our CSPs or on our behalf. Utility outages, shortages, price increases, or required curtailment of power during periods of peak demand, whether in connection with or outside of natural disasters or other catastrophic events, could interrupt or degrade the provision of our services in the ordinary course of our business. See the sections titled “—Constraints on the critical inputs supporting compute could limit our ability to secure adequate compute.” and “—Our business, financial condition, and results of operations may be adversely affected by war, terrorism, natural disasters, public health crises, political crises, or other unexpected events.”"
+},
+{
+"id": 808,
+"page": 92,
+"src": "If we are unable to make acquisitions and investments, or successfully integrate them into our business, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 809,
+"page": 92,
+"src": "As part of our business strategy, we will continue to consider a wide array of potential strategic transactions, including acquisitions of businesses, new technologies, services, and other assets and strategic investments that complement our business. We have previously acquired and continue to evaluate targets that operate in relatively nascent markets, and there is no assurance that such acquired businesses will be successfully integrated into our business or generate substantial revenue. In addition, we may overpay for acquisition targets or make investments at valuations that do not ultimately prove justified by the targets’ performance, strategic value, or market conditions, which could adversely affect our financial condition."
+},
+{
+"id": 810,
+"page": 92,
+"src": "We may be unable to identify or complete prospective and attractive strategic transactions for many reasons, including competition from other potential acquirers, the effects of consolidation in our industry, and potentially high valuations of acquisition candidates. Even if we identify strategic transactions or enter into agreements with respect to such transactions, applicable antitrust laws and other regulations may limit our ability to acquire targets or force us to divest all or a portion of our business or an acquired business. If we are unable to identify suitable targets or complete acquisitions, our growth prospects may suffer, and we may not be able to realize sufficient scale and technological advantages to compete effectively."
+},
+{
+"id": 811,
+"page": 92,
+"src": "Acquisitions involve many risks, any of which could adversely affect our business, financial condition, and results of operations, including:"
+},
+{
+"id": 812,
+"page": 92,
+"src": "intense competition for suitable acquisition targets, which could increase prices and adversely affect our ability to consummate deals on favorable or acceptable terms;"
+},
+{
+"id": 813,
+"page": 92,
+"src": "failure or material delay in closing a transaction;"
+},
+{
+"id": 814,
+"page": 92,
+"src": "transaction-related lawsuits or claims;"
+},
+{
+"id": 815,
+"page": 92,
+"src": "difficulties in integrating the technologies, operations, existing contracts, and personnel of an acquired company;"
+},
+{
+"id": 816,
+"page": 92,
+"src": "difficulties in retaining key employees, business partners, or customers of an acquired company;"
+},
+{
+"id": 817,
+"page": 92,
+"src": "challenges with integrating the brand identity of an acquired company with our own;"
+},
+{
+"id": 818,
+"page": 92,
+"src": "diversion of financial and management resources from existing operations or alternative acquisition opportunities;"
+},
+{
+"id": 819,
+"page": 93,
+"src": "failure to realize the anticipated benefits or synergies of a transaction at all or within the expected timeframe;"
+},
+{
+"id": 820,
+"page": 93,
+"src": "the incurrence of debt or dilution related to equity issuances in connection with a transaction;"
+},
+{
+"id": 821,
+"page": 93,
+"src": "failure to identify or address the problems, liabilities, or other shortcomings or challenges of an acquired company or technology, including issues related to copyrights and other intellectual property, regulatory compliance practices, litigation, revenue recognition, or other accounting practices, or employee or user issues;"
+},
+{
+"id": 822,
+"page": 93,
+"src": "risks that the acquired company could have a negative impact on our company culture;"
+},
+{
+"id": 823,
+"page": 93,
+"src": "risks that regulatory bodies may enact new laws or promulgate new regulations that are adverse to an acquired company or business;"
+},
+{
+"id": 824,
+"page": 93,
+"src": "risks that regulatory bodies do not approve our acquisitions or business combinations or delay such approvals;"
+},
+{
+"id": 825,
+"page": 93,
+"src": "theft of our trade secrets or confidential information that we share with potential acquisition candidates;"
+},
+{
+"id": 826,
+"page": 93,
+"src": "risk that an acquired company or investment in new services cannibalizes a portion of our existing business; and"
+},
+{
+"id": 827,
+"page": 93,
+"src": "adverse market reaction to an acquisition."
+},
+{
+"id": 828,
+"page": 93,
+"src": "If we fail to address the foregoing risks or other problems encountered in connection with past or future acquisitions of businesses, new technologies, services, and other assets, strategic investments, and other strategic transactions, or if we otherwise fail to realize the expected benefits of such acquisitions or investments, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 829,
+"page": 93,
+"src": "Unfavorable media coverage regarding our business, our models, platform, and applications, the impacts of AI, and the AI industry more broadly could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 830,
+"page": 93,
+"src": "As our business has grown and as interest in us and the AI industry overall has increased, we have attracted, and may continue to attract, significant media coverage, public commentary, and scrutiny from time to time. This coverage and commentary have included, and we expect will continue to include, recurring narratives concerning the potential adverse societal impacts of AI, including that AI may displace or eliminate jobs, may be misused or otherwise cause harm, and may pose catastrophic or existential risks to humanity. We have been, and may continue to be, a particular focus of such narratives, and unfavorable coverage of the AI industry generally may be attributed to us, in each case regardless of whether the underlying concerns are well-founded or specifically applicable to our models, platform, or applications. Unfavorable publicity regarding us, our partners, or the AI industry more broadly could adversely affect our reputation and brand, as described in the section titled “—If we are unable to maintain and enhance our brand and reputation, our business, financial condition, and results of operations may be adversely affected.” Negative media coverage, including public figures making negative or threatening statements about our company, whether accurate or not, could also adversely affect our brand and reputation and may reduce market acceptance of our models, platform, and applications or impair our ability to attract and retain customers. As public awareness of our brand increases, any issues that draw media attention may have an amplified adverse effect on our reputation. If unfavorable media coverage or adverse public perceptions persist or intensify, the demand for our models, platform, and applications could decline and our brand, business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 831,
+"page": 94,
+"src": "We will incur increased costs and demands upon management as a result of complying with the laws and regulations affecting public companies, which may adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 832,
+"page": 94,
+"src": "As a public company, we will incur greater legal, accounting, and other expenses than we incurred as a private company. For example, we are subject to the reporting requirements of the Securities Exchange Act of 1934, as amended (“Exchange Act”), the Sarbanes-Oxley Act of 2002 (“Sarbanes-Oxley Act”), the Dodd-Frank Wall Street Reform and Consumer Protection Act, the rules and regulations of the SEC, and the listing standards of the Nasdaq Global Select Market. The Exchange Act requires, among other things, that we file annual, quarterly, and current reports with respect to our business and results of operations. Compliance with these requirements will increase our legal, accounting, and financial compliance costs, and increase demand on our systems, making some activities more time-consuming and costly. In addition, changing laws, regulations, and standards relating to reporting obligations and corporate governance disclosure are creating uncertainty for public companies, which could result in continued uncertainty regarding compliance matters and higher costs. We expect these rules and regulations to make it more expensive for us to obtain director and officer liability insurance, and we may be required to accept reduced policy limits and coverage or incur substantially higher costs to maintain the same or similar coverage. As a result, it may be more difficult for us to attract and retain qualified individuals to serve on our board of directors or as our executive officers."
+},
+{
+"id": 833,
+"page": 94,
+"src": "As a public company, we expect to incur significant expenses and devote substantial management effort toward ensuring compliance with the auditor attestation requirements of Section 404 of the Sarbanes-Oxley Act. In that regard, we will need to hire additional accounting and financial staff with appropriate public company experience and technical accounting knowledge. In addition, as a public company, we may be subject to stockholder activism, which can lead to substantial costs, distract management, and impact the manner in which we operate our business in ways we cannot currently anticipate."
+},
+{
+"id": 834,
+"page": 94,
+"src": "As a result of disclosure of information in this prospectus and in our public filings with the SEC as required of a public company, our business and financial condition will become more visible, which we believe may result in threatened or actual litigation, including by competitors and other third parties. If such claims are successful, our business, financial condition, and results of operations may be adversely affected, and even if the claims do not result in litigation or are resolved in our favor, these claims, and the time and resources necessary to resolve them, may divert the resources of our management and our board of directors, and adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 835,
+"page": 94,
+"src": "Further, many members of our management team have limited experience managing a publicly traded company, interacting with public company investors, and complying with the increasingly complex laws and regulations pertaining to public companies. Our management team may not successfully or efficiently manage our transition to being a public company subject to significant regulatory oversight and reporting obligations under the federal securities laws and the continuous scrutiny of securities analysts and investors. These new obligations and constituents will require significant attention from our management and may divert their attention away from the day-to-day management of our business, which may adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 836,
+"page": 94,
+"src": "Our business, financial condition, and results of operations may be adversely affected by war, terrorism, natural disasters, public health crises, political crises, or other unexpected events."
+}
+]

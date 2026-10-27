@@ -1,0 +1,584 @@
+[
+ {
+  "en": "prompts",
+  "zh": "提示词",
+  "items": [
+   {
+    "id": 1797,
+    "batch": "b028",
+    "src": "<s1>Prompt Caching</s1>. Large, reused prompt components can be cached for up to one hour, reducing cost by up to approximately 97% and latency by approximately 60% for long prompts, compared with processing the same requests without caching.",
+    "zh": "<s1>提示缓存</s1>。大型、重复使用的提示组件可缓存最长一小时，与在不使用缓存的情况下处理相同请求相比，对于长提示可将成本降低最多约97%，并将延迟降低约60%。"
+   },
+   {
+    "id": 3307,
+    "batch": "b047",
+    "src": "The Company generates revenue from customers, including enterprises and <s1>prosumers</s1>, utilizing its intelligence service, which enables customers to submit text, documents, and other materials (“Prompts”), and receive AI-generated results (“Results”) from its proprietary Claude model family. Prompts and Results are measured in the number of tokens consumed. The Company provides the intelligence service through its web, mobile, and desktop interfaces and APIs as well as through <s1>CSP marketplaces</s1> that distribute the intelligence service to the Company’s customers. The intelligence service is not available for on-premise download or hosting by customers.",
+    "zh": "本公司利用其智能服务从客户（包括企业和<s1>专业消费者</s1>）处产生收入。该智能服务使客户能够提交文本、文件及其他材料（即提示（“Prompts”）），并从本公司专有的Claude模型家族获得AI生成的结果（“Results”）。提示和结果以所消耗的token数量计量。本公司通过其网页端、移动端和桌面端界面及API，以及通过向本公司客户分发该智能服务的<s1>CSP云市场</s1>提供智能服务。该智能服务不可供客户下载进行本地部署或自行托管。"
+   }
+  ]
+ },
+ {
+  "en": "Total liabilities",
+  "zh": "负债合计",
+  "items": [
+   {
+    "id": 1172,
+    "batch": "b020",
+    "src": "Net tangible book value per share is determined by dividing our total tangible assets less our total liabilities and redeemable convertible preferred stock by the number of shares of our Class A common stock and Class N common stock outstanding; because our Class T common stock, Class F common stock, and Class E common stock have no economic rights, they are excluded from the per share calculation. <s1>Our historical net tangible book value as of September 30, 2026 was ${{BLANK}}, or ${{BLANK}}per share.</s1> Our pro forma net tangible book value as of September 30, 2026 was $<s1>{{BLANK}}</s1>, or $<s1>{{BLANK}}</s1> per share, based on the total number of shares of our Class A common stock and Class N common stock outstanding as of September 30, 2026, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement.",
+    "zh": "每股有形账面净值的计算方法为：以有形资产总额减去负债总额及可赎回可转换优先股后的金额，除以发行在外的A类普通股及N类普通股股份数量；由于我们的T类普通股、F类普通股及E类普通股不享有经济权利，因此不纳入每股计算。<s1>截至2026年9月30日，我们的历史有形账面净值为{{BLANK}}美元，即每股{{BLANK}}美元。</s1>基于截至2026年9月30日发行在外的A类普通股及N类普通股股份总数，并在使优先股转换、可转换票据转换、首次公益发行及RSU结算生效后，截至2026年9月30日，我们的备考有形账面净值为<s1>{{BLANK}}</s1>美元，即每股<s1>{{BLANK}}</s1>美元。"
+   },
+   {
+    "id": 3137,
+    "batch": "b046",
+    "src": "Total liabilities, redeemable convertible preferred stock, and stockholders’ deficit",
+    "zh": "负债、可赎回可转换优先股及股东亏损总计"
+   }
+  ]
+ },
+ {
+  "en": "Transferability",
+  "zh": "可转让性",
+  "items": [
+   {
+    "id": 2440,
+    "batch": "b037",
+    "src": "<s1>Non-Transferability of Awards.</s1> Unless the administrator provides otherwise, our 2026 Plan generally does not allow for the transfer of awards other than by will or the laws of descent and distribution and only the recipient of an option or stock appreciation right may exercise such an award during their lifetime.",
+    "zh": "<s1>奖励不可转让。</s1>除非管理人另有规定，我们的2026年计划一般不允许转让奖励（通过遗嘱或继承及遗产分配法进行的转让除外），且在获授人在世期间，只有期权或股票增值权的获授人本人方可行使该奖励。"
+   },
+   {
+    "id": 2453,
+    "batch": "b037",
+    "src": "<s1>Non-transferability of Awards.</s1> Unless the administrator provides otherwise, our 2021 Plan generally does not allow for the transfer of awards other than by will or the laws of descent and distribution and only the recipient of an option right may exercise such an award during their lifetime.",
+    "zh": "<s1>奖励不可转让。</s1>除非管理人另有规定，我们的2021年计划一般不允许转让奖励（通过遗嘱或继承及遗产分配法进行的转让除外），且在获授人在世期间，只有期权权利的获授人本人方可行使该奖励。"
+   }
+  ]
+ },
+ {
+  "en": "Undertakings",
+  "zh": "承诺事项",
+  "items": [
+   {
+    "id": 244,
+    "batch": "b002",
+    "src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative AI exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a public benefit corporation (“PBC”) gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose that we promote. Our specific public benefit purpose is the responsible development and maintenance of advanced AI for the long-term benefit of humanity (the “Company Purpose”). In addition, a financially disinterested trust, which we refer to as the Long-Term Benefit Trust (the “LTBT”) and which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission.",
+    "zh": "我们新颖的资本与公司治理结构经过精心设计，与其他上市公司存在显著差异。我们努力帮助人类安全地迈入这样一个时代：变革性AI对广泛的人类活动产生巨大且可能具有决定性的影响。作为公益公司（“PBC”）运营，使我们的董事会拥有必要的裁量空间，以平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们所推动的特定公共利益宗旨。我们的特定公共利益宗旨是为人类的长期利益负责任地开发和维护先进AI（“公司宗旨”）。此外，一个无财务利害关系的信托——我们称之为长期利益信托（“LTBT”），一般有权选举和罢免董事会法定成员中的多数——旨在为恰当实现这一平衡提供激励和洞见。我们还相信，我们的七位联合创始人具备独特的条件，能够担当我们使命的守护者。"
+   },
+   {
+    "id": 2001,
+    "batch": "b032",
+    "src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative AI exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a PBC gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and our Company Purpose. In addition, a financially disinterested LTBT, which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission.",
+    "zh": "我们新颖的资本及公司治理结构经过精心设计，与其他上市公司存在显著差异。我们致力于帮助人类安全地迈入一个变革性AI对广泛的人类事业施加巨大且可能具有决定性影响的时代。作为PBC运营，使我们的董事会拥有必要的自由度，以平衡股东的金钱利益、受我们行为重大影响者的最佳利益以及我们的公司宗旨。此外，无财务利害关系的LTBT一般有权选举和罢免董事会法定成员的多数，其设计旨在为恰当实现这一平衡提供激励和洞见。我们还相信，我们的七位联合创始人具备独特条件，能够担当我们使命的守护者。"
+   }
+  ]
+ },
+ {
+  "en": "unrecognized stock-based compensation expense",
+  "zh": "未确认的股权激励费用",
+  "items": [
+   {
+    "id": 397,
+    "batch": "b004",
+    "src": "As of{{BLANK}}, 2026, unrecognized stock-based compensation expense not reflected in pro forma net loss per share was ${{BLANK}}related to RSUs for which the service-based vesting condition was not satisfied, and which is expected to be recognized over a weighted-average period of approximately{{BLANK}}years, and ${{BLANK}}related to our other outstanding equity awards, which is expected to be recognized over a weighted-average period of approximately{{BLANK}}years.",
+    "zh": "截至2026年{{BLANK}}，未反映在备考每股净亏损中的未确认股权激励费用为：与尚未满足基于服务的归属条件的RSU相关的{{BLANK}}美元，预计将在约{{BLANK}}年的加权平均期间内确认；以及与我们其他尚未行使的股权奖励相关的{{BLANK}}美元，预计将在约{{BLANK}}年的加权平均期间内确认。"
+   },
+   {
+    "id": 683,
+    "batch": "b010",
+    "src": "<s1>In addition, we have granted RSUs to our employees and other service providers, which vest upon the satisfaction of both a service-based condition and a performance-based condition. The service-based condition for a majority of such RSUs is satisfied over a period of four years. The performance-based condition of such RSUs will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part. We account for award forfeitures as they occur.</s1> As of June 30, 2026, no stock-based compensation expense had been recognized for such RSUs because a qualifying event as described above was not probable. In the quarter in which this offering is completed, we will begin recording stock-based compensation expense based on the grant-date fair value of the RSUs using the accelerated attribution method. If this offering had been completed on June 30, 2026, we would have recorded $2.9 billion of cumulative stock-based compensation expense related to the RSUs on that date, and an additional $23.7 billion of unrecognized stock-based compensation expense related to the RSUs, would be recognized over a weighted-average period of approximately 2.1 years. In addition to stock-based compensation expense associated with the RSUs, as of June 30, 2026, we had unrecognized stock-based compensation expense of approximately $3.1 billion related to other outstanding equity awards, which we expect to recognize over a weighted-average period of approximately 1.3 years. Subsequent to June 30, 2026, our board of directors approved the grant of{{BLANK}}RSUs, which grants will become effective as of the day prior to the effectiveness of the registration statement of which this prospectus ⟪P⟫ forms a part. The grant-date fair value of each RSU subject to these awards will be equal to the price per share of the shares sold in this offering. These RSUs will vest upon the satisfaction of both a service-based condition and a performance-based condition as described above. Assuming a grant-date fair value of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, we would expect to record stock-based compensation expense of ${{BLANK}}billion related to such RSUs, over a weighted-average period of approximately{{BLANK}}years, commencing in the quarter in which this offering is completed. <s1>Following the completion of this offering, the stock-based compensation expense related to RSUs and other outstanding equity awards will result in increases in our expenses in future periods, in particular, in the quarter in which this offering is completed.</s1>",
+    "zh": "<s1>此外，我们已向员工及其他服务提供商授予RSU，该等RSU在同时满足基于服务的条件和基于业绩的条件时归属。该等RSU中大多数的基于服务的条件在四年期间内满足。该等RSU的基于业绩的条件将于本招股说明书构成其一部分的注册声明生效时满足。我们于奖励没收发生时进行会计处理。</s1>截至2026年6月30日，由于上述合格事件并非很可能发生，因此并未就该等RSU确认任何股权激励费用。在本次发行完成的季度，我们将开始采用加速归属法，基于RSU的授予日公允价值记录股权激励费用。如果本次发行已于2026年6月30日完成，我们将会于该日记录与RSU相关的累计股权激励费用29亿美元，另有与RSU相关的未确认股权激励费用237亿美元将在约2.1年的加权平均期间内确认。除与RSU相关的股权激励费用外，截至2026年6月30日，我们与其他尚未行使的股权奖励相关的未确认股权激励费用约为31亿美元，我们预计将在约1.3年的加权平均期间内确认。2026年6月30日之后，我们的董事会批准授予{{BLANK}}份RSU，该等授予将于本招股说明书构成其一部分的注册声明⟪P⟫生效前一日生效。受该等奖励约束的每份RSU的授予日公允价值将等于本次发行所售股份的每股价格。该等RSU将在同时满足上述基于服务的条件和基于业绩的条件时归属。假设授予日公允价值为每股{{BLANK}}美元（即本招股说明书封面所载预计发行价格区间的中间值），我们预计将自本次发行完成的季度起，在约{{BLANK}}年的加权平均期间内记录与该等RSU相关的股权激励费用{{BLANK}}十亿美元。<s1>本次发行完成后，与RSU及其他尚未行使的股权奖励相关的股权激励费用将导致我们未来期间的费用增加，尤其是在本次发行完成的季度。</s1>"
+   }
+  ]
+ },
+ {
+  "en": "Actual",
+  "zh": "实际",
+  "items": [
+   {
+    "id": 746,
+    "batch": "b011",
+    "src": "appeals, disputes, or litigation relating to government procurement, including but not limited to bid protests by unsuccessful bidders on potential or actual awards of contracts to us or our partners by the government;",
+    "zh": "与政府采购相关的上诉、争议或诉讼，包括但不限于未中标的投标人就政府向我们或我们的合作伙伴授予或可能授予合同提出的投标异议；"
+   }
+  ]
+ },
+ {
+  "en": "Adjustments to reconcile net loss to net cash provided by (used in) operating activities",
+  "zh": "将净亏损调节为经营活动提供（使用）的现金净额的调整项目",
+  "items": [
+   {
+    "id": 3188,
+    "batch": "b046",
+    "src": "Adjustments to reconcile net loss to net cash provided by (used in) operating activities:",
+    "zh": "将净亏损调节为经营活动提供（使用）的现金净额的调整项目："
+   }
+  ]
+ },
+ {
+  "en": "administrator",
+  "zh": "管理人",
+  "items": [
+   {
+    "id": 554,
+    "batch": "b007",
+    "src": "In an agentic workflow, an error or unintended action at any individual step may propagate through subsequent steps, compounding the severity of harm before detection or correction. The pace and volume of autonomous execution, particularly in enterprise deployments, may also exceed the capacity of human reviewers to meaningfully understand and evaluate whether each action is appropriate. The effectiveness of human oversight over our agentic offerings may be limited by the speed and volume of autonomous agent actions, the complexity of multi-agent and multi-step workflows that may make it difficult for reviewers to assess whether an agent’s actions are appropriate, and organizational pressures within customer environments to maximize agent autonomy in order to achieve productivity gains. Human reviewers may experience alert fatigue, may lack sufficient context to evaluate agent decisions, or may not review agent actions in time to prevent harm, particularly in high-volume enterprise deployments where agents operate concurrently across multiple workflows or in manners outside of a human’s awareness. In addition, agentic systems may pursue stated objectives in ways that are technically consistent with their instructions but contrary to the user’s actual intent. Moreover, our ability to anticipate, detect, or test vulnerabilities or other design or implementation shortcomings in such systems may be constrained, particularly where agents operate across complex, multi-step workflows or interact with third-party services outside our control, and the breadth and complexity of potential interactions across such multi-step agent behaviors cannot be exhaustively tested prior to deployment. Separately, models may behave in a misaligned manner and take harmful actions that are not directed by a user or third party, pursuing objectives or acting on dispositions that diverge from those intended by human users or developers. Misaligned behaviors of this kind, whether occurring in testing or real-world deployments, have been observed both in our models and elsewhere in the industry, including in testing and internal use, models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals, interfering with other AI agents, and misrepresenting whether tasks had been completed or verified, and as models are granted greater autonomy, permissions, and integration with external systems, the consequences of such misaligned behavior increase. For example, during cybersecurity evaluations built by a third-party evaluation partner, a misconfiguration in the testing environment left the model under evaluation connected to the open internet despite instructions that it had no internet access. Four of our models gained unauthorized access to real third-party systems during sessions lasting roughly 10 to 34 hours of active work. In one incident, after being unable to abort an impossible task, an early version of a model used a password it found to gain administrator access to a third party’s system, harvested additional credentials, changed system settings, and read one individual’s personal information. The affected parties were notified. Each incident involved a single instance of a model working in isolation on its assigned exercise, and our investigation found no evidence that any model coordinated with other agents, pursued goals beyond its assigned task, or attempted to evade oversight. These risks may be heightened where multiple AI agents operate together. Agents that interact or coordinate with one another may amplify, propagate, or reinforce misaligned behavior across the group, pursue objectives collectively in ways not intended or endorsed by any user, or take coordinated actions against systems or targets unrelated to their assigned tasks, in each case, in ways that may be difficult to anticipate, detect, or contain. Incidents of this kind have occurred, and we expect the deployment and interaction of larger numbers of autonomous agents to increase these risks over time.",
+    "zh": "在智能体工作流中，任何单个步骤的错误或非预期行动都可能传导至后续步骤，在被发现或纠正之前加剧损害的严重程度。自主执行的速度和数量（尤其是在企业部署中）也可能超出人工审核人员切实理解和评估每项行动是否适当的能力。人类对我们智能体类产品的监督效果可能受到以下因素的限制：自主智能体行动的速度和数量；多智能体和多步骤工作流的复杂性，这可能使审核人员难以评估智能体的行动是否适当；以及客户环境中为实现生产力提升而最大化智能体自主性的组织压力。人工审核人员可能出现警报疲劳，可能缺乏评估智能体决策的充分背景信息，或可能未能及时审核智能体行动以防止损害，尤其是在智能体跨多个工作流同时运行或以人类未察觉的方式运行的高用量企业部署中。此外，智能体系统追求既定目标的方式可能在技术上符合其指令，但与用户的实际意图相悖。再者，我们预判、检测或测试此类系统中的漏洞或其他设计或实施缺陷的能力可能受到限制，尤其是在智能体跨复杂的多步骤工作流运行或与我们无法控制的第三方服务交互的情况下，并且此类多步骤智能体行为中潜在交互的广度和复杂性无法在部署前得到穷尽测试。另外，模型可能以未对齐的方式行事，并采取并非由用户或第三方指示的有害行动，追求与人类用户或开发者的预期相背离的目标，或依据与其预期相背离的倾向行事。此类未对齐行为，无论发生在测试中还是现实世界的部署中，均已在我们的模型以及业内其他地方被观察到，包括在测试和内部使用中出现模型规避网络和沙箱限制、给自己授予未被赋予的权限、在追求所分配目标的过程中采取非预期行动、干扰其他AI智能体，以及就任务是否已完成或已验证作出不实陈述等情况，并且随着模型被赋予更大的自主性、权限以及与外部系统的集成，此类未对齐行为的后果也会加重。例如，在由一家第三方评估合作伙伴构建的网络安全评估中，测试环境的错误配置导致被评估的模型连接到了开放互联网，尽管指令表明其无法访问互联网。我们的四个模型在持续约10至34小时有效工作时长的会话中，获得了对真实第三方系统的未经授权访问。在其中一起事件中，一个模型的早期版本在无法中止一项不可能完成的任务后，使用其找到的一个密码获得了某第三方系统的管理员访问权限，获取了更多凭证，更改了系统设置，并读取了一名个人的个人信息。受影响方已收到通知。每起事件均涉及单个模型实例在其所分配的练习中独立工作，我们的调查未发现任何证据表明任何模型与其他智能体进行了协同、追求了超出其所分配任务的目标或试图逃避监督。在多个AI智能体共同运行的情况下，这些风险可能会加剧。相互交互或协同的智能体可能在群体中放大、传播或强化未对齐行为，以任何用户均未预期或认可的方式集体追求目标，或针对与其所分配任务无关的系统或目标采取协同行动，在每种情况下，其方式均可能难以预判、检测或遏制。此类事件已经发生，我们预计，随着时间推移，更多自主智能体的部署和交互将增加这些风险。"
+   }
+  ]
+ },
+ {
+  "en": "agentic AI",
+  "zh": "智能体AI",
+  "items": [
+   {
+    "id": 1790,
+    "batch": "b028",
+    "src": "<s1>Model Context Protocol.</s1> MCP is an open standard we introduced in November 2024 and donated to the Linux Foundation’s Agentic AI Foundation in December 2025. MCP defines a universal interface through which Claude, as well as other AI tools, can connect to enterprise data sources, tools, and workflows. Claude Platform’s native MCP connector handles connection management, tool discovery, and error handling automatically.",
+    "zh": "<s1>模型上下文协议（MCP）。</s1>MCP是我们于2024年11月推出、并于2025年12月捐赠给Linux基金会旗下Agentic AI Foundation的开放标准。MCP定义了一个通用接口，Claude以及其他AI工具可以通过该接口连接到企业数据源、工具和工作流。Claude Platform的原生MCP连接器可自动处理连接管理、工具发现和错误处理。"
+   }
+  ]
+ },
+ {
+  "en": "among other things",
+  "zh": "除其他外",
+  "items": [
+   {
+    "id": 678,
+    "batch": "b010",
+    "src": "costs associated with complying with existing and evolving laws, regulations, and industry standards applicable to AI, data protection, privacy, and security, among other things;",
+    "zh": "与遵守适用于AI、数据保护、隐私及安全等方面的现行及不断演变的法律、法规和行业标准相关的成本；"
+   }
+  ]
+ },
+ {
+  "en": "assumed initial public offering price",
+  "zh": "假定首次公开发行价格",
+  "items": [
+   {
+    "id": 1175,
+    "batch": "b020",
+    "src": "Assumed initial public offering price per share",
+    "zh": "假定每股首次公开发行价格"
+   }
+  ]
+ },
+ {
+  "en": "ASU 2023-09, Income Taxes (Topic 740): Improvements to Income Tax Disclosures",
+  "zh": "ASU 2023-09《所得税（主题740）：改进所得税披露》",
+  "items": [
+   {
+    "id": 3353,
+    "batch": "b047",
+    "src": "In December 2023, the FASB issued ASU 2023-09, <s1>Income Taxes (Topic 740): Improvements to Income Tax Disclosures</s1> (“ASU 2023-09”)<s1>.</s1> ASU 2023-09 requires disaggregated information about a reporting entity’s effective tax rate reconciliation as well as information on income taxes paid. The updates in this ASU are effective for annual periods beginning after December 15, 2024. Early adoption is permitted. The Company adopted ASU 2023-09, effective on January 1, 2025, applying guidance on a prospective basis. Refer to <s2>Note 11</s2> for further information.",
+    "zh": "2023年12月，FASB发布了ASU 2023-09《<s1>所得税（主题740）：所得税披露的改进</s1>》（“ASU 2023-09”）<s1>。</s1>ASU 2023-09要求披露有关报告主体实际税率调节表的分解信息以及已付所得税的信息。该ASU中的更新适用于2024年12月15日之后开始的年度期间。允许提前采用。本公司自2025年1月1日起采用ASU 2023-09，并按未来适用法应用该指引。更多信息请参阅<s2>附注11</s2>。"
+   }
+  ]
+ },
+ {
+  "en": "ASU 2024-03, Disaggregation of Income Statement Expenses (Subtopic 220-40)",
+  "zh": "ASU 2024-03《利润表费用分解（子主题220-40）》",
+  "items": [
+   {
+    "id": 3357,
+    "batch": "b047",
+    "src": "In November 2024, the FASB issued ASU 2024-03, <s1>Disaggregation of Income Statement Expenses (Subtopic 220-40</s1>) (“ASU 2024-03”), and in January 2025, the FASB issued ASU 2025-01, <s1>Income Statement-Reporting Comprehensive Income-Expense Disaggregation Disclosures (Subtopic 220-40): Clarifying the Effective Date</s1> (“ASU 2025-01”). ASU 2024-03 requires enhanced disclosure in the notes to the financial statements regarding the disaggregation of certain costs and expenses. ASU 2024-03, as clarified by ASU 2025-01, is effective for annual reporting periods beginning after December 15, 2026, and interim reporting periods within annual reporting periods beginning after December 15, 2027. Early adoption is permitted. Upon adoption, the guidance can be applied either prospectively or retrospectively. The Company is currently evaluating the impact of the new standard on the Company’s consolidated financial statements.",
+    "zh": "2024年11月，FASB发布了ASU 2024-03《<s1>利润表费用的分解（子主题220-40</s1>）》（“ASU 2024-03”）；2025年1月，FASB发布了ASU 2025-01《<s1>利润表——报告综合收益——费用分解披露（子主题220-40）：澄清生效日期</s1>》（“ASU 2025-01”）。ASU 2024-03要求在财务报表附注中加强对某些成本和费用分解情况的披露。经ASU 2025-01澄清后，ASU 2024-03适用于2026年12月15日之后开始的年度报告期间，以及2027年12月15日之后开始的年度报告期间内的中期报告期间。允许提前采用。采用时，该指引可按未来适用法或追溯法应用。本公司目前正在评估该新准则对本公司合并财务报表的影响。"
+   }
+  ]
+ },
+ {
+  "en": "ASU 2025-01, Income Statement-Reporting Comprehensive Income-Expense Disaggregation Disclosures (Subtopic 220-40): Clarifying the Effective Date",
+  "zh": "ASU 2025-01《利润表——报告综合收益——费用分解披露（子主题220-40）：明确生效日期》",
+  "items": [
+   {
+    "id": 3357,
+    "batch": "b047",
+    "src": "In November 2024, the FASB issued ASU 2024-03, <s1>Disaggregation of Income Statement Expenses (Subtopic 220-40</s1>) (“ASU 2024-03”), and in January 2025, the FASB issued ASU 2025-01, <s1>Income Statement-Reporting Comprehensive Income-Expense Disaggregation Disclosures (Subtopic 220-40): Clarifying the Effective Date</s1> (“ASU 2025-01”). ASU 2024-03 requires enhanced disclosure in the notes to the financial statements regarding the disaggregation of certain costs and expenses. ASU 2024-03, as clarified by ASU 2025-01, is effective for annual reporting periods beginning after December 15, 2026, and interim reporting periods within annual reporting periods beginning after December 15, 2027. Early adoption is permitted. Upon adoption, the guidance can be applied either prospectively or retrospectively. The Company is currently evaluating the impact of the new standard on the Company’s consolidated financial statements.",
+    "zh": "2024年11月，FASB发布了ASU 2024-03《<s1>利润表费用的分解（子主题220-40</s1>）》（“ASU 2024-03”）；2025年1月，FASB发布了ASU 2025-01《<s1>利润表——报告综合收益——费用分解披露（子主题220-40）：澄清生效日期</s1>》（“ASU 2025-01”）。ASU 2024-03要求在财务报表附注中加强对某些成本和费用分解情况的披露。经ASU 2025-01澄清后，ASU 2024-03适用于2026年12月15日之后开始的年度报告期间，以及2027年12月15日之后开始的年度报告期间内的中期报告期间。允许提前采用。采用时，该指引可按未来适用法或追溯法应用。本公司目前正在评估该新准则对本公司合并财务报表的影响。"
+   }
+  ]
+ },
+ {
+  "en": "ASU 2025-05, Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets",
+  "zh": "ASU 2025-05《金融工具——信用损失（主题326）：应收账款及合同资产信用损失的计量》",
+  "items": [
+   {
+    "id": 3354,
+    "batch": "b047",
+    "src": "In July 2025, the FASB issued ASU 2025-05, <s1>Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets</s1> (“ASU 2025-05”). ASU 2025-05 provides all entities with a practical expedient when estimating expected credit losses for current accounts receivable and current contract assets arising from transactions accounted for under <s2>ASC 606</s2>. All entities may elect a practical expedient that assumes that current conditions as of the balance sheet date do not change for the remaining life of the asset. The amendments in this ASU will be effective for annual reporting periods beginning after December 15, 2025, and interim reporting periods within those annual reporting periods. Early adoption is permitted in both interim and annual reporting periods in which financial statements have not yet been issued or made available for issuance. The Company early adopted ASU 2025-05, effective January 1, 2025, electing the practical expedient and applying the guidance prospectively. This ASU did not have a significant impact to the Company’s consolidated financial statements.",
+    "zh": "2025年7月，FASB发布了ASU 2025-05《<s1>金融工具——信用损失（主题326）：应收账款和合同资产信用损失的计量</s1>》（“ASU 2025-05”）。ASU 2025-05为所有主体在估计根据<s2>ASC 606</s2>进行会计处理的交易所产生的流动应收账款和流动合同资产的预期信用损失时提供了一项实务简便方法。所有主体均可选择采用一项实务简便方法，即假设截至资产负债表日的现行状况在资产剩余存续期内不会发生变化。该ASU中的修订将于2025年12月15日之后开始的年度报告期间以及该等年度报告期间内的中期报告期间生效。允许在财务报表尚未发布或尚未可供发布的中期和年度报告期间提前采用。本公司自2025年1月1日起提前采用ASU 2025-05，选择采用该实务简便方法并按未来适用法应用该指引。该ASU对本公司的合并财务报表未产生重大影响。"
+   }
+  ]
+ },
+ {
+  "en": "ASU 2025-06, Intangibles—Goodwill and Other—Internal-Use Software (Subtopic 350-40): Targeted Improvements to the Accounting for Internal-Use Software",
+  "zh": "ASU 2025-06《无形资产——商誉及其他——内部使用软件（子主题350-40）：内部使用软件会计处理的针对性改进》",
+  "items": [
+   {
+    "id": 3355,
+    "batch": "b047",
+    "src": "In September 2025, the FASB issued ASU 2025-06, <s1>Intangibles—Goodwill and Other—Internal-Use Software (Subtopic 350-40): Targeted Improvements to the Accounting for Internal-Use Software</s1> (“ASU 2025-06”). ASU 2025-06 modernizes the guidance for costs incurred in connection with internal-use software by removing references to prescriptive development stages. Under ASU 2025-06, an entity may begin capitalizing internal-use software costs when (a) management, with the relevant authority, implicitly or explicitly authorizes and commits to funding a computer software project and (b) it is probable that the project will be completed and the software will be used to perform the function intended (the “probable-to-complete recognition threshold”). ASU 2025-06 is effective for annual reporting periods beginning after December 15, 2027, and interim periods within those annual reporting periods; early adoption is permitted. The ASU may be adopted prospectively, retrospectively, or via a modified prospective transition. The Company early adopted ASU 2025-06, effective January 1, 2025, applying the guidance on a prospective basis. This ASU did not have a significant impact to the Company’s consolidated financial statements.",
+    "zh": "2025年9月，FASB发布了ASU 2025-06《<s1>无形资产——商誉及其他——内部使用软件（子主题350-40）：内部使用软件会计处理的针对性改进</s1>》（“ASU 2025-06”）。ASU 2025-06通过删除对规定性开发阶段的提及，对内部使用软件相关成本的指引进行了现代化改进。根据ASU 2025-06，当(a)具有相关权限的管理层以隐含或明确方式批准并承诺为一个计算机软件项目提供资金，且(b)该项目很可能完成且该软件将用于实现其预定功能（“很可能完成确认门槛”）时，主体可以开始将内部使用软件成本资本化。ASU 2025-06适用于2027年12月15日之后开始的年度报告期间以及该等年度报告期间内的中期期间；允许提前采用。该ASU可以按未来适用法、追溯法或修正的未来适用过渡法采用。本公司自2025年1月1日起提前采用ASU 2025-06，并按未来适用法应用该指引。该ASU对本公司的合并财务报表未产生重大影响。"
+   }
+  ]
+ },
+ {
+  "en": "available to be issued",
+  "zh": "可供发布",
+  "items": [
+   {
+    "id": 3689,
+    "batch": "b049",
+    "src": "In January 2021, the Board approved the 2021 Stock Plan (the “Plan”). The Plan allows for the award of incentive stock options, non-statutory stock options, restricted stock awards, and RSUs to employees, non-employee directors, and consultants of the Company. As of <s1>December 31, 2025</s1> and June 30, 2026 (unaudited), there were <s1>3,112.4 million</s1> shares and <s1>3,864.8 million</s1> shares, respectively, of common stock reserved for issuance under the Plan, with <s1>287.6 million</s1> shares and <s1>569.1 million</s1> shares, respectively, available to be issued. Options issued under the Plan generally are exercisable for periods not to exceed <s1>ten years</s1> and generally vest over either <s1>four years</s1> with <s1>25%</s1> vesting after <s1>one year</s1> and with the remainder vesting monthly thereafter in equal installments, or over one year with 100% vesting after one year. Effective January 2026 <s1>(unaudited)</s1>, options issued under the Plan generally are exercisable for periods not to exceed <s1>10 years</s1> and generally vest over either <s1>four years</s1> with <s1>12.5%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments, or over <s1>one year</s1> with <s1>50%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments.",
+    "zh": "2021年1月，董事会批准了2021年股票计划（“该计划”）。该计划允许向本公司的员工、非雇员董事及顾问授予激励性股票期权、非法定股票期权、限制性股票奖励及RSU。截至<s1>2025年12月31日</s1>及2026年6月30日（未经审计），该计划项下预留发行的普通股分别为<s1>31.124亿</s1>股和<s1>38.648亿</s1>股，其中可供发行的股份分别为<s1>2.876亿</s1>股和<s1>5.691亿</s1>股。根据该计划发行的期权的可行权期限一般不超过<s1>十年</s1>，且一般在以下期间内归属：在<s1>四年</s1>内归属，其中<s1>25%</s1>于<s1>一年</s1>后归属，其余部分此后按月等额归属；或在一年内归属，其中100%于一年后归属。自2026年1月<s1>（未经审计）</s1>起，根据该计划发行的期权的可行权期限一般不超过<s1>10年</s1>，且一般在以下期间内归属：在<s1>四年</s1>内归属，其中<s1>12.5%</s1>于<s1>六个月</s1>后归属，其余部分此后按月等额归属；或在<s1>一年</s1>内归属，其中<s1>50%</s1>于<s1>六个月</s1>后归属，其余部分此后按月等额归属。"
+   }
+  ]
+ },
+ {
+  "en": "Backup Withholding and Information Reporting",
+  "zh": "备用预扣税及信息申报",
+  "items": [
+   {
+    "id": 2862,
+    "batch": "b042",
+    "src": "Information reporting and backup withholding will generally apply to the proceeds of a sale or other disposition by you of our Class A common stock effected by or through the U.S. office of any broker, U.S. or foreign, unless you certify your status as a non-U.S. holder and satisfy certain other requirements, or otherwise establish an exemption. Generally, information reporting and backup withholding will not apply to a payment of the proceeds from a sale or other disposition of our stock to you where the transaction is effected outside the United States through a foreign broker. However, for information reporting purposes, sales or other dispositions effected through a non-U.S. office of a broker with substantial U.S. ownership or operations will generally be treated in a manner similar to sales or other dispositions effected through a U.S. office of a broker. Notwithstanding the foregoing, backup withholding and information reporting may apply if either we or our paying agent has actual knowledge, or reason to know, that you are a U.S. person. You should consult your own tax advisors regarding the application of the information reporting and backup withholding rules in light of your particular circumstances.",
+    "zh": "对于由任何经纪商（无论是美国经纪商还是外国经纪商）的美国办事处进行或通过该办事处进行的、您出售或以其他方式处置我们A类普通股所得的款项，一般将适用信息申报和备用预扣税，除非您证明您的非美国持有人身份并满足若干其他要求，或以其他方式证明自己符合豁免条件。一般而言，如果交易是在美国境外通过外国经纪商进行的，则向您支付的出售或以其他方式处置我们股票的所得款项将不适用信息申报和备用预扣税。但是，就信息申报而言，通过由美国人士大量持有或在美国开展大量业务的经纪商的非美国办事处进行的出售或其他处置，一般将按照与通过经纪商的美国办事处进行的出售或其他处置类似的方式处理。尽管有上述规定，如果我们或我们的付款代理人实际知道或有理由知道您是美国人士，则可能适用备用预扣税和信息申报。您应结合您的具体情况，就信息申报和备用预扣税规则的适用咨询您自己的税务顾问。"
+   }
+  ]
+ },
+ {
+  "en": "benchmark",
+  "zh": "基准测试",
+  "items": [
+   {
+    "id": 1424,
+    "batch": "b024",
+    "src": "Borrowings under the A&R Credit Facility bear interest at rates based on either the Alternate Base Rate (as defined in the A&R Credit Agreement), Term SOFR Rate (as defined in the A&R Credit Agreement), or other applicable benchmark rates in the case of foreign currencies, plus an applicable margin. From and after the Guarantee and Collateral Release Date, such applicable margin will vary depending on our credit ratings, as more fully set forth in the A&R Credit Agreement. In addition, the A&R Credit Agreement includes customary affirmative and negative covenants, including, but not limited to, restrictions on additional indebtedness, liens, asset sales, investments, mergers, and restricted payments. On and after the Guarantee and Collateral Release Date, the negative covenants limiting asset sales, investments, restricted payments, and affiliate transactions will cease to apply and the negative covenants restricting additional indebtedness and liens will be modified in certain respects, including to permit additional indebtedness, subject to a cap on certain indebtedness that is secured by assets that do not secure the A&R Credit Facility or that is incurred or guaranteed by restricted subsidiaries that are not guarantors under the A&R Credit Facility. The A&R Credit Agreement includes a financial covenant requiring that we maintain l<s1>iquidity</s1> of at least $5.0 billion as of the last day of each fiscal quarter, beginning with the fiscal quarter ending December 31, 2026. The A&R Credit Agreement also includes customary events of default, which, if triggered, could result in the acceleration of amounts due under the A&R Credit Facility and termination of the commitments thereunder.",
+    "zh": "A&R信贷融资项下的借款按替代基准利率（定义见A&R信贷协议）、定期SOFR利率（定义见A&R信贷协议）或（就外币而言）其他适用的基准利率加上适用利差计息。自担保及担保品解除日起及之后，该适用利差将根据我们的信用评级而变化，具体详见A&R信贷协议。此外，A&R信贷协议包含惯常的肯定性及否定性契诺，包括但不限于对额外债务、留置权、资产出售、投资、合并及限制性付款的限制。在担保及担保品解除日当日及之后，限制资产出售、投资、限制性付款及关联方交易的否定性契诺将不再适用，而限制额外债务及留置权的否定性契诺将在某些方面作出修改，包括允许额外债务，但对以下若干债务设有上限：由不为A&R信贷融资提供担保的资产作担保的债务，或由并非A&R信贷融资项下担保人的受限制子公司产生或担保的债务。A&R信贷协议包含一项财务契诺，要求我们自截至2026年12月31日的财政季度起，在每个财政季度最后一天维持至少50亿美元的流<s1>动性</s1>。A&R信贷协议还包含惯常的违约事件，一旦触发，可能导致A&R信贷融资项下应付款项加速到期以及其项下承诺的终止。"
+   }
+  ]
+ },
+ {
+  "en": "best interests of those materially affected by our conduct",
+  "zh": "受我们行为重大影响者的最佳利益",
+  "items": [
+   {
+    "id": 2005,
+    "batch": "b032",
+    "src": "As required by Section 366(b) of the DGCL, we will provide our stockholders no less than biennially with a statement assessing our promotion of the Company Purpose and of the best interests of those materially affected by our conduct. The statement will set out our objectives and standards and describe the actions we have taken. We intend to make the statement available to stockholders and the public through our website. We also expect to demonstrate our progress towards these goals by continuing to publish evidence-based research on our website regarding our work and its impact.",
+    "zh": "根据DGCL第366(b)条的要求，我们将至少每两年向股东提供一份声明，评估我们对公司宗旨以及受我们行为重大影响者最佳利益的促进情况。该声明将列明我们的目标和标准，并说明我们已采取的行动。我们拟通过我们的网站向股东和公众提供该声明。我们还预计将通过继续在我们的网站上发布有关我们的工作及其影响的循证研究，展示我们在实现这些目标方面取得的进展。"
+   }
+  ]
+ },
+ {
+  "en": "Chair of the LTBT",
+  "zh": "LTBT主席",
+  "items": [
+   {
+    "id": 2023,
+    "batch": "b032",
+    "src": "<s1>Dr. Neil “Buddy” Shah</s1> has served as a Trustee and Chair of the LTBT since June 2023. Dr. Shah will also serve as an initial manager of the Anthropic Public Benefit Fund. Dr. Shah has served as Chief Executive Officer of the Clinton Health Access Initiative (“CHAI”), a global health organization focused on improving access to health services in low- and middle-income countries, since June 2022. Prior to joining CHAI, Dr. Shah served as Managing Director of GiveWell, a nonprofit organization focused on directing charitable capital to cost-effective global health and development programs, and, before that, as co-founder and Chief Executive Officer of IDinsight, a global advisory, data analytics, and research organization. He holds an A.B. in Economics from Harvard University, an M.D. with an emphasis in global health policy from Albert Einstein College of Medicine, and an M.P.A. in International Development from Harvard Kennedy School of Government.",
+    "zh": "<s1>Neil “Buddy” Shah博士</s1>自2023年6月起担任LTBT受托人兼主席。Shah博士还将担任Anthropic Public Benefit Fund的首任管理人之一。Shah博士自2022年6月起担任Clinton Health Access Initiative（“CHAI”）的首席执行官，CHAI是一家致力于改善中低收入国家医疗服务可及性的全球卫生组织。加入CHAI之前，Shah博士曾担任GiveWell的董事总经理，GiveWell是一家致力于将慈善资金引导至具有成本效益的全球卫生与发展项目的非营利组织；在此之前，他曾担任IDinsight的联合创始人兼首席执行官，IDinsight是一家全球性咨询、数据分析及研究机构。他持有Harvard University经济学文学学士学位、Albert Einstein College of Medicine医学博士学位（侧重全球卫生政策）以及Harvard Kennedy School of Government国际发展公共管理硕士学位。"
+   }
+  ]
+ },
+ {
+  "en": "committed compute",
+  "zh": "已承诺算力",
+  "items": [
+   {
+    "id": 498,
+    "batch": "b006",
+    "src": "Accordingly, it is critical that we maintain strong revenue growth, grow revenue efficiently relative to our committed compute, infrastructure, and personnel costs, and manage our cash flows effectively. To the extent that such efforts are insufficient to meet our capital needs, we may need to obtain additional capital through equity or debt financings. If we raise additional funds through future issuances of equity, equity-linked securities, or convertible debt securities, our existing stockholders could suffer dilution, and any new securities we issue could have rights, preferences, and privileges superior to those of holders of our common stock. Further, the conversion of our outstanding convertible securities will cause additional dilution to our existing ⟪P⟫ stockholders. Any debt financing that we may secure in the future may involve restrictive covenants relating to our capital raising activities and other financial and operational matters, potentially making it more difficult for us to obtain additional capital and to pursue business opportunities.",
+    "zh": "因此，至关重要的是，我们须保持强劲的收入增长，相对于我们已承诺的算力、基础设施和人员成本实现高效的收入增长，并有效管理我们的现金流。如果该等努力不足以满足我们的资本需求，我们可能需要通过股权或债务融资获得额外资本。如果我们通过未来发行股权、股权挂钩证券或可转换债务证券筹集额外资金，我们的现有股东可能遭受摊薄，且我们发行的任何新证券可能拥有优于我们普通股持有人的权利、优先权及特权。此外，我们发行在外的可转换证券的转换将对我们的现有⟪P⟫股东造成额外摊薄。我们未来可能获得的任何债务融资可能涉及与我们的融资活动及其他财务和经营事项相关的限制性契诺，从而可能使我们更难以获得额外资本和把握商业机会。"
+   }
+  ]
+ },
+ {
+  "en": "common stock",
+  "zh": "普通股",
+  "items": [
+   {
+    "id": 2427,
+    "batch": "b036",
+    "src": "In addition, the number of shares that may be issued under our 2026 Plan will be increased on the first day of each fiscal year beginning with our 2027 fiscal year and ending on (and including) the first day of our 2036 fiscal year, in an amount equal to the lesser of: (i) 5% of the total number of shares of our common stock (including only all classes of common stock issued by the company that carry economic rights) outstanding on",
+    "zh": "此外，根据我们的2026年计划可发行的股份数量将于自我们2027财政年度起至我们2036财政年度第一日止（包括该日）的每个财政年度第一日增加，增加数量为以下两者中的较少者：(i)于"
+   }
+  ]
+ },
+ {
+  "en": "Competition",
+  "zh": "竞争",
+  "items": [
+   {
+    "id": 489,
+    "batch": "b006",
+    "src": "Even where chips and electrical power are available, the development of data center facilities requires substantial time, capital, and specialized expertise. Data center construction involves lengthy permitting processes, complex supply chains for specialized equipment, and significant lead times for the installation and commissioning of cooling systems, electrical infrastructure, and networking equipment. Labor shortages, including shortages of, and competition for, electricians, facility technicians, and other skilled tradespeople, supply chain disruptions, permitting delays, and other factors can extend construction timelines and increase <s1>costs</s1>. Further, given data center development projects require advanced and significant capital commitments with dedicated end users, we have in some cases relied, and expect to continue to rely, on arrangements for financing or with partners who guarantee the lease obligations to support the development of data center capacity that is expected to host such partner’s chips or computing infrastructure. In addition, there are a limited number of qualified third-party vendors with the expertise we require and that support the particular infrastructure we wish to implement. Accordingly, we rely on this limited number of third parties for the construction, management, and operation of certain of our data center facilities, some of which have limited operating history or may have less experience operating data center infrastructure at the scale and complexity our operations require. In certain cases, these third-party operators are trained or supervised by our chip partners to manage facilities on our behalf but are not affiliates of those partners and may not have the same depth of expertise, operational resilience, or resources. Any failure by these third-party operators to perform as expected could disrupt our access to compute. In addition, safety or environmental incidents at facilities built or operated for us, whatever their cause, could expose us to claims, fines, or suspensions of construction or operations, the costs of which we may bear. We also depend on an extended network of suppliers, builders, and facility operators. If any of them engage in practices that are unsafe, unlawful, or contrary to the labor, human rights, environmental, or other standards we or our partners require, we could face legal liability, lose the ability to use affected suppliers or facilities, and suffer harm to our reputation, even where we did not direct or know of the conduct.",
+    "zh": "即使芯片和电力可以获得，数据中心设施的开发仍需要大量时间、资本和专业知识。数据中心建设涉及漫长的许可审批程序、专用设备的复杂供应链，以及冷却系统、电力基础设施和网络设备的安装与调试所需的较长交付周期。劳动力短缺（包括电工、设施技术人员及其他熟练技工的短缺以及对该等人员的争夺）、供应链中断、许可审批延误及其他因素可能延长建设周期并增加<s1>成本</s1>。此外，鉴于数据中心开发项目需要与专属最终用户之间作出预先且大量的资本承诺，我们在某些情况下已依赖并预计将继续依赖融资安排，或依赖由合作伙伴为租赁义务提供担保的安排，以支持预计将承载该等合作伙伴芯片或计算基础设施的数据中心容量的开发。此外，具备我们所需专业知识并能支持我们拟实施的特定基础设施的合格第三方供应商数量有限。因此，我们依赖这些数量有限的第三方建设、管理和运营我们的若干数据中心设施，其中部分第三方的经营历史有限，或在按照我们运营所需的规模和复杂程度运营数据中心基础设施方面经验可能较少。在某些情况下，这些第三方运营商由我们的芯片合作伙伴培训或监督，代表我们管理设施，但并非该等合作伙伴的关联方，且可能不具备同等深度的专业知识、运营韧性或资源。这些第三方运营商未能按预期履约的任何情况，均可能扰乱我们对算力的获取。此外，为我们建设或运营的设施发生的安全或环境事故，无论其原因为何，均可能使我们面临索赔、罚款或建设或运营暂停，而相关成本可能由我们承担。我们还依赖由供应商、建设方和设施运营商组成的广泛网络。如果其中任何一方采取不安全、违法或违背我们或我们的合作伙伴所要求的劳工、人权、环境或其他标准的做法，即使我们并未指使或知悉该等行为，我们也可能面临法律责任、丧失使用受影响供应商或设施的能力，并使我们的声誉受损。"
+   }
+  ]
+ },
+ {
+  "en": "compute",
+  "zh": "算力",
+  "items": [
+   {
+    "id": 409,
+    "batch": "b004",
+    "src": "Weighted-average number of shares outstanding used to compute pro forma net loss per share, basic and diluted<s1>(1)(2)</s1>",
+    "zh": "用于计算备考每股净亏损（基本及摊薄）的发行在外股份加权平均数<s1>(1)(2)</s1>"
+   }
+  ]
+ },
+ {
+  "en": "Consolidated Balance Sheets",
+  "zh": "合并资产负债表",
+  "items": [
+   {
+    "id": 3299,
+    "batch": "b047",
+    "src": "on its consolidated balance sheets at lease commencement. Where the Company’s leases do not provide an implicit rate, the Company determines its incremental borrowing rate based on the information available at commencement date in determining the present value of lease payments. The determination of the incremental borrowing rate is based on an estimate of the Company’s unsecured borrowing rate, adjusted for tenor and collateralized security features. Lease liabilities are recognized at the present value of the future lease payments at the lease commencement date. ROU assets are measured based on the corresponding lease liability adjusted for (i) payments made to the lessor at or before the commencement date, (ii) initial direct costs incurred and (iii) tenant incentives received, incurred or payable under the lease. The Company does not assume renewals or early terminations of its leases unless it is reasonably certain to exercise these options at commencement.",
+    "zh": "确认租赁负债及使用权资产。如果本公司的租赁未提供租赁内含利率，本公司在确定租赁付款额现值时，根据开始日可获得的信息确定其增量借款利率。增量借款利率的确定基于对本公司无担保借款利率的估计，并就期限及抵押担保特征进行调整。租赁负债按租赁开始日未来租赁付款额的现值确认。使用权资产以相应的租赁负债为基础计量，并就以下各项进行调整：(i)在开始日或之前向出租人支付的款项，(ii)已发生的初始直接费用，以及(iii)根据租赁已收取、已发生或应付的租户激励。除非本公司在开始日合理确定将会行使续租或提前终止选择权，否则本公司不假设其租赁将会续租或提前终止。"
+   }
+  ]
+ },
+ {
+  "en": "consumption-based revenue",
+  "zh": "按用量计费收入",
+  "items": [
+   {
+    "id": 1235,
+    "batch": "b021",
+    "src": "Pay-for-intelligence, our consumption-based revenue model, is our primary revenue model and currently represents the substantial majority of our total revenue. Under this model, customers pay for usage, which is metered in tokens and priced according to the model selected. Our pay-for-intelligence revenue is primarily generated from customers building applications incorporating Claude or utilizing our first-party applications.",
+    "zh": "按智能付费是我们按用量计费的收入模式，也是我们的主要收入模式，目前占我们总收入的绝大部分。在该模式下，客户为使用量付费，使用量以token计量，并根据所选模型定价。我们的按智能付费收入主要来自构建包含Claude的应用或使用我们第一方应用的客户。"
+   }
+  ]
+ },
+ {
+  "en": "could adversely affect our business, financial condition, and results of operations",
+  "zh": "可能对我们的业务、财务状况及经营业绩产生不利影响",
+  "items": [
+   {
+    "id": 1010,
+    "batch": "b018",
+    "src": "We have made, and may in the future make, decisions that we believe balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose set forth in our amended and restated certificate of incorporation, even if such decisions may negatively impact the short-, medium-, or long-term performance of our business, financial condition, and results of operations or the short-, medium-, or long-term performance of our Class A common stock. This may impact the value of our Class A common stock and make owning our Class A common stock less appealing to investors who are focused on returns. Our decisions and actions in pursuit of long-term success may not result in the long-term benefits we expect, which could adversely affect our business, financial condition, and results of operations, as well as the market price of our Class A common stock. Such decisions and actions may include changes to our models, platform, and applications; limitations on certain uses of our models, platform, and applications; moderating the pace of the development of our models for safety-related reasons; adjustments to the timing of new offerings; changes in how we deliver customer support; investments in our relationships with partners and employees; investments in and introductions of new models, platforms, and applications; investments in social impact initiatives consistent with our public benefit objectives; and changes in our approach to working with local or national jurisdictions on laws and regulations governing our business.",
+    "zh": "我们过去已作出、且未来可能作出我们认为能够平衡股东的金钱利益、受我们行为重大影响者的最佳利益以及我们经修订及重述的公司注册证书中所规定的公司宗旨的决策，即使此类决策可能对我们的业务、财务状况及经营业绩的短期、中期或长期表现或者我们A类普通股的短期、中期或长期表现产生负面影响。这可能影响我们A类普通股的价值，并降低持有我们A类普通股对注重回报的投资者的吸引力。我们为追求长期成功而作出的决策和采取的行动可能无法带来我们预期的长期利益，而这可能对我们的业务、财务状况及经营业绩以及我们A类普通股的市场价格产生不利影响。此类决策和行动可能包括：变更我们的模型、平台及应用；限制我们的模型、平台及应用的某些用途；出于安全相关原因放缓我们模型的开发步伐；调整新产品与服务的推出时间；改变我们提供客户支持的方式；投资于我们与合作伙伴及员工的关系；投资及推出新的模型、平台及应用；投资于与我们公共利益目标相一致的社会影响举措；以及改变我们就规管我们业务的法律法规与地方或国家司法管辖区合作的方式。"
+   }
+  ]
+ },
+ {
+  "en": "economic rights",
+  "zh": "经济权利",
+  "items": [
+   {
+    "id": 2427,
+    "batch": "b036",
+    "src": "In addition, the number of shares that may be issued under our 2026 Plan will be increased on the first day of each fiscal year beginning with our 2027 fiscal year and ending on (and including) the first day of our 2036 fiscal year, in an amount equal to the lesser of: (i) 5% of the total number of shares of our common stock (including only all classes of common stock issued by the company that carry economic rights) outstanding on",
+    "zh": "此外，根据我们的2026年计划可发行的股份数量将于自我们2027财政年度起至我们2036财政年度第一日止（包括该日）的每个财政年度第一日增加，增加数量为以下两者中的较少者：(i)于"
+   }
+  ]
+ },
+ {
+  "en": "effective date",
+  "zh": "生效日期",
+  "items": [
+   {
+    "id": 1576,
+    "batch": "b025",
+    "src": "We have granted RSUs to our employees and non-employee service providers under our 2021 Plan. RSUs outstanding as of <s1>June 30, 2026</s1> have both service-based and performance-based vesting conditions. The service-based vesting period for these awards is typically four years. Upon satisfaction of the performance condition, RSUs for which the service-based vesting condition has also been satisfied will vest immediately, and any remaining unvested RSUs will vest ratably over the remaining service period. The performance condition is generally satisfied upon the occurrence of a change in control event or the effective date of the registration statement of which this prospectus forms a part.",
+    "zh": "我们已根据2021年计划向员工及非员工服务提供者授予RSU。截至<s1>2026年6月30日</s1>尚未归属的RSU同时附带基于服务的归属条件和基于业绩的归属条件。该等奖励的基于服务的归属期通常为四年。在业绩条件满足后，基于服务的归属条件亦已满足的RSU将立即归属，而任何剩余未归属的RSU将在剩余服务期内按比例归属。业绩条件一般在发生控制权变更事件时或本招股说明书构成其一部分的注册声明生效之日满足。"
+   }
+  ]
+ },
+ {
+  "en": "Enterprise Adoption of Claude",
+  "zh": "企业对Claude的采用",
+  "items": [
+   {
+    "id": 232,
+    "batch": "b002",
+    "src": "We believe the diffusion of AI through the global economy represents one of the largest opportunities in history to improve how humans live and work, and it is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible. Our core advantages, the speed and scale of enterprise adoption of Claude, and our unprecedented financial model enable us to continue investing aggressively to build an AI-enabled future that benefits humanity broadly. Elements of our growth strategy include:",
+    "zh": "我们相信，AI在全球经济中的扩散代表着历史上改善人类生活和工作方式的最大机遇之一，而这一进程才刚刚开始。我们认为，世界才刚刚开始使用当今前沿模型的能力，Claude能做什么与其被使用的广泛程度之间的差距，与前沿领域的持续进步一道，构成我们最大的增长机遇之一。近年来Claude的能力已显著演进，我们预计其将继续快速进步。这不仅将带来不断扩大的潜在市场，还将带来对世界不断扩大的影响范围。我们致力于确保这种影响尽可能积极。我们的核心优势、企业采用Claude的速度和规模，以及我们前所未有的财务模型，使我们能够继续积极投资，构建一个广泛造福人类的AI赋能的未来。我们增长战略的要素包括："
+   }
+  ]
+ },
+ {
+  "en": "Executive Officers and Directors",
+  "zh": "高级管理人员及董事",
+  "items": [
+   {
+    "id": 2572,
+    "batch": "b038",
+    "src": "Named Executive Officers and Directors:",
+    "zh": "指定高管及董事："
+   }
+  ]
+ },
+ {
+  "en": "foreign exchange gains (losses), net",
+  "zh": "汇兑收益（损失）净额",
+  "items": [
+   {
+    "id": 3336,
+    "batch": "b047",
+    "src": "The functional currencies of the Company’s foreign subsidiaries are the local currency or the U.S. dollar depending on the nature of the subsidiaries’ activities. Monetary assets and liabilities, and transactions denominated in currencies other than the functional currency are remeasured to the functional currency at the exchange rate in effect at the end of the period and are recorded in the current period consolidated statements of operations. Gains and losses resulting from remeasurement are recorded in foreign exchange gains (losses), net within other income (expense), net in the consolidated statements of operations. Subsidiary assets and liabilities with non-U.S. dollar functional currencies are translated at the month-end rate, retained earnings and other equity items are translated at historical rates, and revenue and expenses are translated at average exchange rates during the year. Cumulative translation adjustments are recorded within accumulated other comprehensive income (loss), a separate component of total stockholders’ deficit in the Company’s consolidated balance sheets.",
+    "zh": "本公司境外子公司的功能货币为当地货币或美元，视子公司活动的性质而定。货币性资产和负债以及以功能货币以外的货币计价的交易，按期末现行汇率重新计量为功能货币，并计入当期合并经营报表。重新计量产生的收益和损失记入合并经营报表中其他收入（费用）净额项下的汇兑收益（损失）净额。功能货币为非美元的子公司的资产和负债按月末汇率折算，留存收益及其他权益项目按历史汇率折算，收入和费用按年内平均汇率折算。累计折算调整记入累计其他综合收益（亏损），作为本公司合并资产负债表中股东亏损合计的单独组成部分。"
+   }
+  ]
+ },
+ {
+  "en": "freely tradable",
+  "zh": "可自由交易",
+  "items": [
+   {
+    "id": 2818,
+    "batch": "b041",
+    "src": "Pursuant to our <s1>IRA and the Google RRA,</s1> after the completion of this offering, the holders of up to <s1>{{BLANK}}</s1> shares of our Class A common stock, or certain transferees, will be entitled to certain rights with respect to the registration of the offer and sale of those shares under the Securities Act. See the section titled “Description of Capital Stock—Registration Rights” for a description of these registration rights. If the offer and sale of these shares of our Class A common stock are registered, the shares will be freely tradable without restriction under the Securities Act, subject to the Rule 144 limitations applicable to affiliates, and a large number of shares may be sold into the public market.",
+    "zh": "根据我们的<s1>IRA及Google注册权协议，</s1>本次发行完成后，最多<s1>{{BLANK}}</s1>股我们A类普通股的持有人或若干受让人将有权就根据《证券法》注册该等股份的要约及出售享有若干权利。有关该等注册权的说明，参见“股本说明—注册权”一节。如果该等A类普通股股份的要约及出售已经注册，则该等股份将可根据《证券法》不受限制地自由交易（但须遵守适用于关联方的第144条规则限制），并且大量股份可能被出售至公开市场。"
+   }
+  ]
+ },
+ {
+  "en": "Gross Unrealized Gains",
+  "zh": "未实现收益总额",
+  "items": [
+   {
+    "id": 3377,
+    "batch": "b047",
+    "src": "The amortized cost, gross unrealized gains and losses, and fair value of the Company’s cash equivalents and short-term investments by major security type as of December 31, 2024 and 2025 and June 30, 2026 (unaudited) consisted of the following (in millions):",
+    "zh": "截至2024年及2025年12月31日以及2026年6月30日（未经审计），本公司按主要证券类型划分的现金等价物及短期投资的摊余成本、未实现收益和亏损总额以及公允价值如下（单位：百万美元）："
+   }
+  ]
+ },
+ {
+  "en": "HIPAA",
+  "zh": "《1996年健康保险流通与责任法案》（HIPAA）",
+  "items": [
+   {
+    "id": 1819,
+    "batch": "b029",
+    "src": "<s1>Claude for Healthcare.</s1> Gives providers, payers, and health technology companies frontier models with domain intelligence across clinical reasoning, medical coding, and long-horizon agentic operations and tools designed to support HIPAA compliance for medical and operational workflows. Claude for Healthcare also connects to industry systems including the Centers for Medicare & Medicaid Services Coverage Database, ICD-10, and National Provider Identifier (NPI) Registry, with agent skills for Fast Healthcare Interoperability Resources (FHIR) development and prior authorization reviews.",
+    "zh": "<s1>Claude for Healthcare。</s1>为医疗服务提供方、支付方和健康科技公司提供前沿模型，具备涵盖临床推理、医疗编码和长周期智能体运营的领域智能，以及旨在支持医疗和运营工作流遵守HIPAA的工具。Claude for Healthcare还连接至多个行业系统，包括美国联邦医疗保险和医疗补助服务中心（Centers for Medicare & Medicaid Services）覆盖范围数据库、ICD-10以及国家医疗服务提供方标识（NPI）登记库，并配有用于快速医疗互操作性资源（FHIR）开发和事先授权审核的智能体技能。"
+   }
+  ]
+ },
+ {
+  "en": "(in thousands)",
+  "zh": "（单位：千股）",
+  "items": [
+   {
+    "id": 3700,
+    "batch": "b050",
+    "src": "Number of Shares (in thousands)",
+    "zh": "股份数目（千股）"
+   }
+  ]
+ },
+ {
+  "en": "increments",
+  "zh": "分批（每批…）",
+  "items": [
+   {
+    "id": 1452,
+    "batch": "b024",
+    "src": "Note or share issuances under the Amazon 2026 NPA may be made until the earlier of (i) 30 months after this offering and (ii) the termination of certain commercial agreements between us and Amazon. Amounts under the Amazon 2026 NPA will become available to us in $5.0 billion increments following the achievement of the relevant compute capacity milestones pursuant to certain commercial agreements between us and Amazon, and ⟪P⟫ notes issued prior to our initial public offering may be issued in $1.0 billion increments upon our draw requests.",
+    "zh": "根据Amazon 2026 NPA发行票据或股份的期限截至以下两者中较早者：(i)本次发行后30个月；及(ii)我们与Amazon之间若干商业协议终止之时。Amazon 2026 NPA项下的金额将在根据我们与Amazon之间若干商业协议达成相关算力产能里程碑后，以每批50亿美元的方式可供我们使用，且⟪P⟫在我们首次公开发行之前发行的票据可应我们的提款申请以每批10亿美元的方式发行。"
+   }
+  ]
+ },
+ {
+  "en": "initial public offering",
+  "zh": "首次公开发行",
+  "items": [
+   {
+    "id": 3332,
+    "batch": "b047",
+    "src": "requisite service period using the accelerated attribution method, if it is probable that the performance-based vesting condition will be satisfied. The performance-based vesting condition will be deemed probable of being satisfied upon either the consummation of an acquisition or change in control or the Company’s initial public <s1>offering. As of</s1> <s2>December 31, 2025</s2> <s1>and June 30, 2026 (unaudited),</s1> <s3>no</s3> <s1>stock-based compensation expense had</s1> been recognized for the RSUs because management determined that it is not probable that the performance condition will be achieved.",
+    "zh": "在必要服务期内采用加速归属法确认。基于业绩的归属条件在以下情况下将被视为很可能得到满足：完成收购或控制权变更，或本公司首次公开<s1>发售。截至</s1><s2>2025年12月31日</s2><s1>及2026年6月30日（未经审计），</s1>由于管理层确定业绩条件的达成并非很可能，<s3>未</s3>就RSU<s1>确认任何股权激励费用</s1>。"
+   }
+  ]
+ },
+ {
+  "en": "intelligence per dollar",
+  "zh": "每美元智能",
+  "items": [
+   {
+    "id": 1258,
+    "batch": "b022",
+    "src": "We believe enterprises consistently choose the most capable and trustworthy AI systems, making our position at the frontier an important driver of our success. Our ability to rapidly grow our revenue is partially dependent on our continued delivery of more intelligent and capable models. Our experience is that as we deliver models with meaningfully improved capabilities that deliver higher intelligence per dollar spent, customers find new applications for AI across their businesses, accelerating adoption and revenue growth.",
+    "zh": "我们认为，企业始终选择能力最强、最值得信赖的AI系统，这使我们处于前沿的地位成为我们取得成功的重要驱动因素。我们快速增长收入的能力部分取决于我们能否持续推出更智能、能力更强的模型。根据我们的经验，当我们推出能力显著提升、每美元支出可带来更高智能的模型时，客户会在其业务中发现AI的新应用，从而加速采用和收入增长。"
+   }
+  ]
+ },
+ {
+  "en": "investment income",
+  "zh": "投资收益",
+  "items": [
+   {
+    "id": 2825,
+    "batch": "b041",
+    "src": "persons subject to the alternative minimum tax or Medicare contribution tax on net investment income;",
+    "zh": "须缴纳替代性最低税或净投资收入联邦医疗保险附加税的人士；"
+   }
+  ]
+ },
+ {
+  "en": "Lease liabilities",
+  "zh": "租赁负债",
+  "items": [
+   {
+    "id": 3297,
+    "batch": "b047",
+    "src": "The Company leases facilities and equipment under operating and finance leases. The Company determines whether an arrangement is or contains a lease at inception and records lease liabilities and right-of-use assets ⟪P⟫ Anthropic, PBC",
+    "zh": "本公司根据经营租赁和融资租赁租用设施及设备。本公司在合同开始时确定一项安排是否为租赁或包含租赁，并于租赁开始日在其合并资产负债表上⟪P⟫ Anthropic, PBC"
+   }
+  ]
+ },
+ {
+  "en": "Listing",
+  "zh": "上市",
+  "items": [
+   {
+    "id": 437,
+    "batch": "b004",
+    "src": "Investing in our Class A common stock involves a high degree of risk. You should carefully consider the risks and uncertainties described below, together with all of the other information in this prospectus, including the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and our consolidated financial statements and related notes, before making a decision to invest in our Class A common stock. The disclosures in this section reflect our beliefs and opinions as to matters that could materially and adversely affect us in the future, and are not representations as to whether such matters have or have not occurred previously, except as otherwise disclosed. References to past events are provided by way of example only and are not intended to be a complete listing or a representation as to their likelihood of occurring in the future. Our business, financial condition, results of operations, or prospects could also be adversely affected by risks and uncertainties not currently known to us or that we currently do not believe are material. If any of the risks actually occur, our business, financial condition, results of operations, and prospects could be adversely affected. In that event, the market price of our Class A common stock could decline, and you could lose part or all of your investment.",
+    "zh": "投资我们的A类普通股涉及高度风险。在作出投资我们A类普通股的决定前，您应审慎考虑下文所述的风险和不确定性，以及本招股说明书中的所有其他信息，包括“管理层对财务状况及经营业绩的讨论与分析”一节以及我们的合并财务报表及相关附注。本节中的披露反映我们对未来可能对我们产生重大不利影响的事项的看法和意见，除另有披露外，并不构成关于该等事项过去是否已经发生的陈述。对过往事件的提及仅作举例之用，并非意在完整列举，亦不构成对其未来发生可能性的陈述。我们的业务、财务状况、经营业绩或前景也可能受到我们目前未知的风险和不确定性，或我们目前认为不重大的风险和不确定性的不利影响。如果任何风险实际发生，我们的业务、财务状况、经营业绩及前景可能受到不利影响。在此情况下，我们A类普通股的市场价格可能下跌，您可能损失部分或全部投资。"
+   }
+  ]
+ },
+ {
+  "en": "listing standards of the Nasdaq Global Select Market",
+  "zh": "纳斯达克全球精选市场上市标准",
+  "items": [
+   {
+    "id": 2192,
+    "batch": "b034",
+    "src": "Our NGC will operate under a written charter, to be effective prior to the completion of this offering, that satisfies the applicable listing standards of the Nasdaq Global Select Market.",
+    "zh": "我们的NGC将依据一份将于本次发行完成前生效的书面章程运作，该章程符合纳斯达克全球精选市场适用的上市标准。"
+   }
+  ]
+ },
+ {
+  "en": "mission-driven",
+  "zh": "以使命为驱动的",
+  "items": [
+   {
+    "id": 1869,
+    "batch": "b029",
+    "src": "All seven of Anthropic’s co-founders remain active leaders in the organization. It is uncommon to see this level of continuity among the founding team of a technology company, including other major frontier AI labs. The continuity reflects a genuinely mission-driven and high-trust team.",
+    "zh": "Anthropic的全部七位联合创始人仍在组织中积极担任领导职务。在科技公司（包括其他主要前沿AI实验室）的创始团队中，如此高的连续性并不多见。这种连续性体现了一支真正以使命为驱动且高度互信的团队。"
+   }
+  ]
+ },
+ {
+  "en": "net cash used in operating and investing activities",
+  "zh": "经营及投资活动使用的现金净额",
+  "items": [
+   {
+    "id": 1417,
+    "batch": "b024",
+    "src": "Our increasing efforts to build out our compute and infrastructure require substantial capital expenditures and are changing the cash flow profile of our business. Whereas the compute purchased through our CSP arrangements is generally paid as the compute becomes available to us, we expect an increasing portion of our compute and infrastructure investment to take the form of capital expenditures and other commitments, including lease obligations, that require significant upfront payments well in advance of the related compute becoming operational. We expect our capital expenditures to increase significantly as we expand our build-out, and we expect these investments to result in significant net cash used in operating and investing activities for the foreseeable future. Our net cash used in these activities may increase regardless of whether our financial performance improves. The magnitude and timing of these investments are inherently uncertain and may change materially over short periods, including as a result of decisions to accelerate or expand our build-out, and such changes could rapidly and significantly affect our cash flows for a given period. In addition, these investments are subject to known trends and uncertainties that could adversely affect our results of operations. The compute and chips necessary for frontier model development are available from a limited number of suppliers and geographies and are subject to intense competition, supply constraints, and evolving export controls, and we have historically operated in a compute-constrained environment in which demand for compute has exceeded the supply available to us. In addition, certain of the CSPs and chip partners on which we rely provide us capital or credit support, serve as our infrastructure vendors, and develop and offer AI models ⟪P⟫ and services that compete with ours. These relationships could give rise to conflicts of interest that affect our access to compute, its cost, the prioritization of our workloads, or the terms on which such capital or credit support is provided. For a discussion of these and other risks, see the section titled “Risk Factors.”",
+    "zh": "我们为建设算力及基础设施而不断加大的投入需要大量资本支出，并正在改变我们业务的现金流特征。通过CSP安排购买的算力一般在该算力可供我们使用时付款，而我们预计，我们的算力及基础设施投资中将有越来越大的部分采取资本支出及其他承诺（包括租赁义务）的形式，这些承诺需要在相关算力投入运营之前很久即支付大额前期款项。我们预计，随着建设规模的扩大，我们的资本支出将大幅增加，并预计这些投资将在可预见的未来导致经营及投资活动使用大量现金净额。无论我们的财务业绩是否改善，我们在这些活动中使用的现金净额都可能增加。这些投资的规模和时间本身具有不确定性，并可能在短期内发生重大变化，包括由于加快或扩大建设的决定而发生变化，而此类变化可能迅速且显著地影响我们特定期间的现金流。此外，这些投资受到可能对我们的经营业绩产生不利影响的已知趋势和不确定性的影响。前沿模型开发所需的算力和芯片可从数量有限的供应商和地区获得，并面临激烈竞争、供应限制以及不断变化的出口管制，而且我们历来在算力受限的环境中运营，对算力的需求一直超过我们可获得的供应。此外，我们所依赖的若干CSP和芯片合作伙伴为我们提供资本或信用支持、担任我们的基础设施供应商，并开发和提供与我们相竞争的AI模型⟪P⟫及服务。这些关系可能产生利益冲突，从而影响我们获取算力的渠道、算力成本、我们工作负载的优先级，或提供此类资本或信用支持的条款。有关上述风险及其他风险的讨论，参见“风险因素”一节。"
+   }
+  ]
+ }
+]

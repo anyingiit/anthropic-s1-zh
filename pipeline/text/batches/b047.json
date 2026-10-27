@@ -1,0 +1,512 @@
+[
+{
+"id": 3296,
+"page": 358,
+"src": "The Company determines if an arrangement is a lease at inception. The Company evaluates the classification of leases at commencement and, as necessary, at modification. The Company, as the lessee, classifies leases with lease terms longer than 12 months as either operating or finance. A lease is classified as a finance lease if it meets any of the finance lease classification criteria in ASC 842 at lease commencement; all other leases are classified as operating leases. The Company’s finance leases are generally those leases that allow the Company to utilize the asset for a major part of its estimated economic life, that have discounted lease payments that are substantially all the estimated fair value of the asset, or that include a purchase option which the Company is reasonably certain to exercise."
+},
+{
+"id": 3297,
+"page": 358,
+"src": "The Company leases facilities and equipment under operating and finance leases. The Company determines whether an arrangement is or contains a lease at inception and records lease liabilities and right-of-use assets ⟪P⟫ Anthropic, PBC"
+},
+{
+"id": 3298,
+"page": 359,
+"src": "F-20"
+},
+{
+"id": 3299,
+"page": 359,
+"src": "on its consolidated balance sheets at lease commencement. Where the Company’s leases do not provide an implicit rate, the Company determines its incremental borrowing rate based on the information available at commencement date in determining the present value of lease payments. The determination of the incremental borrowing rate is based on an estimate of the Company’s unsecured borrowing rate, adjusted for tenor and collateralized security features. Lease liabilities are recognized at the present value of the future lease payments at the lease commencement date. ROU assets are measured based on the corresponding lease liability adjusted for (i) payments made to the lessor at or before the commencement date, (ii) initial direct costs incurred and (iii) tenant incentives received, incurred or payable under the lease. The Company does not assume renewals or early terminations of its leases unless it is reasonably certain to exercise these options at commencement."
+},
+{
+"id": 3300,
+"page": 359,
+"src": "Operating lease cost is recognized on a straight-line basis over the lease term. Finance lease ROU assets are amortized on a straight-line basis over the shorter of the estimated useful life of the underlying asset or, where title does not transfer at the end of the lease term and the Company is not reasonably certain to exercise a purchase option, the lease term, and are recognized within operating expenses based on the nature of the leased asset. The interest component of a finance lease is recognized using the effective interest method over the lease term and is presented separately from the amortization of the related ROU asset."
+},
+{
+"id": 3301,
+"page": 359,
+"src": "Operating lease ROU assets and operating lease liabilities are presented separately on the consolidated balance sheets. Finance lease ROU assets are included in property and equipment, net. Finance lease liabilities are included in accounts payable, accrued expenses, and other current liabilities, and in other noncurrent liabilities."
+},
+{
+"id": 3302,
+"page": 359,
+"src": "The Company’s lease agreements may contain lease and non-lease components. Non-lease components related to the asset being leased are not separated from the lease components and are accounted for as a single lease component for all existing classes of assets."
+},
+{
+"id": 3303,
+"page": 359,
+"src": "The Company made an accounting policy election for lease agreements with a term of 12 months or less and does not recognize ROU assets and lease liabilities in respect of those agreements. Any payments related to short-term leases are expensed as incurred."
+},
+{
+"id": 3304,
+"page": 359,
+"src": "Variable lease payments are expensed as incurred and are mainly composed of utilities, common area maintenance, and other operating expenses."
+},
+{
+"id": 3305,
+"page": 359,
+"src": "Similar to other long-lived assets discussed above, management assesses ROU assets for impairment whenever events or changes in circumstances indicate that the carrying amount of such assets may not be recoverable. Finance lease ROU assets are assessed for impairment together with the Company’s other property and equipment. For leased assets, such circumstances would include the decision to enter into a sublease for which estimated cash flows do not fully cover the costs of the associated lease."
+},
+{
+"id": 3306,
+"page": 359,
+"src": "Revenue Recognition"
+},
+{
+"id": 3307,
+"page": 359,
+"src": "The Company generates revenue from customers, including enterprises and <s1>prosumers</s1>, utilizing its intelligence service, which enables customers to submit text, documents, and other materials (“Prompts”), and receive AI-generated results (“Results”) from its proprietary Claude model family. Prompts and Results are measured in the number of tokens consumed. The Company provides the intelligence service through its web, mobile, and desktop interfaces and APIs as well as through <s1>CSP marketplaces</s1> that distribute the intelligence service to the Company’s customers. The intelligence service is not available for on-premise download or hosting by customers."
+},
+{
+"id": 3308,
+"page": 359,
+"src": "The Company accounts for revenue under ASC 606, <s1>Revenue from Contracts with Customers</s1>. Revenue is recognized based on the amount of consideration the Company expects to receive when the Company provides its intelligence service to customers. Revenue excludes amounts collected on behalf of third parties, such as sales and indirect taxes, as well as estimated concessions, credits, and refunds."
+},
+{
+"id": 3309,
+"page": 359,
+"src": "The Company’s intelligence service is provided on a consumption or subscription basis. Revenue is recognized when customers use the Company’s intelligence service, based on the quantity of tokens consumed. Intelligence service provided on a subscription basis is subject <s1>to usage</s1> limits that reset over short periods, which results in revenue being recognized ratably over the subscription period, which is generally 12 months or less. Payment terms vary by customer and sales channel but are generally less than 60 days. Subscription fees are generally prepaid. Certain enterprise contracts may include minimum spend commitments."
+},
+{
+"id": 3310,
+"page": 360,
+"src": "F-21"
+},
+{
+"id": 3311,
+"page": 360,
+"src": "When the Company utilizes CSP marketplaces that distribute the intelligence service to customers, the customer receives the same intelligence service as is available through its web, mobile, and desktop interfaces and APIs, and the intelligence service represents a single promise in customer contracts. In these arrangements, the Company is the principal and recognizes revenue on a gross basis because the Company has a direct contractual relationship with customers, is primarily responsible for providing the intelligence service to customers, and establishes pricing. The CSPs in these arrangements do not obtain control of the Company’s intelligence service at any point prior to transfer to the customer."
+},
+{
+"id": 3312,
+"page": 360,
+"src": "Deferred Revenue"
+},
+{
+"id": 3313,
+"page": 360,
+"src": "Deferred revenue consists of amounts billed or received in advance of the Company satisfying its performance obligations, and is recognized as revenue as services are delivered to customers. Deferred revenue relates primarily to subscriptions that are subject to usage limits that reset over short periods, which results in revenue being recognized ratably over the subscription period, which is generally 12 months or less."
+},
+{
+"id": 3314,
+"page": 360,
+"src": "Compute and infrastructure expenses primarily consist of costs attributable to operating the Company’s technology infrastructure, which supports the full range of workloads for the Company’s models, including research, model development, serving customers, and internal usage of Claude. These costs primarily consist of cloud compute fees paid to CSPs under committed and on-demand arrangements, including storage, networking and connectivity, and related support costs, infrastructure costs associated with serving customer workloads through partner channels, colocation facility costs, equipment leases and committed power costs associated with the Company’s data center operations, and third-party application infrastructure software costs directly related to the Company’s compute operations."
+},
+{
+"id": 3315,
+"page": 360,
+"src": "Personnel expenses primarily consist of stock-based compensation, including expense related to stock options, restricted stock units (“RSUs”), and restricted stock awards, cash compensation, including base salaries and bonuses, employee benefits, including health and welfare benefits, and employer payroll taxes."
+},
+{
+"id": 3316,
+"page": 360,
+"src": "Bartz settlement consists of the charge the Company recorded in 2025 to settle the Bartz copyright infringement suit. Refer to Note 13 for further information."
+},
+{
+"id": 3317,
+"page": 360,
+"src": "Sales, marketing, and partnerships expenses primarily consist of channel partner costs and marketing and advertising costs, including media and public relations spend."
+},
+{
+"id": 3318,
+"page": 360,
+"src": "Advertising costs are expensed as incurred. Advertising expenses were <s1>$33 million</s1> and <s1>$147 million</s1> for the years ended <s1>December 31, 2024</s1> and <s1>2025</s1>, respectively. Advertising expenses incurred in <s1>2023</s1> were <s1>not material</s1>."
+},
+{
+"id": 3319,
+"page": 360,
+"src": "Other operating and administrative expenses primarily consist of charitable donations expense related to the Company’s donation matching program, vendor costs related to data quality and performance evaluation services, information technology and cloud software costs, payment processing and platform fees, facility and occupancy costs, non-income taxes, professional services costs, bad debt expense, and depreciation and amortization related to non-data center assets."
+},
+{
+"id": 3320,
+"page": 360,
+"src": "The Company’s equity incentive plan provides for the granting of stock options, RSUs, and restricted stock awards to employees, consultants, officers, and directors. The Company measures compensation cost for stock-based awards at grant-date fair value and recognizes it over the requisite service period. The Company accounts ⟪P⟫ Anthropic, PBC"
+},
+{
+"id": 3321,
+"page": 361,
+"src": "F-22"
+},
+{
+"id": 3322,
+"page": 361,
+"src": "for forfeitures when they occur. The fair value of stock-based awards, granted or modified, is determined on the grant date (or modification or acquisition dates, if applicable) using appropriate valuation techniques. Stock-based compensation is included within personnel expenses in the consolidated statements of operations. The Company incurred stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively. The Company incurred stock-based compensation expense of $286 million and $2.2 billion for the six months ended June 30, 2025 and 2026 (unaudited), respectively. The tax benefits recognized in the consolidated statements of operations for stock-based compensation arrangements were not material during the years ended December 31, 2023, 2024, and 2025 and during the six months ended June 30, 2025 and 2026 (unaudited)."
+},
+{
+"id": 3323,
+"page": 361,
+"src": "Stock-based compensation expense is recognized on a straight-line basis over the period during which an employee is required to provide services in exchange for the award (generally the vesting period of the award). The Company determines the fair value of stock options on the date of grant using the Black-Scholes-Merton option pricing model which is impacted by the estimated fair value of the Company’s common stock, as well as changes in assumptions regarding a number of highly complex and subjective variables. These variables are summarized as follows:"
+},
+{
+"id": 3324,
+"page": 361,
+"src": "<s1>Fair value of common stock</s1> – Until the Company’s common stock is publicly traded, the Company must estimate the fair value of common stock. The Company’s board of directors (the “Board”) considers numerous objective and subjective factors to determine the fair value of the Company’s common stock including: contemporaneous third-party valuations of the Company’s common stock, price paid by investors for the Company’s common and redeemable convertible preferred stock, actual and forecasted operating and financial performance, market conditions, performance of comparable publicly traded companies, developments and milestones within the Company, the rights, preferences, and privileges of the Company’s common and redeemable convertible preferred stock, and the likelihood and timing of achieving a liquidity event, among other factors."
+},
+{
+"id": 3325,
+"page": 361,
+"src": "<s1>Expected volatility</s1> – Expected volatility is a measure of the amount by which the stock price is expected to fluctuate. Since the Company has no trading history of its common stock, it estimates the expected volatility of its underlying common stock as of the grant date of its stock options by taking the weighted-average historical volatility of a group of comparable publicly traded companies over a period equal to the expected life of the options."
+},
+{
+"id": 3326,
+"page": 361,
+"src": "<s1>Expected term</s1> – Expected term represents the period over which the Company anticipates stock-based awards to be outstanding. The Company estimates the expected term based on the options’ vesting term and contractual terms, such that the expected life is equal to the average of the stock-based award’s weighted-average vesting period and its contractual term."
+},
+{
+"id": 3327,
+"page": 361,
+"src": "<s1>Risk-free interest rate</s1> – The risk-free interest rate used is based on the implied yield in effect at the time of grant of U.S. Treasury securities with maturities similar to the expected term of the stock options."
+},
+{
+"id": 3328,
+"page": 361,
+"src": "<s1>Expected dividend yield</s1> – The expected dividend yield is zero, as the Company has never declared or paid any dividends and has no current plans to do so."
+},
+{
+"id": 3329,
+"page": 361,
+"src": "Restricted Stock Units"
+},
+{
+"id": 3330,
+"page": 361,
+"src": "The Company measures and recognizes stock-based compensation expense for RSUs based on the estimated fair value of the underlying common stock on the date of grant. The Company’s RSUs vest upon the satisfaction of both service and performance conditions. The service condition for these awards is generally satisfied over a four-year vesting period. The performance condition is satisfied upon the occurrence of either (i) a qualifying change in control of the Company or (ii) a listing of the Company’s equity securities on an established securities market (including through a traditional public offering, direct listing, or business combination with a special purpose acquisition company), in each case, on or before the seventh anniversary of the grant date, as further defined in such RSU agreements. If the performance condition is not satisfied within seven years of the grant date, all unvested RSUs are forfeited. Compensation cost related to these RSUs must be recognized over the ⟪P⟫ Anthropic, PBC"
+},
+{
+"id": 3331,
+"page": 362,
+"src": "F-23"
+},
+{
+"id": 3332,
+"page": 362,
+"src": "requisite service period using the accelerated attribution method, if it is probable that the performance-based vesting condition will be satisfied. The performance-based vesting condition will be deemed probable of being satisfied upon either the consummation of an acquisition or change in control or the Company’s initial public <s1>offering. As of</s1> <s2>December 31, 2025</s2> <s1>and June 30, 2026 (unaudited),</s1> <s3>no</s3> <s1>stock-based compensation expense had</s1> been recognized for the RSUs because management determined that it is not probable that the performance condition will be achieved."
+},
+{
+"id": 3333,
+"page": 362,
+"src": "Redeemable Convertible Preferred Stock"
+},
+{
+"id": 3334,
+"page": 362,
+"src": "The Company records shares of redeemable convertible preferred stock at their respective fair values on the dates of issuance, net of issuance costs. The redeemable convertible preferred stock is recorded outside of permanent equity because it is not mandatorily redeemable and redemption is contingent upon the occurrence of certain deemed liquidation events that are not solely within the Company’s control. The Company has not adjusted the carrying values of the redeemable convertible preferred stock to the liquidation preferences of such shares because it is not probable that a deemed liquidation event would occur that would obligate the Company to pay the liquidation preferences to holders of shares of redeemable convertible preferred stock. Subsequent adjustments of the carrying values to the liquidation preferences will be made only when it becomes probable that such a deemed liquidation event will occur."
+},
+{
+"id": 3335,
+"page": 362,
+"src": "Foreign Currency"
+},
+{
+"id": 3336,
+"page": 362,
+"src": "The functional currencies of the Company’s foreign subsidiaries are the local currency or the U.S. dollar depending on the nature of the subsidiaries’ activities. Monetary assets and liabilities, and transactions denominated in currencies other than the functional currency are remeasured to the functional currency at the exchange rate in effect at the end of the period and are recorded in the current period consolidated statements of operations. Gains and losses resulting from remeasurement are recorded in foreign exchange gains (losses), net within other income (expense), net in the consolidated statements of operations. Subsidiary assets and liabilities with non-U.S. dollar functional currencies are translated at the month-end rate, retained earnings and other equity items are translated at historical rates, and revenue and expenses are translated at average exchange rates during the year. Cumulative translation adjustments are recorded within accumulated other comprehensive income (loss), a separate component of total stockholders’ deficit in the Company’s consolidated balance sheets."
+},
+{
+"id": 3337,
+"page": 362,
+"src": "The Company is periodically involved in various legal claims, proceedings and other regulatory and administrative proceedings that may arise in the ordinary course of business. Certain of these matters may include speculative claims for substantial or indeterminate amounts of damages. The Company routinely reviews the status of each significant matter and assesses its potential financial exposure. The Company records a liability when it believes that it is both probable that a loss has been incurred and the amount can be reasonably estimated. If the Company determines that a loss is reasonably possible and the loss or range of loss can be reasonably estimated, the Company discloses the possible loss in the consolidated financial statements."
+},
+{
+"id": 3338,
+"page": 362,
+"src": "Because of inherent uncertainties related to these legal matters, significant judgment is required to determine both the probability and the estimated amount of loss. These estimates have been based on the Company’s assessment of the facts and circumstances at each balance sheet date and are subject to change based on new information and future events. As additional information becomes available, the Company reassesses its potential liability and may <s1>revise</s1> its estimates. If one or more matters were resolved against the Company for amounts in excess of management’s expectations, the Company’s results of operations and financial condition, including in a particular reporting period in which any such outcome becomes probable and estimable, could be materially adversely affected."
+},
+{
+"id": 3339,
+"page": 362,
+"src": "Share Repurchase"
+},
+{
+"id": 3340,
+"page": 362,
+"src": "Share repurchases are recorded on the trade date. When shares are immediately retired, the value of repurchased shares is deducted from stockholders’ deficit through common stock with the excess over par value recorded to accumulated deficit."
+},
+{
+"id": 3341,
+"page": 363,
+"src": "F-24"
+},
+{
+"id": 3342,
+"page": 363,
+"src": "The Company uses the asset and liability method to account for income taxes. Current income tax expense or benefit represents the amount of income taxes expected to be payable or refundable for the current year. Under this method, deferred income tax assets and liabilities are determined based on differences between the financial statement reporting and tax bases of assets and liabilities and net operating loss and credit carryforwards. Deferred tax assets and liabilities are measured using enacted tax rates applied to taxable income in the years in which those temporary differences are expected to be recovered or settled. Valuation allowances are established when necessary to reduce deferred tax assets to the amounts that are more-likely-than-not expected to be realized based on the weighting of positive and negative evidence. Future realization of deferred tax assets ultimately depends on the existence of sufficient taxable income of the appropriate character (for example, ordinary income or capital gain) within the carryback or carryforward periods available under the applicable tax law. The Company regularly reviews the deferred tax assets for recoverability based on historical taxable income, projected future taxable income, the expected timing of the reversals of existing temporary differences and tax planning strategies. The Company’s judgment regarding future profitability may change due to many factors, including future market conditions and the ability to successfully execute the business plans and/or tax planning strategies. Should there be a change in the ability to recover deferred tax assets, the Company’s income tax provision would increase or decrease in the period in which the assessment is changed. The Company treats Net CFC Tested Income (formerly referred to as Global Intangible Low-Taxed Income or “GILTI”) as a period cost."
+},
+{
+"id": 3343,
+"page": 363,
+"src": "The Company accounts for uncertain tax positions in accordance with ASC 740-10, <s1>Accounting for Uncertainty in Income Taxes</s1>. The Company recognizes the tax effects of an uncertain tax position only if such position is more likely than not to be sustained based solely on its technical merits as of the reporting date and only in an amount more likely than not to be sustained upon review by the tax authorities. The Company recognizes accrued interest and penalties related to unrecognized tax benefits in the provision for income taxes in the consolidated statements of operations."
+},
+{
+"id": 3344,
+"page": 363,
+"src": "Net Loss per Share"
+},
+{
+"id": 3345,
+"page": 363,
+"src": "Basic and diluted net loss per share attributable to common stockholders is computed in conformity with the two-class method required for participating securities. The two-class method requires income available to common stockholders for the period to be allocated between common stock and participating securities based upon their respective rights to receive dividends as if all income for the period had been distributed."
+},
+{
+"id": 3346,
+"page": 363,
+"src": "The Company considers all series of its redeemable convertible preferred stock to be participating securities as the holders of such stock have the right to participate on a pari passu basis in any distributions to common stockholders."
+},
+{
+"id": 3347,
+"page": 363,
+"src": "The holders of the redeemable convertible preferred stock would be entitled to dividends in preference to common stockholders, at specified rates, if declared. Any remaining dividend amounts would then be distributed to the holders of common stock, restricted common stock, and the holders of the redeemable convertible preferred stock on a pro-rata basis assuming conversion of all redeemable convertible preferred stock into common stock. These participating securities do not contractually require the holders of such shares to participate in the Company’s losses. As such, net losses for the periods presented were not allocated to the Company’s participating securities."
+},
+{
+"id": 3348,
+"page": 363,
+"src": "Basic net loss per share is computed by dividing the net loss attributable to common stockholders by the weighted-average number of shares of common stock outstanding during the period, less shares subject to repurchase. The diluted net loss per share is computed by giving effect to all potentially dilutive securities outstanding for the period using the treasury stock method or the if-converted method if the effect is dilutive. For periods in which the Company reports net losses, diluted net loss per share is the same as basic net loss per share, because all potentially dilutive securities are anti-dilutive."
+},
+{
+"id": 3349,
+"page": 363,
+"src": "Recently Adopted Accounting Pronouncements"
+},
+{
+"id": 3350,
+"page": 363,
+"src": "In November 2023, the Financial Accounting Standards Board (“FASB”) issued Accounting Standards Update (“ASU”) 2023-07, <s1>Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures</s1> (“ASU ⟪P⟫ Anthropic, PBC"
+},
+{
+"id": 3351,
+"page": 364,
+"src": "F-25"
+},
+{
+"id": 3352,
+"page": 364,
+"src": "2023-07”), which requires disclosure of incremental segment information on an annual and interim basis, primarily through enhanced disclosures of segment expenses. This guidance is effective for the annual periods beginning after December 15, 2023, and for interim periods beginning after December 15, 2024 with early adoption permitted. The Company adopted ASU 2023-07, effective on January 1, 2024, applying the guidance on a retrospective basis. Refer to <s1>Note 14</s1> for further information."
+},
+{
+"id": 3353,
+"page": 364,
+"src": "In December 2023, the FASB issued ASU 2023-09, <s1>Income Taxes (Topic 740): Improvements to Income Tax Disclosures</s1> (“ASU 2023-09”)<s1>.</s1> ASU 2023-09 requires disaggregated information about a reporting entity’s effective tax rate reconciliation as well as information on income taxes paid. The updates in this ASU are effective for annual periods beginning after December 15, 2024. Early adoption is permitted. The Company adopted ASU 2023-09, effective on January 1, 2025, applying guidance on a prospective basis. Refer to <s2>Note 11</s2> for further information."
+},
+{
+"id": 3354,
+"page": 364,
+"src": "In July 2025, the FASB issued ASU 2025-05, <s1>Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets</s1> (“ASU 2025-05”). ASU 2025-05 provides all entities with a practical expedient when estimating expected credit losses for current accounts receivable and current contract assets arising from transactions accounted for under <s2>ASC 606</s2>. All entities may elect a practical expedient that assumes that current conditions as of the balance sheet date do not change for the remaining life of the asset. The amendments in this ASU will be effective for annual reporting periods beginning after December 15, 2025, and interim reporting periods within those annual reporting periods. Early adoption is permitted in both interim and annual reporting periods in which financial statements have not yet been issued or made available for issuance. The Company early adopted ASU 2025-05, effective January 1, 2025, electing the practical expedient and applying the guidance prospectively. This ASU did not have a significant impact to the Company’s consolidated financial statements."
+},
+{
+"id": 3355,
+"page": 364,
+"src": "In September 2025, the FASB issued ASU 2025-06, <s1>Intangibles—Goodwill and Other—Internal-Use Software (Subtopic 350-40): Targeted Improvements to the Accounting for Internal-Use Software</s1> (“ASU 2025-06”). ASU 2025-06 modernizes the guidance for costs incurred in connection with internal-use software by removing references to prescriptive development stages. Under ASU 2025-06, an entity may begin capitalizing internal-use software costs when (a) management, with the relevant authority, implicitly or explicitly authorizes and commits to funding a computer software project and (b) it is probable that the project will be completed and the software will be used to perform the function intended (the “probable-to-complete recognition threshold”). ASU 2025-06 is effective for annual reporting periods beginning after December 15, 2027, and interim periods within those annual reporting periods; early adoption is permitted. The ASU may be adopted prospectively, retrospectively, or via a modified prospective transition. The Company early adopted ASU 2025-06, effective January 1, 2025, applying the guidance on a prospective basis. This ASU did not have a significant impact to the Company’s consolidated financial statements."
+},
+{
+"id": 3356,
+"page": 364,
+"src": "Recently Issued Accounting Pronouncements Not Yet Adopted"
+},
+{
+"id": 3357,
+"page": 364,
+"src": "In November 2024, the FASB issued ASU 2024-03, <s1>Disaggregation of Income Statement Expenses (Subtopic 220-40</s1>) (“ASU 2024-03”), and in January 2025, the FASB issued ASU 2025-01, <s1>Income Statement-Reporting Comprehensive Income-Expense Disaggregation Disclosures (Subtopic 220-40): Clarifying the Effective Date</s1> (“ASU 2025-01”). ASU 2024-03 requires enhanced disclosure in the notes to the financial statements regarding the disaggregation of certain costs and expenses. ASU 2024-03, as clarified by ASU 2025-01, is effective for annual reporting periods beginning after December 15, 2026, and interim reporting periods within annual reporting periods beginning after December 15, 2027. Early adoption is permitted. Upon adoption, the guidance can be applied either prospectively or retrospectively. The Company is currently evaluating the impact of the new standard on the Company’s consolidated financial statements."
+},
+{
+"id": 3358,
+"page": 364,
+"src": "There are other new accounting pronouncements issued by the FASB that the Company has adopted or will adopt, as applicable, and the Company does not believe any of these accounting pronouncements have had, or will have, a material impact on its consolidated financial statements or disclosures."
+},
+{
+"id": 3359,
+"page": 365,
+"src": "F-26"
+},
+{
+"id": 3360,
+"page": 365,
+"src": "2. Revenue"
+},
+{
+"id": 3361,
+"page": 365,
+"src": "The following table presents revenue by geographical region, determined by the billing address of the customer (in millions):"
+},
+{
+"id": 3362,
+"page": 365,
+"src": "The following table presents consumption-based and subscription-based revenue (in millions):"
+},
+{
+"id": 3363,
+"page": 365,
+"src": "Significant changes in the deferred revenue balance are as follows <s1>(in millions):</s1>"
+},
+{
+"id": 3364,
+"page": 365,
+"src": "Remaining Performance Obligations"
+},
+{
+"id": 3365,
+"page": 365,
+"src": "Remaining performance obligations represent deferred revenue and amounts that will be recognized as revenue in future periods for arrangements with non-cancelable commitments. As of <s1>June 30, 2026</s1> (unaudited), remaining performance obligations amounted to <s1>$10.8 billion</s1>. The Company expects to recognize <s1>approximately 75%</s1> (unaudited) of this amount as revenue over the next 12 months and the remainder thereafter. The amount and timing of revenue recognition is driven by customer usage and the Company’s performance in accordance with contractual terms."
+},
+{
+"id": 3366,
+"page": 365,
+"src": "United States"
+},
+{
+"id": 3367,
+"page": 365,
+"src": "International"
+},
+{
+"id": 3368,
+"page": 365,
+"src": "Consumption-based"
+},
+{
+"id": 3369,
+"page": 365,
+"src": "Subscription-based"
+},
+{
+"id": 3370,
+"page": 365,
+"src": "Revenue recognized from deferred revenue at the beginning of the period"
+},
+{
+"id": 3371,
+"page": 365,
+"src": "Amounts billed or received in advance and not recognized as revenue and other"
+},
+{
+"id": 3372,
+"page": 365,
+"src": "Revenue recognized from deferred revenue at the beginning of the period (unaudited)"
+},
+{
+"id": 3373,
+"page": 365,
+"src": "Amounts billed or received in advance and not recognized as revenue and other (unaudited)"
+},
+{
+"id": 3374,
+"page": 366,
+"src": "F-27"
+},
+{
+"id": 3375,
+"page": 366,
+"src": "3. Investments"
+},
+{
+"id": 3376,
+"page": 366,
+"src": "Cash Equivalents and Short-Term Investments"
+},
+{
+"id": 3377,
+"page": 366,
+"src": "The amortized cost, gross unrealized gains and losses, and fair value of the Company’s cash equivalents and short-term investments by major security type as of December 31, 2024 and 2025 and June 30, 2026 (unaudited) consisted of the following (in millions):"
+},
+{
+"id": 3378,
+"page": 366,
+"src": "Amortized cost and fair value balances exclude accrued interest receivable of $16 million and $123 million as of December 31, 2025 and June 30, 2026 (unaudited), respectively, which was included in prepaid expenses and other current assets on the consolidated balance sheets. The Company did not have an accrued interest ⟪P⟫ Anthropic, PBC"
+},
+{
+"id": 3379,
+"page": 366,
+"src": "As of December 31, 2024"
+},
+{
+"id": 3380,
+"page": 366,
+"src": "Amortized Cost"
+},
+{
+"id": 3381,
+"page": 366,
+"src": "Gross Unrealized Gains"
+},
+{
+"id": 3382,
+"page": 366,
+"src": "Gross Unrealized Losses"
+},
+{
+"id": 3383,
+"page": 366,
+"src": "Fair Value"
+},
+{
+"id": 3384,
+"page": 366,
+"src": "Cash equivalents:"
+},
+{
+"id": 3385,
+"page": 366,
+"src": "Money market funds"
+},
+{
+"id": 3386,
+"page": 366,
+"src": "Total cash equivalents"
+},
+{
+"id": 3387,
+"page": 366,
+"src": "As of December 31, 2025"
+},
+{
+"id": 3388,
+"page": 366,
+"src": "Corporate debt securities"
+},
+{
+"id": 3389,
+"page": 366,
+"src": "Short-term investments:"
+},
+{
+"id": 3390,
+"page": 366,
+"src": "Commercial paper"
+},
+{
+"id": 3391,
+"page": 366,
+"src": "U.S. Treasury and agency securities"
+},
+{
+"id": 3392,
+"page": 366,
+"src": "Total short-term investments"
+},
+{
+"id": 3393,
+"page": 366,
+"src": "Municipal securities"
+},
+{
+"id": 3394,
+"page": 367,
+"src": "F-28"
+},
+{
+"id": 3395,
+"page": 367,
+"src": "receivable as of December 31, 2024. The Company does not measure an allowance for credit losses on accrued interest receivable, as any uncollectible accrued interest is written off in a timely manner."
+},
+{
+"id": 3396,
+"page": 367,
+"src": "The contractual maturities of cash equivalents and short-term investments are as follows (in millions):"
+},
+{
+"id": 3397,
+"page": 367,
+"src": "Actual maturities may differ from contractual maturities because borrowers may have the right to call or prepay obligations with or without call or prepayment penalties."
+}
+]

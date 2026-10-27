@@ -1,0 +1,29 @@
+{
+ "w": 1700,
+ "h": 2200,
+ "blocks": [
+  {
+   "bbox": [
+    164,
+    515,
+    1560,
+    860
+   ],
+   "en": "MD&A",
+   "zh": "管理层对财务状况及\n经营业绩的讨论与分析",
+   "font": "sans",
+   "size": 128,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.32,
+   "bg": "#f1eee7",
+   "pad": 10,
+   "italic": false,
+   "size_fit": 128,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

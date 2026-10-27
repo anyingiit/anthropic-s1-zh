@@ -1,0 +1,162 @@
+[
+{
+"id": 870,
+"page": 100,
+"src": "Although we have dedicated significant resources designed to identify and address these security risks, we cannot guarantee that our security measures will be effective or that our recovery protocols, backup, and other systems will be sufficient. Even where we detect an incident, our response may prove inadequate, including if we misjudge its severity, respond too slowly, or fail to fully remediate the underlying cause. In addition, incidents that appear minor when they occur may later prove significant when considered together with other incidents or with information learned afterward, and a series of related incidents, none of which is material on its own, could prove material in the aggregate. We continue to devote significant resources to protect against security breaches and other incidents, and we may need to devote significant resources in the future to mitigate and address problems caused by breaches and other incidents, which may divert resources from the growth and expansion of our business."
+},
+{
+"id": 871,
+"page": 100,
+"src": "Any actual or perceived security breach or other incident experienced by us or third parties with whom we do business, particularly our CSPs, could damage our reputation and brand, cause our business to suffer, require us to expend significant capital and other resources, cause us to incur increasing costs, including costs to deploy additional personnel and protection technologies, train employees, and engage third-party experts and consultants, expose us to litigation or regulatory action, cause us to violate applicable privacy, data protection, security, and other laws and regulations, subject us to adverse publicity and a loss of confidence in our security measures, and cause us to incur significant fines, penalties, and other liability exposure, which could adversely affect our business, financial condition, and results of operations. We have taken steps to limit our liability for certain incidents, for example through warranty disclaimers and limitations of liability in our terms of service, but those contractual protections may not be upheld, or may not apply to certain claims, or may otherwise be insufficient to limit our liability exposure under applicable law."
+},
+{
+"id": 872,
+"page": 100,
+"src": "In the EU, we face increasingly stringent regulatory reporting obligations for cybersecurity and AI-related incidents. Under the GDPR, we must notify the competent regulators about incidents that involve personal data and are likely to result in a risk to the rights and freedoms of individuals. Similarly, the EU Network and Information Security Directive 2022/2555 (“NIS2”) requires us to notify the competent authorities of any significant cybersecurity incident through a staged process. In addition, the EU AI Act requires providers of general-purpose AI models with systemic risk to keep track of, document, and report serious incidents without undue delay to the AI Office and competent authorities. Going forward, providers and deployers of high-risk AI systems, as defined under the EU AI Act, will also have to report serious incidents or malfunctions without undue delay in certain circumstances."
+},
+{
+"id": 873,
+"page": 100,
+"src": "In the United States, companies are increasingly subject to analogous incident reporting obligations, including under federal and state data breach notification laws, such as the New York Stop Hacks and Improve Electronic Data Security (SHIELD) Act. In addition, certain U.S. states have adopted incident reporting laws specific to frontier model providers, such as the New York Responsible AI Safety and Education Act (RAISE Act) and the California Transparency in Frontier Artificial Intelligence Act. These frameworks create heightened compliance and liability exposure in case of delayed, incomplete, or inaccurate incident disclosures."
+},
+{
+"id": 874,
+"page": 101,
+"src": "While we currently maintain insurance that may cover certain costs, liabilities, and other losses in connection with security breaches and other incidents, the insurance market for such losses is continuously evolving, and we may be unable to obtain coverage for certain cybersecurity-related or data-related liabilities on commercially reasonable terms, or at all, leaving us exposed to potentially significant uninsured losses. Furthermore, there can be no guarantee that the insurance coverage we do maintain will be adequate to compensate us for the potential losses, or that any insurance claims we submit will be covered, paid in a timely manner, or paid at all by our insurance carrier or carriers."
+},
+{
+"id": 875,
+"page": 101,
+"src": "We employ automated data collection across the web and use other methods to collect data for training our AI models, and such activities may subject us to liability or limit our ability to use the collected data, which may adversely affect our business, financial condition, or results of operations."
+},
+{
+"id": 876,
+"page": 101,
+"src": "We collect and use various data sources to train our AI models, including publicly available information from the internet, datasets licensed or commissioned from third parties, and synthetic data generated by our own models. We use such data across the stages of model development, including pre-training and post-training. To collect publicly available information, we utilize web scraping or web crawling techniques, book scanning, and other methods. While we take steps designed to ensure that our activities comply with applicable law, applicable robots.txt notices, and relevant technical measures such as paywalls or logins, our efforts may not always be successful. Further, we may not be able to verify whether information collected using such techniques is protected under privacy, copyright, or other intellectual property laws in certain cases, and our use of any such protected information may subject us to additional liability for intellectual property infringement or privacy violations. More broadly, inadequate documentation of training data sources, provenance, or chain of custody could create legal exposure, complicate our ability to respond to regulatory inquiries or litigation discovery requests, or raise concerns during due diligence by investors, partners, or potential acquirers that could adversely affect our strategic transactions or business relationships."
+},
+{
+"id": 877,
+"page": 101,
+"src": "Our data collection activities have in the past resulted, are presently the subject of, and may in the future result in litigation or other actions filed or instituted against us, alleging that our scraping, web crawling, and other techniques to collect data violate the law. For example, Reddit, Inc. has filed suit against us, captioned <s1>Reddit, Inc. v. Anthropic PBC</s1>, alleging we improperly accessed posts stored on Reddit, Inc.’s platform in violation of its legal rights. <s2>On July 3, 2025, we filed a notice of removal of the case to federal court. The case was remanded to state court on March 30, 2026.</s2> The lawsuit is currently pending, and we continue to defend ourselves against the allegations."
+},
+{
+"id": 878,
+"page": 101,
+"src": "The costs of defending against such litigation, regardless of merit, are considerable, and such litigation may divert management and key personnel’s attention and resources, which may seriously harm our business, financial condition, and results of operations. Claims of allegedly illegal scraping and web crawling techniques may be extremely broad, and it may not be possible for us to conduct our business in such a way as to avoid all such claims."
+},
+{
+"id": 879,
+"page": 101,
+"src": "We may be required to settle such litigation on terms that are unfavorable to us. For example, a settlement may require us to discontinue such allegedly illegal practices, preclude us from using certain scraping and web crawling techniques, and/or require us to develop alternative technology or practices. The development of alternative technology or practices would require significant effort and expense or may not be successful."
+},
+{
+"id": 880,
+"page": 101,
+"src": "Similarly, if any litigation to which we may be a party fails to settle and we go to trial, we may be subject to an unfavorable judgment which may not be reversible upon appeal. The terms of a judgment may require us to cease some or all of our operations or require the payment of substantial amounts. Any of these events could cause our business, financial condition, and results of operations to be adversely affected as a result."
+},
+{
+"id": 881,
+"page": 102,
+"src": "We collect, integrate, and analyze data via agreements from multiple sources, including data provided by our customers and users and data sourced from third parties under contractual arrangements, and such activities may subject us to liability or limit our ability to use the collected data, which may adversely affect our business, financial condition, or results of operations."
+},
+{
+"id": 882,
+"page": 102,
+"src": "If we or the customers, users, or third parties from which we source data lack sufficient rights to collect, use, process, share, or analyze certain third-party data—including for training or improving analytical or AI models —we could be subject to legal claims, regulatory scrutiny, or contractual liability. Such claims could require us to limit functionality, segregate data, or retrain models, and could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 883,
+"page": 102,
+"src": "The costs of defending against such litigation, regardless of merit, are considerable, and such litigation may divert management and key personnel’s attention and resources, which may adversely affect our business, financial condition, and results of operations. Claims of misappropriation, misuse, infringement, privacy violations, or other violations of intellectual property or contractual rights, as well as other claims related to using particular data, may be extremely broad, and as such, it is likely we will face certain claims in the ordinary course of business."
+},
+{
+"id": 884,
+"page": 102,
+"src": "We have been, are currently defending against, and may in the future be, subject to intellectual property rights claims by third parties, which are extremely costly to defend, may require us to pay significant damages and may limit our ability to use certain technologies, which may adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 885,
+"page": 102,
+"src": "There is considerable intellectual property development activity in our industry. Our competitors, as well as a number of other entities, including non-practicing entities and individuals, may own or claim to own intellectual property rights relating to our industry or our <s1>technology</s1>. As we face increasing competition and our public profile increases, <s1>the possibility of intellectual property rights claims against us may also increase.</s1>"
+},
+{
+"id": 886,
+"page": 102,
+"src": "To train our models, we use material from many sources, some of which may include third-party copyrighted content or trademarks. Regardless of whether the material is copyrighted or the trademarks are registered, parties who own the rights to that content or those trademarks, or distribute that content, may attempt to sue us based on intellectual property infringement or other theories. We also face claims that outputs generated by our models infringe, or facilitate infringement of, third-party works. Lawsuits asserting such claims have been filed, are pending, and may be filed in the future in the United States and internationally. For example, in September 2025, we reached an agreement to settle a copyright infringement class action, captioned <s1>Bartz, et al. v. Anthropic PBC</s1> (“Bartz”), for $1.5 billion, which was approved by the district court in July 2026. As additional examples, various publishers have filed suit against us alleging copyright infringement of song lyrics and unlawful removal of copyright management information in the cases captioned <s1>Concord Music Group, Inc., et al. v. Anthropic PBC</s1>, <s1>Concord Music Group, Inc., et al. v. Anthropic PBC et al.</s1>, <s1>BMG Rights Management (US) LLC v. Anthropic PBC</s1>, <s1>Round Hill Music LP, et al. v. Anthropic PBC, Sony Music Publishing (US) LLC v. Anthropic PBC et al.,</s1> and others. Similarly, a third party alleges we accessed and reproduced posts stored on the third party’s platform in violation of its legal rights and has filed suit against us, captioned <s1>Reddit, Inc. v. Anthropic PBC</s1>. The possibility of statutory damages under some intellectual property legal frameworks creates additional risk for us. We are vigorously defending ourselves in these pending lawsuits and believe we have meritorious defenses, though these lawsuits address novel issues and areas of law that make the results uncertain."
+},
+{
+"id": 887,
+"page": 102,
+"src": "We also face patent infringement claims, which may seek substantial damages or injunctive relief limiting our ability to use certain technologies, and we expect such claims may increasingly be asserted as our public profile grows. Moreover, certain of our competitors hold substantially larger patent portfolios than we do, which they could assert against us and which may limit our ability to obtain effective cross-licenses or to counter such assertions with our own patent rights."
+},
+{
+"id": 888,
+"page": 102,
+"src": "The costs of defending against such litigation, regardless of merit, are considerable, and such litigation may divert management and key personnel’s attention and resources, which may adversely affect our business, financial condition, and results of operations. Claims of misappropriation, misuse, infringement, or other ⟪P⟫ violations of intellectual property rights, as well as other claims related to using particular content, may be extremely broad, and as such, it is likely we will face certain claims in the ordinary course of business."
+},
+{
+"id": 889,
+"page": 103,
+"src": "We may be required to settle such litigation on terms that are unfavorable to us. For example, a settlement may require us to obtain a license to continue practices alleged to violate a third party’s rights, which may not be available on reasonable terms and may significantly increase our operating expenses. Such a license may not be available to us at all. As a result, we may be required to develop alternative technology or practices or discontinue such allegedly infringing practices. The development of alternative technology or practices would require significant effort and expense or may not be successful."
+},
+{
+"id": 890,
+"page": 103,
+"src": "We also offer to indemnify our contract counterparties for certain third-party infringement claims against them, and such indemnification obligations may be excluded from contractual limitation of liability provisions that limit our exposure. In certain cases, our indemnification obligations may be broad or unlimited in scope, which could expose us to significant contingent liabilities, particularly given the unsettled nature of intellectual property law as applied to AI-generated outputs and the potential for claims to arise from a wide range of customer use cases that we cannot predict or control. <s1>For example, certain of our agreements require us to defend and indemnify the counterparty, without a cap on our liability, against third-party claims alleging that our models, or outputs generated by our models, infringe third-party intellectual property rights. In addition, as described in the section titled “—We may be exposed to liability, litigation, and regulatory action arising from harms associated with our AI models, and our contractual protections and insurance may be insufficient, any of which could adversely affect our business, financial condition, and results of operations,” certain of our agreements with external evaluators and testing vendors require us to defend and indemnify the evaluator, without a cap on our liability, against certain third-party claims, including claims of intellectual property infringement. Third-party infringement</s1> claims may require us to initiate or defend protracted and costly litigation on behalf of our customers and distribution partners, regardless of the merits of these claims. If any of these claims succeed, we may be forced to pay damages on behalf of our customers and reseller partners, may be required to modify our allegedly infringing models, platform, and applications to make them non-infringing, or may be required to obtain licenses under the infringed intellectual property rights. If we cannot obtain all necessary licenses on commercially reasonable terms or are unable to modify our models, platform, and applications or technology so that they are no longer infringing, our customers may be forced to stop using our models, platform, and applications, and our distribution partners may be forced to stop selling our models, platform, and applications. Even if we do not litigate these matters to a judgment, we may be required to settle such litigation on terms that are unfavorable to us."
+},
+{
+"id": 891,
+"page": 103,
+"src": "If we fail to adequately protect our intellectual property rights, our competitive position may be impaired, and we may lose valuable assets, generate reduced revenue, and incur costly litigation to protect our rights, which may adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 892,
+"page": 103,
+"src": "Our success is dependent, in part, upon protecting our intellectual property rights and proprietary information. We rely and expect to continue to rely on a combination of trademark, copyright, patent, and trade secret protection laws, along with contractual restrictions, to protect our intellectual property rights and proprietary information. However, we cannot guarantee that the steps we take to protect our intellectual property rights and proprietary information will be sufficient, or that we will have adequate remedies for any such failure. In particular, current or former employees, contractors, or other insiders with access to our proprietary model weights, training data, algorithms, research insights, or other proprietary information, could misappropriate such information, whether for personal gain, to benefit competitors, to harm our company, or for other purposes, and our confidentiality agreements and internal security controls may not be sufficient to prevent or detect such malfeasance."
+},
+{
+"id": 893,
+"page": 103,
+"src": "Further, third parties have in the past, and may in the future, knowingly or unknowingly infringe or circumvent our intellectual property rights, and we may not be able to prevent infringement without incurring substantial expense. Litigation brought to protect and enforce our intellectual property rights has been, and would be, ⟪P⟫ costly, time-consuming, and distracting to management and key personnel, and could result in the impairment or loss of portions of our intellectual property rights. Further, our efforts to enforce our intellectual property rights may be met with defenses, counterclaims, and countersuits attacking the validity and enforceability of our intellectual property rights and may result in injunctive relief or monetary damages against us. If the protection of our intellectual property rights is inadequate to prevent use or misappropriation by third parties, the value of our brand and other intangible assets may be diminished and competitors may be able to more effectively mimic our models, platform, and applications and methods of operations. In addition, due to the significant amount of discovery required in connection with intellectual property litigation, our confidential information may be compromised by disclosure during litigation. Any of these events would have an adverse effect on our business, financial condition, and results of operations."
+},
+{
+"id": 894,
+"page": 104,
+"src": "Our future success and competitive position depend in part upon our ability to obtain or maintain certain intellectual property rights used in our models, platform, and applications. While we have issued patents and have patent applications pending, we may be unable to obtain patent protection for the technology covered in our patent applications. In addition, we cannot ensure that any of the patent applications will be granted or that the claims allowed on any issued patents will be sufficiently broad to protect our technology or models, platform, and applications and provide us with competitive advantages. Further, any issued patents may be challenged, invalidated, or circumvented by third parties."
+},
+{
+"id": 895,
+"page": 104,
+"src": "Many patent applications in the United States may not be public for a period of time after they are filed, and since publication of discoveries in the scientific or patent literature tends to lag behind actual discoveries by several months, we cannot be certain that we will be the first creator of inventions covered by any patent application we make or that we will be the first to file patent applications on such inventions. Because some patent applications may not be public for a period of time, there is also a risk that we could adopt a technology without knowledge of a pending patent application, which technology would infringe a third-party patent once that patent is issued."
+},
+{
+"id": 896,
+"page": 104,
+"src": "We also rely on unpatented proprietary technology. It is possible that others will independently develop the same or similar technology or otherwise obtain access to our unpatented technology. To protect our trade secrets and other proprietary information, our policy requires employees, consultants, and independent contractors to enter into confidentiality agreements. We cannot guarantee that these agreements will provide sufficient protection for our trade secrets, know-how, or other proprietary information in the event of any unauthorized use, misappropriation, or disclosure of such trade secrets, know-how, or other proprietary information, or that the employee, consultant or independent contractor will not breach their confidentiality agreements with us. If we are unable to maintain the proprietary nature of our technologies, our business could be adversely affected."
+},
+{
+"id": 897,
+"page": 104,
+"src": "We also rely on our trademarks, trade names, and brand names to distinguish our models, platform, and applications from the products of our competitors and have registered or applied to register many of these trademarks in the United States and certain countries outside the United States. However, occasionally third parties have registered and acquired, and may in the future register or acquire, common law rights in identical or similar marks for products or solutions that also address similar markets to our own and have tried to enforce such rights. As we rely in part on brand names and trademark protection to enforce our intellectual property rights, efforts by third parties to limit use of our brand names or trademarks and barriers to the registration of brand names and trademarks in various countries may restrict our ability to promote and maintain a cohesive brand throughout our key markets. There can also be no assurance that pending or future U.S. or non-U.S. trademark applications will be approved in a timely manner or at all, or that such registrations will effectively protect our brand names and trademarks. Additionally, third parties have opposed, and may in the future oppose, our trademark applications or otherwise challenge our use of the trademarks. In the event that our trademarks are successfully challenged, we could be forced to rebrand our models, platform, and applications, which would result in loss of brand recognition and would require us to devote resources to advertising and marketing new brands. Although we take measures to protect our property, if we are unable to prevent the theft of our intellectual property or its exploitation, the value of our investments may be undermined and our business, financial condition, and results of operations may be adversely affected."
+},
+{
+"id": 898,
+"page": 105,
+"src": "We incorporate open-source software in our models, platform, and applications, which may subject us to litigation or other requirements, each of which may adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 899,
+"page": 105,
+"src": "A portion of the technologies we use in our models, platform, and applications incorporates open-source software, and we may incorporate open-source software in our models, platform, and applications in the future. From time to time, companies that use third-party open-source software have faced claims challenging the use of such open-source software and their compliance with the terms of the applicable open-source license. We may be subject to suits by parties claiming ownership of what we believe to be open-source software or claiming non-compliance with the applicable open-source licensing terms. Some open-source licenses require end-users who distribute or make available across a network software that includes open-source software to make available all or part of such software (which may include valuable proprietary code), at no cost, or license such software under the terms of the particular open-source license. While we employ practices designed to help ensure our compliance with the licenses of third-party open-source software and protect our valuable proprietary source code, we may inadvertently use third-party open-source software in a manner that exposes us to claims of non-compliance with the applicable terms of such license, including claims for infringement of intellectual property rights or for breach of contract. These risks may be heightened by our use of our own AI tools, including Claude Code, in our software development processes, as AI-generated code could incorporate or reproduce open-source software such that the associated license obligations, including copyleft requirements to disclose or license proprietary source code, apply to us without our knowledge. Similar concerns regarding AI-generated code could also lead enterprise customers to limit their use of our products. Further, there is an increasing number of open-source software license types, almost none of which have been tested in a court of law, resulting in a dearth of judicial guidance regarding the proper legal interpretation of such license types. If a third party makes a claim against us alleging that we have not complied with the conditions of the applicable open-source license, we could incur significant legal expenses defending against such allegations, expend substantial time and resources to re-engineer some or all of our software, and could be subject to significant damages, enjoined from the sale of our models, platform, and applications that contained the open-source software, and required to comply with the conditions of the open-source license, which may include the public release of certain portions of our proprietary source code, each of which may have an adverse impact on our business, financial condition, and results of operations."
+},
+{
+"id": 900,
+"page": 105,
+"src": "In addition to risks related to license requirements, use of open-source software can lead to greater risks than use of third-party commercial software because open-source licensors generally do not provide warranties or other contractual protections regarding misappropriation, misuse, infringement, ownership, misattribution, or other violations, the quality of the code, or the origin of the open-source software. Many of the risks associated with the use of open-source software cannot be eliminated and may adversely affect our business, financial condition, and results of operations. For instance, open-source software is developed by programmers beyond our control and may have security vulnerabilities, defects, or errors of which we may not be aware. Even if we become aware of any such vulnerabilities, defects, or errors, it may take a significant amount of time for either us or the relevant programmers to address such vulnerabilities, defects, or errors. Such a delay may negatively impact our models, platform, and applications, including by adversely affecting the market’s perception of our models, platform, and applications, impairing the functionality of our models, platform, and applications, or delaying the launch of new features or functionality on our models, platform, and applications, any of which may adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 901,
+"page": 105,
+"src": "We currently, and may in the future, license technology from third parties for use in our models, platform, and applications, and our inability to maintain those licenses could adversely affect our business, financial condition, and results of operations, and our use of such third-party technology could subject us to litigation."
+}
+]

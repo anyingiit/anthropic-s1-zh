@@ -1,0 +1,328 @@
+{
+ "blocks": [
+  {
+   "bbox": [
+    1316,
+    134,
+    1558,
+    174
+   ],
+   "en": "Customer since 2023",
+   "zh": "自2023年起成为客户",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#ffffff",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#141414",
+   "pad": 2
+  },
+  {
+   "bbox": [
+    116,
+    270,
+    1560,
+    376
+   ],
+   "en": "Speeding up new medicine discovery",
+   "zh": "加速新药发现",
+   "font": "sans",
+   "size": 84,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "auto",
+   "pad": 4
+  },
+  {
+   "bbox": [
+    121,
+    417,
+    260,
+    449
+   ],
+   "en": "Results",
+   "zh": "成果",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    399,
+    476,
+    800,
+    544
+   ],
+   "en": "Employees with Claude access (all)",
+   "zh": "可使用Claude的员工（全员）",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#1a1a19",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    120,
+    594,
+    330,
+    648
+   ],
+   "en": "Dozens",
+   "zh": "数十个",
+   "font": "sans",
+   "size": 42,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.15,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    399,
+    592,
+    822,
+    692
+   ],
+   "en": "Internal data sources connected, with thousands more under consideration, via MCP integrations",
+   "zh": "通过MCP集成已接入的内部数据源，另有数千个正在评估中",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#1a1a19",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    120,
+    745,
+    330,
+    854
+   ],
+   "en": "~2 mo → ~5 min",
+   "zh": "约2个月→\n约5分钟",
+   "font": "sans",
+   "size": 40,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.38,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    399,
+    742,
+    824,
+    809
+   ],
+   "en": "Time to answer a real-world evidence question",
+   "zh": "解答一个真实世界证据问题所需的时间",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#1a1a19",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    947,
+    528,
+    1592,
+    778
+   ],
+   "en": "“Most enterprise AI stops at the chatbot. The real prize is the untapped value still trapped behind decades of data silos... Anthropic’s Claude gives us the agentic capabilities, pace of innovation, and security necessary to connect our systems.”",
+   "zh": "“大多数企业AI止步于聊天机器人。真正的回报，是仍被困在数十年数据孤岛背后、尚未开发的价值……Anthropic的Claude为我们提供了连接各系统所需的智能体能力、创新速度和安全性。”",
+   "font": "serif",
+   "size": 33,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.25,
+   "bg": "auto",
+   "pad": 9
+  },
+  {
+   "bbox": [
+    949,
+    806,
+    1592,
+    878
+   ],
+   "en": "Greg Meyers, EVP and Chief Digital and Technology Officer at Bristol Myers Squibb",
+   "zh": "Greg Meyers，Bristol Myers Squibb\n执行副总裁兼首席数字与技术官",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.38,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    121,
+    900,
+    300,
+    935
+   ],
+   "en": "Background",
+   "zh": "背景",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    119,
+    938,
+    828,
+    1372
+   ],
+   "en": "Bristol Myers Squibb is one of the world’s largest pharmaceutical companies. ... windows and high-quality reasoning.",
+   "zh": "Bristol Myers Squibb是全球最大的制药公司之一。数十年来，公司积累了业内最深厚的科学档案库之一，涵盖研究、临床、生产及商业数据。BMS希望将其人员、系统和机构知识连接起来，在其整个价值链（从早期药物发现到生产质量和商业运营）中，释放长期困于当今生物制药行业典型的割裂系统之中的数据和专业知识。公司于2023年开始使用Claude，选择Anthropic的模型是看中其长上下文窗口和高质量推理能力。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.35,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    120,
+    1397,
+    260,
+    1434
+   ],
+   "en": "Impact",
+   "zh": "成效",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    119,
+    1434,
+    828,
+    2048
+   ],
+   "en": "In May 2026, BMS selected Claude Enterprise ... Claude Cowork to all 30,000+ employees.",
+   "zh": "2026年5月，BMS选定Claude Enterprise作为其全公司AI平台，看中的是其智能体能力、适用于受监管环境的安全态势以及快速的创新步伐。BMS首先向其全球开发者和数据科学家（目前已逾3,000人）推出Claude Code，使他们无需自行构建和维护编排及智能体基础设施，从而能够专注于开发新产品。在此过程中，BMS通过技能（Skills）和MCP集成将其设计模式和技术栈固化到Claude Code中，提高了输出的一致性，并加快了开发者的入职上手。公司目前正在探索如何推广这一模式，帮助科学家、生产团队和销售代表更快上手，并专注于更高价值的工作。随着Claude Code的普及，BMS扩大了部署范围，目前计划向全部30,000余名员工推出Claude Cowork。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.35,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    119,
+    2073,
+    828,
+    2148
+   ],
+   "en": "BMS is embedding Claude into the work of bringing medicines from research to patients. Across the company, the",
+   "zh": "BMS正将Claude融入把药物从研究推向患者的工作之中。在全公司范围内，",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.35,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    869,
+    997,
+    1580,
+    1614
+   ],
+   "en": "goal is to make decades of siloed data instantly accessible ... without relying on engineering teams.",
+   "zh": "其目标是让数十年来孤立分散的数据即时可得、可付诸行动，无论数据存放在何处、归哪个职能部门所有。借助Claude，研究人员可以直接查询、处理和分析公司数据，而无需依赖内部团队搭建的仪表盘。Claude目前已覆盖BMS订阅的30至40个外部医疗记录及理赔数据库，将生成一个真实世界数据问题答案所需的时间从最长两个月缩短至五分钟或更短。科学家将实验记录本与过往研究相连接，以发掘药物发现机会，并在更广泛的数据范围内更快地开展研究。BMS的团队已在探索Anthropic新发布的Claude Science如何帮助公司在早期发现阶段加快进度。同样的探索精神也延伸到了实验室之外：运营团队开始用自然语言查询人力资源软件和IT服务管理系统，而无需依赖工程团队。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.35,
+   "bg": "auto",
+   "pad": 3
+  },
+  {
+   "bbox": [
+    869,
+    1642,
+    1580,
+    2148
+   ],
+   "en": "Each model generation widens the scope of work that BMS entrusts to Claude. ... library of MCP integrations.",
+   "zh": "每一代模型都在拓宽BMS交由Claude承担的工作范围。借助Claude Opus，公司的专家们正将Claude视为博士级别的顾问和思考伙伴。此外，还有若干新用例目前正在评估中。展望未来，BMS正在考虑可以如何运用Claude现有最强大的模型，以人在回路（human in the loop）的方式探索自主任务工作。例如，员工可将一项任务交给Claude——解决一个跨越多个系统的人力资源或IT请求，或将实验记录本与过往研究相连接以寻找药物发现的新途径——由Claude借助公司的MCP集成库，推理确定使用哪些内部系统以及如何组织工作。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.35,
+   "bg": "auto",
+   "pad": 3
+  }
+ ],
+ "notes": "保留英文：Bristol Myers Squibb logo及字标（logo）、“30,000+”（纯数字）。Impact第二段跨栏（左栏末两行接右栏上方段落），译文在“在全公司范围内，”处分栏。"
+}

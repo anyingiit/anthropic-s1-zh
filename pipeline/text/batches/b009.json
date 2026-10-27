@@ -1,0 +1,202 @@
+[
+{
+"id": 585,
+"page": 64,
+"src": "As our product portfolio and employee and customer base expand globally, applying safety principles consistently across our rapidly expanding organization, models, platform, applications, use cases, and jurisdictions and regulatory regimes has become increasingly challenging. For more information, see the section titled “—To continue to grow our business, we will need to continue to expand internationally, and our non-U.S. operations and sales to customers outside of the United States expose us to risks inherent in international expansion, sales, and operations.”"
+},
+{
+"id": 586,
+"page": 64,
+"src": "If we are unable to successfully manage the foregoing risks related to our focus and commitment to AI safety, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 587,
+"page": 64,
+"src": "If we are unable to maintain and enhance our brand and reputation, our business, financial condition, and results of operations may be adversely affected."
+},
+{
+"id": 588,
+"page": 64,
+"src": "We believe that maintaining and enhancing our brand identity and reputation is critical to our relationships with, and to our ability to attract and retain, customers, partners, and employees. Our brand and reputation are influenced not only by our actions, but also by the actions of our partners, our customers, and other third parties with whom we do business, and by broader public perceptions of the AI industry, and we may be grouped with other industry participants and judged similarly, regardless of differences in our approach or conduct. The successful promotion of our brand depends on a number of factors, including our ability to continue to develop and deliver reliable, high-quality, and responsible models, platforms, and applications that meet the needs of our customers; our sales and marketing efforts, including our effectiveness at developing a strong brand name and positive presence within the AI industry through participation in industry events and key media coverage; the perceptions and experiences of both our enterprise and individual customers, including through testimonials, use cases, and word-of-mouth; our ability to maintain security and reliability of our models, platform, and applications; the actions of our management; and our ability to differentiate our models, platform, and applications from those of our competitors, including through product design choices, safeguards, business models, and policies, including our approach to monetization strategies that differ from those of certain competitors. In addition, our brand is subject to heightened scrutiny with respect to perceived societal, environmental, labor, health, and safety-related impacts of AI technologies, and a single perceived failure could result in outsized reputational harm. For example, as AI systems become more capable or prevalent, public perception that our models, platform, and applications contribute to job displacement or economic disruption could generate significant negative media coverage, customer or employee backlash, or organized opposition, regardless of the actual impact of our models, platform, and applications on employment. Our ability to maintain and enhance our brand and reputation also depends on the effectiveness and scalability of our internal communications and reputation-management capabilities, including our ability to support global operations, and limitations in these areas could adversely affect our brand as we grow. Our crisis response and reputation-management capabilities may be limited or underdeveloped, particularly as we scale, which could impair our ability to respond effectively to adverse events and mitigate reputational harm."
+},
+{
+"id": 589,
+"page": 64,
+"src": "The promotion of our brand requires us to make substantial expenditures, which we anticipate will increase as our market becomes more competitive. We have in the past, and may in the future, face challenges in building broader brand awareness and may fall behind competitors with more established or widely recognized brands. Our brand promotion activities may not be successful or generate the awareness or increased revenue we expect, and even if they do, any increase in revenue may not offset the significant expenses we incur in the efforts to build our brand."
+},
+{
+"id": 590,
+"page": 64,
+"src": "If we do not successfully maintain and enhance our brand, our business may not grow, we may have reduced pricing power relative to competitors, we could lose customers or fail to attract potential customers or we could fail to hire and retain employees, all of which could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 591,
+"page": 65,
+"src": "We derive substantially all of our revenue from a limited number of products and applications, and our failure to maintain and expand our product portfolio could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 592,
+"page": 65,
+"src": "We currently derive substantially all of our revenue from a limited number of products and applications, primarily our Claude models and portfolio of applications that sit on top of the Claude Platform. This dependence on a narrower set of offerings subjects us to various risks that could adversely affect our business, financial condition, and results of <s1>operations</s1>."
+},
+{
+"id": 593,
+"page": 65,
+"src": "Our concentration in a limited number of products and applications, as well as our focused development strategy within specific areas of the broader AI landscape, reduces our ability to mitigate business risks through diversification. While this focused approach may enable us to allocate resources efficiently and compete effectively in our prioritized areas, it also creates the risk that significant market opportunities or the largest addressable markets may emerge in areas outside our current strategic focus. Many of our competitors offer diverse product portfolios across multiple business lines or pursue broader development across AI modalities, enabling them to offset weaknesses in a particular area. In contrast, any decline in demand for our core offerings, whether due to competition, technological changes, pricing pressure, changes in customer demand, or other factors, would have a direct and disproportionate impact on our revenue and ability to achieve and sustain profitability. Our concentration also reflects a strategy that prioritizes model capability as a principal source of differentiation and relies substantially on organic adoption rather than a large direct sales organization. The risks of that strategy, including the risks that differentiation among advanced models narrows, that customers select providers based on factors other than capability, or that competitors capture the individual users from whom our enterprise adoption often originates, are described in the sections titled “—We face intense competition, and if we are unable to compete effectively, our business, financial condition, and results of operations could be adversely affected” and “—We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.”"
+},
+{
+"id": 594,
+"page": 65,
+"src": "The AI industry is rapidly evolving, and it is difficult to predict which modalities or applications will capture the most durable commercial value or how the competitive landscape will shift. If the market for AI models, platforms, and applications develops in ways that do not align with our chosen areas of focus, or if competitors are better positioned to address the areas where the market opportunity ultimately proves largest, our ability to sustain revenue growth and compete effectively could be adversely affected. If we experience a decline in demand for our core offerings, we may not be able to successfully expand our product and application portfolio, and even if we do, our new products and applications may not achieve market acceptance or generate sufficient revenue to offset any decline in our existing business. Further, technical issues, security incidents, regulatory restrictions, or reputational harm affecting our models, platform, and applications could have an immediate and disproportionate impact on our business due to our product concentration where alternative revenue streams may not be available to offset such impact."
+},
+{
+"id": 595,
+"page": 65,
+"src": "The market for AI models, platforms, and applications is evolving quickly, and customer requirements and expectations are changing rapidly. Customers may increasingly demand specialized solutions or specialized integration and tooling that we do not currently offer and may not plan to offer, or may seek AI solutions embedded more deeply into enterprise workflows. Enterprises may prefer to develop their own AI capabilities internally or choose competitors that offer more comprehensive product suites. Moreover, because substantially all of our models and applications are built on top of our frontier models, any defect, vulnerability, safety issue, or performance degradation in an underlying frontier model could simultaneously affect multiple products and applications and customer deployments, amplifying the impact of any such issue across our business. If we fail to anticipate or respond effectively to these evolving customer needs, we may lose customers to competitors or fail to acquire new customers."
+},
+{
+"id": 596,
+"page": 65,
+"src": "In addition, we currently compete, and may increasingly compete, with some of our own customers. As we expand our product portfolio or introduce new capabilities, our offerings may overlap with or directly compete with the models, platforms, and applications that our customers provide. This risk is particularly acute with software-as-a-service and other software companies, whose offerings may incorporate AI functionality similar to, or dependent on, the capabilities we provide. These customers may view our product expansion as a competitive threat to their business models and may reduce their purchases from us, limit their adoption of new offerings, terminate their relationships with us, seek alternative providers, restrict our access to the compute we ⟪P⟫ obtain from them, initiate intellectual property or other litigation against us, or accelerate efforts to develop competing solutions internally in order to avoid relying on a direct competitor. This dynamic could result in customer attrition, reduced expansion within our existing customer base, pricing pressure, or reputational challenges, any of which could adversely affect our revenue growth and business prospects."
+},
+{
+"id": 597,
+"page": 66,
+"src": "Expanding our product portfolio requires substantial time and investment. We must make significant investments in research and development, compute infrastructure, engineering talent, sales and marketing, and go-to-market capabilities to develop new models, platforms, and applications and enable continued adoption. We may seek to expand into new products and markets, including areas outside of our current core competencies or where we have limited experience, and we may not successfully develop, commercialize, or support such offerings. Development timelines for AI models, platforms, and applications are uncertain, and new capabilities, even when continuously improved and released into our models, platform, and applications, may take significant time to achieve commercial scale. We may invest significant resources in products or services that fail to gain market traction, experience technical difficulties, face unexpected competition, lead to unexpected harm or societal impacts that do not align with our values, or generate insufficient returns to justify the investment. Additionally, we face other constraints on our ability to expand our offerings, including the ability to hire, retain, and motivate qualified AI researchers, engineers, and technical personnel; the capital intensity of developing and operating AI models, platforms, and applications which require substantial compute and infrastructure investment; and our limited portfolio may make it difficult to provide the comprehensive, integrated solutions that customers may expect."
+},
+{
+"id": 598,
+"page": 66,
+"src": "If we are unable to successfully expand our product and service portfolio, if we fail to compete effectively with our current offerings, or if customer preferences shift away from our models, platform, and applications, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 599,
+"page": 66,
+"src": "A substantial portion of our revenue is driven by a limited number of customers. While no single customer represented more than 10% of our revenue for the nine months ended September 30, 2026, our top five customers represented approximately 25% of our revenue for the nine months ended September 30, 2026. Many of our top customers are not subject to long-term contracts with us or have contracts with near-term expiration dates and are able to reduce or in some cases cease spending at any time and for any reason. Further, we have agreements with certain large customers which provide flexibility around financial commitments, termination rights, indemnification, and security obligations. Our top customers may vary spend levels period to period, and there can be no assurances that our large customers will continue to spend at levels similar to prior periods."
+},
+{
+"id": 600,
+"page": 66,
+"src": "We anticipate that we will continue to derive a significant portion of our revenue from a limited number of customers for the foreseeable future, and in some cases, the portion of our revenue attributable to certain customers may increase in the future. The composition of our customer base, including our top customers, may fluctuate from period to period given that our customer composition has evolved and is expected to continue to evolve significantly as our business continues to evolve and scale and as the use cases for AI continue to develop."
+},
+{
+"id": 601,
+"page": 66,
+"src": "In addition, a significant portion of our revenue and accounts receivable is associated with transactions conducted with a limited number of CSPs that act as distribution and billing channels for our models. <s1>During the years ended December 31, 2023, 2024, and 2025 and the six months ended June 30, 2026, revenue generated from sales to customers through CSP marketplaces represented approximately 11%, 32%, 47%, and 48%, respectively, of total revenue. As of December 31, 2024 and 2025 and June 30, 2026, net accounts receivable from sales through CSP marketplaces to customers represented 42%, 60%, and 58%, respectively, of our net accounts receivable.</s1> These platforms bill end customers, collect payments on our behalf, and remit such amounts to us, net of applicable platform and other fees. Any change to, or termination of, one of our significant distribution relationships could adversely affect our business by disrupting customer access to our models, reducing usage, or increasing customer acquisition, onboarding, and migration costs. In these third-party arrangements, we generally maintain separate contractual arrangements with end customers governing access ⟪P⟫ to, and pricing for, our models, independent of the applicable platform, and changes in, or termination of, a particular distribution relationship would not independently eliminate those contractual relationships. However, customers may be unwilling or unable to transition to alternative access points on commercially acceptable terms or timelines, or at all, following a disruption, which could result in revenue loss, increased costs, or adverse impacts to our growth, margins, and results of operations. In addition, any delay, dispute, or operational issue affecting a platform’s collection or remittance of customer payments could adversely affect our cash flows and working capital."
+},
+{
+"id": 602,
+"page": 67,
+"src": "We may not be able to maintain or increase revenue from our top customers for a variety of reasons, including but not limited to the following:"
+},
+{
+"id": 603,
+"page": 67,
+"src": "customers may develop their own solutions that compete with our models, platform, and applications;"
+},
+{
+"id": 604,
+"page": 67,
+"src": "some of our customers may redesign their systems to require fewer of our services with limited notice to us and may choose not to renew or increase their purchases of our models, platform, and applications;"
+},
+{
+"id": 605,
+"page": 67,
+"src": "changes to our models, platform, and applications may not align with the needs or expectations of our customers and such changes may reduce customer trust in us;"
+},
+{
+"id": 606,
+"page": 67,
+"src": "our customers may have pre-existing or concurrent relationships with, or may be, current or potential competitors that may affect such customers’ decisions to purchase our models, platform, and applications;"
+},
+{
+"id": 607,
+"page": 67,
+"src": "our customers and partners that heavily rely on our offerings may want to reduce such levels of reliance, seek out competing offerings, or transition to other providers altogether; and"
+},
+{
+"id": 608,
+"page": 67,
+"src": "our customers, particularly early-stage and high-growth companies, may depend on venture capital or other external financing to fund their operations, and may reduce or cease spending with us if such funding is delayed, reduced, or unavailable or if their access to capital becomes more costly."
+},
+{
+"id": 609,
+"page": 67,
+"src": "Any adverse change in demand from our largest customers, in their ability or willingness to perform under their contracts with us, in applicable laws or regulations, or in our broader strategic relationships with such customers could adversely affect our business and prospects. As a result, a significant reduction in spending by, or the loss of, one or more of our largest customers, if not offset by new customer relationships or increased business from our other existing customers, could adversely affect our business, financial condition, and results of operations. For additional risks related to our reliance on enterprise customers and government customers, including longer sales cycles, complex procurement processes, heightened contractual, compliance, and security requirements, and budgetary and policy constraints, see the sections titled “—Sales to enterprise customers involve complexities and risks that could adversely affect our business, financial condition, and results of operations” and “—Our sales to government entities and highly regulated organizations are subject to challenges and risks.”"
+},
+{
+"id": 610,
+"page": 67,
+"src": "We have incurred significant indebtedness in order to operate and grow our business, including to fund our substantial compute commitments, and our ability to service this indebtedness may be constrained by our cash flows and liquidity."
+},
+{
+"id": 611,
+"page": 67,
+"src": "In order to operate and grow our business, including to fund our substantial compute commitments, we have incurred a substantial amount of debt, which requires significant interest and principal payments. <s1>As of June 30, 2026, our total indebtedness was $6.2 billion, reflecting the aggregate principal amount outstanding under the convertible promissory notes issued to Amazon (through Amazon Web Services, Inc.)</s1> pursuant to the Convertible Note Purchase Agreement, dated as of September 19, 2023, by and between us and Amazon (the “Amazon 2023 NPA”) and the New Convertible Note Purchase Agreement, dated as of November 22, 2024, by and between us and Amazon (the “Amazon 2024 NPA”) (all such notes issued thereunder, collectively, the “Amazon Notes”). We may also incur additional indebtedness to meet our future financing needs. We have guaranteed the obligations of certain of our subsidiaries that are party to AI infrastructure arrangements, as well as pursuant to agreements we entered into in connection with an equipment lease with a third-party partner, Broadcom Inc. (“Broadcom”) in March 2026 to procure specialized AI accelerators and associated components (under which Broadcom intends to assign to a designated financial partner) (the “2026 Lease ⟪P⟫ Arrangement”). In addition, we have the ability to issue, if needed, up to $42.0 billion in aggregate principal amount of convertible promissory notes to Broadcom or, subject to our consent (not to be unreasonably withheld), a designated financial partner pursuant to a note purchase agreement that we entered into with Broadcom in March 2026 (the “Infrastructure Partner 2026 NPA”) to finance obligations under the 2026 Lease Arrangement. We may be required to use a substantial portion of our cash flows from operations to pay interest, principal, or other required payments on our indebtedness."
+},
+{
+"id": 612,
+"page": 68,
+"src": "The delivery of shares of our Class N common stock upon conversion of our outstanding convertible promissory notes could result in dilution to our existing stockholders. Following this offering, assuming the conversion of our outstanding convertible promissory notes into an aggregate of <s1>{{BLANK}}</s1> shares of our Class N common stock, based upon the aggregate principal and accrued and unpaid interest on such notes as of September 30, 2026, and an assumed initial public offering price of $<s1>{{BLANK}}</s1> per share (which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus), holders of our outstanding convertible promissory notes would collectively hold in the aggregate approximately <s1>{{BLANK}}</s1>% of our Class N common stock, which represents <s1>{{BLANK}}</s1>% of our total outstanding common stock following this offering. Pursuant to the terms of the Amazon Notes, to the extent that the full amount of such notes cannot convert into shares of our Class N common stock in connection with this offering as a result of the ownership cap applicable to the Amazon Notes, which may be waived at Amazon’s election, the remaining balance of such notes will automatically convert, subject to Amazon’s ownership cap, into shares of our Class N common stock at the applicable conversion price at the end of each fiscal quarter following this offering or, if such remaining balance of such notes does not convert before the applicable maturity date because of the applicable ownership cap, such balance will be repaid in cash at such maturity date. For more information about our convertible promissory notes, see the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes.”"
+},
+{
+"id": 613,
+"page": 68,
+"src": "Our ability to make scheduled payments in respect of, to pay interest on, or to refinance our indebtedness, including the A&R Credit Agreement and our outstanding convertible promissory notes, depends on our future performance, which is subject to economic, financial, competitive, and other factors beyond our control. Such payments will reduce the funds available to us for working capital, capital expenditures, and other corporate purposes and may limit our ability to obtain additional financing for working capital, capital expenditures, expansion plans, and other investments. Our business may not be able to generate cash flows from operations in the future that are sufficient to service our debt and make necessary capital expenditures. If we are unable to generate such cash flows, we may be required to adopt one or more alternatives, such as selling assets or obtaining additional debt financing or equity capital on terms that may be onerous or highly dilutive. Our ability to refinance our indebtedness will depend on the capital markets and our financial condition at such time. We may not be able to engage in any of these activities or engage in these activities on desirable terms, which could result in a default on our debt obligations and adversely affect our financial condition. Further, the terms of the A&R Credit Agreement and the Infrastructure Partner 2026 NPA include a number of covenants that limit our ability and our subsidiaries’ ability to, among other things, incur additional indebtedness, create liens, make asset sales or investments, engage in mergers or other fundamental changes, pay dividends or distributions, repurchase or redeem equity interests, and enter into transactions with affiliates. The terms of the A&R Credit Agreement may restrict our current and future operations and could adversely affect our ability to finance our future operations or capital needs. For more information, see the sections titled “—We may require additional capital to meet our substantial ongoing obligations and support our business growth, and our ability to generate sufficient revenue and secure additional capital on acceptable terms is critical to our continued operations and competitive position” and “—If the market for our models, platform, and applications develops more slowly than we expect or declines, our growth may slow or stall, and our business, financial condition, and results of operations could be adversely affected.”"
+},
+{
+"id": 614,
+"page": 68,
+"src": "We are also subject to variable interest rate risk because the interest rate under the A&R Credit Agreement varies based on a margin over an indexed rate or an adjusted base rate. If interest rates associated with our floating rate debt increase, our debt service obligations in connection with the A&R Credit Agreement would increase even though the amount borrowed remained the same, and our available cash would correspondingly decrease. Our substantial amount of debt, combined with variable interest rates, could limit our flexibility in planning for, or reacting to, changes in our business and the markets in which we operate, including limiting our future investments or our ability to enter into acquisitions and strategic partnerships, and obtain financing for such transactions."
+},
+{
+"id": 615,
+"page": 69,
+"src": "In addition, our indebtedness, combined with our other financial obligations and contractual commitments, could have other important consequences. For example, they could:"
+},
+{
+"id": 616,
+"page": 69,
+"src": "make us more vulnerable to adverse changes in general U.S. and non-U.S. economic, industry, and competitive conditions and adverse changes in government regulation;"
+},
+{
+"id": 617,
+"page": 69,
+"src": "limit our flexibility in planning for, or reacting to, changes in our business and our industry;"
+},
+{
+"id": 618,
+"page": 69,
+"src": "place us at a disadvantage compared to our competitors that have less or fixed rate indebtedness;"
+},
+{
+"id": 619,
+"page": 69,
+"src": "limit our ability to borrow additional amounts to fund acquisitions, for working capital, and for other general corporate purposes; and"
+},
+{
+"id": 620,
+"page": 69,
+"src": "make an acquisition of our company less attractive or more difficult."
+},
+{
+"id": 621,
+"page": 69,
+"src": "Any of these factors could adversely affect our business, financial condition, and results of operations. In addition, if we incur additional indebtedness, the risks related to our business and our ability to service or repay our indebtedness would increase."
+},
+{
+"id": 622,
+"page": 69,
+"src": "A failure by us to comply with the covenants, including those tied, in part, to operational and performance-based metrics, or payment obligations under the A&R Credit Agreement or our outstanding convertible promissory notes, as applicable, whether as a result of financial constraints, operational challenges, inexperience managing complex infrastructure and large-scale capital commitments, or otherwise, could result in an event of default under these instruments. Upon an event of default under the A&R Credit Agreement, the lenders would have the right to accelerate all amounts outstanding and exercise other remedies available to them, including enforcing their rights against the collateral securing the A&R Credit Agreement. An event of default under our outstanding convertible promissory notes would similarly give the noteholders the right to declare all amounts outstanding under our outstanding convertible promissory notes immediately due and payable. If the indebtedness under the A&R Credit Agreement and/or outstanding convertible promissory notes were to be accelerated, we may not have sufficient cash or be able to borrow sufficient funds to refinance such indebtedness or sell sufficient assets to repay such indebtedness, which could adversely affect our business, cash flows, financial condition, and results of operations. Even if we were able to obtain new financing, it may not be on commercially reasonable terms or on terms that are acceptable to us."
+},
+{
+"id": 623,
+"page": 69,
+"src": "We may not have the ability to raise the funds necessary to repay the principal and accrued interest of our outstanding convertible promissory notes or the A&R Credit Agreement in cash when required by the terms of the notes or the A&R Credit Agreement, as applicable, or at their maturity."
+},
+{
+"id": 624,
+"page": 69,
+"src": "In connection with the completion of this offering, the Amazon Notes will convert into Class N common stock, subject, in each case, to an ownership cap as set forth in the Amazon Notes, which may be waived at Amazon’s election. In the event that any of the notes comprising the Amazon Notes cannot be fully converted without exceeding the ownership cap applicable to such notes, the balance of any such notes will remain outstanding and will automatically convert, subject to Amazon’s ownership cap, into shares of our Class N common stock at the applicable conversion price at the end of each fiscal quarter following the completion of this offering. To the extent any of our convertible promissory notes remain outstanding, or if we issue any additional convertible promissory notes following the completion of this offering, we will be required to repay such note in cash at its maturity, unless earlier converted or repaid pursuant to the terms of such note. In addition, we will be required to repay in full all amounts outstanding under the A&R Credit Agreement upon its maturity. However, we may not have enough available cash on hand or be able to obtain financing at the time we are required to make any repayments on outstanding convertible promissory notes or under the A&R Credit Agreement."
+}
+]

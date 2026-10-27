@@ -1,0 +1,882 @@
+[
+{
+"id": 0,
+"page": 0,
+"src": "As filed with the Securities and Exchange Commission on October 26, 2026."
+},
+{
+"id": 1,
+"page": 0,
+"src": "Registration No. 333-<s1>{{BLANK}}</s1>"
+},
+{
+"id": 2,
+"page": 0,
+"src": "UNITED STATES"
+},
+{
+"id": 3,
+"page": 0,
+"src": "SECURITIES AND EXCHANGE COMMISSION"
+},
+{
+"id": 4,
+"page": 0,
+"src": "WASHINGTON, D.C. 20549"
+},
+{
+"id": 5,
+"page": 0,
+"src": "FORM S-1"
+},
+{
+"id": 6,
+"page": 0,
+"src": "REGISTRATION STATEMENT"
+},
+{
+"id": 7,
+"page": 0,
+"src": "UNDER"
+},
+{
+"id": 8,
+"page": 0,
+"src": "THE SECURITIES ACT OF 1933"
+},
+{
+"id": 9,
+"page": 0,
+"src": "Anthropic, PBC"
+},
+{
+"id": 10,
+"page": 0,
+"src": "(Exact name of registrant as specified in its charter)"
+},
+{
+"id": 11,
+"page": 0,
+"src": "548 Market Street"
+},
+{
+"id": 12,
+"page": 0,
+"src": "PMB 90375"
+},
+{
+"id": 13,
+"page": 0,
+"src": "San Francisco, California 94104"
+},
+{
+"id": 14,
+"page": 0,
+"src": "(Address, including zip code, and telephone number, including area code, of registrant’s principal executive offices)"
+},
+{
+"id": 15,
+"page": 0,
+"src": "Dario Amodei, Chief Executive Officer and Co-Founder"
+},
+{
+"id": 16,
+"page": 0,
+"src": "Daniela Amodei, President and Co-Founder"
+},
+{
+"id": 17,
+"page": 0,
+"src": "(Name, address, including zip code, and telephone number, including area code, of agent for service)"
+},
+{
+"id": 18,
+"page": 0,
+"src": "Copies to:"
+},
+{
+"id": 19,
+"page": 0,
+"src": "Approximate date of commencement of proposed sale to the public: As soon as practicable after this registration statement becomes effective."
+},
+{
+"id": 20,
+"page": 0,
+"src": "If any of the securities being registered on this Form are to be offered on a delayed or continuous basis pursuant to Rule 415 under the Securities Act of 1933 check the following box. <s1>£</s1>"
+},
+{
+"id": 21,
+"page": 0,
+"src": "If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, please check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. <s1>£</s1>"
+},
+{
+"id": 22,
+"page": 0,
+"src": "If this Form is a post-effective amendment filed pursuant to Rule 462(c) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. <s1>£</s1>"
+},
+{
+"id": 23,
+"page": 0,
+"src": "If this Form is a post-effective amendment filed pursuant to Rule 462(d) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. <s1>£</s1>"
+},
+{
+"id": 24,
+"page": 0,
+"src": "Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, smaller reporting company, or an emerging growth company. See the definitions of “large accelerated filer,” “accelerated filer,” “smaller reporting company,” and “emerging growth company” in Rule 12b-2 of the <s1>Exchange Act.</s1>"
+},
+{
+"id": 25,
+"page": 0,
+"src": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 7(a)(2)(B) of the Securities Act. <s1>£</s1>"
+},
+{
+"id": 26,
+"page": 0,
+"src": "The registrant hereby amends this registration statement on such date or dates as may be necessary to delay its effective date until the registrant shall file a further amendment which specifically states that this registration statement shall thereafter become effective in accordance with Section 8(a) of the Securities Act of 1933, as amended, or until the registration statement shall become effective on such date as the Securities and Exchange Commission, acting pursuant to said Section 8(a), may determine."
+},
+{
+"id": 27,
+"page": 0,
+"src": "Delaware"
+},
+{
+"id": 28,
+"page": 0,
+"src": "(State or other jurisdiction of incorporation or organization)"
+},
+{
+"id": 29,
+"page": 0,
+"src": "(Primary Standard Industrial Classification Code Number)"
+},
+{
+"id": 30,
+"page": 0,
+"src": "(I.R.S. Employer Identification Number)"
+},
+{
+"id": 31,
+"page": 0,
+"src": "Rezwan D. Pavri"
+},
+{
+"id": 32,
+"page": 0,
+"src": "Allison B. Spinner"
+},
+{
+"id": 33,
+"page": 0,
+"src": "Lang Liu"
+},
+{
+"id": 34,
+"page": 0,
+"src": "Colin G. Conklin"
+},
+{
+"id": 35,
+"page": 0,
+"src": "Jonie I. Kondracki"
+},
+{
+"id": 36,
+"page": 0,
+"src": "Lester Ang"
+},
+{
+"id": 37,
+"page": 0,
+"src": "Shannon R. Delahaye"
+},
+{
+"id": 38,
+"page": 0,
+"src": "Wilson Sonsini Goodrich & Rosati, P.C. 650 Page Mill Road"
+},
+{
+"id": 39,
+"page": 0,
+"src": "Palo Alto, California 94304 (650) 493-9300"
+},
+{
+"id": 40,
+"page": 0,
+"src": "Brian Israel"
+},
+{
+"id": 41,
+"page": 0,
+"src": "Elena Leichty"
+},
+{
+"id": 42,
+"page": 0,
+"src": "Patrick Ekeruo"
+},
+{
+"id": 43,
+"page": 0,
+"src": "Scott Booth Anthropic, PBC"
+},
+{
+"id": 44,
+"page": 0,
+"src": "San Francisco, California 94104 (415) 326-6303"
+},
+{
+"id": 45,
+"page": 0,
+"src": "Sarah K. Solum"
+},
+{
+"id": 46,
+"page": 0,
+"src": "Calise Y. Cheng Phillip S. Stoup Freshfields US LLP"
+},
+{
+"id": 47,
+"page": 0,
+"src": "855 Main Street Redwood City, California 94063 (650) 618-9250"
+},
+{
+"id": 48,
+"page": 0,
+"src": "Large accelerated filer"
+},
+{
+"id": 49,
+"page": 0,
+"src": "Accelerated filer"
+},
+{
+"id": 50,
+"page": 0,
+"src": "Non-accelerated filer"
+},
+{
+"id": 51,
+"page": 0,
+"src": "Smaller reporting company"
+},
+{
+"id": 52,
+"page": 0,
+"src": "Emerging growth company"
+},
+{
+"id": 53,
+"page": 1,
+"src": "The information in this preliminary prospectus is not complete and may be changed. These securities may not be sold until the registration statement filed with the Securities and Exchange Commission is effective. This preliminary prospectus is not an offer to sell nor does it seek an offer to buy these securities in any jurisdiction where the offer or sale is not permitted."
+},
+{
+"id": 54,
+"page": 1,
+"src": "Subject To Completion. Dated{{BLANK}}."
+},
+{
+"id": 55,
+"page": 1,
+"src": "This is an initial public offering of shares of Class A common stock of Anthropic, PBC. We are selling{{BLANK}}shares of Class A common stock and the selling stockholders identified in this prospectus are selling an additional{{BLANK}}shares of Class A common stock. We will not receive any proceeds from the sale of shares of our Class A common stock by any of the selling stockholders."
+},
+{
+"id": 56,
+"page": 1,
+"src": "Prior to this offering, there has been no public market for our Class A common stock. It is currently estimated that the initial public offering price per share will be between ${{BLANK}}and ${{BLANK}}. We have applied to list our Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.”"
+},
+{
+"id": 57,
+"page": 1,
+"src": "We have a novel capital and corporate governance structure. We are incorporated as a public benefit corporation under Delaware law, a structure consistent with our commitment to artificial intelligence (“AI”) safety and responsibility. As a public benefit corporation, we are required to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose identified in our amended and restated certificate of incorporation: the responsible development and maintenance of advanced AI for the long-term benefit of humanity. We created our Long-Term Benefit Trust (the “LTBT”) to help ensure that Anthropic, PBC is managed in a manner that responsibly balances its goals as a public benefit corporation. The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock does not otherwise have voting rights with respect to matters submitted to stockholders generally and has no economic rights. Immediately prior to the completion of this offering, we will also issue a single share of Class F common stock, a special class of our common stock, to a limited liability company organized by our co-founders (the “Founder LLC”). Dario Amodei, our Chief Executive Officer and a member of our board of directors, and Daniela Amodei, our President and Chairperson of our board of directors, together with our five other co-founders, will initially be the sole members of the Founder LLC. Our Class F common stock, which will be held by the Founder LLC, will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors. Our Class F common stock will not have any economic rights. Upon the completion of this offering, we will also authorize a special class of our common stock, Class E common stock, which will be issued to our employees, excluding our co-founders. Our Class E common stock will be entitled to vote only on certain limited matters and will not have any economic rights. In addition, we have authorized Class A common stock and Class N common stock. The rights of the holders of Class A common stock and Class N common stock are identical, except with respect to voting and conversion. Each share of Class A common stock is entitled to one vote per share and shares of Class N common stock have no voting rights, except as otherwise required by law. The holders of our Class N common stock are primarily strategic business partners, and shares of Class N common stock will generally convert to Class A common stock upon a sale or transfer to an unaffiliated third party. Our Class A common stock is not convertible. See the sections titled “Risk Factors—Risks Related to our Governance Structure,” “Our Governance Structure and Its Goals,” and “Description of Capital Stock” for more information."
+},
+{
+"id": 58,
+"page": 1,
+"src": "We are considered a “controlled company” within the meaning of the Nasdaq Global Select Market corporate governance requirements. See the sections titled “Our Governance Structure and Its Goals,” “Management,” and “Description of Capital Stock” for additional information."
+},
+{
+"id": 59,
+"page": 1,
+"src": "See the section titled “<a1>Risk Factors</a1>” beginning on page <a1>26</a1> to read about factors you should consider before buying shares of our Class A common stock."
+},
+{
+"id": 60,
+"page": 1,
+"src": "Neither the Securities and Exchange Commission nor any other regulatory body has approved or disapproved of these securities or <s1>passed upon the accuracy or adequacy of this prospectus. Any representation to the contrary is a criminal offense.</s1>"
+},
+{
+"id": 61,
+"page": 1,
+"src": "See the section titled “Underwriting” for a description of the compensation payable to the underwriters."
+},
+{
+"id": 62,
+"page": 1,
+"src": "To the extent that the underwriters sell more than{{BLANK}}shares of Class A common stock, the underwriters have the option to purchase up to an additional{{BLANK}}shares of Class A common stock from Anthropic, PBC at the initial public offering price less the underwriting discount."
+},
+{
+"id": 63,
+"page": 1,
+"src": "The underwriters expect to deliver the shares against payment in New York, New York, on or about{{BLANK}}."
+},
+{
+"id": 64,
+"page": 1,
+"src": "Prospectus dated{{BLANK}}"
+},
+{
+"id": 65,
+"page": 1,
+"src": "Class A Common Stock"
+},
+{
+"id": 66,
+"page": 1,
+"src": "Shares"
+},
+{
+"id": 67,
+"page": 1,
+"src": "Per share"
+},
+{
+"id": 68,
+"page": 1,
+"src": "Total"
+},
+{
+"id": 69,
+"page": 1,
+"src": "Initial public offering price"
+},
+{
+"id": 70,
+"page": 1,
+"src": "Underwriting discount<s1>(1)</s1>"
+},
+{
+"id": 71,
+"page": 1,
+"src": "Proceeds, before expenses, to Anthropic, PBC"
+},
+{
+"id": 72,
+"page": 1,
+"src": "Proceeds, before expenses, to selling stockholders"
+},
+{
+"id": 73,
+"page": 1,
+"src": "Goldman Sachs & Co. LLC"
+},
+{
+"id": 74,
+"page": 1,
+"src": "Morgan Stanley"
+},
+{
+"id": 75,
+"page": 1,
+"src": "J.P. Morgan"
+},
+{
+"id": 76,
+"page": 1,
+"src": "Citigroup"
+},
+{
+"id": 77,
+"page": 1,
+"src": "Barclays"
+},
+{
+"id": 78,
+"page": 1,
+"src": "Wells Fargo Securities"
+},
+{
+"id": 79,
+"page": 1,
+"src": "BofA Securities"
+},
+{
+"id": 80,
+"page": 1,
+"src": "Deutsche Bank Securities"
+},
+{
+"id": 81,
+"page": 1,
+"src": "RBC Capital Markets"
+},
+{
+"id": 82,
+"page": 1,
+"src": "UBS Investment Bank"
+},
+{
+"id": 83,
+"page": 1,
+"src": "BMO Capital Markets"
+},
+{
+"id": 84,
+"page": 1,
+"src": "BNP PARIBAS"
+},
+{
+"id": 85,
+"page": 1,
+"src": "Credit Agricole CIB"
+},
+{
+"id": 86,
+"page": 1,
+"src": "Jefferies"
+},
+{
+"id": 87,
+"page": 1,
+"src": "Mizuho"
+},
+{
+"id": 88,
+"page": 1,
+"src": "MUFG"
+},
+{
+"id": 89,
+"page": 1,
+"src": "Societe Generale"
+},
+{
+"id": 90,
+"page": 1,
+"src": "TD Securities"
+},
+{
+"id": 91,
+"page": 1,
+"src": "BTIG"
+},
+{
+"id": 92,
+"page": 1,
+"src": "Cantor"
+},
+{
+"id": 93,
+"page": 1,
+"src": "Capital One Securities"
+},
+{
+"id": 94,
+"page": 1,
+"src": "Macquarie Capital"
+},
+{
+"id": 95,
+"page": 10,
+"src": "i"
+},
+{
+"id": 96,
+"page": 10,
+"src": "<a1>Table of Contents</a1>"
+},
+{
+"id": 97,
+"page": 10,
+"src": "Table of Contents"
+},
+{
+"id": 98,
+"page": 10,
+"src": "Through and including{{BLANK}}(the 25th day after the date of this prospectus), all dealers effecting transactions in these securities, whether or not participating in this offering, may be required to deliver a prospectus. This is in addition to a dealer’s obligation to deliver a prospectus when acting as an underwriter and with respect to an unsold allotment or subscription."
+},
+{
+"id": 99,
+"page": 10,
+"src": "Neither we nor the selling stockholders, nor any of the underwriters, have authorized anyone to provide any information or to make any representations other than those contained in this prospectus or in any free writing prospectuses prepared by or on behalf of us to which we may have referred you in connection with this offering. Neither we nor the selling stockholders, nor any of the underwriters, take responsibility for, or can provide any assurance as to the reliability of, any other information that others may give you. This prospectus is an offer to sell only the shares offered hereby, but only under circumstances and in jurisdictions where it is lawful to do so. The information contained in this prospectus is current only as of its date, regardless of the time of delivery of this prospectus or of any sale of our Class A common stock. Our business, financial condition, results of operations, and prospects may have changed since such date."
+},
+{
+"id": 100,
+"page": 10,
+"src": "For investors outside the United States: This offering includes public offerings in Australia, Canada, certain member states of the European Economic Area, Japan, Switzerland, and the United Kingdom. We do not currently intend to list our Class A common stock on any exchange in such jurisdictions. Neither we nor the selling stockholders, nor any of the underwriters, have done anything that would permit this offering or possession or distribution of this prospectus in any jurisdiction where action for that purpose is required, other than in the United States and the jurisdictions listed above. Persons outside the United States who come into possession of this prospectus must inform themselves about, and observe any restrictions relating to, the offering of the shares of our Class A common stock and the distribution of this prospectus outside the United States."
+},
+{
+"id": 101,
+"page": 10,
+"src": "<a1>SELECT DEFINED TERMS</a1>"
+},
+{
+"id": 102,
+"page": 10,
+"src": "<a1>PROSPECTUS SUMMARY</a1>"
+},
+{
+"id": 103,
+"page": 10,
+"src": "<a1>RISK FACTORS</a1>"
+},
+{
+"id": 104,
+"page": 10,
+"src": "<a1>SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS</a1>"
+},
+{
+"id": 105,
+"page": 10,
+"src": "<a1>INDUSTRY, MARKET, AND OTHER DATA</a1>"
+},
+{
+"id": 106,
+"page": 10,
+"src": "<a1>USE OF PROCEEDS</a1>"
+},
+{
+"id": 107,
+"page": 10,
+"src": "<a1>DIVIDEND POLICY</a1>"
+},
+{
+"id": 108,
+"page": 10,
+"src": "<a1>CAPITALIZATION</a1>"
+},
+{
+"id": 109,
+"page": 10,
+"src": "<a1>DILUTION</a1>"
+},
+{
+"id": 110,
+"page": 10,
+"src": "<a1>MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS</a1>"
+},
+{
+"id": 111,
+"page": 10,
+"src": "<a1>BUSINESS</a1>"
+},
+{
+"id": 112,
+"page": 10,
+"src": "<a1>OUR GOVERNANCE STRUCTURE AND ITS GOALS</a1>"
+},
+{
+"id": 113,
+"page": 10,
+"src": "<a1>MANAGEMENT</a1>"
+},
+{
+"id": 114,
+"page": 10,
+"src": "<a1>EXECUTIVE COMPENSATION</a1>"
+},
+{
+"id": 115,
+"page": 10,
+"src": "<a1>CERTAIN RELATIONSHIPS AND RELATED PERSON TRANSACTIONS</a1>"
+},
+{
+"id": 116,
+"page": 10,
+"src": "<a1>PRINCIPAL AND SELLING STOCKHOLDERS</a1>"
+},
+{
+"id": 117,
+"page": 10,
+"src": "<a1>DESCRIPTION OF CAPITAL STOCK</a1>"
+},
+{
+"id": 118,
+"page": 10,
+"src": "<a1>SHARES ELIGIBLE FOR FUTURE SALE</a1>"
+},
+{
+"id": 119,
+"page": 10,
+"src": "<a1>MATERIAL U.S. FEDERAL INCOME TAX CONSEQUENCES TO NON-U.S. HOLDERS OF OUR CLASS A COMMON STOCK</a1>"
+},
+{
+"id": 120,
+"page": 10,
+"src": "<a1>UNDERWRITING</a1>"
+},
+{
+"id": 121,
+"page": 10,
+"src": "<a1>LEGAL MATTERS</a1>"
+},
+{
+"id": 122,
+"page": 10,
+"src": "<a1>CHANGE IN INDEPENDENT ACCOUNTANT</a1>"
+},
+{
+"id": 123,
+"page": 10,
+"src": "<a1>EXPERTS</a1>"
+},
+{
+"id": 124,
+"page": 10,
+"src": "<a1>WHERE YOU CAN FIND ADDITIONAL INFORMATION</a1>"
+},
+{
+"id": 125,
+"page": 10,
+"src": "<a1>INDEX TO CONSOLIDATED FINANCIAL STATEMENTS</a1>"
+},
+{
+"id": 126,
+"page": 10,
+"src": "<a1>F-1</a1>"
+},
+{
+"id": 127,
+"page": 11,
+"src": "Select Defined Terms"
+},
+{
+"id": 128,
+"page": 11,
+"src": "The following are abbreviations, acronyms, and definitions of certain terms used in this prospectus:"
+},
+{
+"id": 129,
+"page": 11,
+"src": "“<s1>agent loop</s1>” refers to the iterative cycle in which an AI agent receives a task, takes an action, such as planning a project, running code, or calling a tool, observes the result, and decides its next step, with this cycle repeating until the task is complete. The agent loop is the core execution pattern underlying agentic AI behavior."
+},
+{
+"id": 130,
+"page": 11,
+"src": "“<s1>agentic AI</s1>” refers to AI systems that, with varying degrees of autonomy, can plan, determine, and sequence actions and execute them to accomplish defined objectives, including through interaction with external tools, services, datasets, and environments on behalf of a user."
+},
+{
+"id": 131,
+"page": 11,
+"src": "“<s1>AI</s1>” refers to artificial intelligence, a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments."
+},
+{
+"id": 132,
+"page": 11,
+"src": "“<s1>AI accelerators</s1>” refer to processors purpose-built or adapted for the large-scale computations required to pre-train, post-train, refine, and run AI models. These processors are significantly more efficient and faster than general-purpose processors for AI workloads."
+},
+{
+"id": 133,
+"page": 11,
+"src": "“<s1>API</s1>” refers to application programming interface, a standardized interface that allows external software to access a system’s capabilities programmatically. AI model providers may offer APIs that allow software developers to send inputs to an AI model and receive outputs, enabling integration into the software developers’ products and workflows."
+},
+{
+"id": 134,
+"page": 11,
+"src": "“<s1>Applied AI</s1>” refers to a discipline and organizational function focused on embedding AI capabilities directly into production business environments to address specific customer requirements. Applied AI teams, which include forward-deployed engineers, work with enterprises to design and deploy custom solutions, specialized workflows, and domain-specific implementations tailored to a customer’s own systems and processes."
+},
+{
+"id": 135,
+"page": 11,
+"src": "“<s1>closing the loop</s1>” refers to a development cycle in which successive versions of an AI model assist in building the next, with the goal of compounding capability gains over time."
+},
+{
+"id": 136,
+"page": 11,
+"src": "“<s1>compute</s1>” refers to the computational processing resources used to train and run AI models, including, without limitation, specialized AI accelerators, memory, networking, storage, and power systems that are deployed in data centers or other physical computing environments."
+},
+{
+"id": 137,
+"page": 11,
+"src": "“<s1>compute multipliers</s1>” refer to algorithmic and methodological improvements in training and inference that increase the effective output of a given amount of compute."
+},
+{
+"id": 138,
+"page": 11,
+"src": "“<s1>computer use</s1>” refers to an AI capability that allows a model to observe and interact with a graphical user interface, such as clicking, typing, and navigating applications, similar to how a human operator would."
+},
+{
+"id": 139,
+"page": 11,
+"src": "“<s1>Constitutional AI</s1>” refers to an approach to training AI models using a set of written principles, which we refer to as Claude’s constitution, currently organized around four priorities: being broadly safe, broadly ethical, compliant with our guidelines, and genuinely helpful. Under Constitutional AI, our models evaluate, critique, and revise their own responses against these principles, enabling us to define and control model behavior through auditable principles, rather than relying solely on fixed rule-based instructions or human reviewers."
+},
+{
+"id": 140,
+"page": 11,
+"src": "“<s1>context window</s1>” refers to the maximum amount of text, code, or other content, measured in tokens, that an AI model can process in a given request, encompassing instructions, prior conversation history, user input, and the model’s output."
+},
+{
+"id": 141,
+"page": 11,
+"src": "“<s1>CSP</s1>” refers to a cloud services provider, a technology company that owns and operates large-scale cloud computing infrastructure and provides on-demand compute, storage, and networking. CSPs may also serve as distribution channels through which AI products and services are made available to customers. The largest ⟪P⟫ CSPs, sometimes referred to as hyperscalers, operate at global scale with significant infrastructure and market concentration."
+},
+{
+"id": 142,
+"page": 12,
+"src": "“<s1>customer</s1>” refers to a prosumer or an organization that uses our models, platform, or applications."
+},
+{
+"id": 143,
+"page": 12,
+"src": "“<s1>customers with $100,000 or more of revenue on a TTM basis</s1>,” “<s1>customers with $1 million or more of revenue on a TTM basis</s1>,” and “<s1>customers with $10 million or more of revenue on a TTM basis</s1>” each refer to customers contributing revenue equal to or greater than the applicable dollar amount during the trailing twelve-month (“TTM”) period ending on the measurement date. For purposes of this metric, we define a customer as a distinct organization, identified by aggregating the accounts that we determine belong to the same organization based on internal records and available data. We do not separately define or internally track a category of “enterprise” customers, and our customers are not segmented or measured internally by reference to whether a given customer is an “enterprise.” Because spending $100,000 or more on our products is generally characteristic of organizational rather than individual usage, we use the number of and revenue from customers with $100,000 or more of revenue on a TTM basis as our measure of enterprise adoption and engagement with Claude throughout this prospectus, including in references to “enterprise customers” and “enterprise adoption.”"
+},
+{
+"id": 144,
+"page": 12,
+"src": "“<s1>frontier AI</s1>” refers to AI systems at the current leading edge of capability and safety, performing at or near the highest levels of any existing system across a broad range of tasks."
+},
+{
+"id": 145,
+"page": 12,
+"src": "“<s1>hallucinations</s1>” refer to outputs in which an AI model generates factually incorrect or fabricated information with apparent confidence."
+},
+{
+"id": 146,
+"page": 12,
+"src": "“<s1>inference</s1>” refers to the process by which a trained AI model processes an input and generates an output. Inference occurs each time a user or agent interacts with an AI system."
+},
+{
+"id": 147,
+"page": 12,
+"src": "“<s1>interleaved thinking</s1>” refers to a capability whereby an AI model interposes discrete reasoning steps between successive tool calls within a single response, rather than confining its reasoning to a single planning phase at the outset."
+},
+{
+"id": 148,
+"page": 12,
+"src": "“<s1>interpretability</s1>” refers to research into how and why AI models produce specific outputs, with the goal of making model behavior more transparent and verifiable, especially in high-stakes applications."
+},
+{
+"id": 149,
+"page": 12,
+"src": "“<s1>knowledge work</s1>” refers to complex cognitive work and related professional activities, including obtaining, producing, analyzing, and communicating information through tasks such as coding, drafting analyses, synthesizing research, building financial models, and managing and automating documents and workflows."
+},
+{
+"id": 150,
+"page": 12,
+"src": "“<s1>LLMs</s1>” refer to large language models, or AI models trained primarily on large datasets to understand and generate natural language and computer code."
+},
+{
+"id": 151,
+"page": 12,
+"src": "“<s1>mechanistic interpretability</s1>” refers to a subfield of interpretability research focused on reverse-engineering the internal computations of neural networks. Rather than inferring model behavior from inputs and outputs alone, mechanistic interpretability seeks to identify the specific features and circuits within a model that give rise to its behavior with the goal of making model reasoning auditable at the mechanism level and detecting failure modes, including deceptive or unsafe behavior, that may not surface in standard testing."
+},
+{
+"id": 152,
+"page": 12,
+"src": "“<s1>model weights</s1>” refer to the numerical parameters encoding a trained AI model’s behavior, which are the primary intellectual asset of a frontier AI developer, representing the accumulated investment in compute, data, and research."
+},
+{
+"id": 153,
+"page": 12,
+"src": "“<s1>multi-agent orchestration</s1>” refers to an architecture in which multiple AI agents collaborate on a shared task, with one coordinating while others execute subtasks in parallel, enabling more complex, long-horizon work than a single agent can complete alone."
+},
+{
+"id": 154,
+"page": 12,
+"src": "“<s1>Net Revenue Retention</s1>” reflects customer expansion, contraction, and churn as of a measurement date. We calculate Net Revenue Retention by dividing the Qualified Customers’ Current Period revenue by their Base Period revenue. A Qualified Customer is a customer with at least $1 of revenue during the Base Period, excluding subscribers to our Claude Pro and Max plans, whose fixed-price subscriptions do not reflect the ⟪P⟫ expansion and contraction behavior this metric is intended to capture. The Base Period is the three months ending a year prior to the measurement date. The Current Period is the three months ending as of the measurement date."
+},
+{
+"id": 155,
+"page": 13,
+"src": "“<s1>open-weight</s1>” refers to an AI model whose trained model weights, or the numerical parameters encoding the model’s learned behavior, are publicly released, allowing third parties to download, run, and modify the model, subject to the terms of the model’s license, without necessarily providing access to the underlying training data or code."
+},
+{
+"id": 156,
+"page": 13,
+"src": "“<s1>pay-for-intelligence</s1>” or “<s1>consumption</s1>” refers to our revenue model under which customers pay for their usage of our intelligence service, which is metered in tokens and priced according to the model selected."
+},
+{
+"id": 157,
+"page": 13,
+"src": "“<s1>persistent</s1>,” in the context of AI applications, refers to denoting data, state, or context that is continuously retained beyond the boundary of a single operation, session, or interaction, remaining accessible for reuse across subsequent steps, sessions, or workflows without requiring reinitialization."
+},
+{
+"id": 158,
+"page": 13,
+"src": "“<s1>post-training</s1>” refers to the collection of techniques applied to a pre-trained model to refine its behavior, including reinforcement learning, supervised refinement methods, and other alignment methods. Post-training is the stage in which much of the work to make a frontier model helpful, accurate, and safe is performed, including the application of safety and alignment techniques."
+},
+{
+"id": 159,
+"page": 13,
+"src": "“<s1>pre-training</s1>” refers to the initial stage of training an AI model, in which the model learns general patterns and representations from large-scale datasets of text, code, and other data, typically by predicting the next token in a sequence. The output of pre-training is a base model with broad capabilities that has not yet been adapted for any specific deployment context."
+},
+{
+"id": 160,
+"page": 13,
+"src": "“<s1>primitives</s1>” refer to the foundational, modular building blocks of a software system from which more complex applications and workflows are constructed."
+},
+{
+"id": 161,
+"page": 13,
+"src": "“<s1>prompt</s1> <s1>injection</s1>” refers to an adversarial technique in which malicious instructions are embedded in content an AI model is asked to process, such as websites, documents, or tool outputs, with the aim of overriding or manipulating the model’s intended behavior, typically without the user’s knowledge."
+},
+{
+"id": 162,
+"page": 13,
+"src": "“<s1>prosumers</s1>” refer to individual users who subscribe to AI tools to perform knowledge work."
+},
+{
+"id": 163,
+"page": 13,
+"src": "“<s1>reinforcement learning</s1>” refers to a machine learning approach in which a model learns to perform a task by taking actions, receiving feedback signals called rewards, and adjusting its behavior to maximize the rewards it accrues over time. In contemporary AI development, reinforcement learning is widely used to refine model behavior after pre-training, including to improve helpfulness, accuracy, and adherence to safety guidelines."
+},
+{
+"id": 164,
+"page": 13,
+"src": "“<s1>RLHF</s1>” refers to reinforcement learning from human feedback, a specific form of reinforcement learning in which human evaluators rate the model’s responses, and those ratings are used as the reward signal to guide training."
+},
+{
+"id": 165,
+"page": 13,
+"src": "“<s1>Run-Rate Revenue</s1>” is an operating metric that refers to the estimated annualized value of our revenue-generating activity as of a measurement date, calculated as the sum of (i) our consumption-based fees during the trailing 28-day period ended on the measurement date, multiplied by 13, and (ii) our aggregate monthly subscription fees as of the measurement date, multiplied by 12. For purposes of calculating Run-Rate Revenue, consumption-based fees and subscription-based fees are derived from customer usage and active subscriptions."
+},
+{
+"id": 166,
+"page": 13,
+"src": "“<s1>SIs</s1>” refer to systems integrators, or third-party technology and professional services firms that design, build, and deploy integrated solutions for customers by combining products and services from multiple technology vendors into unified systems tailored to customer needs."
+},
+{
+"id": 167,
+"page": 13,
+"src": "“<s1>tokens</s1>” refer to numeric units into which an AI model converts the data it processes, including text, images, audio, and video, the number of which varies by the model and tokenizer applied. Tokens are the smallest individual units of a language model and can correspond to words, subwords, characters, or bytes. A tokenizer is the component of a model that converts customer inputs into the sequence of tokens the model processes and then converts the processed tokens into the outputs provided to customers."
+},
+{
+"id": 168,
+"page": 15,
+"src": "Prospectus Summary"
+},
+{
+"id": 169,
+"page": 15,
+"src": "<s1>This summary highlights se</s1>lected information that is presented in greater detail elsewhere in this prospectus. This summary does not contain all of the information you should consider before investing in our Class A common stock. You should read this entire prospectus carefully, including the sections titled “Risk Factors,” “Special Note Regarding Forward-looking Statements,” “Management’s Discussion and Analysis of Financial Condition and Results of Operations,” “Business,” and “<s1>Our Governance Structure and Its Goals,” as well as our consolidated financial statements and the related notes included elsewhere in this prospectus, before making an investment decision. Unless the context otherwise requires, the terms “Anthropic,” “the company,” “we,” “us,” and “our” in this prospectus refer to Anthropic, PBC and its consolidated subsidiaries, and referen</s1>ces to our “common stock” refer to our Class A common stock, Class N common stock, and Class F common stock (and, where the context requires, our Class T common stock and our Class E common stock)."
+},
+{
+"id": 170,
+"page": 15,
+"src": "Overview"
+},
+{
+"id": 171,
+"page": 15,
+"src": "For the first time in history, intelligence is something humans can build. The cognitive capability to reason, analyze, synthesize, decide, and create is producible at scale and accessible on demand. We believe this abundance of AI will rapidly transform every sector of the global economy in ways greater than the impact of industrialization, electricity, semiconductors, and the internet. AI that truly delivers on its potential—with the risks well managed—could significantly accelerate global growth and dramatically improve quality of life for people around the world."
+},
+{
+"id": 172,
+"page": 15,
+"src": "Anthropic <s1>was founded in 2021 by a team of researchers responsible for man</s1>y of the breakthroughs that define AI. We are first and foremost a research lab—our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier AI and shape the standards for its safe and responsible development. Our frontier AI, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest enterprise adoption of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to ${{BLANK}}for the three months ended September 30, 2026. This rapid and growing adoption generates two self-reinforcing dynamics—an improvement loop that advances Claude and an investment loop that helps fund our continued research in frontier AI."
+},
+{
+"id": 173,
+"page": 15,
+"src": "Our Core Advantages"
+},
+{
+"id": 174,
+"page": 15,
+"src": "<s1>Mission & Focus</s1>. All of our efforts are guided by a singular focus on our mission. This focus enables us to concentrate talent, research, and compute investment on the highest-value work for humanity and to avoid conflicting priorities. Achieving our mission means the world gains the enormous benefits of frontier AI while mitigating the most significant risks, and we believe this requires safety and capability to advance together."
+},
+{
+"id": 175,
+"page": 15,
+"src": "<s1>Talent & Culture.</s1> Our mission and focus enable us to attract and retain world-class talent, including researchers and engineers who want their work to shape a better future. We also have a culture that promotes a low-ego, truth-seeking environment, where frontier AI capability and safety are mutually reinforcing. We believe our culture has driven our talent density as we have scaled."
+}
+]

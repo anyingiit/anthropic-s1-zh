@@ -1,0 +1,422 @@
+[
+{
+"id": 2043,
+"page": 258,
+"src": "of Class A common stock (including shares subject to options, RSUs, and other convertible securities) equal to at least 2% of the shares of Class A common stock held by such original co-founder and their related holders as of the completion of this offering; (iv) such Continuing Founder’s removal for “cause” (as defined in the Founder LLC Agreement), which includes specified competitive activities described in the Founder LLC Agreement; (v) with respect to any successor member admitted to the Founder LLC prior to the commencement of the Class F Transition Period, other than a successor member who is a member during the Class F Transition Period, the tenth anniversary of the completion of this offering; or (vi) with respect to each of our seven original co-founders, the commencement of a leave of absence approved by a Supermajority of the other Continuing Founders, which may not be approved during the Class F Transition Period or if the grant of the leave of absence would itself cause the Class F Transition Period to commence."
+},
+{
+"id": 2044,
+"page": 258,
+"src": "Each Continuing Founder will be entitled to one vote when determining how our Class F common stock will be voted. If a majority of the Continuing Founders cannot agree on how our Class F common stock will be voted, then our Class F common stock will generally be voted proportionately with the votes of our Class A common stock cast on the matter (subject to a quorum of a majority of outstanding Class A common stock). With respect to certain matters, our Class F common stock will be voted “for” the proposal only if a greater threshold of Continuing Founders agree, and if the greater threshold is not met, our Class F common stock will be voted “against” the proposal. See the section titled “Description of Capital Stock—Class F Common Stock Voting Mechanics.”"
+},
+{
+"id": 2045,
+"page": 258,
+"src": "The Founder LLC Agreement will not govern the voting of any shares of our Class A common stock held by the co-founders or their related holders. Each co-founder (or their related holders) will be able to vote shares of our Class A common stock held by them in their discretion, regardless of the manner in which the Founder LLC will vote our Class F common stock."
+},
+{
+"id": 2046,
+"page": 258,
+"src": "The voting power of our Class F common stock will not be impacted by future issuances of our capital stock that may cause economic or voting dilution to stockholders, such as issuances for capital raising purposes, acquisitions, or employee compensation. This structure will allow the Founder LLC to determine the outcome of matters submitted to a vote of our stockholders generally, including the election of those directors not elected by the LTBT, certain amendments to our organizational documents, and the approval by our stockholders of any merger, consolidation, sale of substantially all our assets, or other major corporate transaction requiring stockholder approval."
+},
+{
+"id": 2047,
+"page": 258,
+"src": "Our Co-Founders"
+},
+{
+"id": 2048,
+"page": 258,
+"src": "Our seven co-founders co-founded Anthropic in January <s1>2021</s1>. Each co-founder will initially be a member of the Founder LLC and a Continuing Founder for purposes of the Class F common stock structure described above. Brief biographical information about each co-founder is set forth below.<s2>13</s2>"
+},
+{
+"id": 2049,
+"page": 258,
+"src": "<s1>Dario Amodei</s1> has served as our Chief Executive Officer and a member of our board of directors since co-founding Anthropic in January 2021. See “Management—Executive Officers” for Dr. Amodei’s full biographical information."
+},
+{
+"id": 2050,
+"page": 258,
+"src": "<s1>Daniela Amodei</s1> has served as our President and a member of our board of directors since co-founding Anthropic in January 2021. Ms. Amodei also currently serves as the Chairperson of our board of directors. See “Management—Executive Officers” for Ms. Amodei’s full biographical information."
+},
+{
+"id": 2051,
+"page": 258,
+"src": "<s1>Tom Brown</s1> co-founded Anthropic in January 2021 and serves as our Chief Compute Officer, leading the technical organization responsible for securing, scaling, and effectively using our compute resources. Prior to co-founding Anthropic, Mr. Brown led the engineering of GPT-3 at OpenAI and, along with Dario Amodei, co-invented deep RLHF, which was central to converting base LLMs into modern conversational assistants such as Claude. He holds an M.Eng. in Computer Science from the Massachusetts Institute of Technology."
+},
+{
+"id": 2052,
+"page": 259,
+"src": "<s1>Jack Clark</s1> co-founded Anthropic in January 2021 and leads the Anthropic Institute, an effort to share research from across Anthropic with external partners and the public, working together to address the biggest questions posed by powerful AI systems. Prior to co-founding Anthropic, Mr. Clark served as Policy Director at OpenAI, where he was responsible for OpenAI’s engagement with governments and regulators on questions related to AI development. Before joining OpenAI, Mr. Clark was a technology journalist covering supercomputers, neural networks, and advanced technology, writing for publications including The Register and BusinessWeek. Mr. Clark also authors “Import AI,” a widely read newsletter on AI research developments."
+},
+{
+"id": 2053,
+"page": 259,
+"src": "<s1>Jared Kaplan</s1> co-founded Anthropic in January 2021 and serves as our Chief Science Officer. Dr. Kaplan is a theoretical physicist and AI researcher and is one of the principal authors of the neural scaling laws that have shaped modern LLM development, which identify power-law relationships governing the performance of AI systems as a function of model size, dataset size, and compute; he also helped pioneer Constitutional AI. Prior to co-founding Anthropic, Dr. Kaplan was a researcher at OpenAI and an associate professor of physics at Johns Hopkins University, where he taught courses on the foundations of deep learning. He holds a Ph.D. in Physics from Harvard University and a bachelor’s degree in Physics and Mathematics from Stanford University."
+},
+{
+"id": 2054,
+"page": 259,
+"src": "<s1>Sam McCandlish</s1> co-founded Anthropic in January 2021 and serves as our Chief Architect. Dr. McCandlish is a theoretical physicist and machine learning researcher specializing in large-scale model training and AI systems architecture. Prior to co-founding Anthropic, Dr. McCandlish made significant contributions to AI safety research at OpenAI, where he built and led a team focused on the science and scaling of machine learning; his work on scaling laws helped pave the way for large-scale advancements in AI, including the development of GPT-3. He holds a Ph.D. in Physics from Stanford University and a bachelor’s degree in Mathematics and Physics from Brandeis University."
+},
+{
+"id": 2055,
+"page": 259,
+"src": "<s1>Christopher Olah</s1> co-founded Anthropic in January 2021 and leads our interpretability research efforts. Prior to co-founding Anthropic, Mr. Olah led interpretability research at OpenAI and, before that, was a research scientist at Google Brain (now part of Google DeepMind). Mr. Olah is widely recognized as a foundational figure in the field of mechanistic interpretability. More broadly, his work has been widely cited across a range of topics in AI."
+},
+{
+"id": 2056,
+"page": 259,
+"src": "Philanthropy"
+},
+{
+"id": 2057,
+"page": 259,
+"src": "We founded Anthropic on the belief that the most transformative technology in human history demands an extraordinary level of responsibility, and that responsibility extends far beyond building safe systems. We intend to direct a meaningful portion of our resources toward ensuring that frontier AI is safe and its benefits are broadly distributed, which we refer to as our public benefit initiatives. These initiatives include the Initial Public Benefit Issuance and the future Public Benefit Issuances. In addition, our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to philanthropic causes. For additional information regarding these pledges, including related risks, see the section titled “Risk Factors—Risks Related to Ownership of our Class A Common Stock.” Separate from the co-founders’ pledges, we also maintain a donation matching program through which employees can pledge a meaningful portion of their equity awards toward charitable giving, which we match with shares of our Class N common stock. Further, certain donor-advised funds may from time to time receive donations of shares directly from us or from one or more of our stockholders, and we are party to certain irrevocable proxy agreements with such donor-advised funds, as described under “Certain Relationships and Related Person Transactions—Irrevocable Proxy Agreements.”"
+},
+{
+"id": 2058,
+"page": 259,
+"src": "Our Class E common stock will not have any right to vote except on certain specified matters (or as otherwise required by law): the nomination or proposed removal of the Specified Class T Director or a change in the director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the LTBT’s proposed action) and certain proposals to amend the terms of the LTBT and the rights of our Class T common stock or to redeem our Class T common stock."
+},
+{
+"id": 2059,
+"page": 259,
+"src": "When voting upon a proposal to nominate or remove the Specified Class T Director or a change in the director designated as the Specified Class T Director (in circumstances where our NGC does not concur with the LTBT’s proposed action), the requisite approval of our Class E common stock will require a majority of votes cast by ⟪P⟫ our Class E common stock and quorum will require the presence, in person or by proxy, of a majority of outstanding shares of Class E common stock."
+},
+{
+"id": 2060,
+"page": 260,
+"src": "When voting on a proposal to amend the terms of the LTBT or the rights of our Class T common stock or to redeem our Class T common stock, in addition to the requisite approval of our Class A common stock as described more fully in the section titled “—Changes to the LTBT and Class T Common Stock,” the requisite approval of our Class E common stock will require:"
+},
+{
+"id": 2061,
+"page": 260,
+"src": "until the third anniversary of the completion of this offering, if our Class F common stock is acting pursuant to the unanimous approval of the Continuing Founders, a majority of the votes cast by our Class E common stock (subject to a quorum of 40% of our outstanding Class E common stock); or"
+},
+{
+"id": 2062,
+"page": 260,
+"src": "at any time when our Class F common stock remains outstanding, 75% of the votes cast by our Class E common stock (subject to a quorum of a majority of outstanding Class E common stock)."
+},
+{
+"id": 2063,
+"page": 260,
+"src": "Our amended and restated certificate of incorporation, which will become effective immediately prior to the completion of this offering, will authorize Class E common stock, which will be issued to our employees as follows: (i) one share of Class E common stock for each six months of employment completed with us and (ii) one share of Class E common stock for each share of Class A common stock that such employee has pledged to donate through our donation matching program, or any similar program we may establish in the future. The timing for issuing Class E common stock will be determined after the closing of this offering. Our co-founders will not receive any shares of Class E common stock, and to the extent that a holder of Class E common stock later serves as a successor to any co-founder’s interest in the Founder LLC, they will not be able to vote any Class E common stock they hold during the period of such service."
+},
+{
+"id": 2064,
+"page": 260,
+"src": "Following an employee’s separation from employment with us other than for cause, one-half of such employee’s then-outstanding shares of Class E common stock will be automatically redeemed by us annually, and all of such employee’s shares will be automatically redeemed upon such employee’s death, incapacity, termination for cause, or commencement of service with a direct competitor. All shares of Class E common stock will also be automatically redeemed at such time as no Class F common stock remains outstanding. Any redemption of Class E common stock will be made for no consideration."
+},
+{
+"id": 2065,
+"page": 260,
+"src": "<s1>Decisions regarding our business and affairs are made by our board of directors.</s1> Immediately prior to the completion of this offering, we will enter into the Stockholders’ Agreement with the LTBT and the Founder LLC, under which they will agree to vote their shares and take other actions to give effect to the board composition, director nomination, and director removal provisions described in our governing documents. <s1>Collectively, the LTBT and the Founder LLC will have the ability to elect all members of our board of directors. Regardless of the class or classes of stock by which a director is elected, there is no limit to the number of terms a director may serve.</s1>"
+},
+{
+"id": 2066,
+"page": 260,
+"src": "While the LTBT has significant influence over our board of directors through its ability to generally elect and remove a majority of the authorized members of our board of directors, neither the LTBT nor the Trustees have decision-making authority in the day-to-day management or strategy setting of the company. The LTBT’s role is to select directors who are well-equipped to make decisions in furtherance of the responsible balancing of the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose, and to support our management’s decision-making through advice and guidance. The Trustees aim to choose directors who have the necessary business skills, experience, and expertise to oversee the management of our business effectively and in a manner that responsibly balances (i) the pecuniary interests of our stockholders, (ii) the best interests of those materially affected by our conduct, and (iii) the Company Purpose."
+},
+{
+"id": 2067,
+"page": 260,
+"src": "The Founder LLC will also have significant influence over our business and affairs through its ability to vote our Class F common stock, which is entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock as of the applicable record date with respect to matters submitted to stockholders generally. The Founder LLC will be able to elect and remove the directors who are not Class T directors and determine the outcome of all matters submitted to a vote of our stockholders generally ⟪P⟫ (including the approval of any merger, sale of our company, or other significant corporate transaction requiring stockholder approval) for the foreseeable future."
+},
+{
+"id": 2068,
+"page": 261,
+"src": "We are considered a “controlled company” within the meaning of the Nasdaq Global Select Market corporate governance requirements because the LTBT, as the sole holder of our Class T common stock, generally has the power to elect a majority of the authorized members of our board of directors. As such, we are permitted to opt out of compliance with certain Nasdaq Global Select Market corporate governance requirements. Accordingly, if we elect not to comply with certain requirements, you will not have the same protections afforded to stockholders of companies that are subject to all of the Nasdaq Global Select Market corporate governance requirements. Although we qualify as a “controlled company,” we do not expect to rely on this exemption except with respect to our NGC, which will not consist entirely of independent directors. Our board of directors currently consists of a majority of independent directors and our audit and compensation committees currently consist entirely of independent directors."
+},
+{
+"id": 2069,
+"page": 261,
+"src": "Sunset Provisions"
+},
+{
+"id": 2070,
+"page": 261,
+"src": "Class T Sunset Time"
+},
+{
+"id": 2071,
+"page": 261,
+"src": "Class F Sunset Time"
+},
+{
+"id": 2072,
+"page": 261,
+"src": "Trigger"
+},
+{
+"id": 2073,
+"page": 261,
+"src": "The Class T Sunset Time occurs when no Class T common stock remains outstanding, including due to the redemption of our Class T common stock or an amendment to the rights of our Class T common stock that eliminates our Class T common stock, which in each case requires the approval of persons comprising the Trust Amendment Threshold. The Trust Amendment Threshold may be satisfied as follows:"
+},
+{
+"id": 2074,
+"page": 261,
+"src": "if the Trustees are voting in favor of the action, upon approval of 80% of the authorized members of our board of directors and 80% of the Trustees then in office (in each case, rounded up or down to the nearest whole number (any exact 0.5 rounding up));"
+},
+{
+"id": 2075,
+"page": 261,
+"src": "until the third anniversary of the completion of this offering, upon approval by (i) our Class F common stock acting pursuant to the unanimous approval of the Continuing Founders, (ii) a majority of the votes cast by our Class E common stock (subject to a quorum of 40% of outstanding Class E common stock), and (iii) a majority of the votes cast by outstanding Class A common stock (subject to a quorum of a majority of outstanding Class A common stock); or"
+},
+{
+"id": 2076,
+"page": 261,
+"src": "at any time, upon approval by (i) the Class F common stock acting by decision of 66 2/3% of the Continuing Founders (rounded up to the nearest whole number), (ii) 75% of the votes cast by our Class E common stock (subject to a quorum of a majority of outstanding Class E common stock), and (iii) a majority of the votes cast by our Class A common stock (subject to a quorum of a majority of outstanding Class A common stock); or"
+},
+{
+"id": 2077,
+"page": 261,
+"src": "The Class F Sunset Time occurs on the earlier of (i) the time when no Class F common stock remains outstanding, including due to the <s1>redemption of</s1> <s2>our</s2> <s1>Class F common stock</s1> agreed to by a Supermajority of the Continuing Founders or upon the dissolution of the Founder LLC, and (ii) the completion of the Class F Transition Period. The Class F Transition Period commences when there have been fewer than three Continuing Founders (not including any successor member who is a “Non-Qualifying Member” as defined in the Founder LLC Agreement) for 90 consecutive calendar days."
+},
+{
+"id": 2078,
+"page": 261,
+"src": "A Continuing Founder will be removed from the Founder LLC upon the earliest to occur of (i) such Continuing Founder’s resignation as a member of the Founder LLC; (ii) such Continuing Founder’s death or incapacity; (iii) with respect to each of our seven original co-founders, such original co-founder’s ceasing to hold (together with such original co-founder’s related holders) on any record date for a vote of our stockholders a number of shares of Class A common stock (including shares subject to options, RSUs, and other convertible securities) equal to at least 2% of the shares of Class A common stock held by such original co-founder and their related holders as of the completion of this offering; (iv) such Continuing Founder’s removal for “cause,” which includes specified competitive activities described in the Founder LLC Agreement; (v) with respect to any successor member admitted to the Founder LLC prior to the commencement of the Class F Transition Period, other than a successor member who is a member during the Class F Transition Period, the tenth anniversary of the completion of this offering; or (vi) with respect to each of our seven original co-founders, the commencement of a leave of absence approved by a Supermajority of the other Continuing Founders, which may not be approved during the Class F Transition Period or if the grant of the leave of absence would itself cause the Class F Transition Period to commence."
+},
+{
+"id": 2079,
+"page": 262,
+"src": "if no Class F common stock remains outstanding and the Trustees are not voting in favor of such amendments, upon approval of 85% of the outstanding shares of Class A common stock."
+},
+{
+"id": 2080,
+"page": 262,
+"src": "The Class T Sunset Time does not occur automatically upon the lapse of time or the occurrence of specific events. Any action resulting in the occurrence of the Class T Sunset Time requires approval of persons comprising the Trust Amendment Threshold."
+},
+{
+"id": 2081,
+"page": 262,
+"src": "The Class T Sunset Time, once triggered, is not subject to extension, delay or waiver."
+},
+{
+"id": 2082,
+"page": 262,
+"src": "Removals due to resignation, death, or the occurrence of the tenth anniversary of the completion of this offering occur automatically without any determination by any other person. Removals due to incapacity require determination by a qualified physician jointly selected by the affected Continuing Founder and a majority of the other Continuing Founders (in the case of physical or mental impairment) or determination by a Supermajority of the other Continuing Founders (in the case of wrongful imprisonment, unlawful detention, or captivity or restraint), subject to the affected Continuing Founder’s right to contest such determination. Removals due to cause require an affirmative determination by a Supermajority of the other Continuing Founders, subject to the affected Continuing Founder’s right to contest such determination or, in the case of specified categories of cause, to cure the basis for such removal."
+},
+{
+"id": 2083,
+"page": 262,
+"src": "Removals due to incapacity, cause or the failure to maintain the minimum ownership threshold require prior written notice from the Founder LLC by action of a majority of the other Continuing Founders."
+},
+{
+"id": 2084,
+"page": 262,
+"src": "If a Continuing Founder is removed due to death or incapacity during the first ten years following the completion of this offering, a successor member may be admitted to the Founder LLC and will count toward the three Continuing Founders required to avoid triggering the Class F Transition Period until the tenth anniversary of the completion of this offering."
+},
+{
+"id": 2085,
+"page": 262,
+"src": "The Class F Sunset Time, once triggered, is not subject to extension, delay or waiver."
+},
+{
+"id": 2086,
+"page": 263,
+"src": "Changes in Voting Power and Director Election and Removal Rights"
+},
+{
+"id": 2087,
+"page": 263,
+"src": "Prior to the Class T Sunset Time, the LTBT, as the sole holder of Class T common stock, will generally have the authority to elect and remove the Class T directors, who constitute a majority of the authorized members of our board of directors. The share of our Class T common stock has no voting rights with respect to matters submitted to stockholders generally, except as set forth within our amended and restated certificate of incorporation, including with respect to the election of a majority of our board of directors or as required by law."
+},
+{
+"id": 2088,
+"page": 263,
+"src": "Following the Class T Sunset Time, if our Class F common stock remains outstanding, our Class A common stock and Class F common stock, voting together as a single class, will elect all of our directors. Because our Class F common stock is entitled to an aggregate number of votes equal to 50.1% of the total voting power of our outstanding shares of capital stock, the Founder LLC would have the ability to determine the outcome of all matters submitted to a vote of stockholders generally, including the election of all directors."
+},
+{
+"id": 2089,
+"page": 263,
+"src": "If neither our Class T common stock nor Class F common stock remains outstanding, our Class A common stock would have the ability to determine the outcome of all matters submitted to a vote of stockholders generally, including the election of all directors."
+},
+{
+"id": 2090,
+"page": 263,
+"src": "Prior to the Class F Sunset Time, our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock as of the applicable record date and, together with our Class A common stock, voting together as a single class, will elect the directors other than the Class T directors and decide all other matters put to a vote of stockholders generally."
+},
+{
+"id": 2091,
+"page": 263,
+"src": "Immediately after the Class F Sunset Time, if our Class T common stock remains outstanding, the LTBT would continue to have the authority to elect and remove the Class T directors, who would constitute a majority of the authorized members of our board of directors. However, the LTBT will no longer need to comply with the procedures for nomination, removal or change in the Class T director designated as the Specified Class T Director. In such a case, our Class A common stock would elect and remove the remaining directors and decide all other matters put to a vote of stockholders generally."
+},
+{
+"id": 2092,
+"page": 263,
+"src": "For more information about our governance structure, see the sections titled “Risk Factors—Risks Related to our Governance Structure” and “Description of Capital Stock.”"
+},
+{
+"id": 2093,
+"page": 264,
+"src": "Management"
+},
+{
+"id": 2094,
+"page": 264,
+"src": "Executive Officers and Directors"
+},
+{
+"id": 2095,
+"page": 264,
+"src": "The following table provides information regarding our executive officers and directors as of September 30, 2026:"
+},
+{
+"id": 2096,
+"page": 264,
+"src": "Upon completion of this offering, the holder of our Class T common stock will generally be entitled to elect a majority of the authorized members of our board of directors. The holders of our Class A common stock and Class F common stock, voting together as a single class, will be entitled to elect the remaining members of our board of directors."
+},
+{
+"id": 2097,
+"page": 264,
+"src": "Member of our audit committee"
+},
+{
+"id": 2098,
+"page": 264,
+"src": "Member of our NGC"
+},
+{
+"id": 2099,
+"page": 264,
+"src": "Member of our compensation committee"
+},
+{
+"id": 2100,
+"page": 264,
+"src": "Member of our safety and risk committee"
+},
+{
+"id": 2101,
+"page": 264,
+"src": "Specified Class T Director"
+},
+{
+"id": 2102,
+"page": 264,
+"src": "Lead independent director"
+},
+{
+"id": 2103,
+"page": 264,
+"src": "Executive Officers"
+},
+{
+"id": 2104,
+"page": 264,
+"src": "<s1>Dario Amodei</s1><s2>.</s2> Dr. Amodei has served as our Chief Executive Officer and a member of our board of directors since co-founding Anthropic in January 2021. Prior to co-founding Anthropic, Dr. Amodei served as Vice President of Research, among other positions, at OpenAI, an AI research lab, from July 2016 to December 2020. Before joining OpenAI, Dr. Amodei served as a Senior Research Scientist at Google Brain, an AI research team at Google, from October 2015 to June 2016. Dr. Amodei completed a postdoctoral fellowship at Stanford University School of Medicine. Dr. Amodei holds a Ph.D. in Biophysics from Princeton University and a B.S. in Physics from Stanford University. We believe that Dr. Amodei is qualified to serve on our board of directors because of the perspective and experience he brings from his deep expertise in the AI industry and as our Chief Executive Officer and as a co-founder."
+},
+{
+"id": 2105,
+"page": 264,
+"src": "<s1>Daniela Amodei</s1>. Ms. Amodei has served as our President and a member of our board of directors since co-founding Anthropic in January 2021. Ms. Amodei also currently serves as the Chairperson of our board of directors. Prior to co-founding Anthropic, Ms. Amodei held several positions at OpenAI, an AI research lab, including Vice President of Safety and Policy, Vice President of People, and Engineering Manager, between October 2018 and December 2020. Before joining OpenAI, Ms. Amodei was a Risk Manager, among other positions, at Stripe, a financial technology and payment processing company, from May 2013 to July 2018. Ms. Amodei holds a B.A. in English Literature from the University of California, Santa Cruz. We believe that Ms. Amodei is qualified to serve on our board of directors because of the perspective and experience she brings through her deep expertise in the AI industry and as our President and as a co-founder."
+},
+{
+"id": 2106,
+"page": 264,
+"src": "<s1>Krishna Rao</s1>. Mr. Rao has served as our Chief Financial Officer since April 2024. Prior to joining Anthropic, Mr. Rao served as Chief Financial Officer at Fanatics Commerce, an online sports merchandise and retail platform, from May 2023 to April 2024. Before that, he served as the Chief Financial Officer of Cedar, a healthcare technology company, from July 2021 to May 2023. From October 2015 to July 2021, Mr. Rao held several key positions at Airbnb, a global vacation rental and hospitality platform, including Global Head of Corporate & Business Development and Director of Financial Planning & Analysis. Prior to Airbnb, Mr. Rao ⟪P⟫ was a Principal in the Private Equity Group at Blackstone, a global investment firm, from September 2011 to September 2015. Mr. Rao began his career as a strategy consultant at Bain, a global management consulting firm, from September 2005 to July 2008. Mr. Rao holds a J.D. from Yale Law School and an A.B. in Economics from Harvard College."
+},
+{
+"id": 2107,
+"page": 264,
+"src": "Name"
+},
+{
+"id": 2108,
+"page": 264,
+"src": "Age"
+},
+{
+"id": 2109,
+"page": 264,
+"src": "Position(s)"
+},
+{
+"id": 2110,
+"page": 264,
+"src": "Electing Class(es) of Stock Following this Offering*"
+},
+{
+"id": 2111,
+"page": 264,
+"src": "Executive Officers:"
+},
+{
+"id": 2112,
+"page": 264,
+"src": "Dario Amodei"
+},
+{
+"id": 2113,
+"page": 264,
+"src": "Chief Executive Officer, Co-Founder, and Director"
+},
+{
+"id": 2114,
+"page": 264,
+"src": "Classes A and F"
+},
+{
+"id": 2115,
+"page": 264,
+"src": "Daniela Amodei<s1>(2)</s1>"
+},
+{
+"id": 2116,
+"page": 264,
+"src": "President, Co-Founder, Chairperson, and Director"
+},
+{
+"id": 2117,
+"page": 264,
+"src": "Krishna Rao"
+},
+{
+"id": 2118,
+"page": 264,
+"src": "Chief Financial Officer"
+},
+{
+"id": 2119,
+"page": 264,
+"src": "Non-Employee Directors:"
+},
+{
+"id": 2120,
+"page": 264,
+"src": "Reed Hastings<s1>(1)(2)(6)</s1>"
+},
+{
+"id": 2121,
+"page": 264,
+"src": "Director"
+},
+{
+"id": 2122,
+"page": 264,
+"src": "Class T"
+},
+{
+"id": 2123,
+"page": 264,
+"src": "Christopher Liddell<s1>(1)(4)(5)</s1>"
+},
+{
+"id": 2124,
+"page": 264,
+"src": "Vas Narasimhan<s1>(3)(4)</s1>"
+},
+{
+"id": 2125,
+"page": 264,
+"src": "Yasmin Razavi<s1>(2)(3)</s1>"
+},
+{
+"id": 2126,
+"page": 265,
+"src": "Non-Employee Directors"
+}
+]

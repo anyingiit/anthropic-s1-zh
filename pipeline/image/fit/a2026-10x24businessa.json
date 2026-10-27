@@ -1,0 +1,29 @@
+{
+ "w": 1700,
+ "h": 2200,
+ "blocks": [
+  {
+   "bbox": [
+    168,
+    509,
+    856,
+    654
+   ],
+   "en": "Business",
+   "zh": "业务",
+   "font": "sans",
+   "size": 132,
+   "weight": 700,
+   "color": "#100f0b",
+   "align": "left",
+   "valign": "center",
+   "lh": 1.1,
+   "bg": "#f1eee7",
+   "pad": 10,
+   "italic": false,
+   "size_fit": 132,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

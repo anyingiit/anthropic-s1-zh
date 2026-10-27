@@ -1,0 +1,422 @@
+[
+{
+"id": 1416,
+"page": 171,
+"src": "<s1>We have generated losses from our operations, as reflected in our accumulated deficit of</s1> $132.9 billion<s1>, which includes</s1> $113.2 billion <s1>related to changes in the fair value of our convertible notes driven by increases in our enterprise valuation and derivative liabilities since 2023, including</s1> $72.4 billion <s1>during the six months ended</s1> June 30, 2026<s1>. Additionally, we have generated negative cash flows from operating and investing activities in 2023, 2024, and 2025, driven by ongoing expenditures to support business growth including investments to secure access to more compute and infrastructure capacity. We continue to invest in our own data center infrastructure and enter into compute and infrastructure capacity arrangements to support anticipated demand for our intelligence service.</s1> Given the long lead times between contracting for, purchasing, or leasing compute and that compute becoming available to serve workloads, we secure these arrangements well in advance of anticipated demand. To secure certain data center development projects, which require significant capital commitments in advance of deployment, we have in some cases relied, and expect to continue to rely, on arrangements with financing sources or partners who guarantee the lease obligations to support the development of data center capacity that is expected to host such partner’s chips or computing infrastructure. Our ability to expand compute and infrastructure capacity through these arrangements in the future may depend on the continued willingness and ability of a limited number of CSPs, partners, and financing sources to enter into and perform under such arrangements. In some cases, we may also make payments in advance of the delivery of the equipment or infrastructure. We anticipate making significant and increased investments for the foreseeable future, including for owned or leased compute and infrastructure in advance of delivery. These investments help ensure we have the technological resources to maintain and expand our position at the frontier of AI."
+},
+{
+"id": 1417,
+"page": 171,
+"src": "Our increasing efforts to build out our compute and infrastructure require substantial capital expenditures and are changing the cash flow profile of our business. Whereas the compute purchased through our CSP arrangements is generally paid as the compute becomes available to us, we expect an increasing portion of our compute and infrastructure investment to take the form of capital expenditures and other commitments, including lease obligations, that require significant upfront payments well in advance of the related compute becoming operational. We expect our capital expenditures to increase significantly as we expand our build-out, and we expect these investments to result in significant net cash used in operating and investing activities for the foreseeable future. Our net cash used in these activities may increase regardless of whether our financial performance improves. The magnitude and timing of these investments are inherently uncertain and may change materially over short periods, including as a result of decisions to accelerate or expand our build-out, and such changes could rapidly and significantly affect our cash flows for a given period. In addition, these investments are subject to known trends and uncertainties that could adversely affect our results of operations. The compute and chips necessary for frontier model development are available from a limited number of suppliers and geographies and are subject to intense competition, supply constraints, and evolving export controls, and we have historically operated in a compute-constrained environment in which demand for compute has exceeded the supply available to us. In addition, certain of the CSPs and chip partners on which we rely provide us capital or credit support, serve as our infrastructure vendors, and develop and offer AI models ⟪P⟫ and services that compete with ours. These relationships could give rise to conflicts of interest that affect our access to compute, its cost, the prioritization of our workloads, or the terms on which such capital or credit support is provided. For a discussion of these and other risks, see the section titled “Risk Factors.”"
+},
+{
+"id": 1418,
+"page": 172,
+"src": "We believe our existing available cash and cash equivalents, together with cash generated from sales and amounts available under our A&R <s1>Credit Facility</s1> (as defined below), will be sufficient to support working capital, operating and finance lease payments, and capital expenditure requirements for at least the next 12 months from the date of this prospectus. However, our future capital requirements will depend on many factors, including our revenue growth, the timing and extent of our investments in compute and infrastructure capacity, including additional or expanded CSP, equipment lease, and data center arrangements, the success and expansion of our sales, marketing, and business development strategies, any potential future investment in complementary businesses, products, technologies, assets, and talent, risks associated with the AI industry, and other factors described under “Key Factors Affecting Our Performance.” As a result of these and other factors, we may be required to seek additional financing sooner than we currently anticipate. Even if we determine that additional financing is required, we may not be able to raise it on terms acceptable to us or at all. Any such financing, if completed, may be costly, dilutive, or lead to restrictions on how we operate our business. If we are unable to raise additional capital when required, or if we cannot expand our operations or otherwise capitalize on our business opportunities because we lack sufficient capital, our business, financial condition, results of operations, and cash flows would be adversely affected."
+},
+{
+"id": 1419,
+"page": 172,
+"src": "Over the longer term, we expect to have significant cash requirements as we continue to invest in our business, primarily for compute and infrastructure, including our data center infrastructure build-out, as well as for general operating needs. We expect to fund these long-term cash requirements through a combination of cash flows from operations, proceeds from equity financings, including the net proceeds from this offering, proceeds from debt financings and potential future indebtedness, and financing arrangements with our partners, including under our note purchase agreements and our equipment lease and data center arrangements. Our ability to meet these requirements over the long term depends on our ability to grow our revenue and generate cash flows from operations and to access additional capital on acceptable terms. If sufficient funds are not available, we may be required to reduce, defer, or forgo planned investments, which could adversely affect our business, competitive position, and results of operations."
+},
+{
+"id": 1420,
+"page": 172,
+"src": "Revolving Credit Agreement"
+},
+{
+"id": 1421,
+"page": 172,
+"src": "In May 2025, we entered into a Credit Agreement (as amended from time to time prior to the A&R Credit Agreement (as defined below), the “Credit Agreement”) with certain lenders from time to time party thereto and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent for the lenders, which initially provided for a $2.5 billion senior secured revolving credit facility with a $400 million letter of credit sublimit (the “Initial Credit Facility”). In September 2025, we amended the Initial Credit Facility to increase the aggregate revolving commitments to $2.75 billion and in November 2025, we further amended the Initial Credit Facility to increase the aggregate revolving commitments to $3.25 billion (the Initial Credit Facility, as amended, the “Credit Facility”). <s1>As of June 30, 2026, we had no borrowings drawn under the Credit Facility and $78 million of standby letters of credit outstanding. As of June 30, 2026, we were in compliance with all covenants under the Credit Agreement.</s1>"
+},
+{
+"id": 1422,
+"page": 172,
+"src": "<s1>In September 2026, we entered into an Amended and Restated Credit Agreement (the “A&R Credit Agreement”), which amended and restated the Credit Agreement to provide for a $15 billion senior secured revolving credit facility with the full amount thereof available for letters of credit (the “A&R Credit Facility”).</s1> The A&R Credit Facility will mature on September 4, 2031, subject to earlier springing maturity if more than $500 million in aggregate scheduled cash principal payments on certain of our indebtedness are required within the 91-day period preceding the date on which any such scheduled principal payment is due, and we do not have sufficient liquidity to make all such payments then due and remain in pro forma compliance with our financial covenant, subject to certain other exceptions and conditions set forth in the A&R Credit Agreement. The proceeds of the A&R Credit Facility may be used for working capital, general corporate purposes, and other lawful purposes. We may request borrowings in U.S. dollars or certain other agreed currencies, subject to the terms of the A&R Credit Agreement."
+},
+{
+"id": 1423,
+"page": 172,
+"src": "We may borrow, repay, and reborrow amounts under the A&R Credit Facility from time to time. We are required to pay commitment fees on the unused portion of the A&R Credit Facility and fees in connection with ⟪P⟫ letters of credit. On and after the Guarantee and Collateral Release Date (as defined below), such commitment fees will vary depending on our credit ratings, as set forth in the A&R Credit Agreement. Our obligations under the A&R Credit Facility are required to be guaranteed by certain of our material subsidiaries and secured by substantially all of our assets and the assets of such subsidiary guarantors, subject to certain exceptions and exclusions set forth in the A&R Credit Agreement. The A&R Credit Agreement further provides that, on and after the date we have obtained an Investment Grade Rating (as defined in the A&R Credit Agreement) from at least two out of three of Moody’s, S&P, and Fitch, at our election, all guarantees and security interests securing the obligations under the A&R Credit Facility will be released, discharged, and terminated, subject to certain conditions set forth in the A&R Credit Agreement (such date, the “Guarantee and Collateral Release Date”)."
+},
+{
+"id": 1424,
+"page": 173,
+"src": "Borrowings under the A&R Credit Facility bear interest at rates based on either the Alternate Base Rate (as defined in the A&R Credit Agreement), Term SOFR Rate (as defined in the A&R Credit Agreement), or other applicable benchmark rates in the case of foreign currencies, plus an applicable margin. From and after the Guarantee and Collateral Release Date, such applicable margin will vary depending on our credit ratings, as more fully set forth in the A&R Credit Agreement. In addition, the A&R Credit Agreement includes customary affirmative and negative covenants, including, but not limited to, restrictions on additional indebtedness, liens, asset sales, investments, mergers, and restricted payments. On and after the Guarantee and Collateral Release Date, the negative covenants limiting asset sales, investments, restricted payments, and affiliate transactions will cease to apply and the negative covenants restricting additional indebtedness and liens will be modified in certain respects, including to permit additional indebtedness, subject to a cap on certain indebtedness that is secured by assets that do not secure the A&R Credit Facility or that is incurred or guaranteed by restricted subsidiaries that are not guarantors under the A&R Credit Facility. The A&R Credit Agreement includes a financial covenant requiring that we maintain l<s1>iquidity</s1> of at least $5.0 billion as of the last day of each fiscal quarter, beginning with the fiscal quarter ending December 31, 2026. The A&R Credit Agreement also includes customary events of default, which, if triggered, could result in the acceleration of amounts due under the A&R Credit Facility and termination of the commitments thereunder."
+},
+{
+"id": 1425,
+"page": 173,
+"src": "AMD Agreement"
+},
+{
+"id": 1426,
+"page": 173,
+"src": "In July 2026, we entered into a hardware supply framework agreement (the “Hardware Supply Agreement”) with Advanced Micro Devices, Inc. (“AMD”) to purchase, lease, or access AMD-based Helios rack-scale systems featuring AMD Instinct™ MI450 series GPUs. Pursuant to the terms of the Hardware Supply Agreement, AMD has provided a commitment to purchase up to $5.0 billion of our Class N common stock, which becomes available for us to draw on in increments following the achievement of specified AMD GPU delivery and deployment milestones. Based on the deployment schedule contemplated by the Hardware Supply Agreement, we expect the first of such milestones to be achieved in 2027. Following the completion of this offering, any purchases of our Class N common stock will be made at a price per share equal to the volume-weighted average price of our Class A common stock over the 30 trading days immediately preceding the applicable closing date of such purchase, and we must make any draw request within 12 months following the final delivery and deployment of AMD GPU capacity under the Hardware Supply Agreement."
+},
+{
+"id": 1427,
+"page": 173,
+"src": "Convertible Notes"
+},
+{
+"id": 1428,
+"page": 173,
+"src": "We have entered into <s1>NPAs</s1> with each of Google (through Google LLC), Amazon (through Amazon Web Services, Inc.), and Broadcom that provide for the issuance of convertible promissory notes and, in certain cases, shares of our non-voting capital stock. Our NPAs with Google consist of agreements entered into in September 2023 and August 2024, pursuant to which all convertible promissory notes previously issued thereunder have been fully converted into non-voting redeemable convertible preferred stock and under which no additional notes may be issued, and an agreement entered into in March 2026 (“Google 2026 NPA”), which provides for potential future financing capacity, subject to certain conditions described below. Our NPAs with Amazon consist of the Amazon 2023 NPA and the Amazon 2024 NPA, pursuant to which we previously issued convertible promissory notes, <s1>approximately $6.2 billion</s1> aggregate principal amount of which remains outstanding as described below under “—Outstanding Notes,” and under which no additional notes may be issued, and the 2026 Stock Purchase and Convertible Note Facility Agreement, dated as of April 20, 2026, by and between us and Amazon (“Amazon 2026 NPA”), which provides for potential future financing capacity, subject to certain conditions described below. <s1>The Infrastructure Partner 2026 NPA</s1> provides for potential ⟪P⟫ future financing capacity, if needed, subject to certain conditions described below. The principal economic terms of the NPAs that relate to our outstanding notes and potential future financing capacity are summarized in the tables below. To the extent an NPA creates an obligation to issue notes in the future, that obligation is accounted for as a <s1>derivative liability</s1> on our consolidated balance sheets until the related note is issued. For additional information, including the historical issuance and conversion of notes under these agreements, see Notes 9 and 16 to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1429,
+"page": 174,
+"src": "Outstanding Notes"
+},
+{
+"id": 1430,
+"page": 174,
+"src": "The following table summarizes the notes outstanding under our NPAs as of June 30, 2026, which consist entirely of non-interest-bearing rollover notes issued to Amazon under the Amazon 2023 NPA and the Amazon 2024 NPA, neither of which provides for the issuance of additional notes. Under the terms of the applicable notes, and unless Amazon elects in its sole discretion to waive the limitation, no portion of a note converts to the extent that, immediately following the conversion, Amazon would hold more than 12% of our capitalization, calculated for this purpose to include all of our outstanding capital stock on an as-converted basis together with shares underlying our outstanding equity awards and other outstanding convertible securities. The portion of each note that could not convert without exceeding this ownership cap was reissued as a rollover note in lieu of the shares of our non-voting redeemable convertible preferred stock that would otherwise have been issued to Amazon."
+},
+{
+"id": 1431,
+"page": 174,
+"src": "In connection with this offering, the notes will convert, subject to Amazon’s ownership cap, which may be waived at Amazon’s election, into shares of Class N common stock at the lower of the fixed conversion price per share reflected in the table and the initial price per share of Class A common stock set forth on the cover of this prospectus (“IPO Price”). Following this offering, any notes that could not convert in connection with this offering due to the holder’s ownership cap will convert at the end of each fiscal quarter at the lowest of such fixed price, the IPO Price, and the 10-day trailing volume-weighted average price of our Class A common stock, subject to such continued ownership cap."
+},
+{
+"id": 1432,
+"page": 174,
+"src": "Assumes conversion at the applicable price in the column titled “Conversion Price Per Share” and represents the aggregate number of shares of Class N common stock issuable upon conversion of the notes, without giving effect to the holder’s ownership cap. The principal amount of any notes that cannot convert without exceeding the applicable ownership cap will be re-issued as a non-interest-bearing “rollover note” with substantially identical terms (other than any reduction in principal as a result of any partial conversion up to Amazon’s ownership cap). The remaining rollover notes would remain outstanding following this offering and would automatically convert at the end of each subsequent fiscal quarter as described above, to the extent such conversion would not exceed Amazon’s ownership cap, which may be waived at Amazon’s election. The number of shares of Class N common stock issued upon conversion at the completion of this offering, and the aggregate principal amount of notes remaining outstanding as rollover notes following this offering, will be determined based on the final offering size and Amazon’s election with respect to the ownership cap."
+},
+{
+"id": 1433,
+"page": 174,
+"src": "Matures March 2034, subject to earlier repayment or conversion."
+},
+{
+"id": 1434,
+"page": 174,
+"src": "Reflects the aggregate principal amount of notes outstanding under the Amazon 2024 NPA, which were issued across three tranches, and will mature in January 2035, May 2035, and November 2035, as applicable, in each case subject to earlier repayment or conversion."
+},
+{
+"id": 1435,
+"page": 174,
+"src": "Counterparty"
+},
+{
+"id": 1436,
+"page": 174,
+"src": "Agreement"
+},
+{
+"id": 1437,
+"page": 174,
+"src": "Principal Amount Outstanding (in millions)"
+},
+{
+"id": 1438,
+"page": 174,
+"src": "Conversion Price Per Share<s1>(1)</s1>"
+},
+{
+"id": 1439,
+"page": 174,
+"src": "Class N Shares Issuable on Conversion<s1>(2)</s1>"
+},
+{
+"id": 1440,
+"page": 174,
+"src": "Amazon"
+},
+{
+"id": 1441,
+"page": 174,
+"src": "Amazon 2023 NPA<s1>(3)</s1>"
+},
+{
+"id": 1442,
+"page": 174,
+"src": "Amazon 2024 NPA<s1>(4)</s1>"
+},
+{
+"id": 1443,
+"page": 175,
+"src": "Note Purchase Agreements"
+},
+{
+"id": 1444,
+"page": 175,
+"src": "The following table summarizes the aggregate principal amounts of notes that may be issued and the aggregate principal amounts outstanding under our undrawn NPA facilities as of June 30, 2026. The principal terms of each facility are described under the applicable counterparty heading below."
+},
+{
+"id": 1445,
+"page": 175,
+"src": "Subject to reduction by up to $10.0 billion if Google exercises its option to purchase shares of our Class N common stock in a private placement concurrent with this offering at the public offering price. See the section titled “—Google” for more information."
+},
+{
+"id": 1446,
+"page": 175,
+"src": "30 months following the completion of this offering, or earlier upon the termination of certain commercial agreements with Amazon."
+},
+{
+"id": 1447,
+"page": 175,
+"src": "Broadcom may assign the Infrastructure Partner 2026 NPA to a designated financial partner, subject to our consent (not to be unreasonably withheld)."
+},
+{
+"id": 1448,
+"page": 175,
+"src": "Five years from the start of the draw period, subject to earlier termination. See the section titled “—Broadcom” for more information."
+},
+{
+"id": 1449,
+"page": 175,
+"src": "The following table summarizes the principal terms of the Amazon 2026 NPA, which provides for potential future issuances of convertible promissory notes subject to the limitations described below. As described above under the section titled “—Outstanding Notes,” due to Amazon’s ownership cap, notes issued under the Amazon 2023 NPA and Amazon 2024 NPA were previously converted into non-interest-bearing rollover notes."
+},
+{
+"id": 1450,
+"page": 175,
+"src": "As of June 30, 2026."
+},
+{
+"id": 1451,
+"page": 175,
+"src": "We do not expect any notes to be issued under the Amazon 2026 NPA prior to the completion of this offering."
+},
+{
+"id": 1452,
+"page": 175,
+"src": "Note or share issuances under the Amazon 2026 NPA may be made until the earlier of (i) 30 months after this offering and (ii) the termination of certain commercial agreements between us and Amazon. Amounts under the Amazon 2026 NPA will become available to us in $5.0 billion increments following the achievement of the relevant compute capacity milestones pursuant to certain commercial agreements between us and Amazon, and ⟪P⟫ notes issued prior to our initial public offering may be issued in $1.0 billion increments upon our draw requests."
+},
+{
+"id": 1453,
+"page": 175,
+"src": "Aggregate Amount Available for Issuance (in millions)"
+},
+{
+"id": 1454,
+"page": 175,
+"src": "Draw Period Ends"
+},
+{
+"id": 1455,
+"page": 175,
+"src": "Google"
+},
+{
+"id": 1456,
+"page": 175,
+"src": "Google 2026 NPA"
+},
+{
+"id": 1457,
+"page": 175,
+"src": "December 2030"
+},
+{
+"id": 1458,
+"page": 175,
+"src": "Amazon 2026 NPA"
+},
+{
+"id": 1459,
+"page": 175,
+"src": "Broadcom<s1>(3)</s1>"
+},
+{
+"id": 1460,
+"page": 175,
+"src": "Infrastructure Partner 2026 NPA"
+},
+{
+"id": 1461,
+"page": 175,
+"src": "Conversion Terms"
+},
+{
+"id": 1462,
+"page": 175,
+"src": "Original Principal Amount Available for Issuance"
+},
+{
+"id": 1463,
+"page": 175,
+"src": "Remaining Principal Amount Available for Issuance<s1>(1)</s1>"
+},
+{
+"id": 1464,
+"page": 175,
+"src": "Principal Amount Outstanding"
+},
+{
+"id": 1465,
+"page": 175,
+"src": "Interest Rate"
+},
+{
+"id": 1466,
+"page": 175,
+"src": "Maturity"
+},
+{
+"id": 1467,
+"page": 175,
+"src": "At IPO"
+},
+{
+"id": 1468,
+"page": 175,
+"src": "Post-IPO"
+},
+{
+"id": 1469,
+"page": 175,
+"src": "billion"
+},
+{
+"id": 1470,
+"page": 175,
+"src": "billion<s1>(2)</s1>"
+},
+{
+"id": 1471,
+"page": 175,
+"src": "N/A"
+},
+{
+"id": 1472,
+"page": 175,
+"src": "10 years from date of issuance"
+},
+{
+"id": 1473,
+"page": 175,
+"src": "N/A<s1>(2)</s1>"
+},
+{
+"id": 1474,
+"page": 175,
+"src": "Each draw is settled by issuing shares of our Class N common stock at a price equal to the 30-day trailing volume-weighted average price of our Class A common stock as of the date the relevant compute capacity milestone is achieved, subject to the ownership cap."
+},
+{
+"id": 1475,
+"page": 176,
+"src": "To the extent shares of our Class N common stock cannot be issued upon conversion of the notes without exceeding Amazon’s ownership cap, the principal amount of such note that could not be converted will be re-issued as a non-interest-bearing rollover note maturing 10 years from issuance and convertible into shares of our Class N common stock at the end of each fiscal quarter, with any unconverted balance payable in cash at maturity or, at Amazon’s election, by set-off against certain amounts Amazon owes us under our commercial agreements. See the section titled “—Convertible Notes—Outstanding Notes” for more information on our outstanding notes issued to Amazon."
+},
+{
+"id": 1476,
+"page": 176,
+"src": "In connection with certain liquidation transactions, Amazon may elect to receive cash in lieu of conversion. Upon specified events of default, we may be required to repay the outstanding principal amount of notes and accrued interest in five equal installments."
+},
+{
+"id": 1477,
+"page": 176,
+"src": "Broadcom"
+},
+{
+"id": 1478,
+"page": 176,
+"src": "The following table summarizes the principal terms of the Infrastructure Partner 2026 NPA under which we may issue, if needed, convertible promissory notes solely to finance quarterly rent obligations under the 2026 Lease Arrangement. See the section titled “—Contractual Obligations—Infrastructure Equipment Leases.”"
+},
+{
+"id": 1479,
+"page": 176,
+"src": "We do not expect any notes to be issued under the Infrastructure Partner 2026 NPA prior to the completion of this offering."
+},
+{
+"id": 1480,
+"page": 176,
+"src": "Interest on the notes is paid in kind by capitalizing accrued interest into principal. Any notes issued during a period in which certain revenue performance conditions are not met bear interest at 13.00% per annum and convert at 85%, rather than 90%, of the applicable price."
+},
+{
+"id": 1481,
+"page": 176,
+"src": "We may issue notes under the Infrastructure Partner 2026 NPA, if needed, through the fifth anniversary of the start of the draw period (which has not yet commenced and which will begin upon the serviceability of the infrastructure equipment pursuant to the terms of the 2026 Lease Arrangement), subject to earlier termination in certain circumstances, solely to finance quarterly rent payments under the 2026 Lease Arrangement. Our ability to issue notes under the Infrastructure Partner 2026 NPA is subject to various conditions, including certain revenue growth rate conditions that are significantly below our actual revenue growth rates during all ⟪P⟫ quarters of 2025 and thus far in 2026, our continued compliance with the minimum liquidity requirement under the A&R Credit Facility, and our continued performance under the Lease Arrangements (as defined below), and our ability to issue these notes terminates if these conditions are not met for a sustained period. Our obligations under the notes are guaranteed by certain of our subsidiaries and, together with such guarantees, are secured on a junior basis by the collateral securing the 2026 Lease Arrangement."
+},
+{
+"id": 1482,
+"page": 176,
+"src": "Principal Amount Outstanding<s1>(1)</s1>"
+},
+{
+"id": 1483,
+"page": 176,
+"src": "Infrastructure Partner 2026 NPA<s1>(2)</s1>"
+},
+{
+"id": 1484,
+"page": 176,
+"src": "billion<s1>(3)</s1>"
+},
+{
+"id": 1485,
+"page": 176,
+"src": "9.00% per annum<s1>(4)</s1>"
+},
+{
+"id": 1486,
+"page": 176,
+"src": "60 months from the start of the draw period for the first $24.0 billion of notes issued, 63 months for amounts exceeding $24.0 billion but less than $32.0 billion, and 57 months for amounts exceeding $32.0 billion"
+},
+{
+"id": 1487,
+"page": 176,
+"src": "N/A<s1>(3)</s1>"
+},
+{
+"id": 1488,
+"page": 176,
+"src": "The holder may elect to convert any outstanding notes into shares of our Class N common stock at a conversion price equal to 90% of the 30-day trailing volume-weighted average price of our Class A common stock<s1>(4)</s1>"
+},
+{
+"id": 1489,
+"page": 177,
+"src": "Upon an early buy-out of leased equipment at our election or if Broadcom or a designated financial partner demands a stipulated loss payment under the 2026 Lease Arrangement, Broadcom or a designated financial partner may require us to settle a portion of the notes in cash or in shares of our Class N common stock at the conversion price described above. If we experience a change of control or similar liquidation event, Broadcom or a designated financial partner may elect to receive cash equal to 150% of the then-outstanding principal amount of and accrued interest on the notes or to convert such notes immediately prior to the closing of such liquidation transaction."
+},
+{
+"id": 1490,
+"page": 177,
+"src": "The Infrastructure Partner 2026 NPA contains customary events of default, including payment defaults under the Lease Arrangements and cross-defaults to material indebtedness, upon which Broadcom or a designated financial partner that holds the notes may accelerate any outstanding notes and terminate any remaining commitment. In connection with the Infrastructure Partner 2026 NPA, we entered into a registration rights agreement with Broadcom with respect to any shares of Class N common stock issued upon conversion of the notes. See “Description of Capital Stock—Registration Rights.”"
+},
+{
+"id": 1491,
+"page": 177,
+"src": "The following table summarizes the principal terms of the Google 2026 NPA, which provides for potential future issuances of notes subject to the limitations described below."
+},
+{
+"id": 1492,
+"page": 177,
+"src": "We do not expect any amounts to be issued under the Google 2026 NPA prior to the completion of this offering. If Google elects to receive any convertible promissory notes following the offering, the terms will be mutually agreed by us and Google. See the “Post-IPO” column."
+},
+{
+"id": 1493,
+"page": 177,
+"src": "To the extent the terms of a convertible promissory note cannot be agreed by us and Google, the draw is settled in shares of Class N common stock at the 30-day trailing volume-weighted average price of our Class A common stock."
+},
+{
+"id": 1494,
+"page": 177,
+"src": "<s1>Requests for n</s1>ote issuances under the Google 2026 NPA can be made through December 31, 2030 and are driven by the achievement of certain conditions under certain third-party compute agreements and specified ⟪P⟫ TTM revenue targets, which we have historically surpassed. Each note issuance is funded over five quarterly closings unless Google elects to fund it in a single closing, and Google may elect to defer funding of revenue-linked draws. To the extent shares cannot be issued without exceeding Google’s ownership cap, which limits issuances of shares under the Google 2026 NPA to the extent such issuances would cause Google’s ownership of us to exceed 14.99% of our outstanding capitalization on a post-money, as-converted basis as calculated in accordance with the terms of the Google 2026 NPA, unless Google elects to waive it in its sole discretion, the excess will be funded through a non-interest-bearing rollover note maturing 10 years from issuance and convertible into Class N common stock at the end of each fiscal quarter, with any unconverted balance payable in cash at maturity."
+},
+{
+"id": 1495,
+"page": 177,
+"src": "For post-IPO draws, Google may elect to receive either (i) a convertible promissory note on terms to be mutually agreed or (ii) shares of our Class N common stock at the 30-day trailing volume-weighted average price of our Class A common stock.<s1>(3)</s1>"
+},
+{
+"id": 1496,
+"page": 178,
+"src": "In connection with the Google 2026 NPA, we granted Google an option to purchase up to $10.0 billion of our Class N common stock in a private placement concurrent with this offering at the public offering price, which would reduce the amount of notes available for issuance under the Google 2026 NPA by a corresponding amount if exercised. We also entered into a registration rights agreement with Google. See “Description of Capital Stock—Registration Rights.”"
+},
+{
+"id": 1497,
+"page": 178,
+"src": "Cash Flows"
+},
+{
+"id": 1498,
+"page": 178,
+"src": "The following table shows a summary of our cash flows for the periods presented:"
+},
+{
+"id": 1499,
+"page": 178,
+"src": "Operating Activities"
+}
+]

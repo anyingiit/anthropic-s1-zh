@@ -1,0 +1,352 @@
+[
+{
+"id": 1183,
+"page": 140,
+"src": "The following table presents, as of September 30, 2026, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement, the differences between the existing stockholders and the new investors purchasing shares of our Class A common stock in this offering with respect to the number of shares purchased from us, the total consideration paid or to be paid to us, which includes net proceeds received from the issuance of our Class A common stock and the average price per share paid or to be paid to us at the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, before deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us:"
+},
+{
+"id": 1184,
+"page": 140,
+"src": "The foregoing table does not reflect any sales by the selling stockholders in this offering. Sales by the selling stockholders in this offering will cause the number of shares held by existing stockholders to be reduced to <s1>{{BLANK}}</s1> shares, or approximately <s1>{{BLANK}}</s1>% of the total number of shares of our Class A common stock outstanding after this offering, and will increase the number of shares held by new investors to <s1>{{BLANK}}</s1> shares, or approximately <s1>{{BLANK}}</s1>% of the total number of shares of our Class A common stock outstanding after this offering."
+},
+{
+"id": 1185,
+"page": 140,
+"src": "Each $1.00 increase or decrease in the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, would increase or decrease, as applicable, the total consideration paid by new investors and total consideration paid by all stockholders by $<s1>{{BLANK}}</s1>, assuming that the number of shares of our Class A common stock offered by us, as set forth on the cover page of this prospectus, remains the same and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. Similarly, each increase or decrease of 1.0 million in the number of shares of our Class A common stock offered by us would increase or decrease, as applicable, the total consideration paid by new investors and total consideration paid by all stockholders by $<s1>{{BLANK}}</s1>, assuming the assumed initial public offering price remains the same and after deducting the estimated underwriting discounts and commissions and estimated offering expenses payable by us."
+},
+{
+"id": 1186,
+"page": 140,
+"src": "Except as otherwise indicated, the above discussion and tables assume no exercise of the underwriters’ option to purchase additional shares of our Class A common stock from us. If the underwriters’ option to purchase additional shares of our Class A common stock were exercised in full, our existing stockholders would own <s1>{{BLANK}}</s1>% and our new investors would own <s1>{{BLANK}}</s1>% of the total number of shares of our Class A common stock outstanding upon completion of this offering."
+},
+{
+"id": 1187,
+"page": 140,
+"src": "The number of shares of our Class A common stock, Class N common stock, Class T common stock, and Class F common stock that will be outstanding after this offering is based on <s1>{{BLANK}}</s1> shares of our Class A common stock, <s1>{{BLANK}}</s1> shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, ⟪P⟫ Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement), and excludes:"
+},
+{
+"id": 1188,
+"page": 140,
+"src": "Shares Purchased"
+},
+{
+"id": 1189,
+"page": 140,
+"src": "Total Consideration"
+},
+{
+"id": 1190,
+"page": 140,
+"src": "Weighted Average Price Per Share"
+},
+{
+"id": 1191,
+"page": 140,
+"src": "Number"
+},
+{
+"id": 1192,
+"page": 140,
+"src": "Percent"
+},
+{
+"id": 1193,
+"page": 140,
+"src": "Amount"
+},
+{
+"id": 1194,
+"page": 140,
+"src": "Existing stockholders"
+},
+{
+"id": 1195,
+"page": 140,
+"src": "New investors"
+},
+{
+"id": 1196,
+"page": 141,
+"src": "To the extent that any outstanding options to purchase our Class A common stock are exercised, RSUs are settled or new awards are granted under our equity compensation plans, there will be further dilution to investors participating in this offering."
+},
+{
+"id": 1197,
+"page": 143,
+"src": "Management’s Discussion and Analysis of Financial Condition and Results of Operations"
+},
+{
+"id": 1198,
+"page": 143,
+"src": "The following discussion and analysis of our financial condition and results of operations should be read in conjunction with the section titled “Summary Consolidated Financial and Other Data” and the consolidated financial statements and related notes thereto included elsewhere in this prospectus. This discussion contains forward-looking statements that involve risks and uncertainties. Factors that could cause or contribute to such differences include those identified below and those discussed elsewhere in this prospectus, particularly in the sections titled “Risk Factors” and “Special Note Regarding Forward-looking Statements.” Financial data as of and for the years ended December 31, 2023, 2024, and 2025 have been derived from our audited consolidated financial statements appearing at the end of this prospectus. Our historical results are not necessarily indicative of the results that may be expected for any period in the future."
+},
+{
+"id": 1199,
+"page": 143,
+"src": "Anthropic was founded in 2021 by a team of researchers responsible for many of the breakthroughs that define AI. We are first and foremost a research lab—our mission is <s1>the responsible development and maintenance of advanced AI for the long-term benefit of humanity</s1>. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier AI and shape the standards for its safe and responsible development. Our frontier AI, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest <s1>enterprise adoption</s1> of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to $<s1>{{BLANK}}</s1>for the three months <s1>ended September 30, 2026.</s1>"
+},
+{
+"id": 1200,
+"page": 143,
+"src": "Our Financial Model"
+},
+{
+"id": 1201,
+"page": 143,
+"src": "Our financial model is built on four primary drivers that define the trajectory of our results:"
+},
+{
+"id": 1202,
+"page": 143,
+"src": "<s1>Adoption of Claude</s1><s2>.</s2> The advancing intelligence and capabilities of each successive version of a Claude model drive the diffusion of Claude across the global economy. As new customers adopt Claude and existing customers expand their usage into new workflows, our revenue grows."
+},
+{
+"id": 1203,
+"page": 143,
+"src": "<s1>Compute Efficiency</s1><s2>.</s2> We are focused on increasing the intelligence produced and revenue generated per dollar of compute invested and have delivered significant efficiency improvements."
+},
+{
+"id": 1204,
+"page": 143,
+"src": "<s1>Operating Efficiency</s1><s2>.</s2> Our high talent density, efficient go-to-market, and how extensively our teams leverage Claude in their work help to drive improved operating margin, Adjusted Operating Margin, and revenue per employee."
+},
+{
+"id": 1205,
+"page": 143,
+"src": "<s1>Compute Investments</s1><s2>.</s2> Investing in compute is critical to support our long-term growth, and we intend to continue making substantial investments in compute."
+},
+{
+"id": 1206,
+"page": 143,
+"src": "The drivers of our financial model materialize on different timelines. The adoption of Claude and associated revenue growth, compute efficiency, and operating efficiency have each increased rapidly over time. Compute is procured and committed in advance and the expense is incurred as it is brought online and added to our fungible pool, often in large, discrete steps. The fungible pool can support all workloads dynamically, including research, model development, serving customers, and internal usage of Claude. As a result, there is a lag between when investment is committed and when the full revenue associated with such investment is realized."
+},
+{
+"id": 1207,
+"page": 143,
+"src": "This dynamic has produced a financial model in which our operating margin and Adjusted Operating Margin for the nine months ended September 30, 2026 have expanded significantly year over year. As significant incremental compute is brought online in future periods, the associated expense will be recognized in advance of the full revenue that the compute will ultimately support, and we expect operating margin and Adjusted Operating Margin may compress in those periods. At our current stage, this cycle is an inherent aspect of our ⟪P⟫ business and will cause operating margins to fluctuate from period to period, at times meaningfully, even if the underlying economics of the business continue to improve."
+},
+{
+"id": 1208,
+"page": 144,
+"src": "In addition, the majority of our compute is contracted under multi-year commitments that we typically procure 12 to 18 months in advance of availability. When customer demand or research needs exceed this long-term capacity, we procure short-term compute, which typically carries a higher cost per unit of compute. We expect our use of short-term compute to increase in the near term and to in turn compress our operating margin and Adjusted Operating Margin as a result."
+},
+{
+"id": 1209,
+"page": 144,
+"src": "Adoption of Claude"
+},
+{
+"id": 1210,
+"page": 144,
+"src": "Each successive version of a Claude model is designed to advance the frontier with capabilities that customers value most, including coding, agentic workflows, computer use, and complex reasoning, which unlock new categories of use and drive compounding demand from new and existing customers. Claude’s intelligence is a primary driver of its diffusion and our revenue growth: because Claude leads at the AI frontier, customers rapidly adopt it, quickly see real value, and organically expand their use. We complement this intelligence-led growth with direct go-to-market and Applied AI teams and extend our reach through native availability across all three major cloud platforms—AWS, GCP, and Azure—and through partnerships with SIs, <s1>consultants, and data platforms</s1>."
+},
+{
+"id": 1211,
+"page": 144,
+"src": "We deliver this intelligence through an integrated approach. Our Claude model family is the foundation, with model classes optimized for different points along the capability-cost-speed curve. On top of our models, Claude Platform gives developers access to the primitives we use ourselves, which they can use to build their own AI solutions. We have also built first-party applications on Claude Platform for customers that prefer a ready-to-deploy option. We believe the value of this integrated approach is reflected in the increasing number of customers that use both Claude Platform and our first-party applications. <s1>For the three months ended September 30, 2026, over 50% of our customers with $100,000 or more of revenue on a TTM basis used Claude Platform and at least one of our first-party applications, up from approximately 30% for the three months ended December 31, 2025.</s1>"
+},
+{
+"id": 1212,
+"page": 144,
+"src": "As more customers adopt Claude and expand their usage, we have rapidly grown our base of customers that generate meaningful revenue. We had more than 11,900 customers with $100,000 or more of revenue on a TTM basis as of September 30, 2026, up from more than 950 as of September 30, 2025. <s1>In addition, as customers further embed Claude into their most critical workflows and growth initiatives, many rapidly expand their deployments into higher revenue tiers. As of September 30, 2026, we had more than 1,900</s1> customers with $1 million or more of revenue on a TTM basis and approximately 250 customers <s1>with $10 million or more of reve</s1>nue on a TTM basis."
+},
+{
+"id": 1213,
+"page": 145,
+"src": "<s1>This customer</s1> momentum is driven by significant usage expansion as customers realize the value of deploying Claude across their organizations. The value that Claude delivers to customers has helped drive our Net Revenue <s1>Retention of approximately 900%</s1> as of September 30, 2026."
+},
+{
+"id": 1214,
+"page": 145,
+"src": "The growth in our business reflects the degree to which enterprises are embedding Claude directly into their business-critical workflows. Despite these trends, adoption across the global economy remains nascent. As Claude’s capabilities continue to advance, we believe the addressable opportunity will expand, and Claude will continue its rapid diffusion across more enterprises."
+},
+{
+"id": 1215,
+"page": 145,
+"src": "Compute Efficiency"
+},
+{
+"id": 1216,
+"page": 145,
+"src": "Compute is the most significant operating cost in our business, and compute efficiency is a critical determinant of our operating efficiency and revenue. Our research-driven algorithmic improvements in training and inference optimization and <s1>multi-chip compute architecture</s1> have combined to dramatically increase our compute efficiency as our revenue has scaled. The result is that we are able to continue increasing the intelligence our research can produce and the revenue our business can generate per dollar of compute investment."
+},
+{
+"id": 1217,
+"page": 145,
+"src": "We define compute efficiency as maximizing the intelligence produced and revenue generated per dollar of compute invested. Three pillars drive our compute efficiency:"
+},
+{
+"id": 1218,
+"page": 145,
+"src": "<s1>Training Efficiency</s1><s2>.</s2> Our researchers regularly innovate compute multipliers. Increasingly, Claude itself assists in the research and engineering that produce each successive version of our models, which is a recursive dynamic we refer to as “closing the loop,” with successive versions of our models accelerating the development of the next and compounding these gains across model generations."
+},
+{
+"id": 1219,
+"page": 145,
+"src": "<s1>Inference Efficiency</s1><s2>.</s2> Our researchers have delivered meaningful compute multipliers for inference —reducing the compute required to serve a given level of model performance—while our engineering teams have driven significant optimizations in how efficiently that compute is utilized in production. This allows us to provide greater value for customers and generate greater revenue from our compute base over time, which is critical as we have consistently operated in a compute-constrained environment where customer demand exceeds available compute."
+},
+{
+"id": 1220,
+"page": 145,
+"src": "<s1>Multi-Chip Compute Approach</s1><s2>.</s2> We train and serve Claude natively across four major chip families (AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs) using a proprietary orchestration layer that enables us to optimize workloads for price and performance. This flexibility, which took years and significant investment to build and we believe is difficult to replicate at scale, expands our available compute, reduces dependence on any single vendor, and enables us to continuously route workloads to the most optimal hardware for those workloads. This foundation, paired with Claude’s increasing understanding of chip and model architectures, allows us to onboard new chip platforms in a fraction of the time this once required."
+},
+{
+"id": 1221,
+"page": 146,
+"src": "Revenue per dollar of compute has expanded meaningfully, even as we have accelerated research and product velocity and expanded our internal Claude usage. For example, our revenue grew 1,368% year over year for the three months ended June 30, 2026, compared to our compute and infrastructure expenses that grew 300% during the same period. While serving our growing customer demand, we a<s1>lso made significant research advances to the frontier with new leading models,</s1> including Mythos 5, Fable 5, and Opus 5, and launched new products, including Claude Cowork and Claude Design<s1>.</s1>"
+},
+{
+"id": 1222,
+"page": 146,
+"src": "Operating Efficiency"
+},
+{
+"id": 1223,
+"page": 146,
+"src": "Our operating efficiency is <s1>derived from our high talent density, our efficient go-to-market, and how extensively our teams leverage Claude in their work.</s1> Claude is the common thread, amplifying the output of our employees. For example, over 90% of the contributions to our codebase in September 2026 were written by Claude. Additionally, the average daily volume of code contributed to our codebase per engineer in the three months ended September 30, 2026 was over 45 times the average daily volume in the year ended December 31, 2024."
+},
+{
+"id": 1224,
+"page": 146,
+"src": "From September 30, 2025 to September 30, 2026, TTM revenue increased approximately 1,200% while headcount increased approximately 170%, driving TTM revenue per employee from $1.4 million to over $6.6 million, a reflection of extraordinary talent density and a culture built to compound it."
+},
+{
+"id": 1225,
+"page": 146,
+"src": "Our go-to-market model reflects this as well—intelligence-led growth and broad distribution partnerships enable us to rapidly expand customer adoption and revenue without being limited by the rate at which we can grow our sales and marketing organization, resulting in <s1>greater sales efficiency</s1> as compared to typical enterprise technology companies."
+},
+{
+"id": 1226,
+"page": 146,
+"src": "Our revenue was $16.3 billion for the six months ended June 30, 2026, up from $1.2 billion for the six months ended June 30, 2025. Our operating loss was $693 million for the six months ended June 30, 2026, down from $2.1 billion for the six months ended June 30, 2025. The result of our revenue growth, compute efficiency, and operating efficiency has been a significant improvement in Adjusted Operating Income, which was $1.6 billion for the six months ended June 30, 2026, up from Adjusted Operating Loss of $1.8 billion for the six months ended June 30, 2025. We expect operating margin and Adjusted Operating Margin to fluctuate over time, particularly in periods when substantial incremental compute is delivered to us and we incur the associated expenses. See the section titled “—Non-GAAP Financial Measures” for a description of and information about ⟪P⟫ Adjusted Operating Income (Loss) and Adjusted Operating Margin, as well as a reconciliation of these measures to the most directly comparable financial measures calculated in accordance with GAAP."
+},
+{
+"id": 1227,
+"page": 147,
+"src": "Compute Investments"
+},
+{
+"id": 1228,
+"page": 147,
+"src": "Investing in compute is a prerequisite for long-term growth. We invest in compute for research, model development, serving customers, and internal usage of Claude. Our commercial traction, research progress, and the scale of the opportunity ahead give us the conviction to continue investing aggressively in compute. An increasing portion of these investments relates to building out our own compute and infrastructure and vertically integrating across the compute supply chain to secure long-term compute at the scale required for frontier model development. These investments take the form of capital expenditures and other commitments, including lease obligations, that we incur well in advance of the related compute becoming operational and generating revenue. As a result, we expect this build-out to change the cash flow profile of our business and to be a significant use of net cash in operating and investing activities for the foreseeable future. See the section titled “—Liquidity and Capital Resources” for more information."
+},
+{
+"id": 1229,
+"page": 147,
+"src": "In addition, as our compute needs have grown substantially, we are shifting from sourcing compute solely through fixed-term cloud agreements to a hybrid model that also includes leasing chips directly and hosting them in dedicated facilities operated on our behalf. We refer to this additional source of compute as Anthropic Direct, which helps to address our scaling compute requirements and we believe will provide long-term economic advantages. Anthropic Direct represents a more flexible use of capital by allowing us to separate our commitments for data center capacity from our commitments for the compute infrastructure deployed inside them. Because data centers require longer lead times but represent a smaller fraction of total compute costs, this approach enables us to secure data center capacity early while deferring larger accelerator investments until our specific compute needs are more certain."
+},
+{
+"id": 1230,
+"page": 147,
+"src": "As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of more than $<s1>{{BLANK}}</s1>. These commitments include approximately $<s1>{{BLANK}}</s1> expected to be incurred before December 31, 2030, and substantially all of the remainder is expected to be incurred between 2031 and 2045. Approximately $<s1>{{BLANK}}</s1> of these commitments are due in the next 12 months. A significant portion of this total committed spend relates to Anthropic Direct, and we expect it to represent a growing share of our compute investments over time. The flexibility from Anthropic Direct allows us to backfill the short-term compute we procure during periods of high demand with more cost-effective, long-term compute as our dedicated infrastructure comes online."
+},
+{
+"id": 1231,
+"page": 148,
+"src": "We intend to fund these investments through the revenue we generate and the capital that we raise. As of September 30, 2026, and prior to taking into account the net proceeds to us from this offering, we had ${{BLANK}}of liquidity, comprised of ${{BLANK}}of cash and cash equivalents, ${{BLANK}}of short-term investments, and ${{BLANK}}of availability under our A&R Credit Facility (as defined below). We also maintain significant funding support from our strategic partners, including up to ${{BLANK}}in available financing capacity under our note purchase agreements and up to ${{BLANK}}in equity commitments. In addition, we estimate that the net proceeds to us from this offering will be approximately ${{BLANK}}, based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us, or approximately ${{BLANK}}if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full."
+},
+{
+"id": 1232,
+"page": 148,
+"src": "How We Generate Revenue"
+},
+{
+"id": 1233,
+"page": 148,
+"src": "At the foundation of our business is our family of four Claude model classes—Mythos (including Fable), Opus, Sonnet, and Haiku—each optimized for a different point on the capability-cost-speed curve. Our frontier models allow customers to match the right model to each use case. Customers typically use higher-capability models for complex reasoning, coding, and agentic workflows where greater model intelligence is required. Customers also frequently adopt our full range of models, routing individual tasks to the models that are most optimized to meet their needs along the capability-cost-speed curve. The model a customer uses and the volume"
+},
+{
+"id": 1234,
+"page": 148,
+"src": "of usage are the primary drivers of customer spend. We establish a direct contractual relationship with the customer and offer customers the flexibility to purchase directly from us or through CSP marketplaces, and many customers utilize both channels."
+},
+{
+"id": 1235,
+"page": 148,
+"src": "Pay-for-intelligence, our consumption-based revenue model, is our primary revenue model and currently represents the substantial majority of our total revenue. Under this model, customers pay for usage, which is metered in tokens and priced according to the model selected. Our pay-for-intelligence revenue is primarily generated from customers building applications incorporating Claude or utilizing our first-party applications."
+},
+{
+"id": 1236,
+"page": 148,
+"src": "In addition, we offer certain of our applications on a subscription basis, serving both enterprises and prosumers. Under this model, customers pay a subscription fee for a specified level of usage and capabilities during the subscription term, which is generally 12 months or less."
+},
+{
+"id": 1237,
+"page": 148,
+"src": "Depending on the model, platform, or applications chosen by our customers, they enter into pay-for-intelligence pricing, subscription-based pricing, or both. For example, when subscribers approach or exhaust the usage capacity included in their tier, they may <s1>utilize</s1> a higher subscription tier or purchase more intelligence directly, creating a seamless bridge from subscription to incremental pay-for-intelligence revenue."
+},
+{
+"id": 1238,
+"page": 148,
+"src": "A growing number of enterprise customers agree to non-cancelable annual or multi-year contracts with minimum spend commitments in exchange for a committed price list. These contracts result primarily in consumption-based revenue."
+},
+{
+"id": 1239,
+"page": 148,
+"src": "Consumption-based revenue increased from $288 million, or 75% of total revenue, for the year ended <s1>December 31, 2024, to $3.8 billion, or 83% of total revenue, for the year ended December 31, 2025, to</s1> <s2>$13.1 billion,</s2> <s1>or 80% of total revenue, for the six months ended June 30, 2026. Subscription-based revenue increased</s1> from $98 million, or 25% of total revenue, to $789 million, or 17% of total revenue, to $3.2 billion<s3>,</s3> or 20% of total revenue, over the same periods. The higher increase in consumption-based revenue reflects the growth in customers with $100,000 or more of revenue on a TTM basis. For 2023, our revenue of $41 million was substantially all consumption-based, reflecting our early operations. We expect consumption-based revenue to continue to represent the substantial majority of total revenue for the foreseeable future."
+},
+{
+"id": 1240,
+"page": 148,
+"src": "Our recent growth may reflect early-stage adoption dynamics, the nascency of the AI market, and rapid initial customer expansion that may not be sustainable over time. We expect our revenue growth rate to decline over time, and it may decline significantly and more rapidly than we anticipate as our revenue base increases and as the market matures."
+},
+{
+"id": 1241,
+"page": 149,
+"src": "Our Customers and Approach to Claude Diffusion"
+},
+{
+"id": 1242,
+"page": 149,
+"src": "Our Customers"
+},
+{
+"id": 1243,
+"page": 149,
+"src": "We serve enterprises of all sizes and across industries, in nearly every region of the world. Organizations that use Claude range from the world’s largest enterprises to AI-native startups, research institutions, and mission-driven organizations working on some of the world’s most consequential problems. Customers realize value from Claude in three primary ways: more productive employees, faster processes, and embedded intelligence in their products. As enterprise customers push Claude into increasingly complex workflows, we engage with them to understand their evolving requirements, which helps shape our product roadmap. This feedback loop deepens customer relationships with each release and makes Claude more capable for all customers."
+},
+{
+"id": 1244,
+"page": 149,
+"src": "Software developers have been core to our strategy: they are simultaneously the architects of applications built on our platform, and they encode their workflows and institutional knowledge into Claude-powered agents. Developers have been our earliest adopters and often most discerning users: they apply models to unanticipated use cases quickly and surface the edge cases that sharpen each successive version of a Claude model. Claude Code is now embedded in software development workflows across major organizations, with these relationships <s1>often beginning with individual engineers who recognized the value of autonomous coding agents and accelerated adoption across their enterprises</s1>."
+},
+{
+"id": 1245,
+"page": 149,
+"src": "The same intelligence and capabilities we deliver to enterprises are also valuable to prosumers in their personal endeavors. These users provide strategic value as a top-of-funnel engine for our enterprise business—individuals who utilize Claude for their personal work and then champion it inside their organizations."
+},
+{
+"id": 1246,
+"page": 149,
+"src": "We are seeing broad-based growth across customer use cases, from software development to financial analysis<s1>,</s1> content creation, and complex knowledge work. Claude is extensible: regardless of entry point, enterprises quickly discover that frontier AI applies to a wide and expanding range of tasks across their organizations. As a result, what sometimes begins as a single use case frequently expands into broader adoption spanning coding, legal analysis, financial modeling, customer operations, and other knowledge-intensive work."
+},
+{
+"id": 1247,
+"page": 149,
+"src": "Our Approach to Claude Diffusion"
+},
+{
+"id": 1248,
+"page": 149,
+"src": "A core driver of Claude’s diffusion is its intelligence—as Claude’s capabilities advance, value to customers expands, and that value drives greater adoption. Ensuring the accessibility of such intelligence is also critical, and we do that in the following ways: through our composable platform and applications that meet customers where they are, through our go-to-market and Applied AI teams directly, and through partnerships that extend our reach at scale."
+},
+{
+"id": 1249,
+"page": 149,
+"src": "<s1>Intelligence-Led Growth.</s1> Our platform and applications are the primary mechanism through which Claude’s intelligence can reach users. As users begin building, brainstorming, and problem-solving with Claude, they quickly come to rely on it as a trusted partner in their work. As Claude becomes part of how people work, they experience firsthand what frontier AI makes possible, and such individual adoption reshapes how entire organizations operate. This pattern repeats across organizations: prosumers become internal champions, teams expand their use of Claude, and what begins as a single workflow grows into something that impacts how an entire organization operates. This pattern has been core to our revenue growth."
+},
+{
+"id": 1250,
+"page": 149,
+"src": "<s1>Direct Teams.</s1> This organic adoption is complemented and enhanced through our direct go-to-market teams who help scale Claude to organizations with complex workflows and business processes. By the time our direct teams engage a customer, Claude is often already in use. Our go-to-market teams use this organic momentum to build executive sponsorship and drive enterprise-wide adoption."
+},
+{
+"id": 1251,
+"page": 149,
+"src": "<s1>Applied AI Teams.</s1> Our Applied AI teams embed more deeply with select customers, building solutions that make it easier for organizations to benefit from Claude’s intelligence. They work with enterprises to design and deploy custom solutions, specialized workflows, and domain-specific implementations tailored to the customer’s own requirements. This work drives deeper adoption within individual customers and generates the feedback and information from users that help to shape our platform and product roadmap."
+},
+{
+"id": 1252,
+"page": 150,
+"src": "<s1>Cloud Partnerships.</s1> Claude is accessible on all three major cloud platforms, AWS, GCP, and Azure, allowing enterprises to deploy Claude within the infrastructure, security perimeters, and commitment structures they already operate. These CSPs extend our reach through their large combined field teams that are empowered to sell our platform and applications, accelerating market adoption at a scale we believe would be difficult for any single organization to directly replicate. We have a joint go-to-market approach with these CSPs through which we establish direct contractual relationships with our customers while paying a fee to each CSP. This structure allows us to foster stronger commercial alignment with these CSPs, avoid channel conflict, set pricing, and realize the financial benefits of ongoing compute efficiency improvements."
+}
+]

@@ -1,0 +1,98 @@
+{
+ "w": 1700,
+ "h": 2200,
+ "blocks": [
+  {
+   "bbox": [
+    118,
+    128,
+    834,
+    750
+   ],
+   "en": "All of us have a sincere conviction that the AI exponential will generate so much value that, in the long run, it will far outweigh any shorter-term economic sacrifices we make as part of our mission. We also think that some of our public benefit-driven decisions may be good for the business long-term, by generating increased trust and credibility among customers, governments, employees, and the public at large—although that is not the ultimate reason we choose to make them. Nevertheless, we feel the need to be forthright about our decision making and to set expectations appropriately. We and our investors will have a smoother journey if everyone involved is on the same page about how we operate and is not surprised by our choices.",
+   "zh": "我们所有人都真诚地相信，AI的指数级发展将创造巨大的价值，从长远来看，这些价值将远远超过我们为践行使命而作出的任何短期经济牺牲。我们也认为，我们出于公共利益而作出的部分决策，可能通过增进客户、政府、员工及广大公众对我们的信任和公信力，从长期来看有利于业务发展——尽管这并非我们作出这些决策的根本原因。尽管如此，我们认为有必要坦诚说明我们的决策方式，并合理设定预期。如果所有相关方都对我们的运营方式达成共识，且不会对我们的选择感到意外，我们和我们的投资者将走得更加顺畅。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.44,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 29,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    868,
+    126,
+    1578,
+    458
+   ],
+   "en": "As one of the companies at the very center of that moment, we have a rare opportunity to shape it for the better. Our aim is to help humankind chart a safe course through this technological evolution, open new frontiers of discovery, and bring forth an age of miracles. Everyone who owns our stock, whether an institution or an individual, becomes part of that effort. We hope you will share our ambition to see it through.",
+   "zh": "作为身处这一时刻最核心位置的公司之一，我们拥有一个难得的机会，推动其朝着更好的方向发展。我们的目标是帮助人类在这场技术演进中走出一条安全的道路，开拓新的探索前沿，并开创一个奇迹的时代。每一位持有我们股票的人，无论是机构还是个人，都由此成为这一努力的一部分。我们希望您与我们怀有共同的抱负，将这一事业进行到底。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.44,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 29,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    118,
+    792,
+    410,
+    838
+   ],
+   "en": "Parting thoughts",
+   "zh": "结语",
+   "font": "sans",
+   "size": 32,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.3,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 32,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    117,
+    864,
+    824,
+    1112
+   ],
+   "en": "More broadly, however, we encourage you, as a prospective owner of our stock, not to think of your purchase in purely transactional terms. We hope you will see it instead as an opportunity to be part of something greater. The advent of machine intelligence is one of the seminal moments in human history.",
+   "zh": "然而，从更广泛的意义上说，我们鼓励作为我们股票潜在持有人的您，不要纯粹从交易的角度看待这次购买。我们希望您将其视为参与一项更宏大事业的机会。机器智能的到来是人类历史上具有划时代意义的时刻之一。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.44,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 29,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

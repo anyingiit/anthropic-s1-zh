@@ -1,0 +1,277 @@
+[
+{
+"id": 1599,
+"page": 185,
+"src": "The estimated fair value of the convertible promissory notes is determined using a hybrid approach comprising a CCA and a CSE method. The analysis estimates the fair value of the convertible promissory notes using a scenario-based analysis that considers the probability-weighted present value of the instruments across the range of possible outcomes available to the note holders, including conversion into redeemable convertible preferred stock, Class N common stock, cash repayment at maturity, and cash settlement at a premium upon a change of control. The scenarios included consider the probability-weighted value of the instruments in the CCA and CSE framework."
+},
+{
+"id": 1600,
+"page": 185,
+"src": "The application of this methodology involves the use of complex and subjective estimates, judgments, and assumptions, including the probability and timing of each settlement scenario such as a qualified equity financing, initial public offering, direct listing, or change of control; the estimated fair value of our equity securities into which the notes may convert; the applicable conversion prices, which vary by note series and are contingent on factors such as elapsed time since issuance and contractual caps and percentage discounts; and the ownership thresholds and rollover provisions that determine the extent to which principal balances convert into equity versus being reissued as rollover notes. In particular, the ownership cap and rollover mechanism—whereby conversion is capped at specified ownership thresholds and any unconverted principal balance is re-issued as a non-interest bearing rollover note that remains subject to fair value measurement—requires significant judgment in estimating what proportion of each note financing will convert versus roll over, because this determination depends on the size and structure of future equity financings that are inherently uncertain. Changes in any or all of these estimates and assumptions, or the relationships between those assumptions, impact our valuations as of each measurement date and may have a material impact on the amounts recognized in our consolidated statement of operations."
+},
+{
+"id": 1601,
+"page": 185,
+"src": "The fair value option election described above also applied to the SAFEs that we issued during the year ended December 31, 2023. The SAFEs were measured at estimated fair value using the same scenario-based framework, with the monetary settlement amount fixed at inception and the number of equity shares received upon conversion being variable; consistent with the convertible notes, changes in fair value were recorded in change in fair value of convertible notes, derivative liabilities, and SAFEs in the consolidated statement of operations. All SAFEs were converted into redeemable convertible preferred stock during the years ended December 31, 2023 and 2024, and no SAFEs remained outstanding as of December 31, 2024 or 2025. No SAFEs were outstanding at any point during the six months ended June 30, 2026. Accordingly, the primary ongoing estimation exposure under the fair value option relates to the convertible notes and rollover notes described above."
+},
+{
+"id": 1602,
+"page": 186,
+"src": "For additional information regarding our convertible notes, derivative liabilities, and SAFEs, including descriptions of the individual instruments, their key terms, conversion activity, and balances during the periods presented, see Note 9 to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1603,
+"page": 186,
+"src": "Leases"
+},
+{
+"id": 1604,
+"page": 186,
+"src": "We lease facilities and equipment, including compute and infrastructure capacity, under operating and finance leases. We determine whether an arrangement is or contains a lease at inception and evaluate the classification of our leases at lease commencement and, as necessary, upon modification. Accounting for leases requires significant judgment, including determining whether an arrangement is or contains a lease, and significant estimates, including the expected lease term, the fair value of the leased property, and our incremental borrowing rate."
+},
+{
+"id": 1605,
+"page": 186,
+"src": "Given the size and duration of our lease portfolio, changes in our estimate of the fair value of the underlying leased asset, the expected lease term, or the determination of our incremental borrowing rate could result in a different lease classification or a materially different measurement of our right-of-use assets and lease liabilities."
+},
+{
+"id": 1606,
+"page": 186,
+"src": "Income Taxes"
+},
+{
+"id": 1607,
+"page": 186,
+"src": "We account for income taxes using the asset and liability method, recognizing deferred tax assets and liabilities for temporary differences between the financial reporting and tax bases of assets and liabilities, as well as for net operating loss and credit carryforwards, measured at enacted tax rates applicable in the years of expected reversals. We establish valuation allowances when necessary to reduce deferred tax assets to amounts more-likely-than-not expected to be realized, based on the weighting of positive and negative evidence."
+},
+{
+"id": 1608,
+"page": 186,
+"src": "Assessing the realizability of our deferred tax assets is an area of significant management judgment. We evaluate our deferred tax assets for recoverability based on historical taxable income, projected future taxable income, reversal patterns of existing temporary differences, and available tax planning strategies. As an AI company operating in a rapidly evolving market with significant ongoing investment in compute and infrastructure, our projections of future taxable income are inherently uncertain. Should our assessment of the recoverability of deferred tax assets change, our income tax provision would be adjusted in that period, which could materially impact our results of operations."
+},
+{
+"id": 1609,
+"page": 186,
+"src": "We account for uncertain tax positions in accordance with <s1>ASC Topic 740, Income Taxes</s1>. Tax benefits from uncertain positions are recognized when it is more likely than not that the position will be sustained on examination based on its technical merits, measured at the amount that is more likely than not to be realized upon settlement. These assessments require judgment, particularly with respect to the qualification and documentation of research and development tax credits, where supporting evidence may be subject to differing interpretations. The actual outcome of these matters may differ materially from our current estimates. We recognize interest and penalties related to unrecognized tax benefits within our provision for income taxes."
+},
+{
+"id": 1610,
+"page": 186,
+"src": "Loss Contingencies"
+},
+{
+"id": 1611,
+"page": 186,
+"src": "We are involved in legal claims, proceedings, and other regulatory and administrative matters that arise in the ordinary course of business, certain of which may include speculative claims for substantial or indeterminate amounts of damages."
+},
+{
+"id": 1612,
+"page": 186,
+"src": "We routinely assess each significant matter and its potential financial exposure. We record a liability when we believe it is both probable that a loss has been incurred and the amount can be reasonably estimated, and we disclose matters for which a loss is reasonably possible and the loss or range of loss can be estimated. These assessments require significant judgment in determining both the likelihood and estimated amount of potential losses. We base our accruals on the best information available at the time, taking into account the specific facts and circumstances of each matter, the merits of our defenses, and the impact of negotiations, settlements, regulatory proceedings, rulings, and advice of legal counsel. Our estimates are subject to change as additional information becomes available and as matters develop, and we have in prior periods revised our assessments based on updated information."
+},
+{
+"id": 1613,
+"page": 187,
+"src": "Recent Accounting Pronouncements"
+},
+{
+"id": 1614,
+"page": 187,
+"src": "See Note 1 to our consolidated financial statements included elsewhere in this prospectus for a description of recently adopted accounting pronouncements and recently issued accounting pronouncements not yet adopted."
+},
+{
+"id": 1615,
+"page": 189,
+"src": "Business"
+},
+{
+"id": 1616,
+"page": 189,
+"src": "Anthropic was founded in 2021 by a team of researchers responsible for many of the breakthroughs that define AI. We are first and foremost a research lab—our mission is <s1>the responsible development and maintenance of advanced AI for the long-term benefit of humanity</s1>. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier AI and shape the standards for its safe and responsible development. Our frontier AI, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest enterprise adoption of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to <s1>${{BLANK}}for the three months ended September 30, 2026.</s1> This rapid and growing adoption generates two self-reinforcing dynamics—an improvement loop that advances Claude and an investment loop that helps fund our continued research in <s1>frontier</s1> AI."
+},
+{
+"id": 1617,
+"page": 189,
+"src": "We believe the diffusion of AI through the global economy represents one of the largest opportunities in history to improve how humans live and work, and this process is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible."
+},
+{
+"id": 1618,
+"page": 190,
+"src": "<s1>Mission & Focus.</s1> All of our efforts are guided by a singular focus on our mission. This focus enables us to concentrate talent, research, and compute investment on the highest-value work for humanity and to avoid conflicting priorities. Achieving our mission means the world gains the enormous benefits of frontier AI while mitigating the most significant risks, and we believe this requires safety and capability to advance together."
+},
+{
+"id": 1619,
+"page": 190,
+"src": "<s1>Frontier & Safety Research.</s1> We believe that sustained, focused research at the frontier of intelligence is required to build the most capable and safest AI systems. Our frontier capabilities and safety research are deeply integrated and directly shape model design, training, and deployment, helping us produce systems that are more reliable, steerable, and well-suited for real-world deployment, particularly in demanding enterprise environments. We translate our research leadership into innovation velocity, and have consistently released better models, platform capabilities, and applications. Each version of a Claude model assists in building the next, helping to compress development timelines and produce compounding improvements in the speed at which we innovate. We refer to this recursive dynamic as “closing the loop,” and we believe it is one of the most significant structural advantages in frontier A<s3>I and can greatly accelerate the rate at which capabilities advance. We believe that model capabilities must be advanced together with safety, alignment, and security practices, particularly as the speed of AI development accelerates. We assess the risks of each model during development and before and after release, and take the steps we believe are appropriate to balance model capabilities with safety, alignment, and security, even where doing so may moderate the rate at which we release new capabilities. We view decisions of this kind as deliberate tradeoffs that we make because they serve the Company Purpose, the long-term interests of our mission, and our customers’ demand for safe and aligned models.</s3>"
+},
+{
+"id": 1620,
+"page": 190,
+"src": "<s1>Our Approach to Compute</s1>. We manage compute as a single, fungible pool <s2>from multiple strategic partners,</s2> and we dynamically direct available compute between workloads based on where the marginal unit is expected to be most productive at any given time. We believe that this approach to compute enables us to deliver superior models, serve more customers, and achieve greater productivity from our compute investment. This compute efficiency creates the foundation for us to advance the frontier of AI capabilities through research and model development, meet growing demand from customers, and provide for internal usage of Claude. We have achieved this through our research breakthroughs and our multi-chip compute architecture across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs, enabling us to orchestrate workloads to optimize for price and performance. To support our research, model development, customer demand, and internal usage of Claude, we continue to invest at scale. As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of more than $<s2>{{BLANK}}</s2>, substantially all of which is related to compute and infrastructure. These commitments include approximately $<s2>{{BLANK}}</s2> expected to be incurred before December 31, 2030, and substantially all of the remainder is expected to be incurred between 2031 and 2045. Approximately $<s2>{{BLANK}}</s2> of these commitments are due in the next 12 months. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations” for more information."
+},
+{
+"id": 1621,
+"page": 190,
+"src": "<s1>Enterprise Strategy.</s1> Our enterprise strategy is built on the belief that frontier AI is most valuable in real-world settings, as deployment across enterprises is where economic impact is greatest and where the improvement loops from customer feedback are richest. Accordingly, we have organized our research priorities, our product roadmap, and our go-to-market and Applied AI teams around enterprise use cases, which range from routine knowledge work to the most complex problems. The customer feedback we gather directs our research focus and makes Claude more capable over time. This broadens where Claude can be deployed and further expands enterprise adoption, which helps ensure that the benefits of our AI reach people and organizations at scale."
+},
+{
+"id": 1622,
+"page": 191,
+"src": "The speed and depth of our enterprise customer adoption are powerful evidence of Claude’s position at the frontier of AI. <s1>Our customer base as of September 30, 2026 includes:</s1>"
+},
+{
+"id": 1623,
+"page": 191,
+"src": "More than 1,900 customers with $1 million or more of revenue on a TTM basis; and"
+},
+{
+"id": 1624,
+"page": 191,
+"src": "Approximately 250 customers with $10 million or more of revenue on a TTM basis."
+},
+{
+"id": 1625,
+"page": 191,
+"src": "Unlike a static product that serves a single use case, Claude is frontier AI with rapidly advancing capabilities. We build at three layers of the stack: the models themselves, the platform for building on those models, and the applications that place Claude directly in the hands of our users. An advance at any layer compounds across all three layers, accelerating the pace at which we can deliver more capable intelligence. We believe the value of this integrated approach is reflected in the increasing number of customers that use both Claude Platform and our first-party applications. For the three months ended September 30, 2026, over 50% of our customers with $100,000 or more of revenue on a TTM basis used Claude Platform and at least one of our first-party applications, up from approximately 30% for the three months ended December 31, 2025."
+},
+{
+"id": 1626,
+"page": 191,
+"src": "Today, enterprises rely on Claude to reason, plan, and execute across complex workflows with a level of trustworthiness and judgment that we believe was not previously available from earlier generations of AI. Customers realize value from Claude in three primary ways: more productive employees, faster processes, and embedded intelligence in their products. As Claude’s capabilities grow, our customers benefit and often broaden their adoption of Claude in new workflows. This expanding role reflects a broader shift in how Claude is used inside the enterprise, from a tool that responds to discrete prompts to what we call a Virtual Collaborator: an AI system that works alongside humans to perform complex, multi-step work at professional levels."
+},
+{
+"id": 1627,
+"page": 191,
+"src": "Much of the diffusion of Claude has been organic. We amplify this with our go-to-market and Applied AI teams, which extend our reach by meeting customers where they are through distribution partnerships that place Claude inside customers’ existing technology stacks. For example, Claude is accessible on all three major cloud platforms—AWS, GCP, and Azure. We have a joint go-to-market approach with these CSPs through which we establish direct contractual relationships with our customers while paying a fee to each CSP. This structure allows us to foster stronger commercial alignment with these CSPs, avoid channel conflict, set pricing, and realize the financial benefits of ongoing compute efficiency improvements. Ecosystem partnerships also expand our reach, allowing customers to adopt Claude through SIs, such as Accenture, Deloitte, KPMG, and PwC, consultants, and data platforms, such as Salesforce and Snowflake. We recently launched Ode with Anthropic, an AI services company, in partnership with leading private equity firms to bring Claude’s capabilities to mid-sized companies across sectors, building solutions on the Claude Platform and supporting customers over the long term."
+},
+{
+"id": 1628,
+"page": 192,
+"src": "<s1>Rapid Revenue Growth.</s1> Our enterprise strategy is designed to drive durable customer adoption by embedding Claude directly into business-critical workflows and enabling the development of products built on Claude. We believe that enterprise customers achieve a compelling return on investment from Claude, as agentic workflows can drive both top-line growth and efficiency. This enables us to expand quickly with customers, as demonstrated by our Net Revenue Retention of approximately 900% as of September 30, 2026."
+},
+{
+"id": 1629,
+"page": 192,
+"src": "Our financial results reflect continued growth alongside ongoing investment in frontier AI as demonstrated below:"
+},
+{
+"id": 1630,
+"page": 192,
+"src": "Our revenue was $11.6 billion for the three months ended June 30, 2026, up from $787 million for the three months ended June 30, 2025."
+},
+{
+"id": 1631,
+"page": 192,
+"src": "Our operating margin was 8% and operating income was $1.0 billion for the three months ended June 30, 2026, compared to an operating margin of (152)% and operating loss of $1.2 billion for the three months ended June 30, 2025."
+},
+{
+"id": 1632,
+"page": 192,
+"src": "The combination of our revenue growth, compute efficiency, and operating efficiency has resulted in an Adjusted Operating Margin of 19% and Adjusted Operating Income of $2.2 billion for the three months ended June 30, 2026 compared to an Adjusted Operating Margin of (129)% and Adjusted Operating Loss of $1.0 billion for the three months ended June 30, 2025."
+},
+{
+"id": 1633,
+"page": 192,
+"src": "The demonstrated growth, scale, and efficiency of our financial model help us to continue making significant long-term investments to build frontier AI responsibly. Our business trajectory and financial profile have enabled us to access capital and secure compute from investors and partners. <s1>As of June 30, 2026, we had raised an aggregate of $141.1 billion of capital and had cash and cash equivalents of $112.4 billion and short-term investments of $19.3 billion.</s1> Long-term investments come with risks, as we must predict compute needs multiple years into the future. However, we believe our compute efficiency positions us to amplify returns if demand is greater than our forecast and can provide financial resilience if demand is lower or arrives later than we anticipate."
+},
+{
+"id": 1634,
+"page": 193,
+"src": "<s1>Investment Loop</s1>. Revenue from expanding enterprise adoption helps us to fund the compute, research, and talent needed to improve Claude. Claude’s advancing capabilities expand the range of tasks and workflows customers use Claude for, broadening our addressable market and driving deeper deployment, additional revenue, and continued reinvestment in Claude."
+},
+{
+"id": 1635,
+"page": 193,
+"src": "Claude itself has become one of the most powerful drivers of our progress—each new version of a Claude model directly accelerates development of the next. Many aspects of the research, training, and testing of subsequent model generations now involve Claude, including running experiments, generating and processing training data, automating evaluations and safety audits, and writing and reviewing code. We refer to this recursive dynamic as “closing the loop.” A direct expression of this dynamic is our accelerating pace of producing compute multipliers. More capable models help our researchers discover these improvements faster; in turn, more powerful compute multipliers enable us to train even more capable models and deploy them more <s1>efficiently.</s1>"
+},
+{
+"id": 1636,
+"page": 193,
+"src": "<s1>A clear example of our ability to close the loop is the deployment of Claude Code, our agentic coding product, across our engineering organization. As our models have advanced, we have seen significant improvement in Claude’s capability on more challenging, open-ended engineering problems that lack a clear specification and have historically depended on experienced human judgment.</s1> Claude’s success rate on these problems reached approximately 90% in September 2026, up approximately 50 percentage points in nine months, based on our internal benchmarks. Claude Code has progressed from suggesting code to writing and running it directly and working autonomously over long time horizons on complex, multi-step engineering tasks. This has enabled our engineers to increasingly direct and review its work rather than write code line by line. As a result, the average daily volume of code contributed to our codebase per engineer in the three months ended September 30, 2026 was over 45 times the average daily volume in the year ended December 31, 2024. Over 90% of the contributions to our codebase in September 2026 were written by Claude."
+},
+{
+"id": 1637,
+"page": 193,
+"src": "The impact of Claude extends beyond research and engineering. From December 31, 2024 to September 30, 2026, our headcount grew over five times, while our revenue for the three months ended September 30, 2026 was 86 times our revenue for the three months ended December 31, 2024."
+},
+{
+"id": 1638,
+"page": 193,
+"src": "We believe this operating leverage has been driven by the use of Claude throughout our organization. Across our research, engineering, go-to-market, and operations teams, Claude allows employees to leverage a team of ⟪P⟫ agents in their daily work, enabling a comparatively small team to take on work that would traditionally require a far larger one by multiplying the impact of each person."
+},
+{
+"id": 1639,
+"page": 194,
+"src": "The expansion of our own use of Claude reflects this leverage directly. The value of our own internal Claude usage at list prices has grown by over 250 times from January 2026 to September 2026, and in April 2026, this monthly value first exceeded our monthly personnel expense, excluding stock-based compensation. <s1>Because each version of Claude is used to help build the next and because Claude makes our teams more productive across the company, we believe the compute we devote to internal usage compounds these gains, continuously accelerating our pace of development and further strengthening our leadership position.</s1>"
+},
+{
+"id": 1640,
+"page": 194,
+"src": "Using AI to help build more capable AI could also pose a considerable safety risk, particularly if it sharply accelerates the pace of progress. This is one of the areas covered by our Responsible Scaling Policy, which sets out our plans to monitor and mitigate the risks as we approach what has been termed “recursive self-improvement.”"
+},
+{
+"id": 1641,
+"page": 194,
+"src": "We believe that Powerful AI, a highly capable and impactful form of frontier AI characterized by the following key attributes, will become widely available within a few years:"
+},
+{
+"id": 1642,
+"page": 194,
+"src": "If Powerful AI is directed at solving humanity’s hardest problems and the risks are managed responsibly, the potential is extraordinary. The possibilities include compressing decades of scientific progress into years; accelerating drug discovery, disease detection, and the delivery of personalized therapy; providing individually tailored education and expert financial and legal advice; advancing power grids and battery design for greater efficiency and reliability; and extending to the developing world capabilities that took wealthy nations generations to build."
+},
+{
+"id": 1643,
+"page": 194,
+"src": "Scaling Laws and the Predictability of Progress"
+},
+{
+"id": 1644,
+"page": 194,
+"src": "The intelligence and capabilities of AI systems have advanced dramatically. Tasks that were beyond the reach of AI systems just a few years ago, such as complex mathematical reasoning, designing scientific experiments, and executing substantial portions of software development, are now routinely performed by AI."
+},
+{
+"id": 1645,
+"page": 194,
+"src": "These advances have followed empirical “Scaling Laws,” the finding that AI model performance improves predictably with increases in model size, training data, and compute. The foundational paper, <s1>Scaling Laws for Neural Language Models</s1>, whose lead authors (including Dario Amodei, Jared Kaplan, Sam McCandlish, and Tom Brown) later co-founded Anthropic, was critical in establishing these relationships and helped guide the wave of modern LLMs."
+},
+{
+"id": 1646,
+"page": 194,
+"src": "We expect AI capabilities—across language, reasoning, mathematics, coding, scientific analysis, and an expanding range of agentic tasks and knowledge work—to continue advancing for many years. As a result, we believe this will drive demand for AI that outstrips supply for the foreseeable future, limited principally by the availability of compute. We believe that the majority of this demand will be concentrated at the frontier: our experience has been that enterprises gravitate to our most capable models across a wide variety of workloads,"
+},
+{
+"id": 1647,
+"page": 195,
+"src": "<s1>6</s1> See the section titled “Industry, Market, and Other Data” for a description of how we calculate annual economic value attributable to knowledge workers globally."
+},
+{
+"id": 1648,
+"page": 195,
+"src": "<s1>7</s1> IDC, The Economic Impact of AI: 2026 Edition, doc # US54452226, April 2026. Reflects the annual value created across AI solutions and services, investments in the AI infrastructure supply chain, and enhancements in enterprise productivity and efficiency unlocked by AI."
+},
+{
+"id": 1649,
+"page": 195,
+"src": "<s1>8</s1> IDC, Worldwide Black Book: Live Edition V2 2026 Forecast, July 2026."
+},
+{
+"id": 1650,
+"page": 195,
+"src": "including their highest-value work. In addition, we believe that each successive expansion of the frontier will unlock new categories of work that, in turn, will generate the majority of incremental industry demand. We expect the industry to continue increasing investment in compute, research talent, and engineering resources to advance the frontier of AI. Within this framework, research labs with proprietary training methods, strong data quality, and differentiated research talent are well-positioned to outpace what scale alone would predict."
+},
+{
+"id": 1651,
+"page": 195,
+"src": "Frontier AI is transforming cognitive work—the application of knowledge, reasoning, and judgment to produce economic value. We believe it will make humans far more capable and expand the world’s overall capacity for that work, including accelerating scientific discovery and helping businesses grow. Knowledge workers are the leading edge of this opportunity. As frontier AI advances, more capable models can unlock entirely new use cases while also efficiently serving a wide range of cognitive work at scale across the capability-cost-speed curve. We believe the work that knowledge workers perform represented more than $40 trillion in economic value globally in 2025,<s1>6</s1> and with frontier AI’s potential to make them meaningfully more productive, our near-term opportunity is to expand this value and accelerate economic growth. While it is still early to forecast frontier AI’s full impact across the economy, IDC estimates that investment in AI solutions and services will yield a cumulative global economic impact of $22.5 trillion by 2031.<s1>7</s1> We believe the impact could be even greater."
+},
+{
+"id": 1652,
+"page": 195,
+"src": "History suggests that transformative technologies expand the markets they enter. For example, information technology spend grew from approximately $1.2 trillion in 2006 to $4.3 trillion in 2025, a CAGR of approximately 7%, as cloud computing spend grew from zero to $1.9 trillion over the same period and expanded information technology budgets.<s1>8</s1> We have seen other technologies, including the personal computer, the internet, and the smartphone, grow their markets as well. The companies that built these technologies grew at a far faster rate than the economy as a whole. Global GDP grew from approximately $34 trillion in 2000 to more than $118 trillion in 2025 according to the World Bank, more than tripling. Over that same period, the ten largest publicly traded technology companies by market capitalization as of September 30, 2026 grew their aggregate revenue from $68 billion to more than $2.5 trillion, an increase of approximately 38 times, or approximately 11 times the rate of global GDP growth."
+},
+{
+"id": 1653,
+"page": 195,
+"src": "We believe frontier AI represents a larger opportunity than any prior technology cycle, and Claude is already demonstrating this potential. Claude can now execute complex projects autonomously over hours and days, coordinating thousands of agents in parallel to carry out sophisticated planning, long-form research, and self-correcting analysis. Claude also turns open-ended tasks into finished, high-quality deliverables—work that was beyond the reach of frontier AI only a short time ago. These capabilities position Claude to transform the largest sectors of the global economy, including software development, business and professional services, cybersecurity, financial services, and healthcare and life sciences, driving meaningful gains in productivity and output for the organizations that deploy it."
+}
+]

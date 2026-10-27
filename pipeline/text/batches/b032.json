@@ -1,0 +1,217 @@
+[
+{
+"id": 2000,
+"page": 251,
+"src": "In February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate Anthropic as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the FASCSA—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged the Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and <s1>Anthropic PBC v. Department of War, et al.</s1> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. The defendants filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing en banc asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits. While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and thus on our business, financial condition, and results of operations."
+},
+{
+"id": 2001,
+"page": 253,
+"src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative AI exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a PBC gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and our Company Purpose. In addition, a financially disinterested LTBT, which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission."
+},
+{
+"id": 2002,
+"page": 253,
+"src": "Public Benefit Corporation"
+},
+{
+"id": 2003,
+"page": 253,
+"src": "We are incorporated as a PBC under Delaware law, a structure that enables our commitment to AI safety and responsibility. PBCs are a class of corporations that are intended to produce a public benefit and to operate in a responsible and sustainable manner. As a PBC, we are required to balance (i) the pecuniary interests of our stockholders, (ii) the best interests of those materially affected by our conduct, and (iii) the Company Purpose. This requires our board of directors to weigh multiple factors, including relevant long- and short-term externalities of decisions, alongside the pecuniary interests of our stockholders. To date, we have found that the safety and societal benefit of AI and consideration of the best interests of all key stakeholder groups have generally aligned with our long-term commercial success and stockholders’ long-term monetary interests. However, as a PBC, we may make decisions that we believe appropriately balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose, but that negatively impact the short-, medium-, or long-term performance of our business or the market price of our Class A common stock. There is limited judicial precedent interpreting the balancing requirement applicable to PBCs under Delaware law, and there is therefore uncertainty as to how a court would view our directors’ balancing of these potentially competing interests. For a discussion of these risks, see “Risk Factors—Our focus on the long-term best interests of our company as a PBC, and the duty of our directors to balance the pecuniary interests of our stockholders, the best interests of those stakeholders materially affected by our conduct, and our Company Purpose, may conflict with short-, medium-, or long-term financial interests and business performance, which may negatively impact the value of our Class A common stock” and “Risk Factors—As a Delaware public benefit corporation, we may be subject to increased litigation concerning our board of directors’ obligation to balance our stockholders’ pecuniary interests, the best interests of those materially affected by our conduct and our Company Purpose, the occurrence of which may have an adverse impact on our business, financial condition, and results of operations.”"
+},
+{
+"id": 2004,
+"page": 253,
+"src": "In measuring our public benefit performance, our board of directors will consider the objectives set forth in our <s1>five mission pillars: that the technical problems of AI safety are solved, that AI safety is a universal practice backstopped by law, that AI strengthens democracy and global stability, that AI expands prosperity and human flourishing, and that AI’s benefits are shared by everyone. We may also address the additional</s1> interests of our customers, partners, employees, and other stakeholder constituencies that we may identify from time to time. Neither our amended and restated certificate of incorporation nor our amended and restated bylaws will require that we measure our public benefit performance against an objective third-party standard, and our board of directors will be responsible for establishing and overseeing the standards by which to measure our public benefit performance against these objectives. We currently expect that our objectives and standards will be qualitative in nature and may evolve over time as our business grows and as our understanding of our public benefit impact develops."
+},
+{
+"id": 2005,
+"page": 253,
+"src": "As required by Section 366(b) of the DGCL, we will provide our stockholders no less than biennially with a statement assessing our promotion of the Company Purpose and of the best interests of those materially affected by our conduct. The statement will set out our objectives and standards and describe the actions we have taken. We intend to make the statement available to stockholders and the public through our website. We also expect to demonstrate our progress towards these goals by continuing to publish evidence-based research on our website regarding our work and its impact."
+},
+{
+"id": 2006,
+"page": 254,
+"src": "We created the LTBT, which was designed to ensure that we are managed in a manner that responsibly balances our tripartite goals as a PBC: (i) the pecuniary interests of our stockholders, (ii) the best interests of those materially affected by our conduct, and (iii) the Company Purpose. The LTBT is organized as a common law “noncharitable purpose trust” under Delaware law and governed by the Long-Term Benefit Trust Amended and Restated Trust Agreement (the “Trust Agreement”). The LTBT is intended to operate as an independent body of Trustees with expertise in AI safety, national security, public policy, and social enterprise. The LTBT’s arrangements are designed to minimize the LTBT’s and the Trustees’ exposure to our financial performance and grant the Trustees sufficient independence to ensure we are striking this balance appropriately."
+},
+{
+"id": 2007,
+"page": 254,
+"src": "Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Class T common stock has no economic rights."
+},
+{
+"id": 2008,
+"page": 254,
+"src": "Decisions regarding our business and affairs are made by our board of directors. While the LTBT has significant influence over our board of directors through its ability to generally elect and remove Class T directors, neither the LTBT nor the Trustees have decision-making authority in the day-to-day management or strategy setting of the company. The LTBT’s role is to select directors who are well-equipped to responsibly balance our tripartite goals as a PBC, and to support our management’s decision-making through advice and guidance. Certain actions, such as a merger, consolidation, or sale of all or substantially all of our assets, will require the approval of our board of directors pursuant to Delaware law, a majority of whom are elected by the LTBT."
+},
+{
+"id": 2009,
+"page": 254,
+"src": "Election and Removal of Directors"
+},
+{
+"id": 2010,
+"page": 254,
+"src": "As the sole holder of Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock will not vote on the election or removal of directors elected by the holders of our Class A common stock and Class F common stock, who will be elected or removed solely by the holders of Class A common stock and Class F common stock, voting together. For a discussion of the members of our board of directors who are currently Class T directors and those that will be Class T directors upon the completion of this offering, see the section titled “Management—Board of Directors.”"
+},
+{
+"id": 2011,
+"page": 254,
+"src": "Prior to nominating or removing a director, the nominating party must provide at least 30 days’ notice to our NGC, which notice period is waivable by our NGC in its discretion<s1>. Following the completion of this offering, our NGC will be composed of one Class T director and two directors who are not Class T directors and will act by majority vote.</s1>"
+},
+{
+"id": 2012,
+"page": 254,
+"src": "With respect to one of the Class T director seats (the “Specified Class T Director”), the LTBT’s ability to nominate that director, to remove that director without cause, or to change the director designated as the Specified Class T Director is subject to the concurrence of our NGC. If our NGC does not concur with such nomination, removal, or change in designation within 15 days of receiving notice, the matter will be submitted to a vote of the holders of our Class E common stock unless the LTBT elects to withdraw the notice. If submitted to a vote of the holders of Class E common stock, approval of the LTBT’s proposal will require a majority of the votes cast by our Class E common stock (subject to a quorum of a majority of our outstanding Class E common stock). The LTBT may withdraw any notice of nomination, removal, or change in designation at any time before the taking of such a vote. Any Class T director, including the Specified Class T Director, may be removed for caus<s1>e, which will be determined in accordance with Delaware law,</s1> without the concurrence of our NGC or the approval of the holders of our Class E common stock; provided, however, that each of the LTBT and the Founder LLC has agreed to provide 30 calendar days’ notice to the other stockholder and the NGC prior to effecting a removal of any director for cause."
+},
+{
+"id": 2013,
+"page": 255,
+"src": "Changes to the LTBT and Class T Common Stock"
+},
+{
+"id": 2014,
+"page": 255,
+"src": "The terms of the LTBT and the rights of our Class T common stock may be amended as follows (any of which, the “Trust Amendment Threshold”):"
+},
+{
+"id": 2015,
+"page": 255,
+"src": "if the Trustees are voting in favor of such amendments, upon approval of 80% of the authorized members of our board of directors and 80% of the Trustees then in office (in each case, rounded up or down to the nearest whole number (any exact 0.5 rounding up));"
+},
+{
+"id": 2016,
+"page": 255,
+"src": "if our Class F common stock remains outstanding and the Trustees are not voting in favor of such amendments:"
+},
+{
+"id": 2017,
+"page": 255,
+"src": "until the third anniversary of the completion of this offering, upon approval by (i) our Class F common stock acting pursuant to the unanimous approval of the Continuing Founders, (ii) a majority of the votes cast by our Class E common stock (subject to a quorum of 40% of the outstanding Class E common stock), and (iii) a majority of the votes cast by our outstanding Class A common stock (subject to a quorum of a majority of outstanding Class A common stock); or"
+},
+{
+"id": 2018,
+"page": 255,
+"src": "at any time, upon approval by (i) our Class F common stock acting by decision of 66 2/3% of the Continuing Founders (rounded up to the nearest whole number), (ii) 75% of the votes cast by our Class E common stock (subject to a quorum of a majority of outstanding Class E common stock), and (iii) a majority of the votes cast by our Class A common stock (subject to a quorum of a majority of outstanding Class A common stock); or"
+},
+{
+"id": 2019,
+"page": 255,
+"src": "if no Class F common stock remains outstanding and the Trustees are not voting in favor of such amendments, upon approval of 85% of our outstanding shares of Class A common stock."
+},
+{
+"id": 2020,
+"page": 255,
+"src": "In addition, our Class T common stock may be redeemed by us for no consideration upon approval of persons comprising the above thresholds for amendments of the terms of the LTBT or the rights of our Class T common stock."
+},
+{
+"id": 2021,
+"page": 255,
+"src": "Trustees of the LTBT"
+},
+{
+"id": 2022,
+"page": 255,
+"src": "The LTBT is governed by five Trustees. The Trustees have the authority to appoint the Trustees by majority vote of the Trustees then in office and to remove the Trustees by majority vote of the total number of authorized Trustees or by the unanimous approval of the other Trustees then in office and the approval of the NGC, provided that the LTBT must provide at least 30 days’ prior written notice to our NGC before effecting any such appointment or removal. The notice period is waivable by our NGC in its discretion. Trustees may also be removed by order of the Court of Chancery of the State of Delaware upon petition by a person designated by the Trust Agreement as having the power to enforce the agreement if a Trustee has engaged in disqualifying conduct and removal would best serve the purpose of the LTBT. Trustees will serve annual term<s1>s, and there is no limit to the number of terms a Trustee may serve.</s1> Trustees are selected based on their expertise in areas relevant to the LTBT’s purpose, including AI safety, national security, public policy, social enterprise, and related fields. In practice to date, the Trustees and company executives have collaborated closely on sourcing, interviewing, and selecting Trustees. Of the five authorized seats for Trustees, one is currently vacant."
+},
+{
+"id": 2023,
+"page": 255,
+"src": "<s1>Dr. Neil “Buddy” Shah</s1> has served as a Trustee and Chair of the LTBT since June 2023. Dr. Shah will also serve as an initial manager of the Anthropic Public Benefit Fund. Dr. Shah has served as Chief Executive Officer of the Clinton Health Access Initiative (“CHAI”), a global health organization focused on improving access to health services in low- and middle-income countries, since June 2022. Prior to joining CHAI, Dr. Shah served as Managing Director of GiveWell, a nonprofit organization focused on directing charitable capital to cost-effective global health and development programs, and, before that, as co-founder and Chief Executive Officer of IDinsight, a global advisory, data analytics, and research organization. He holds an A.B. in Economics from Harvard University, an M.D. with an emphasis in global health policy from Albert Einstein College of Medicine, and an M.P.A. in International Development from Harvard Kennedy School of Government."
+},
+{
+"id": 2024,
+"page": 255,
+"src": "Dr. Shah was selected to serve as a Trustee because of his expertise in global health, impact measurement, and social enterprise, and his experience evaluating the long-term societal effects of large-scale programs."
+},
+{
+"id": 2025,
+"page": 256,
+"src": "<s1>Richard Fontaine</s1> has served as a Trustee since April 2025. Mr. Fontaine has served as Chief Executive Officer of the Center for a New American Security (“CNAS”), a bipartisan national security research institution, since February 2019, having previously served as President of CNAS from 2012 to 2019 and as Senior Fellow from 2009 to 2012. Mr. Fontaine serves concurrently as Executive Director of the Trilateral Commission’s North America group, a position he has held since July 2019. Prior to joining CNAS and the Trilateral Commission, Mr. Fontaine served as foreign policy advisor to Senator John McCain, including as advisor to the McCain 2008 presidential campaign and subsequently as Minority Deputy Staff Director of the Senate Armed Services Committee. He has also served as Associate Director for Near Eastern Affairs at the National Security Council, and he has held positions at the U.S. Department of State and on the staff of the Senate Foreign Relations Committee. Mr. Fontaine holds a B.A. in International Relations from Tulane University and an M.A. in International Affairs from the Johns Hopkins School of Advanced International Studies."
+},
+{
+"id": 2026,
+"page": 256,
+"src": "Mr. Fontaine was selected to serve as a Trustee because of his extensive background in foreign policy and national security, and he will address the growing intersection between AI capabilities and geopolitical risks."
+},
+{
+"id": 2027,
+"page": 256,
+"src": "<s1>Dr. Ben S. Bernanke</s1> has served as a T<s2>rustee</s2> since June 2026. Since 2014, Dr. Bernanke has been a Distinguished Fellow in Economic Studies at the Brookings Institution, a public policy research organization. Dr. Bernanke served as Chairman of the Board of Governors of the Federal Reserve System from February 2006 to January 2014, having been appointed to that position by Presidents George W. Bush and Barack Obama. Prior to serving as Federal Reserve Chairman, Dr. Bernanke served as chairman of the President’s Council of Economic Advisers and as a member of the Board of Governors of the Federal Reserve System. Before his government service, Dr. Bernanke was a professor of economics and public affairs at Princeton University, where he also chaired the Economics Department. Subsequent to his government service, Dr. Bernanke served as chair of the Global Advisory Board of and senior advisor to Pacific Investment Management Company, a global fixed income investment management firm. Dr. Bernanke holds an A.B. in Economics from Harvard University and a Ph.D. in Economics from the Massachusetts Institute of Technology. Dr. Bernanke was awarded the Nobel Prize in Economics in 2022."
+},
+{
+"id": 2028,
+"page": 256,
+"src": "Dr. Bernanke was selected to serve as a Trustee because of his expertise in macroeconomics, financial systems, and institutional governance, and his experience overseeing large, consequential institutions during periods of systemic risk and uncertainty."
+},
+{
+"id": 2029,
+"page": 256,
+"src": "<s1>Dr. Christopher Stubbs</s1> has served as a Trustee since October 2026. Dr. Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard University, where he has been a member of the faculty since 2003. At Harvard, he served as Senior Advisor for AI to the Faculty of Arts and Sciences from 2024 to 2026, as Dean of Science in the Faculty of Arts and Sciences from 2018 to 2024, and as Chair of the Department of Physics from 2007 to 2010. Prior to joining Harvard, he held faculty positions at the University of California, Santa Barbara and the University of Washington. As a member of the High-Z Supernova Search Team, Dr. Stubbs shared in the discovery of the accelerating expansion of the universe, work for which he and his colleagues received the Gruber Prize in Cosmology and the Breakthrough Prize in Fundamental Physics. He also served as the inaugural project scientist of the Vera C. Rubin Observatory. Dr. Stubbs is a member of JASON, an independent group of scientists that advises the U.S. government on matters of national security. He holds a B.Sc. in physics from the University of Virginia and a Ph.D. in physics from the University of Washington."
+},
+{
+"id": 2030,
+"page": 256,
+"src": "Dr. Stubbs was selected to serve as a Trustee because of his expertise in experimental physics and the application of AI to science and education, and his experience leading scientific projects across academia, government, and the national laboratories."
+},
+{
+"id": 2031,
+"page": 256,
+"src": "Certain Relationships and Transactions with the LTBT and its Trustees"
+},
+{
+"id": 2032,
+"page": 256,
+"src": "We provide funding to the LTBT, which holds all of our Class T common stock, to support its operations and the compensation of its Trustees. <s1>In the years ended December 31, 2023, 2024, and 2025, we paid $2,716,750, $0, and $906,089, respectively, to the LTBT.</s1> <s1>During the nine months ended September 30, 2026, we paid $8,425,213 to the LTBT.</s1> The LTBT is accounted for as a consolidated variable interest entity (“VIE”) on our balance sheet (see Note 1 to our consolidated financial statements included elsewhere in this prospectus)."
+},
+{
+"id": 2033,
+"page": 256,
+"src": "The Trust Agreement limits Trustee compensation to a reasonable cash amount fixed annually by the Trustees. Each Trustee receives annual cash compensation of $400,000 for their service as a Trustee. In addition, Dr."
+},
+{
+"id": 2034,
+"page": 257,
+"src": "Shah receives annual cash compensation of $25,000 for his service as the Chair of the LTBT. Trustee compensation will not vary with or be conditioned upon the profits or any action or inaction of our company. The policies of the LTBT prohibit a Trustee from directly purchasing or holding any of our securities."
+},
+{
+"id": 2035,
+"page": 257,
+"src": "In addition, in August 2026, we made a $450,000 charitable donation to CNAS, of which Mr. Fontaine is the Chief Executive Officer. The donation will be used to support CNAS research examining how AI is reshaping global competition, national security, international security, democratic governance, and other issues related to emerging technology and security."
+},
+{
+"id": 2036,
+"page": 257,
+"src": "We believe that our seven co-founders, Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Christopher Olah, as a group, are distinctly equipped to be stewards of our mission. Our co-founders have been instrumental in building our leadership position and establishing the mission-driven values that define our company. In addition, Dr. Amodei serves as our Chief Executive Officer and a member of our board of directors and Ms. Amodei serves as our President and Chairperson of our board of directors. Their long-term strategic vision has been critical to our success and will continue to guide our future. In our highly competitive industry, success requires visionary leadership, strong direction, and the kind of decisiveness necessary to make bold investments, pursue transformative opportunities, and compete effectively against formidable competitors, while also balancing the pecuniary interests of our stockholders with the Company Purpose and the best interests of those materially affected by our conduct."
+},
+{
+"id": 2037,
+"page": 257,
+"src": "We believe that our success depends in part on establishing a capital structure that enables our co-founders, management, and board of directors to focus on strategic initiatives that create lasting value for our stakeholders, rather than facing pressure to prioritize short-term results or purely pecuniary objectives at the expense of our long-term vision and mission. Immediately prior to the completion of this offering, we will issue a single share of Class F common stock, a special class of our common stock, to the Founder LLC, a limited liability company of which our seven co-founders will initially be the sole members and that will be managed by its members. Our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock as of the applicable record date with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors."
+},
+{
+"id": 2038,
+"page": 257,
+"src": "Our Class F common stock will be voted by the Founder LLC in a manner determined in accordance with the Founder LLC Agreement. Generally, the Founder LLC will vote as determined by a majority of the members of the Founder LLC entitled to vote thereunder. Our seven co-founders will initially be the sole members. Upon the incapacity or death of any of our co-founders, a successor member may be admitted to the Founder LLC until the tenth anniversary of the completion of this offering. We refer to our seven co-founders and any successors in the Founder LLC as “Continuing Founders.”"
+},
+{
+"id": 2039,
+"page": 257,
+"src": "When there have been fewer than three Continuing Founders (not including any successor member who is a “Non-Qualifying Member” as defined in the Founder LLC Agreement) for 90 consecutive calendar days, a 450-day transition period will commence (the “Class F Transition Period”). Upon completion of the Class F Transition Period, all of our Class F common stock and Class E common stock then issued and outstanding will be redeemed by us for no consideration and certain other governance changes will take effect."
+},
+{
+"id": 2040,
+"page": 257,
+"src": "Regardless of the length of time that has elapsed since the completion of this offering or the circumstances that resulted in the removal of a Continuing Founder, one or more successor members may be admitted to the Founder LLC during the Class F Transition Period as needed to ensure that there are three Continuing Founders serving until completion of the Class F Transition Period. The admission of any successor member during the Class F Transition Period will not cure the event that commenced the Class F Transition Period or extend the Class F Transition Period. For additional information, see the section titled “Description of Capital Stock.”"
+},
+{
+"id": 2041,
+"page": 257,
+"src": "A Continuing Founder will be removed from the Founder LLC upon the earliest to occur of (i) such Continuing Founder’s resignation as a member of the Founder LLC; (ii) such Continuing Founder’s death or incapacity; (iii) with respect to each of our seven original co-founders, such original co-founder’s ceasing to hold (together with such original co-founder’s related holders) on any record date for a vote of our stockholders a number of shares"
+},
+{
+"id": 2042,
+"page": 258,
+"src": "<s1>13</s1> Benjamin Mann has been an integral part of Anthropic since its founding in January 2021 and, given his role in establishing Anthropic, is often referred to as a co-founder. However, Mr. Mann is not a member of the Founder LLC nor a Continuing Founder upon the completion of this offering, and accordingly will not participate in determining how our Class F common stock is voted. Except as set forth in this paragraph, references to our “co-founders” elsewhere in this prospectus do not include Mr. Mann."
+}
+]

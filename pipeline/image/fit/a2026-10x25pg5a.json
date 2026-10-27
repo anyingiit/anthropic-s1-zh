@@ -1,0 +1,138 @@
+{
+ "w": 1700,
+ "h": 2200,
+ "blocks": [
+  {
+   "bbox": [
+    122,
+    128,
+    830,
+    455
+   ],
+   "en": "It starts with Anthropic's culture, which is built around public benefit, honesty and trust, low-ego collaboration, and relentless focus on doing the simple thing that works. Everyone who interviews at Anthropic goes through an interview process designed to assess these attributes, and we are willing to turn down candidates who don't demonstrate them, even if they are extremely strong technically.",
+   "zh": "这一切始于Anthropic的文化。我们的文化建立在公共利益、诚实与信任、谦逊低调的协作，以及坚持不懈地专注于做简单而有效之事的基础之上。每一位到Anthropic参加面试的人都要经过旨在评估上述特质的面试流程；对于未能展现这些特质的候选人，即使其技术实力极强，我们也愿意拒绝。",
+   "font": "serif",
+   "size": 28,
+   "weight": 400,
+   "color": "#111111",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.48,
+   "bg": "#ffffff",
+   "pad": 6,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    122,
+    489,
+    830,
+    818
+   ],
+   "en": "Anthropic remains small for its reach. Each Anthropic employee supports over $6.6 million in trailing 12-month revenue as of September 30, 2026, which is meaningfully higher than the average for the largest public U.S. companies. We believe a close-knit team of people who share a mission can accomplish far more than its size would suggest, and we intend to keep that character as we grow.",
+   "zh": "相对于其影响范围，Anthropic的规模依然很小。截至2026年9月30日，每名Anthropic员工支撑的过去十二个月收入超过660万美元，明显高于美国最大型上市公司的平均水平。我们相信，一支拥有共同使命、紧密团结的团队所能取得的成就，可以远超其规模所预示的水平；在发展壮大的过程中，我们打算保持这一特质。",
+   "font": "serif",
+   "size": 28,
+   "weight": 400,
+   "color": "#111111",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.48,
+   "bg": "#ffffff",
+   "pad": 6,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    122,
+    850,
+    830,
+    1217
+   ],
+   "en": "Upon joining, all employees are offered a donation match: for each share of equity that they pledge to give away to philanthropic causes, Anthropic creates an additional share to match it, which is also pledged in the same manner. At the time of writing, just over half of all our employees have pledged at least some of their equity.2 All seven of us have also pledged to donate 80% of our personal equity in Anthropic to charitable causes.",
+   "zh": "所有员工入职时均可享受捐赠匹配：员工每承诺将一股股权捐赠给慈善事业，Anthropic便额外创设一股与之匹配，该股同样以相同方式承诺捐出。截至本文撰写之时，略多于半数的员工已承诺捐出至少部分股权。²我们七人亦均已承诺将各自在Anthropic所持个人股权的80%捐赠给慈善事业。",
+   "font": "serif",
+   "size": 28,
+   "weight": 400,
+   "color": "#111111",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.48,
+   "bg": "#ffffff",
+   "pad": 6,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    872,
+    128,
+    1576,
+    996
+   ],
+   "en": "As co-founders and leaders, we aim for radical internal honesty, and we have a culture of lively and open debate between people of all levels of seniority. Every two weeks Dario, our CEO, typically gets up in front of the company and openly describes the decisions that are on his mind and the state of the industry; other co-founders and leaders frequently do the same in their respective areas. Employees debate the tradeoffs necessitated by the complexity of our mission in discussion forums that are open to the whole company. This open culture is one reason our talent density is high and our talent retention remains among the best in the industry. All seven of us still work at the company, which makes Anthropic the only major AI company to have retained its entire founding team. Over three quarters of our first 100 employees still work here; even those who do leave often go on to recommend Anthropic to others, or to return. Our statistics show that of the employees who left whom we would have preferred to retain, 19% subsequently returned to work at Anthropic.",
+   "zh": "作为联合创始人和领导者，我们力求在内部做到彻底坦诚，并形成了不同职级人员之间活跃、公开辩论的文化。我们的首席执行官Dario通常每两周会在全公司面前公开讲述他正在考虑的决策以及行业现状；其他联合创始人和领导者也经常在各自负责的领域这样做。员工们在面向全公司开放的讨论论坛中，就我们使命的复杂性所带来的种种权衡展开辩论。这种开放的文化是我们人才密度高、人才保留率依然位居行业前列的原因之一。我们七人仍全部在公司任职，这使Anthropic成为唯一一家保留了整个创始团队的主要AI公司。我们最早的100名员工中，超过四分之三仍在这里工作；即便是离开的员工，也常常会向他人推荐Anthropic，或重返公司。我们的统计数据显示，在我们本希望挽留的离职员工中，有19%后来重返Anthropic工作。",
+   "font": "serif",
+   "size": 28,
+   "weight": 400,
+   "color": "#111111",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.48,
+   "bg": "#ffffff",
+   "pad": 6,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    872,
+    1032,
+    1576,
+    1774
+   ],
+   "en": "But culture is not enough: formal governance commitments matter as well. We have designed our governance structure to balance commercial success and the public good. Anthropic is a public benefit corporation, which means our board of directors is tasked with weighing the financial interests of our stockholders against our public benefit mission and the interests of those materially affected by our conduct. In addition, our governance structure shares power among three groups: our co-founders, our employees, and the Long-Term Benefit Trust (\"LTBT\"). The LTBT, an independent body with no financial stake in Anthropic, is charged with holding the company to its long-term public benefit mission. Its members bring expertise in fields where the positive and negative externalities of AI are most likely to arise, including national security, economics, global health, and science.",
+   "zh": "但仅有文化是不够的：正式的治理承诺同样重要。我们设计的治理结构旨在平衡商业成功与公共利益。Anthropic是一家公益公司，这意味着我们的董事会负责在股东的财务利益与我们的公益使命以及受我们行为重大影响者的利益之间进行权衡。此外，我们的治理结构由三个群体分享权力：我们的联合创始人、我们的员工以及长期利益信托（“LTBT”）。LTBT是一个与Anthropic无任何财务利害关系的独立机构，负责督促公司坚守其长期公益使命。其成员在AI的正面和负面外部性最可能出现的领域拥有专业知识，包括国家安全、经济学、全球卫生和科学。",
+   "font": "serif",
+   "size": 28,
+   "weight": 400,
+   "color": "#111111",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.48,
+   "bg": "#ffffff",
+   "pad": 6,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    872,
+    1893,
+    1576,
+    2040
+   ],
+   "en": "2 For employees who joined before May 2024, we offered a donation match of up to 50% of their shares. Over 70% made a pledge, with over 25% pledging the full 50%. For post-May 2024 employees, we offered a donation match of up to 25% of their shares; nearly 50% have participated, with nearly 30% pledging the full 25%.",
+   "zh": "² 对于2024年5月之前入职的员工，我们提供最高为其股份50%的捐赠匹配。其中超过70%作出了承诺，超过25%承诺捐出全部50%。对于2024年5月之后入职的员工，我们提供最高为其股份25%的捐赠匹配；近50%已参与，近30%承诺捐出全部25%。",
+   "font": "serif",
+   "size": 20,
+   "weight": 400,
+   "color": "#111111",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.38,
+   "bg": "#ffffff",
+   "pad": 5,
+   "size_fit": 20,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

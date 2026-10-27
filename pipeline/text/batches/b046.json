@@ -1,0 +1,992 @@
+[
+{
+"id": 3098,
+"page": 346,
+"src": "Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable basis for our opinion."
+},
+{
+"id": 3099,
+"page": 346,
+"src": "/s/ GRANT THORNTON LLP"
+},
+{
+"id": 3100,
+"page": 346,
+"src": "We have served as the Company’s auditor from 2023 to 2025."
+},
+{
+"id": 3101,
+"page": 346,
+"src": "San Francisco, California"
+},
+{
+"id": 3102,
+"page": 346,
+"src": "June 1, 2026 (except for the effects of the stock split described in Note 1, as to which the date is September 30, 2026)"
+},
+{
+"id": 3103,
+"page": 347,
+"src": "F-5"
+},
+{
+"id": 3104,
+"page": 347,
+"src": "Consolidated Balance Sheets"
+},
+{
+"id": 3105,
+"page": 347,
+"src": "(In millions, except share amounts which are in thousands, and per share data)"
+},
+{
+"id": 3106,
+"page": 347,
+"src": "As of December 31,"
+},
+{
+"id": 3107,
+"page": 347,
+"src": "As of June 30,"
+},
+{
+"id": 3108,
+"page": 347,
+"src": "(unaudited)"
+},
+{
+"id": 3109,
+"page": 347,
+"src": "Assets"
+},
+{
+"id": 3110,
+"page": 347,
+"src": "Current assets:"
+},
+{
+"id": 3111,
+"page": 347,
+"src": "Cash and cash equivalents"
+},
+{
+"id": 3112,
+"page": 347,
+"src": "Short-term investments"
+},
+{
+"id": 3113,
+"page": 347,
+"src": "Accounts receivable, net"
+},
+{
+"id": 3114,
+"page": 347,
+"src": "Prepaid expenses and other current assets"
+},
+{
+"id": 3115,
+"page": 347,
+"src": "Total current assets"
+},
+{
+"id": 3116,
+"page": 347,
+"src": "Restricted cash"
+},
+{
+"id": 3117,
+"page": 347,
+"src": "Property and equipment, net"
+},
+{
+"id": 3118,
+"page": 347,
+"src": "Operating lease right-of-use assets"
+},
+{
+"id": 3119,
+"page": 347,
+"src": "Goodwill"
+},
+{
+"id": 3120,
+"page": 347,
+"src": "Other assets, noncurrent"
+},
+{
+"id": 3121,
+"page": 347,
+"src": "Liabilities, Redeemable Convertible Preferred Stock, and Stockholders’ Deficit"
+},
+{
+"id": 3122,
+"page": 347,
+"src": "Current liabilities:"
+},
+{
+"id": 3123,
+"page": 347,
+"src": "Accounts payable, accrued expenses, and other current liabilities"
+},
+{
+"id": 3124,
+"page": 347,
+"src": "Operating lease liabilities, current"
+},
+{
+"id": 3125,
+"page": 347,
+"src": "Deferred revenue"
+},
+{
+"id": 3126,
+"page": 347,
+"src": "Total current liabilities"
+},
+{
+"id": 3127,
+"page": 347,
+"src": "Operating lease liabilities, noncurrent"
+},
+{
+"id": 3128,
+"page": 347,
+"src": "Other noncurrent liabilities"
+},
+{
+"id": 3129,
+"page": 347,
+"src": "Commitments and contingencies (Note 13)"
+},
+{
+"id": 3130,
+"page": 347,
+"src": "Redeemable convertible preferred stock, $0.00001 par value; 360,995, 728,289, and 1,040,441 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; 220,219, 544,322, and 853,394 shares issued and outstanding as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; aggregate liquidation preference of $2,874, $24,646, and $136,286 as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively"
+},
+{
+"id": 3131,
+"page": 348,
+"src": "F-6"
+},
+{
+"id": 3132,
+"page": 348,
+"src": "Consolidated Balance Sheets (continued)"
+},
+{
+"id": 3133,
+"page": 348,
+"src": "Stockholders’ deficit:"
+},
+{
+"id": 3134,
+"page": 348,
+"src": "Class A common stock, $0.00001 par value; 6,319,705, 8,162,757, and 10,991,000 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; 1,779,060, 1,901,267, and 2,157,398 shares issued and outstanding as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively"
+},
+{
+"id": 3135,
+"page": 348,
+"src": "Class N common stock, $0.00001 par value; 2,148,900, 5,547,243, and 7,044,000 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; no shares issued and outstanding as of December 31, 2024 and 2025, and 30,643 shares issued and outstanding as of June 30, 2026 (unaudited)"
+},
+{
+"id": 3136,
+"page": 348,
+"src": "Class T common stock, $0.00001 par value; 0 shares authorized and issued as of December 31, 2024 and 2025 and June 30, 2026 (unaudited)"
+},
+{
+"id": 3137,
+"page": 348,
+"src": "Total liabilities, redeemable convertible preferred stock, and stockholders’ deficit"
+},
+{
+"id": 3138,
+"page": 348,
+"src": "The accompanying notes are an integral part of these consolidated financial statements."
+},
+{
+"id": 3139,
+"page": 349,
+"src": "F-7"
+},
+{
+"id": 3140,
+"page": 349,
+"src": "Consolidated Statements of Operations"
+},
+{
+"id": 3141,
+"page": 349,
+"src": "Weighted-average shares outstanding, basic and diluted"
+},
+{
+"id": 3142,
+"page": 350,
+"src": "F-8"
+},
+{
+"id": 3143,
+"page": 350,
+"src": "Consolidated Statements of Comprehensive Loss <s1>(In millions)</s1>"
+},
+{
+"id": 3144,
+"page": 350,
+"src": "Other comprehensive income (loss):"
+},
+{
+"id": 3145,
+"page": 350,
+"src": "Net unrealized gain (loss) on available-for-sale securities, net of tax"
+},
+{
+"id": 3146,
+"page": 350,
+"src": "Foreign currency translation adjustments"
+},
+{
+"id": 3147,
+"page": 350,
+"src": "Other comprehensive income (loss)"
+},
+{
+"id": 3148,
+"page": 350,
+"src": "Comprehensive loss"
+},
+{
+"id": 3149,
+"page": -1,
+"src": "F-9"
+},
+{
+"id": 3150,
+"page": -1,
+"src": "Consolidated Statements of Redeemable Convertible Preferred Stock and Stockholders’ Deficit <s1>(In millions, except share amounts which are in thousands)</s1>"
+},
+{
+"id": 3151,
+"page": -1,
+"src": "Class A common stock"
+},
+{
+"id": 3152,
+"page": -1,
+"src": "Class N common stock"
+},
+{
+"id": 3153,
+"page": -1,
+"src": "Class T common stock"
+},
+{
+"id": 3154,
+"page": -1,
+"src": "Accumulated other comprehensive income"
+},
+{
+"id": 3155,
+"page": -1,
+"src": "Balance as of December 31, 2022"
+},
+{
+"id": 3156,
+"page": -1,
+"src": "Issuance of redeemable convertible preferred stock, net of issuance costs"
+},
+{
+"id": 3157,
+"page": -1,
+"src": "Conversion of SAFE note into redeemable convertible preferred stock"
+},
+{
+"id": 3158,
+"page": -1,
+"src": "Issuance of Class T common stock"
+},
+{
+"id": 3159,
+"page": -1,
+"src": "Issuance of Class A common stock upon exercise of stock options"
+},
+{
+"id": 3160,
+"page": -1,
+"src": "Balance as of December 31, 2023"
+},
+{
+"id": 3161,
+"page": -1,
+"src": "Conversion of SAFE notes into redeemable convertible preferred stock"
+},
+{
+"id": 3162,
+"page": -1,
+"src": "Balance as of December 31, 2024"
+},
+{
+"id": 3163,
+"page": -1,
+"src": "Conversion of convertible notes into redeemable convertible preferred stock"
+},
+{
+"id": 3164,
+"page": -1,
+"src": "Issuance of Class A common stock upon exercise of stock options and grants of restricted stock"
+},
+{
+"id": 3165,
+"page": -1,
+"src": "Repurchase of outstanding common stock"
+},
+{
+"id": 3166,
+"page": -1,
+"src": "Equity issued in connection with business acquisition"
+},
+{
+"id": 3167,
+"page": -1,
+"src": "Net unrealized gains on available-for-sale securities"
+},
+{
+"id": 3168,
+"page": -1,
+"src": "Balance as of December 31, 2025"
+},
+{
+"id": 3169,
+"page": -1,
+"src": "F-10"
+},
+{
+"id": 3170,
+"page": -1,
+"src": "Issuance of redeemable convertible preferred stock, net of issuance costs (unaudited)"
+},
+{
+"id": 3171,
+"page": -1,
+"src": "Conversion of convertible notes into redeemable convertible preferred stock (unaudited)"
+},
+{
+"id": 3172,
+"page": -1,
+"src": "Issuance of Class A common stock upon exercise of stock options and grants of restricted stock (unaudited)"
+},
+{
+"id": 3173,
+"page": -1,
+"src": "Repurchase of outstanding common stock (unaudited)"
+},
+{
+"id": 3174,
+"page": -1,
+"src": "Stock-based compensation expense (unaudited)"
+},
+{
+"id": 3175,
+"page": -1,
+"src": "Foreign currency translation adjustments (unaudited)"
+},
+{
+"id": 3176,
+"page": -1,
+"src": "Net loss (unaudited)"
+},
+{
+"id": 3177,
+"page": -1,
+"src": "Balance as of June 30, 2025 (unaudited)"
+},
+{
+"id": 3178,
+"page": -1,
+"src": "F-11"
+},
+{
+"id": 3179,
+"page": -1,
+"src": "Issuance of Class A common stock upon exercise of stock options, grants of restricted stock, and sales of common stock for cash (unaudited)"
+},
+{
+"id": 3180,
+"page": -1,
+"src": "Issuance of Class A common stock in connection with acquisitions (unaudited)"
+},
+{
+"id": 3181,
+"page": -1,
+"src": "Issuance of Class N common stock upon settlement of donation matching program liability (unaudited)"
+},
+{
+"id": 3182,
+"page": -1,
+"src": "Net unrealized loss on available-for-sale securities (unaudited)"
+},
+{
+"id": 3183,
+"page": -1,
+"src": "Other (unaudited)"
+},
+{
+"id": 3184,
+"page": -1,
+"src": "Balance as of June 30, 2026 (unaudited)"
+},
+{
+"id": 3185,
+"page": 351,
+"src": "F-12"
+},
+{
+"id": 3186,
+"page": 351,
+"src": "Anthropic, PBC Consolidated Statements of Cash Flows <s1>(In millions)</s1>"
+},
+{
+"id": 3187,
+"page": 351,
+"src": "Cash flows from operating activities:"
+},
+{
+"id": 3188,
+"page": 351,
+"src": "Adjustments to reconcile net loss to net cash provided by (used in) operating activities:"
+},
+{
+"id": 3189,
+"page": 351,
+"src": "Depreciation and amortization"
+},
+{
+"id": 3190,
+"page": 351,
+"src": "Donation matching program liability"
+},
+{
+"id": 3191,
+"page": 351,
+"src": "Recognition and change in fair value of other financial instruments"
+},
+{
+"id": 3192,
+"page": 351,
+"src": "Changes in operating assets and liabilities:"
+},
+{
+"id": 3193,
+"page": 351,
+"src": "Prepaid expenses and other assets"
+},
+{
+"id": 3194,
+"page": 351,
+"src": "Accounts payable, accrued expenses, and other liabilities"
+},
+{
+"id": 3195,
+"page": 351,
+"src": "Lease liabilities"
+},
+{
+"id": 3196,
+"page": 351,
+"src": "Net cash provided by (used in) operating activities"
+},
+{
+"id": 3197,
+"page": 351,
+"src": "Cash flows from investing activities:"
+},
+{
+"id": 3198,
+"page": 351,
+"src": "Purchases of property and equipment"
+},
+{
+"id": 3199,
+"page": 351,
+"src": "Purchases of short-term investments"
+},
+{
+"id": 3200,
+"page": 351,
+"src": "Sales and maturities of short-term investments"
+},
+{
+"id": 3201,
+"page": 351,
+"src": "Other investing activities"
+},
+{
+"id": 3202,
+"page": 351,
+"src": "Net cash used in investing activities"
+},
+{
+"id": 3203,
+"page": 351,
+"src": "Cash flows from financing activities:"
+},
+{
+"id": 3204,
+"page": 351,
+"src": "Proceeds from issuance of redeemable convertible preferred stock, net of issuance costs"
+},
+{
+"id": 3205,
+"page": 351,
+"src": "Principal payments for finance leases"
+},
+{
+"id": 3206,
+"page": 351,
+"src": "Issuance of convertible notes for cash"
+},
+{
+"id": 3207,
+"page": 351,
+"src": "Proceeds from issuance of common stock"
+},
+{
+"id": 3208,
+"page": 351,
+"src": "Repurchase of common stock"
+},
+{
+"id": 3209,
+"page": 351,
+"src": "Issuance of SAFEs for cash"
+},
+{
+"id": 3210,
+"page": 351,
+"src": "Payment of deferred offering costs"
+},
+{
+"id": 3211,
+"page": 351,
+"src": "Net cash provided by financing activities"
+},
+{
+"id": 3212,
+"page": 351,
+"src": "Effect of exchange rate changes on cash, cash equivalents, and restricted cash"
+},
+{
+"id": 3213,
+"page": 351,
+"src": "Net increase in cash, cash equivalents, and restricted cash"
+},
+{
+"id": 3214,
+"page": 352,
+"src": "F-13"
+},
+{
+"id": 3215,
+"page": 352,
+"src": "Consolidated Statements of Cash Flows (continued) <s1>(In millions)</s1>"
+},
+{
+"id": 3216,
+"page": 352,
+"src": "Cash, cash equivalents, and restricted cash at beginning of period"
+},
+{
+"id": 3217,
+"page": 352,
+"src": "Cash, cash equivalents, and restricted cash at end of period"
+},
+{
+"id": 3218,
+"page": 353,
+"src": "F-14"
+},
+{
+"id": 3219,
+"page": 353,
+"src": "Notes to Consolidated Financial Statements"
+},
+{
+"id": 3220,
+"page": 353,
+"src": "1. Description of Business and Summary of Significant Accounting Policies"
+},
+{
+"id": 3221,
+"page": 353,
+"src": "Anthropic, PBC (the “Company”) is a public benefit corporation (“PBC”) incorporated under Delaware law in January 2021. The Company develops and maintains advanced artificial intelligence (“AI”) models and provides its intelligence service through its platform and applications to customers. The Company’s public benefit purpose is to responsibly develop and maintain advanced AI for the long-term benefit of humanity. The Company is headquartered in San Francisco, California."
+},
+{
+"id": 3222,
+"page": 353,
+"src": "Basis of Presentation"
+},
+{
+"id": 3223,
+"page": 353,
+"src": "The accompanying consolidated financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (“GAAP”). The Company consolidates its wholly owned subsidiaries over which it exercises control, as well as variable interest entities (“VIEs”) where the Company is deemed to be the primary beneficiary. All intercompany balances and transactions between consolidated entities have been eliminated in consolidation."
+},
+{
+"id": 3224,
+"page": 353,
+"src": "Change in Presentation and Reclassification of Prior Periods"
+},
+{
+"id": 3225,
+"page": 353,
+"src": "Certain amounts reported in the Company’s prior period consolidated financial statements have been reclassified to conform to the current period presentation. During the year ended December 31, 2025, the Company changed its presentation of operating expenses from a functional classification under which cost of revenue, gross profit (loss), research and development, sales and marketing, and general and administrative were presented as separate line items, to a classification based on the nature of expenses. As a result of this change in presentation, cost of revenue, gross profit (loss), research and development, sales and marketing, and general and administrative are no longer presented as separate line items in the consolidated statements of operations."
+},
+{
+"id": 3226,
+"page": 353,
+"src": "Under the new presentation, expenses are presented by major categories, including compute and infrastructure; personnel; sales, marketing, and partnerships; Bartz settlement; and other operating and administrative. In addition, the Company combined certain captions on its consolidated balance sheets and consolidated statements of cash flows. These reclassifications and certain other prior period amounts have been recast for all prior periods presented to conform to the current period presentation. These reclassifications affect presentation only and did not impact total assets, total liabilities, total stockholders’ equity (deficit), total operating loss, net loss, or net cash provided by (used in) operating, investing, or financing activities."
+},
+{
+"id": 3227,
+"page": 353,
+"src": "Unaudited Interim Consolidated Financial Information"
+},
+{
+"id": 3228,
+"page": 353,
+"src": "The accompanying interim consolidated balance sheet as of June 30, 2026 and the interim consolidated statements of operations, comprehensive loss, redeemable convertible preferred stock and stockholders’ deficit, and cash flows for the six months ended June 30, 2025 and 2026 and the related notes to such interim consolidated financial statements are unaudited. These unaudited interim consolidated financial statements are presented in accordance with the rules and regulations of the U.S. Securities and Exchange Commission and do not include all disclosures normally required in annual consolidated financial statements prepared in accordance with <s1>GAAP.</s1> In management’s opinion, the unaudited interim consolidated financial statements have been prepared on the same basis as the annual consolidated financial statements <s1>and reflect all normal and recurring adjustments necessary for the fair statement</s1> of the Company’s financial position as of June 30, 2026 and the Company’s consolidated results of operations and cash flows for the six months ended June 30, 2025 and 2026. The results of operations for the six months ended June 30, 2026 are not necessarily indicative of the results to be expected for the full year or any other future interim or annual period."
+},
+{
+"id": 3229,
+"page": 353,
+"src": "Stock Split"
+},
+{
+"id": 3230,
+"page": 353,
+"src": "On September <s1>17</s1>, 2026, the Company effected a 10-for-1 stock split of its authorized, issued, and outstanding shares of <s1>Class A</s1> common stock and Class N common stock. The conversion rate of the Company’s <s1>redeemable convertible preferred stock was proportionately adjusted to factor in the stock split. On the same date, the Company also effected a 1-for-1,000 reverse stock split of its authorized and issued shares of Class T common stock.</s1> All share and per share information has been retroactively adjusted to reflect the stock split and reverse stock split for all periods presented."
+},
+{
+"id": 3231,
+"page": 354,
+"src": "F-15"
+},
+{
+"id": 3232,
+"page": 354,
+"src": "Notes to Consolidated Financial Statements (Continued)"
+},
+{
+"id": 3233,
+"page": 354,
+"src": "Use of Estimates"
+},
+{
+"id": 3234,
+"page": 354,
+"src": "The preparation of consolidated financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities, revenues and expenses, and related disclosures of contingent assets and liabilities in the consolidated financial statements and accompanying notes. Actual results could differ materially from those estimates. Significant items subject to such estimates and assumptions include the determination of the fair value of common stock, valuation of deferred tax assets and the related valuation allowance, the potential outcome of uncertain tax positions that have been recognized in the consolidated financial statements or tax returns, valuation of the simple agreements for future equity (“SAFEs”), valuation of convertible notes, valuation of goodwill, stock-based compensation, the assessment of useful lives of long-lived assets and intangible assets, contingencies, the valuation of financial instruments, and incremental borrowing rates for operating and finance leases."
+},
+{
+"id": 3235,
+"page": 354,
+"src": "Concentrations of Risk"
+},
+{
+"id": 3236,
+"page": 354,
+"src": "Concentration of Credit Risk"
+},
+{
+"id": 3237,
+"page": 354,
+"src": "Financial instruments that potentially subject the Company to concentrations of credit risk consist principally of cash and cash equivalents, restricted cash, accounts receivable, and short-term investments. The Company maintains cash with financial institutions of high credit quality and has not experienced any losses on such accounts and does not believe it is exposed to any unusual credit risk beyond the normal credit risk associated with commercial banking relationships. Deposits held with these financial institutions are in excess of the amount of Federal Deposit Insurance Corporation insured limits provided on such deposits. The Company has not experienced any losses related to these concentrations during the periods presented. The Company’s short-term investments are primarily intended to facilitate liquidity and capital preservation and consist predominantly of highly liquid investment-grade fixed-income securities, diversified among industries and individual issuers. The Company’s investment policy is designed to limit exposure from any particular issuer or institution."
+},
+{
+"id": 3238,
+"page": 354,
+"src": "Significant Customers"
+},
+{
+"id": 3239,
+"page": 354,
+"src": "The table below sets forth concentrations of credit risk with respect to accounts receivable from major customers that accounted for 10% or more of the Company’s total accounts receivable:"
+},
+{
+"id": 3240,
+"page": 354,
+"src": "Less than 10% of total"
+},
+{
+"id": 3241,
+"page": 354,
+"src": "The table below sets forth concentrations of revenue from customers that accounted for <s1>10%</s1> or more of the Company’s total revenue:"
+},
+{
+"id": 3242,
+"page": 354,
+"src": "Customer A"
+},
+{
+"id": 3243,
+"page": 354,
+"src": "Customer C"
+},
+{
+"id": 3244,
+"page": 354,
+"src": "Customer B"
+},
+{
+"id": 3245,
+"page": 354,
+"src": "Customer D"
+},
+{
+"id": 3246,
+"page": 355,
+"src": "F-16"
+},
+{
+"id": 3247,
+"page": 355,
+"src": "Other Concentrations"
+},
+{
+"id": 3248,
+"page": 355,
+"src": "Prior to 2026, the Company obtained substantially all of its compute infrastructure from three cloud service providers (“CSPs”). During the six months ended June 30, 2026 (unaudited), the Company obtained a substantial majority of its compute infrastructure from a limited number of CSPs and other suppliers under long-term hosting and lease agreements. This created dependencies and potential vulnerabilities, in that a disruption affecting these counterparties could have adversely affected the Company’s operations. While the Company is expanding its relationships with its existing CSPs, it is also expanding its compute capacity through commitments with additional CSPs and through compute procured from other sources, including leased infrastructure operated on its behalf."
+},
+{
+"id": 3249,
+"page": 355,
+"src": "The Company also provides access to its intelligence service through CSP marketplaces, with CSPs acting as collection agents for the Company in these transactions. During the years ended December 31, 2023, 2024, and 2025, revenue generated from sales through CSP marketplaces to customers represented approximately 11%, 32%, and 47% of total revenue, respectively. During the six months ended June 30, 2025 and 2026 (unaudited), revenue generated from sales through CSP marketplaces to customers represented approximately 44% and 48% of total revenue, respectively. As of December 31, 2024 and 2025 and June 30, 2026 (unaudited), net accounts receivable from sales through CSP marketplaces to customers represented 42%, 60%, and 58% of the Company’s net accounts receivable, respectively."
+},
+{
+"id": 3250,
+"page": 355,
+"src": "Certain of the CSPs also hold the Company’s non-voting redeemable convertible preferred stock and convertible notes. See Notes 9 and 10 for further information."
+},
+{
+"id": 3251,
+"page": 355,
+"src": "Cash and Cash Equivalents"
+},
+{
+"id": 3252,
+"page": 355,
+"src": "Cash and cash equivalents consist of cash held in checking and interest-bearing accounts as well as investments in money market funds and <s1>highly liquid</s1> investments with original maturities of <s1>three months</s1> or less from the date of purchase."
+},
+{
+"id": 3253,
+"page": 355,
+"src": "Restricted Cash"
+},
+{
+"id": 3254,
+"page": 355,
+"src": "The Company’s restricted cash is classified as noncurrent based on the contractual or estimated term of the remaining restriction and consists of amounts pledged as collateral for the Company’s lease and other contractual obligations. These amounts are restricted from general corporate use and will be released or applied against the related obligations as the underlying conditions are satisfied."
+},
+{
+"id": 3255,
+"page": 355,
+"src": "Short-Term Investments"
+},
+{
+"id": 3256,
+"page": 355,
+"src": "The Company’s short-term investments primarily consist of debt securities, including: U.S. Treasury and agency securities, corporate debt securities, and commercial paper. The Company determines the appropriate classification of its short-term investments at the time of purchase and reevaluates such designation at each balance sheet date. The Company has classified and accounted for its short-term investments as available-for-sale securities as the Company may sell these securities at any time for use in its current operations or for other purposes, even prior to maturity. As a result, short-term investments, including securities with stated maturities beyond 12 months, are classified within current assets in the consolidated balance sheets."
+},
+{
+"id": 3257,
+"page": 355,
+"src": "Available-for-sale securities are recorded at fair value each reporting period and are periodically evaluated for impairment at the individual security level. For unrealized losses in securities that the Company intends to hold and will <s1>not-more-likely-than-not</s1> be required to sell before recovery, the Company further evaluates whether declines in fair value below amortized cost are due to credit or non-credit related factors."
+},
+{
+"id": 3258,
+"page": 355,
+"src": "The Company considers credit-related impairments to be changes in value that are driven by a change in the creditor’s ability to meet its payment obligations and records an allowance and recognizes a corresponding loss in other income (expense), net when the impairment is incurred. Unrealized non-credit related losses and unrealized gains are reported as a separate component of accumulated other comprehensive income (loss) in the consolidated balance sheets until realized. Realized gains and losses are determined based on the specific identification method and are reported in other income (expense), net in the consolidated statements of operations."
+},
+{
+"id": 3259,
+"page": 356,
+"src": "F-17"
+},
+{
+"id": 3260,
+"page": 356,
+"src": "Variable Interest Entities"
+},
+{
+"id": 3261,
+"page": 356,
+"src": "The Company evaluates its ownership, contractual, and other interests in entities to determine if it has a variable interest in an entity. <s1>These evaluations are complex, involve judgment, and use estimates and assumptions based on available historical and prospective information, among other factors.</s1> If the Company determines that an entity for which it holds a contractual or ownership interest is a VIE and that the Company is the primary beneficiary, the Company consolidates such entity in its consolidated financial statements. An enterprise having a controlling financial interest in a VIE must consolidate the VIE if it is considered the primary beneficiary, which is described as having both (1) the power to direct the activities of a VIE that most significantly impact the VIE’s economic performance and (2) the right to receive benefits or the obligation to absorb losses of the VIE that potentially could be significant to the VIE. The Company consolidates certain VIEs formed to finance and deploy compute and infrastructure capacity. Refer to <s1>Note 7</s1> for further information."
+},
+{
+"id": 3262,
+"page": 356,
+"src": "In 2023, the Company established the Long-Term Benefit Trust (“L<s1>TBT</s1>”). The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. In connection with establishing the LTBT, the Company created a class of common stock (the <s1>“Class T common stock”</s1>) that is held exclusively by the LTBT and gives the LTBT authority to elect and remove certain of the Company’s directors."
+},
+{
+"id": 3263,
+"page": 356,
+"src": "The LTBT is considered a consolidated VIE as it relies on the Company for financial support. The Company is the primary beneficiary of the VIE as it has the power to direct the activities that most significantly impact the LTBT’s economic performance, provides financial support to the LTBT, and would receive the LTBT’s financial assets (other than the Class T common stock) in the event that the LTBT terminates. The Company consolidated the VIE at inception and will perform on-going reassessments of the VIE based on any reconsideration events to reevaluate whether a change to the consolidation conclusion is required each reporting period. <s1>The consolidated balance sheets as of</s1> December 31, 2024 <s1>and</s1> 2025 <s1>and June 30, 2026 (unaudited) include assets of the LTBT, which can only be used to settle obligations and liabilities of the LTBT. As of</s1> December 31, 2024 <s1>and</s1> 2025 <s1>and June 30, 2026 (unaudited), total assets and liabilities of the LTBT were</s1> not material<s1>.</s1>"
+},
+{
+"id": 3264,
+"page": 356,
+"src": "Fair Value Measurements and Financial Instruments"
+},
+{
+"id": 3265,
+"page": 356,
+"src": "Fair value is defined as the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. In accordance with Accounting Standards Codification (“ASC”) 820, <s1>Fair Value Measurement</s1> (“ASC 820”), the Company uses the fair value hierarchy, which prioritizes the inputs used to measure fair value. The hierarchy, as defined below, gives the highest priority to unadjusted quoted prices in active markets for identical assets or liabilities and the lowest priority to unobservable inputs. The three levels of the fair value hierarchy are set forth below:"
+},
+{
+"id": 3266,
+"page": 356,
+"src": "Level 1: Observable inputs such as quoted prices in active markets for identical assets or liabilities."
+},
+{
+"id": 3267,
+"page": 356,
+"src": "Level 2: Observable inputs other than Level 1 prices such as quoted prices for similar assets or liabilities in active markets, quoted prices in markets that are not active or inputs other than the quoted prices that are observable either directly or indirectly for the full term of the assets or liabilities."
+},
+{
+"id": 3268,
+"page": 356,
+"src": "Level 3: Unobservable inputs in which there is little or no market data and that are significant to the fair value of the assets or liabilities."
+},
+{
+"id": 3269,
+"page": 356,
+"src": "The Company’s financial instruments include accounts receivable, short-term investments, prepaid expenses and other current assets, other assets, accounts payable, accrued expenses, and other current liabilities, convertible notes payable, SAFE liabilities, and certain derivative contracts. The estimated fair value of other financial instruments, including cash and restricted cash, are stated at their carrying value which approximates fair value due to the short time to the expected receipt or payment date. Additionally, the carrying amounts of accounts receivable, prepaid expenses and other current assets, accounts payable, accrued expenses, and other current liabilities approximate fair value due to their short-term nature."
+},
+{
+"id": 3270,
+"page": 357,
+"src": "F-18"
+},
+{
+"id": 3271,
+"page": 357,
+"src": "Accounts Receivable and Allowances"
+},
+{
+"id": 3272,
+"page": 357,
+"src": "Accounts receivable represent uncollected payments from customers and payments collected by channel partners from customers on the Company’s behalf which have not yet been remitted to the Company. Accounts receivable are recorded at the invoiced amount net of the allowance for credit losses and do not bear interest. The Company’s accounts receivable balances as of <s1>December 31, 2023, 2024, and 2025</s1> and June 30, 2026 (unaudited) <s1>were $10 million, $95 million</s1>, <s1>$909 million</s1>, and <s1>$5.8 billion, respectively.</s1>"
+},
+{
+"id": 3273,
+"page": 357,
+"src": "The Company regularly monitors collections and payments from customers and maintains an allowance for credit losses for estimated losses resulting from the inability of customers or channel partners to make or remit required payments. Management estimates the Company’s allowance for credit losses by considering factors such as historical credit loss experience and current conditions, the length of time accounts receivable are past due, customer payment histories, any specific customer collection issues identified, and current market conditions which may affect customer financial condition. This assessment is performed on an aggregate basis when similar characteristics exist within a customer group and on an individual basis when specific customers with collectability risks are identified. The Company writes off accounts receivable against the allowance when management determines a balance is uncollectible and no longer actively pursues collection of the receivable."
+},
+{
+"id": 3274,
+"page": 357,
+"src": "Changes in the allowance for credit losses were as follows (in millions):"
+},
+{
+"id": 3275,
+"page": 357,
+"src": "Property and Equipment, Net"
+},
+{
+"id": 3276,
+"page": 357,
+"src": "Property and equipment is stated at cost less accumulated depreciation. Depreciation is recorded using the straight-line method over the estimated useful lives of the related asset, ranging from <s1>three to five years</s1>. Leasehold improvements are amortized over the <s1>shorter of estimated useful life or the remaining lease term</s1>."
+},
+{
+"id": 3277,
+"page": 357,
+"src": "The Company estimates the useful lives of property and equipment upon initial recognition and periodically evaluates the useful lives and whether events or changes in circumstances warrant a revision to the useful lives."
+},
+{
+"id": 3278,
+"page": 357,
+"src": "Maintenance and repair costs that do not extend the useful life of the assets are expensed as incurred."
+},
+{
+"id": 3279,
+"page": 357,
+"src": "When assets are retired or otherwise disposed of, the cost and accumulated depreciation are removed from the accounts and any resulting gain or loss is reflected in the consolidated statements of operations in the period realized."
+},
+{
+"id": 3280,
+"page": 357,
+"src": "Software Development Costs"
+},
+{
+"id": 3281,
+"page": 357,
+"src": "Software development costs include costs to develop advanced AI models and related software solutions used to deliver the Company’s services to external users. Software development costs also include costs to develop software solely for internal use and applications used to support the Company’s operations. Model development costs are generally expensed as incurred due to the significant development uncertainty inherent in the development process."
+},
+{
+"id": 3282,
+"page": 357,
+"src": "The Company capitalizes qualifying software development costs when (i) management, with relevant authority, has authorized and committed to fund the software project and (ii) it is probable that the project will be completed and the software will be used to perform its intended function. Capitalization ceases when the software is substantially complete and ready for its intended use, including the completion of all significant testing. Software development costs capitalized were not significant for the years presented."
+},
+{
+"id": 3283,
+"page": 357,
+"src": "Balance at beginning of period"
+},
+{
+"id": 3284,
+"page": 357,
+"src": "Change in allowance for credit losses"
+},
+{
+"id": 3285,
+"page": 357,
+"src": "Write-off of uncollectible accounts receivable"
+},
+{
+"id": 3286,
+"page": 357,
+"src": "Balance at end of period"
+},
+{
+"id": 3287,
+"page": 358,
+"src": "F-19"
+},
+{
+"id": 3288,
+"page": 358,
+"src": "Evaluation of Long-Lived Assets for Impairment"
+},
+{
+"id": 3289,
+"page": 358,
+"src": "Long-lived assets, such as property and equipment, right-of-use (“ROU”) assets, and finite-lived intangible assets subject to amortization, are reviewed for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset or asset group (collectively, the “asset group”) may not be recoverable. Recoverability of asset groups to be held and used is measured by comparing the carrying amount to the estimated undiscounted future cash flows expected to be generated. If the carrying amount exceeds the undiscounted cash flows, the asset groups are determined to be impaired, and an impairment charge is recognized as the amount by which the carrying amount exceeds its fair value."
+},
+{
+"id": 3290,
+"page": 358,
+"src": "Intangible Assets, Net"
+},
+{
+"id": 3291,
+"page": 358,
+"src": "Intangible assets which are subject to amortization are amortized on a straight-line basis over their estimated useful lives, which range from <s1>one</s1> to <s1>six years</s1>. The Company reviews intangible assets which are subject to amortization for impairment under the long-lived asset model."
+},
+{
+"id": 3292,
+"page": 358,
+"src": "Goodwill represents the excess of the purchase price in a business combination over the fair value of net tangible and intangible assets acquired. Goodwill is not subject to amortization but is tested for impairment on an annual basis, performed in the fourth quarter of each year, or whenever events or changes in circumstances indicate the carrying value of the reporting unit may be in excess of the reporting unit’s fair value."
+},
+{
+"id": 3293,
+"page": 358,
+"src": "Goodwill is tested for impairment at the reporting unit level by first assessing the qualitative factors to determine whether it is more likely than not that the fair value of the Company’s single reporting unit is less than its carrying amount. Qualitative indicators assessed include consideration of macroeconomic, industry, and market conditions, the Company’s overall financial performance, and personnel or strategy changes. Based on the qualitative assessment, if the Company determines that it is more likely than not that the Company’s single reporting unit’s fair value is less than its carrying amount, a quantitative analysis is performed by comparing the fair value of the Company’s single reporting unit to its carrying value. If the carrying amount of the reporting unit exceeds its fair value, an impairment loss is recognized in an amount equal to that excess, limited to the total amount of goodwill allocated to the reporting unit. The Company did not recognize any goodwill during the years ended <s1>December 31, 2023</s1> and <s1>2024</s1>. No impairment losses related to goodwill were recognized during the year ended <s1>December 31, 2025</s1> or the six months ended June 30, 2026 (unaudited)."
+},
+{
+"id": 3294,
+"page": 358,
+"src": "Acquisitions"
+},
+{
+"id": 3295,
+"page": 358,
+"src": "The Company accounts for acquisitions of entities or asset groups that qualify as businesses in accordance with ASC 805, <s1>Business Combinations</s1> (“ASC 805”). The purchase price of the acquisition is allocated to the tangible and intangible assets acquired and liabilities assumed based on their estimated fair values at the acquisition date. The excess of the purchase price over those fair values is recorded as goodwill. During the measurement period, which may be up to one year from the acquisition date, the Company may record adjustments to the assets acquired and liabilities assumed with the corresponding offset to goodwill. Upon the conclusion of the measurement period or final determination of the values of assets acquired or liabilities assumed, whichever comes first, any subsequent adjustments are recorded in the consolidated statements of operations."
+}
+]

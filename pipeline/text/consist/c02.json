@@ -1,0 +1,302 @@
+[
+ {
+  "en": "Other income (expense), net",
+  "zh": "其他收入（费用）净额",
+  "items": [
+   {
+    "id": 388,
+    "batch": "b004",
+    "src": "Other income (expense), net",
+    "zh": "其他收入（费用）净额"
+   },
+   {
+    "id": 389,
+    "batch": "b004",
+    "src": "Total other income (expense), net",
+    "zh": "其他收入（费用）净额合计"
+   },
+   {
+    "id": 1317,
+    "batch": "b023",
+    "src": "Other Income (Expense), Net",
+    "zh": "其他收入（费用）净额"
+   },
+   {
+    "id": 1318,
+    "batch": "b023",
+    "src": "Other income (expense), net consists primarily of the change in fair value of strategic investments and financial instruments, the change in fair value of certain derivative instruments in connection with an acquisition of a privately-held company in December 2025, interest expense from finance leases, and foreign currency exchange gains and losses. For more information on the acquisition, see Note 15 to our consolidated financial statements included elsewhere in this prospectus.",
+    "zh": "其他收入（费用）净额主要包括战略投资和金融工具的公允价值变动、与2025年12月收购一家非上市公司相关的若干衍生工具的公允价值变动、融资租赁的利息费用，以及外币汇兑收益和损失。有关该项收购的更多信息，请参见载于本招股说明书其他部分的我们合并财务报表附注15。"
+   },
+   {
+    "id": 1339,
+    "batch": "b023",
+    "src": "Other income (expense), net for the <s1>six months ended June 30, 2026</s1> de<s1>creased</s1> by <s1>$8.8 billion</s1> compared to the <s1>six months ended June 30, 2025</s1>. The decrease was primarily driven by the initial fair value recognition and change in fair value of the assets and liabilities recognized under the note purchase agreements described in Note <s1>4</s1> to our consolidated financial statements included elsewhere in this prospectus.",
+    "zh": "<s1>截至2026年6月30日止六个月</s1>的其他收入（费用）净额较<s1>截至2025年6月30日止六个月</s1><s1>减少</s1><s1>88亿美元</s1>。该减少主要是由于根据载于本招股说明书其他部分的我们合并财务报表附注<s1>4</s1>所述的票据购买协议确认的资产和负债的初始公允价值确认及公允价值变动。"
+   },
+   {
+    "id": 1353,
+    "batch": "b023",
+    "src": "Other income (expense), net was not material for the periods presented.",
+    "zh": "其他收入（费用）净额在所列报期间并不重大。"
+   },
+   {
+    "id": 1362,
+    "batch": "b023",
+    "src": "Change in Fair Value of Convertible Notes, Derivative Liabilities, and SAFEs ⟪P⟫ Other Income (Expense), Net",
+    "zh": "可转换票据、衍生负债及SAFE的公允价值变动⟪P⟫其他收入（费用）净额"
+   },
+   {
+    "id": 1409,
+    "batch": "b023",
+    "src": "Other income (expense), net was not material for the quarters presented prior to 2026. Other income (expense), net of <s1>$(309) million</s1> and <s1>$(8.4) billion</s1> for the <s1>three months ended March 31, 2026</s1> and <s1>June 30, 2026</s1>, respectively, was primarily driven by the initial fair value recognition and subsequent change in fair value of the assets and liabilities recognized under the note purchase agreements. See Note 4 to our consolidated financial statements included elsewhere in this prospectus.",
+    "zh": "在2026年之前所列报的各个季度中，其他收入（费用）净额并不重大。<s1>截至2026年3月31日</s1>和<s1>2026年6月30日</s1>止三个月的其他收入（费用）净额分别为<s1>(3.09)亿美元</s1>和<s1>(84)亿美元</s1>，主要是由于根据票据购买协议确认的资产和负债的初始公允价值确认及其后的公允价值变动。参见载于本招股说明书其他部分的我们合并财务报表附注4。"
+   },
+   {
+    "id": 3258,
+    "batch": "b046",
+    "src": "The Company considers credit-related impairments to be changes in value that are driven by a change in the creditor’s ability to meet its payment obligations and records an allowance and recognizes a corresponding loss in other income (expense), net when the impairment is incurred. Unrealized non-credit related losses and unrealized gains are reported as a separate component of accumulated other comprehensive income (loss) in the consolidated balance sheets until realized. Realized gains and losses are determined based on the specific identification method and are reported in other income (expense), net in the consolidated statements of operations.",
+    "zh": "本公司将信用相关减值视为因债务人履行付款义务能力的变化而导致的价值变动，并在发生减值时计提备抵，同时在其他收入（费用）净额中确认相应损失。未实现的非信用相关损失和未实现收益在实现前作为累计其他综合收益（亏损）的单独组成部分在合并资产负债表中列报。已实现收益和损失根据个别认定法确定，并在合并经营报表中计入其他收入（费用）净额。"
+   },
+   {
+    "id": 3336,
+    "batch": "b047",
+    "src": "The functional currencies of the Company’s foreign subsidiaries are the local currency or the U.S. dollar depending on the nature of the subsidiaries’ activities. Monetary assets and liabilities, and transactions denominated in currencies other than the functional currency are remeasured to the functional currency at the exchange rate in effect at the end of the period and are recorded in the current period consolidated statements of operations. Gains and losses resulting from remeasurement are recorded in foreign exchange gains (losses), net within other income (expense), net in the consolidated statements of operations. Subsidiary assets and liabilities with non-U.S. dollar functional currencies are translated at the month-end rate, retained earnings and other equity items are translated at historical rates, and revenue and expenses are translated at average exchange rates during the year. Cumulative translation adjustments are recorded within accumulated other comprehensive income (loss), a separate component of total stockholders’ deficit in the Company’s consolidated balance sheets.",
+    "zh": "本公司境外子公司的功能货币为当地货币或美元，视子公司活动的性质而定。货币性资产和负债以及以功能货币以外的货币计价的交易，按期末现行汇率重新计量为功能货币，并计入当期合并经营报表。重新计量产生的收益和损失记入合并经营报表中其他收入（费用）净额项下的汇兑收益（损失）净额。功能货币为非美元的子公司的资产和负债按月末汇率折算，留存收益及其他权益项目按历史汇率折算，收入和费用按年内平均汇率折算。累计折算调整记入累计其他综合收益（亏损），作为本公司合并资产负债表中股东亏损合计的单独组成部分。"
+   },
+   {
+    "id": 3405,
+    "batch": "b048",
+    "src": "The Company holds investments accounted for under the equity method of accounting where the Company can exercise significant influence, but not control, over an investee. Equity method investments are included within other assets, noncurrent, on the Company’s consolidated balance sheets, and the Company’s share of the income or losses of the equity method investees are recognized in other income (expense), net, in the Company’s consolidated statements of operations. As of <s1>June 30, 2026</s1> (unaudited), the Company’s carrying value of such investments was <s1>not material</s1>. The Company has made funding commitments of up to <s1>$325 million</s1>, of which <s1>$265 million</s1> remained unfund<s1>ed as of June 30, 2026 (unaudited).</s1>",
+    "zh": "本公司持有按权益法核算的投资，本公司可对该等被投资方施加重大影响，但不能控制。权益法投资计入本公司合并资产负债表的其他非流动资产，本公司应享有的权益法被投资方收益或亏损份额计入本公司合并经营报表的其他收入（费用）净额。截至<s1>2026年6月30日</s1>（未经审计），本公司该等投资的账面价值<s1>并不重大</s1>。本公司已作出最多<s1>3.25亿美元</s1>的出资承诺，其中<s1>2.65亿美元</s1><s1>截至2026年6月30日（未经审计）</s1>尚未出资。"
+   },
+   {
+    "id": 3436,
+    "batch": "b048",
+    "src": "In March 2026 <s1>(unaudited)</s1>, the Company entered into a note purchase agreement (the “Google 2026 NPA”) with Google LLC (“Google”), which included a commitment to sell <s1>38.6 million</s1> shares of the Company’s Series <s2>G-2 redeemable convertible preferred stock at</s2> <s3>$259.1364</s3> <s2>per share. In April 2026</s2> <s4>(unaudited)</s4><s2>, the Company</s2> entered into a note purchase agreement (the “Amazon 2026 NPA”) with Amazon Web Services, Inc. (“Amazon”), which included a commitment to sell <s1>19.3 million</s1> shares of the <s1>Company’s</s1> Series G-2 redeemable <s2>convertible preferred stock at</s2> <s3>$259.1364</s3> <s2>per share. Refer to Note</s2> <s4>9</s4> <s2>and Note</s2> <s4>16</s4> <s2>for further information. These</s2> agreements are marked-to-market each period. Changes in fair value are recognized in other income (expense), net on the consolidated statements of operations. Assets under these note purchase agreements are recorded at fair value within other assets, noncurrent on the consolidated balance sheet.",
+    "zh": "2026年3月<s1>（未经审计）</s1>，本公司与Google LLC（“Google”）订立一项票据购买协议（“Google 2026 NPA”），其中包括以<s3>每股259.1364美元</s3><s2>的价格</s2>出售<s1>3,860万</s1>股本公司<s2>G-2轮可赎回可转换优先股的承诺。2026年4月</s2><s4>（未经审计）</s4><s2>，本公司</s2>与Amazon Web Services, Inc.（“Amazon”）订立一项票据购买协议（“Amazon 2026 NPA”），其中包括以<s3>每股259.1364美元</s3><s2>的价格出售</s2><s1>1,930万</s1>股<s1>本公司</s1>G-2轮可赎回<s2>可转换优先股的承诺。详见附注</s2><s4>9</s4><s2>及附注</s2><s4>16</s4><s2>。该等</s2>协议于每个期间按市值计价。公允价值变动在合并经营报表中确认为其他收入（费用）净额。该等票据购买协议项下的资产按公允价值入账，在合并资产负债表中列入其他非流动资产。"
+   },
+   {
+    "id": 3438,
+    "batch": "b048",
+    "src": "Level 3 liabilities consist of the SAFE liabilities (Note 9), convertible notes (Note 9), derivative liabilities (Note 9), donation matching program liability (Note 10), and a holdback liability for a portion of shares issuable in the acquisition of Codeblog Corp. (“Bun”) (Note 15). There is no current market for these liabilities such that determination of fair value requires significant judgment or estimation. Changes in fair value measurements categorized within Level 3 of the fair value hierarchy are analyzed each period based on changes in estimates or assumptions and recorded as appropriate. The Company recorded a $3 million change in fair value of the holdback liability during the year ended December 31, 2025 in other income (expense), net in the consolidated statements of operations.",
+    "zh": "第三层级负债包括SAFE负债（附注9）、可转换票据（附注9）、衍生负债（附注9）、捐赠匹配计划负债（附注10），以及就收购Codeblog Corp.（“Bun”）可发行的部分股份而产生的暂扣负债（附注15）。该等负债目前不存在市场，因此确定其公允价值需要作出重大判断或估计。分类为公允价值层级第三层级的公允价值计量的变动于每个期间根据估计或假设的变化进行分析，并相应入账。截至2025年12月31日止年度，本公司在合并经营报表的其他收入（费用）净额中记录了暂扣负债的公允价值变动300万美元。"
+   },
+   {
+    "id": 3542,
+    "batch": "b048",
+    "src": "Other income (expense), net consisted of the following (in millions):",
+    "zh": "其他收入（费用）净额构成如下（单位：百万美元）："
+   },
+   {
+    "id": 3618,
+    "batch": "b049",
+    "src": "The estimated fair value of the convertible notes, derivative liabilities, and SAFEs is determined by using a scenario-based analysis that estimated the fair value of the convertible notes, derivative liabilities, and SAFEs based on the probability-weighted present value of expected future investment returns, considering possible outcomes available to the SAFE and convertible note holder, including conversions to redeemable convertible preferred stock, Class N common stock and maturity. Issuance costs were expensed as incurred and are reflected in other income (expense), net in the consolidated statements of operations. Changes in fair value of the SAFEs and convertible notes and accrued interest are recorded as change in fair value of convertible notes, derivative liabilities, and SAFEs in the consolidated statements of operations.",
+    "zh": "可转换票据、衍生负债及SAFE的估计公允价值采用情景分析法确定，该方法基于预期未来投资回报的概率加权现值估计可转换票据、衍生负债及SAFE的公允价值，并考虑SAFE及可转换票据持有人可能面临的各种结果，包括转换为可赎回可转换优先股、转换为N类普通股以及到期。发行成本于发生时计入费用，并反映在合并经营报表的其他收入（费用）净额中。SAFE和可转换票据的公允价值变动以及应计利息在合并经营报表中计入“可转换票据、衍生负债及SAFE的公允价值变动”。"
+   },
+   {
+    "id": 3868,
+    "batch": "b051",
+    "src": "The holdback shares were recorded at their acquisition date fair value and classified as a liability within Other noncurrent liabilities on the consolidated balance sheets. The holdback liability will be settled in shares of Class A common stock and is recorded at fair value through its settlement date, with changes in fair value recorded to other income (expense), net on the consolidated statements of operations. The estimate of fair value of the holdback liability used both observable and unobservable inputs, specifically considering the price of the Company’s Class A common stock and the probability of payout at the end of the holdback period.",
+    "zh": "暂扣股份按其收购日公允价值入账，并在合并资产负债表中归类为其他非流动负债项下的负债。暂扣负债将以A类普通股结算，并按公允价值计量直至结算日，公允价值变动计入合并经营报表的其他收入（费用）净额。暂扣负债公允价值的估计同时使用了可观察输入值和不可观察输入值，具体考虑了本公司A类普通股的价格以及暂扣期结束时的支付概率。"
+   }
+  ]
+ },
+ {
+  "en": "issued and outstanding",
+  "zh": "已发行在外",
+  "items": [
+   {
+    "id": 1150,
+    "batch": "b020",
+    "src": "Redeemable convertible preferred stock, par value $0.00001 per share: 1,040,440,652 shares authorized,{{BLANK}}issued and outstanding, actual; no shares authorized, issued, and outstanding, pro forma and pro forma as adjusted",
+    "zh": "可赎回可转换优先股，每股面值0.00001美元：实际——法定股份1,040,440,652股，已发行及发行在外{{BLANK}}股；备考及经调整备考——无法定、已发行及发行在外股份"
+   },
+   {
+    "id": 1152,
+    "batch": "b020",
+    "src": "Preferred stock, par value $0.00001 per share: no shares authorized, issued, and outstanding, actual; 30,000,000,000 shares authorized, no shares issued and outstanding, pro forma and pro forma as adjusted",
+    "zh": "优先股，每股面值0.00001美元：实际——无法定、已发行及发行在外股份；备考及经调整备考——法定股份30,000,000,000股，无已发行及发行在外股份"
+   },
+   {
+    "id": 1153,
+    "batch": "b020",
+    "src": "Class A common stock, par value $0.00001 per share: 10,906,111,730 shares authorized,{{BLANK}}shares issued and outstanding, actual; 300,000,000,000 shares authorized,{{BLANK}}shares issued and outstanding, pro forma; and 300,000,000,000 shares authorized,{{BLANK}}shares issued and outstanding, pro forma as adjusted",
+    "zh": "A类普通股，每股面值0.00001美元：实际——法定股份10,906,111,730股，已发行及发行在外股份{{BLANK}}股；备考——法定股份300,000,000,000股，已发行及发行在外股份{{BLANK}}股；经调整备考——法定股份300,000,000,000股，已发行及发行在外股份{{BLANK}}股"
+   },
+   {
+    "id": 1154,
+    "batch": "b020",
+    "src": "Class N common stock, par value $0.00001 per share: 7,128,888,270 shares authorized,{{BLANK}}shares issued and outstanding, actual; 100,000,000,000 shares authorized,{{BLANK}}shares issued and outstanding, pro forma; and 100,000,000,000 shares authorized,{{BLANK}}shares issued and outstanding, pro forma as adjusted",
+    "zh": "N类普通股，每股面值0.00001美元：实际——法定股份7,128,888,270股，已发行及发行在外股份{{BLANK}}股；备考——法定股份100,000,000,000股，已发行及发行在外股份{{BLANK}}股；经调整备考——法定股份100,000,000,000股，已发行及发行在外股份{{BLANK}}股"
+   },
+   {
+    "id": 1155,
+    "batch": "b020",
+    "src": "Class T common stock, par value $0.00001 per share: 1 share authorized, 1 share issued and outstanding, actual, pro forma, and pro forma as adjusted",
+    "zh": "T类普通股，每股面值0.00001美元：实际、备考及经调整备考——法定股份1股，已发行及发行在外股份1股"
+   },
+   {
+    "id": 1156,
+    "batch": "b020",
+    "src": "Class F common stock, par value $0.00001 per share: no shares authorized, issued, and outstanding, actual; 1 share authorized, 1 share issued and outstanding, pro forma and pro forma as adjusted",
+    "zh": "F类普通股，每股面值0.00001美元：实际——无法定、已发行及发行在外股份；备考及经调整备考——法定股份1股，已发行及发行在外股份1股"
+   },
+   {
+    "id": 1157,
+    "batch": "b020",
+    "src": "Class E common stock, par value $0.00001 per share: no shares authorized, issued, and outstanding, actual; 30,000,000,000 shares authorized, no shares issued and outstanding, pro forma and pro forma as adjusted",
+    "zh": "E类普通股，每股面值0.00001美元：实际——无法定、已发行及发行在外股份；备考及经调整备考——法定股份30,000,000,000股，无已发行及发行在外股份"
+   },
+   {
+    "id": 3130,
+    "batch": "b046",
+    "src": "Redeemable convertible preferred stock, $0.00001 par value; 360,995, 728,289, and 1,040,441 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; 220,219, 544,322, and 853,394 shares issued and outstanding as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; aggregate liquidation preference of $2,874, $24,646, and $136,286 as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively",
+    "zh": "可赎回可转换优先股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），法定股份分别为360,995股、728,289股及1,040,441股；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），已发行及发行在外股份分别为220,219股、544,322股及853,394股；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），清算优先权总额分别为2,874美元、24,646美元及136,286美元"
+   },
+   {
+    "id": 3134,
+    "batch": "b046",
+    "src": "Class A common stock, $0.00001 par value; 6,319,705, 8,162,757, and 10,991,000 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; 1,779,060, 1,901,267, and 2,157,398 shares issued and outstanding as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively",
+    "zh": "A类普通股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），法定股份分别为6,319,705股、8,162,757股及10,991,000股；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），已发行及发行在外股份分别为1,779,060股、1,901,267股及2,157,398股"
+   },
+   {
+    "id": 3135,
+    "batch": "b046",
+    "src": "Class N common stock, $0.00001 par value; 2,148,900, 5,547,243, and 7,044,000 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; no shares issued and outstanding as of December 31, 2024 and 2025, and 30,643 shares issued and outstanding as of June 30, 2026 (unaudited)",
+    "zh": "N类普通股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），法定股份分别为2,148,900股、5,547,243股及7,044,000股；截至2024年12月31日及2025年12月31日，无已发行及发行在外股份；截至2026年6月30日（未经审计），已发行及发行在外股份为30,643股"
+   },
+   {
+    "id": 3636,
+    "batch": "b049",
+    "src": "Shares Issued and Outstanding",
+    "zh": "已发行及发行在外股份"
+   }
+  ]
+ },
+ {
+  "en": "Equity Compensation",
+  "zh": "股权薪酬",
+  "items": [
+   {
+    "id": 353,
+    "batch": "b003",
+    "src": "{{BLANK}}shares of our Class A common stock reserved for future issuance under our equity compensation plans, consisting of:",
+    "zh": "根据我们的股权激励计划预留供未来发行的{{BLANK}}股A类普通股，包括："
+   },
+   {
+    "id": 1081,
+    "batch": "b019",
+    "src": "Upon completion of this offering, stockholders owning an aggregate of up to <s1>{{BLANK}}</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled, under our IRA, to demand registration rights. In addition, we intend to file a registration statement to register shares reserved for future issuance under our equity compensation plans. Upon effectiveness of that registration statement, subject to the satisfaction of applicable exercise periods and the expiration or waiver of the market standoff agreements and lock-up agreements referred to above, the shares issued upon exercise of outstanding stock options or settlement of RSUs will be available for immediate resale in the United States in the open market.",
+    "zh": "本次发行完成后，合计持有最多<s1>{{BLANK}}</s1>股A类普通股（包括N类普通股转换后可发行的股份）的股东将有权根据IRA享有要求注册权。此外，我们拟提交一份注册声明，以注册根据我们的股权激励计划预留供未来发行的股份。该注册声明生效后，在满足适用行权期要求以及上述市场限售协议及锁定协议届满或获豁免的前提下，因行使尚未行使的股票期权或结算RSU而发行的股份将可立即在美国公开市场转售。"
+   },
+   {
+    "id": 1196,
+    "batch": "b021",
+    "src": "To the extent that any outstanding options to purchase our Class A common stock are exercised, RSUs are settled or new awards are granted under our equity compensation plans, there will be further dilution to investors participating in this offering.",
+    "zh": "如果任何尚未行使的A类普通股购买期权获行使、RSU获结算或根据我们的股权激励计划授予新的奖励，参与本次发行的投资者将受到进一步摊薄。"
+   },
+   {
+    "id": 2507,
+    "batch": "b038",
+    "src": "Pursuant to certain of our equity compensation plans and certain agreements with our stockholders, including our amended and restated right of first refusal and co-sale agreement, dated as of May 28, 2026, we or our assignees have a right to purchase shares of our capital stock which stockholders propose to sell to other parties. This right will terminate upon completion of this offering. Dario Amodei and Daniela Amodei, who are both executive officers and members of our board of directors, and entities affiliated with Spark Capital, are party to the right of first refusal and co-sale agreement. Yasmin Razavi, a member of our board of directors, is a managing member of the General Partner of entities affiliated with Spark Capital.",
+    "zh": "根据我们的若干股权激励计划以及我们与股东订立的若干协议（包括日期为2026年5月28日的经修订及重述的优先购买权及共同出售协议），对于股东拟向其他方出售的我们的股本股份，我们或我们的受让人有权购买。该权利将于本次发行完成时终止。Dario Amodei和Daniela Amodei（二人均为高级管理人员及董事会成员）以及Spark Capital的关联实体均为该优先购买权及共同出售协议的订约方。我们的董事会成员Yasmin Razavi是Spark Capital关联实体之普通合伙人的管理成员。"
+   },
+   {
+    "id": 2820,
+    "batch": "b041",
+    "src": "We intend to file one or more registration statements on Form S-8 under the Securities Act promptly after the effectiveness of this offering to register shares of our Class A common stock subject to RSUs and options outstanding, as well as reserved for future issuance, under our 2021 Plan, 2026 Plan, and ESPP, as well as the resale of certain shares of our Class A common stock previously issued under our 2021 Plan. Such registration statements on Form S-8 are expected to become effective immediately upon filing, and shares of our Class A common stock covered by such registration statements will then become eligible for sale in the public market, subject to applicable limitations under Rule 144, vesting restrictions, and any applicable market standoff agreements and lock-up agreements. See the section titled “Executive Compensation—Equity Plans” for a description of our equity compensation plans.",
+    "zh": "我们拟在本次发行生效后尽快根据《证券法》提交一份或多份表格S-8注册声明，以注册我们2021年计划、2026年计划及ESPP项下受尚未行使的RSU及期权约束以及预留供未来发行的A类普通股股份，以及先前根据我们2021年计划发行的若干A类普通股股份的转售。该等表格S-8注册声明预计将在提交后立即生效，届时该等注册声明所涵盖的我们A类普通股股份将可在公开市场出售，但须遵守第144条规则项下的适用限制、归属限制以及任何适用的市场限售协议及锁定协议。有关我们股权激励计划的说明，参见“高管薪酬—股权计划”一节。"
+   },
+   {
+    "id": 3688,
+    "batch": "b049",
+    "src": "Equity Compensation Plan",
+    "zh": "股权激励计划"
+   },
+   {
+    "id": 3944,
+    "batch": "b052",
+    "src": "From November 2023 through the filing date of this registration statement, we granted to our directors, officers, employees, consultants, and other service providers options to purchase an aggregate of 2,066,876,470 shares of our Class A common stock under our equity compensation plans at exercise prices ranging from approximately $0.6420 to $57.5360 per share.",
+    "zh": "自2023年11月起至本注册声明提交之日，我们根据股权激励计划，向我们的董事、高级职员、员工、顾问及其他服务提供者授予了可购买合计2,066,876,470股A类普通股的期权，行权价格约为每股0.6420美元至57.5360美元不等。"
+   },
+   {
+    "id": 3945,
+    "batch": "b052",
+    "src": "From November 2023 through the filing date of this registration statement, we issued to our directors, officers, employees, consultants, and other service providers an aggregate of 409,116,603 shares of our Class A common stock upon the exercise of options under our equity compensation plans at exercise prices ranging from approximately $0.0859 to $24.5360 per share, for a weighted-average exercise price of $1.2043.",
+    "zh": "自2023年11月起至本注册声明提交之日，我们根据股权激励计划，于期权行使时向我们的董事、高级职员、员工、顾问及其他服务提供者发行了合计409,116,603股A类普通股，行权价格约为每股0.0859美元至24.5360美元不等，加权平均行权价为1.2043美元。"
+   },
+   {
+    "id": 3946,
+    "batch": "b052",
+    "src": "From November 2023 through the filing date of this registration statement, we granted to our directors, officers, employees, consultants, and other service providers an aggregate of 1,171,364,280 RSUs to be settled in shares of our Class A common stock under our equity compensation plans.",
+    "zh": "自2023年11月起至本注册声明提交之日，我们根据股权激励计划，向我们的董事、高级职员、员工、顾问及其他服务提供者授予了合计1,171,364,280份将以A类普通股结算的RSU。"
+   },
+   {
+    "id": 3947,
+    "batch": "b052",
+    "src": "From November 2023 through the filing date of this registration statement, we granted to our directors, officers, employees, consultants, and other service providers RSAs covering an aggregate of 214,960 shares of our Class A common stock under our equity compensation plans.",
+    "zh": "自2023年11月起至本注册声明提交之日，我们根据股权激励计划，向我们的董事、高级职员、员工、顾问及其他服务提供者授予了涵盖合计214,960股A类普通股的RSA。"
+   }
+  ]
+ },
+ {
+  "en": "option to purchase additional shares",
+  "zh": "购买额外股份的选择权",
+  "items": [
+   {
+    "id": 323,
+    "batch": "b003",
+    "src": "Underwriters’ option to purchase additional shares of Class A common stock from us",
+    "zh": "承销商向我们购买额外A类普通股股份的选择权"
+   },
+   {
+    "id": 325,
+    "batch": "b003",
+    "src": "{{BLANK}}shares (or{{BLANK}}shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)",
+    "zh": "{{BLANK}}股（如承销商全额行使其购买额外A类普通股股份的选择权，则为{{BLANK}}股）"
+   },
+   {
+    "id": 334,
+    "batch": "b003",
+    "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering will be approximately ${{BLANK}}(or approximately ${{BLANK}}if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "按照每股{{BLANK}}美元的假定首次公开发行价格（即本招股说明书封面所载预计发行价格区间的中间值）计算，并扣除预计承销折扣及佣金以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份的所得款项净额约为{{BLANK}}美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为{{BLANK}}美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1132,
+    "batch": "b020",
+    "src": "We estimate that the net proceeds to us from the sale of shares of our Class A common stock in this offering will be approximately $<s1>{{BLANK}}</s1>, based upon the assumed initial public offering price of $<s1>{{BLANK}}</s1> per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us, or approximately $<s1>{{BLANK}}</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "基于假定首次公开发行价格每股<s1>{{BLANK}}</s1>美元（即本招股说明书封面所载预计发行价格区间的中间值），并在扣除估计承销折扣及佣金以及由我们支付的估计发行费用后，我们估计本次发行中出售A类普通股股份给我们带来的所得款项净额约为<s1>{{BLANK}}</s1>美元；如承销商向我们购买额外A类普通股股份的选择权获全额行使，则约为<s1>{{BLANK}}</s1>美元。我们将不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1163,
+    "batch": "b020",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us were exercised in full, pro forma as adjusted cash, cash equivalents, and short-term investments; additional paid-in capital; total stockholders’ equity (deficit); total capitalization; and shares of Class A common stock outstanding as of September 30, 2026 would be $<s1>{{BLANK}}</s1>, $<s1>{{BLANK}}</s1>, $<s1>{{BLANK}}</s1>, $<s1>{{BLANK}}</s1> and <s1>{{BLANK}}</s1> shares of Class A common stock, respectively.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则截至2026年9月30日经调整备考的现金、现金等价物及短期投资、额外实收资本、股东权益（亏损）合计、资本总额以及发行在外A类普通股股份将分别为<s1>{{BLANK}}</s1>美元、<s1>{{BLANK}}</s1>美元、<s1>{{BLANK}}</s1>美元、<s1>{{BLANK}}</s1>美元及<s1>{{BLANK}}</s1>股A类普通股。"
+   },
+   {
+    "id": 1182,
+    "batch": "b020",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full, the pro forma net tangible book value per share of our Class A common stock, as adjusted to give effect to this offering, would be $<s1>{{BLANK}}</s1> per share, and the dilution in pro forma net tangible book value per share to new investors purchasing shares of Class A common stock in this offering would be $<s1>{{BLANK}}</s1> per share.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则经调整以反映本次发行的A类普通股每股备考有形账面净值将为每股<s1>{{BLANK}}</s1>美元，而在本次发行中购买A类普通股股份的新投资者的每股备考有形账面净值摊薄将为每股<s1>{{BLANK}}</s1>美元。"
+   },
+   {
+    "id": 1186,
+    "batch": "b021",
+    "src": "Except as otherwise indicated, the above discussion and tables assume no exercise of the underwriters’ option to purchase additional shares of our Class A common stock from us. If the underwriters’ option to purchase additional shares of our Class A common stock were exercised in full, our existing stockholders would own <s1>{{BLANK}}</s1>% and our new investors would own <s1>{{BLANK}}</s1>% of the total number of shares of our Class A common stock outstanding upon completion of this offering.",
+    "zh": "除另有说明外，上述讨论及表格均假设承销商未行使向我们购买额外A类普通股的选择权。如承销商全额行使购买额外A类普通股的选择权，我们的现有股东将会持有本次发行完成后我们发行在外的A类普通股总数的<s1>{{BLANK}}</s1>%，我们的新投资者将会持有<s1>{{BLANK}}</s1>%。"
+   },
+   {
+    "id": 1231,
+    "batch": "b021",
+    "src": "We intend to fund these investments through the revenue we generate and the capital that we raise. As of September 30, 2026, and prior to taking into account the net proceeds to us from this offering, we had ${{BLANK}}of liquidity, comprised of ${{BLANK}}of cash and cash equivalents, ${{BLANK}}of short-term investments, and ${{BLANK}}of availability under our A&R Credit Facility (as defined below). We also maintain significant funding support from our strategic partners, including up to ${{BLANK}}in available financing capacity under our note purchase agreements and up to ${{BLANK}}in equity commitments. In addition, we estimate that the net proceeds to us from this offering will be approximately ${{BLANK}}, based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us, or approximately ${{BLANK}}if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full.",
+    "zh": "我们拟以我们产生的收入和我们筹集的资本为这些投资提供资金。截至2026年9月30日，在未计入本次发行给我们带来的所得款项净额之前，我们拥有{{BLANK}}美元的流动性，包括{{BLANK}}美元的现金及现金等价物、{{BLANK}}美元的短期投资，以及我们的A&R信贷融资（定义见下文）项下{{BLANK}}美元的可用额度。我们还获得了来自战略合作伙伴的大量资金支持，包括我们的票据购买协议项下最高{{BLANK}}美元的可用融资额度，以及最高{{BLANK}}美元的股权承诺。此外，基于假定首次公开发行价格每股{{BLANK}}美元（即本招股说明书封面所载预计发行价格区间的中间值），并扣除预计承销折扣及佣金以及预计由我们支付的发行费用后，我们估计本次发行给我们带来的所得款项净额约为{{BLANK}}美元；如承销商全额行使向我们购买额外A类普通股的选择权，则约为{{BLANK}}美元。"
+   },
+   {
+    "id": 2551,
+    "batch": "b038",
+    "src": "The following table sets forth certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026 and as adjusted to reflect the sale of our Class A common stock offered by us and the selling stockholders in this offering assuming no exercise of the underwriters’ option to purchase additional shares of our Class A common stock, for:",
+    "zh": "下表列示截至2026年9月30日，以及经调整以反映我们和出售股东在本次发行中出售所发售的A类普通股后（假设承销商未行使购买额外A类普通股的选择权），下列人士对我们股本的实益所有权的若干信息："
+   }
+  ]
+ }
+]

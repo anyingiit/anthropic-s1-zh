@@ -1,0 +1,537 @@
+[
+{
+"id": 1309,
+"page": 156,
+"src": "We expect sales, marketing, and partnerships expenses to increase in absolute dollars as we continue to invest in activities to drive continued adoption and expanded usage of our models. We expect that sales, marketing, and partnerships expenses may fluctuate as a percentage of revenue depending on the timing of and spend on marketing campaigns and changes in the terms of our channel partner distribution arrangements and the cost to deliver our intelligence service."
+},
+{
+"id": 1310,
+"page": 156,
+"src": "Other Operating and Administrative"
+},
+{
+"id": 1311,
+"page": 156,
+"src": "O<s1>ther operating and administrative expenses primarily consist of charitable donations expense related to o</s1>ur donation matching program, vendor costs related to data quality and performance evaluation services, information technology and cloud software costs, payment processing and platform fees, facility and occupancy costs, non-income taxes, professional services costs, bad debt expense, and depreciation and amortization related to non-data center assets."
+},
+{
+"id": 1312,
+"page": 156,
+"src": "We expect that other operating and administrative expenses will increase in absolute dollars as our business grows and as a result of operating as a public company, including expenses related to compliance with SEC rules and regulations, the listing standards of the Nasdaq Global Select Market, additional costs for directors’ and officers’ liability insurance, and professional services. We also expect other operating and administrative expenses to fluctuate as a percentage of our revenue over time as our business grows, in part as we significantly scale our public benefit initiatives, including expanded programs to make Claude accessible to underserved communities, increased charitable donation matching, contributions to philanthropic vehicles or foundations we may establish or support in the future, and other efforts aligned with our mission."
+},
+{
+"id": 1313,
+"page": 156,
+"src": "Interest Income"
+},
+{
+"id": 1314,
+"page": 156,
+"src": "Interest income consists of interest earned on our cash and cash equivalents and short-term investments which primarily consist of debt securities, including U.S. Treasury and agency securities, corporate debt, and commercial paper."
+},
+{
+"id": 1315,
+"page": 156,
+"src": "Change in Fair Value of Convertible Notes, Derivative Liabilities, and SAFEs"
+},
+{
+"id": 1316,
+"page": 156,
+"src": "Change in fair value of convertible notes, derivative liabilities, and SAFEs consists of gains and losses as a result of recording our convertible promissory notes, derivative liabilities, and SAFE liabilities at fair value at the end of each reporting period. Because these instruments are marked to market, increases in our enterprise valuation drive increases in this expense. We will continue to recognize changes in the fair value of our ⟪P⟫ convertible notes until they are converted into equity, repaid, or otherwise settled. For more information, see Note 4 to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1317,
+"page": 157,
+"src": "Other Income (Expense), Net"
+},
+{
+"id": 1318,
+"page": 157,
+"src": "Other income (expense), net consists primarily of the change in fair value of strategic investments and financial instruments, the change in fair value of certain derivative instruments in connection with an acquisition of a privately-held company in December 2025, interest expense from finance leases, and foreign currency exchange gains and losses. For more information on the acquisition, see Note 15 to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1319,
+"page": 157,
+"src": "Provision for Income Taxes"
+},
+{
+"id": 1320,
+"page": 157,
+"src": "The provision for income taxes primarily consists of income taxes in certain federal, state, local, and foreign jurisdictions in which we conduct business. Our effective tax rates will vary depending on the impact of the valuation allowance and nondeductible fair value adjustments to derivatives, as well as the relative proportion of foreign income to domestic income, generation of tax credits, changes in the valuation of our deferred tax assets and liabilities, and changes in tax laws."
+},
+{
+"id": 1321,
+"page": 157,
+"src": "Results of Operations"
+},
+{
+"id": 1322,
+"page": 157,
+"src": "The following table sets forth our consolidated statements of operations data for the periods indicated:"
+},
+{
+"id": 1323,
+"page": 157,
+"src": "Includes change in fair value of convertible notes, derivative liabilities, and SAFEs, which were $1.0 billion, $5.4 billion, and <s1>$34.3 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $10.9 billion</s1> <s1>and $72.4 billion for the</s1> six months ended June 30, 2025 and 2026, respectively. These changes were primarily driven by an increase in the fair value of ⟪P⟫ our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods."
+},
+{
+"id": 1324,
+"page": 158,
+"src": "The following table sets forth our consolidated statements of operations as a percentage of revenue data for the periods indicated:"
+},
+{
+"id": 1325,
+"page": 158,
+"src": "Note: Totals of percentage of revenue table may not foot due to rounding."
+},
+{
+"id": 1326,
+"page": 158,
+"src": "Comparison of the Six Months Ended June 30, 2025 and 2026"
+},
+{
+"id": 1327,
+"page": 158,
+"src": "Revenue for the six months ended June 30, 2026 increased by $15.1 billion, or 1,300%, compared to the six months ended June 30, 2025. Consumption-based and subscription-based revenue increased by $12.1 billion and $3.0 billion, respectively, for the six months ended June 30, 2026 compared to the six months ended June 30, 2025. The increase was driven by successive model and product releases that drove higher usage, expansion, and broader adoption across our offerings. The number of customers with $100,000 or more of revenue on a TTM basis grew from more than 600 as of June 30, 2025 to more than 6,000 as of June 30, 2026. Total revenue from these customers grew from $870 million for the six months ended June 30, 2025 to $12.0 billion for the six months ended June 30, 2026 and represented approximately 75% and 74% of total revenue for the six months ended June 30, 2025 and 2026, respectively."
+},
+{
+"id": 1328,
+"page": 158,
+"src": "$ Change"
+},
+{
+"id": 1329,
+"page": 158,
+"src": "% Change"
+},
+{
+"id": 1330,
+"page": 159,
+"src": "Compute and infrastructure expenses for the six months ended June 30, 2026 increased by $6.6 billion, or 283%, compared to the six months ended June 30, 2025. The increase was driven by the delivery of committed compute throughout the first half of 2026 under our CSP arrangements. As our compute and infrastructure capacity grows, the associated compute and infrastructure expenses have increased accordingly."
+},
+{
+"id": 1331,
+"page": 159,
+"src": "Compute and infrastructure expenses as a percentage of revenue decreased as revenue increased significantly in the six months ended June 30, 2026 compared to the six months ended June 30, 2025, against a compute base that was primarily committed in advance and did not fluctuate with in-period demand."
+},
+{
+"id": 1332,
+"page": 159,
+"src": "Personnel expenses for the <s1>six months ended June 30, 2026</s1> <s1>increased</s1> by <s1>$2.6 billion</s1>, or <s1>486%</s1>, compared to the <s1>six months ended June 30, 2025</s1>. The <s1>increase</s1> was driven by a <s1>$1.9 billion</s1> increase in stock-based compensation expense and a <s1>$510 million</s1> increase in cash compensation, both as a result of headcount growth."
+},
+{
+"id": 1333,
+"page": 159,
+"src": "Sales, marketing, and partnerships expenses for the <s1>six months ended June 30, 2026</s1> <s1>increased</s1> by <s1>$3.0 billion</s1>, or <s1>2,540%</s1>, compared to the <s1>six months ended June 30, 2025</s1>. The <s1>increase</s1> was primarily driven by a <s1>$2.7 billion</s1> increase in fees paid to channel partners, reflecting the growth of our business, and a <s1>$273 million</s1> increase in marketing and advertising expenses, reflecting higher media spend to support product launches."
+},
+{
+"id": 1334,
+"page": 159,
+"src": "Other operating and administrative expenses for the <s1>six months ended June 30, 2026</s1> <s1>increased</s1> by <s1>$1.4 billion</s1>, or <s1>460%</s1>, compared to the <s1>six months ended June 30, 2025</s1>. The <s1>increase</s1> was primarily driven by a <s1>$251 million</s1> increase in vendor costs related to data quality and performance evaluation services, a <s1>$223 million</s1> increase in information technology and cloud software costs, a <s1>$222 million</s1> increase in payment processing fees, a <s1>$205 million</s1> increase in professional services costs, a <s1>$126 million</s1> increase in non-cash charges related to our donation matching program, and a <s1>$68 million</s1> increase in facility and occupancy costs."
+},
+{
+"id": 1335,
+"page": 159,
+"src": "Percentage of revenue"
+},
+{
+"id": 1336,
+"page": 160,
+"src": "Interest income for the <s1>six months ended June 30, 2026</s1> <s1>increased</s1> by <s1>$996 million</s1>, or <s1>866%</s1>, compared to the <s1>six months ended June 30, 2025</s1>. The <s1>increase</s1> was primarily driven by an increase in investment income due to higher average cash and cash equivalents balances and new short-term investments balances in the first half of 2026."
+},
+{
+"id": 1337,
+"page": 160,
+"src": "Change in fair value of convertible notes, derivative liabilities, and SAFEs for the <s1>six months ended June 30, 2026</s1> <s1>increased</s1> by <s1>$61.4 billion</s1>, or <s1>562%</s1>, compared to the <s1>six months ended June 30, 2025</s1>. This change was primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation from 2025 to 2026."
+},
+{
+"id": 1338,
+"page": 160,
+"src": "NM – Not meaningful."
+},
+{
+"id": 1339,
+"page": 160,
+"src": "Other income (expense), net for the <s1>six months ended June 30, 2026</s1> de<s1>creased</s1> by <s1>$8.8 billion</s1> compared to the <s1>six months ended June 30, 2025</s1>. The decrease was primarily driven by the initial fair value recognition and change in fair value of the assets and liabilities recognized under the note purchase agreements described in Note <s1>4</s1> to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1340,
+"page": 160,
+"src": "Provision for income taxes was not material for the periods presented."
+},
+{
+"id": 1341,
+"page": 160,
+"src": "Comparison of the Years Ended December 31, 2024 and 2025"
+},
+{
+"id": 1342,
+"page": 160,
+"src": "Revenue for the year ended December 31, 2025 increased by <s1>$4.2</s1> billion, or <s1>1,088%</s1>, compared to the year ended December 31, 2024. Consumption-based and subscription-based revenue increased by approximately $3.5 billion and $691 million, respectively, for the year ended December 31, 2025 compared to the year ended December 31, 2024. The increase was driven by successive model and product releases during the year that ⟪P⟫ drove higher usage, expansion, and broader adoption across our offerings. The number of customers with $100,000 or more of revenue on a TTM basis grew from approximately 200 as of December 31, 2024 to approximately 1,500 as of December 31, 2025. Total revenue from these customers grew from approximately $220 million to $3.5 billion and represented approximately 57% and 76% of total revenue for the years ended December 31, 2024 and 2025, respectively."
+},
+{
+"id": 1343,
+"page": 160,
+"src": "NM"
+},
+{
+"id": 1344,
+"page": 161,
+"src": "Compute and infrastructure expenses for the year ended December 31, 2025 increased by <s1>$4.8</s1> billion, or <s1>190%</s1>, compared to the year ended December 31, 2024. The increase was driven by the delivery of committed compute in tranches throughout 2025 under our CSP arrangements entered into in prior years. As each tranche became available to use, compute and infrastructure expenses increased accordingly."
+},
+{
+"id": 1345,
+"page": 161,
+"src": "Compute and infrastructure expenses as a percentage of revenue decreased as revenue increased significantly in 2025 compared to 2024, against a compute base that was committed in advance and did not fluctuate with in-period demand."
+},
+{
+"id": 1346,
+"page": 161,
+"src": "Personnel expenses for the year ended December 31, 2025 increased by <s1>$1.4</s1> billion, or <s1>305%</s1>, compared to the year ended December 31, 2024. The increase was primarily driven by a $973 million increase in stock-based compensation expense and a $339 million increase in cash compensation, both as a result of headcount growth."
+},
+{
+"id": 1347,
+"page": 161,
+"src": "Bartz Settlement"
+},
+{
+"id": 1348,
+"page": 161,
+"src": "Bartz settlement for the year ended December 31, 2025 increased by $1.5 billion compared to the year ended December 31, 2024. The increase was entirely driven by the preliminary legal settlement for Bartz reached during the period."
+},
+{
+"id": 1349,
+"page": 162,
+"src": "Sales, marketing, and partnerships expenses for the year ended December 31, 2025 increased by <s1>$525</s1> million, or <s1>1,221%</s1>, compared to the year ended December 31, 2024. The increase was primarily driven by a $341 million increase in fees paid to channel partners, reflecting the growth of our business, and a $170 million increase in marketing and advertising expenses, reflecting higher media and public relations spend to support product launches."
+},
+{
+"id": 1350,
+"page": 162,
+"src": "Other operating and administrative expenses for the year ended December 31, 2025 increased by <s1>$1.1</s1> billion, or <s1>307%</s1>, compared to the year ended December 31, 2024. The increase was primarily driven by a $541 million increase in non-cash charges related to our donation matching program, <s1>a $165 million increase in vendor costs related to data quality and performance evaluation services,</s1> and a $102 million increase in information technology and cloud software costs."
+},
+{
+"id": 1351,
+"page": 162,
+"src": "Interest income for the year ended December 31, 2025 increased by <s1>$325</s1> million, or <s1>307%</s1>, compared to the year ended December 31, 2024. The increase was primarily driven by a $305 million increase in investment income due to higher average cash and cash equivalents balances and new short-term investments entered into during 2025."
+},
+{
+"id": 1352,
+"page": 162,
+"src": "Change in fair value of convertible notes, derivative liabilities, and SAFEs for the year ended December 31, 2025 increased by <s1>$28.9</s1> billion, or <s1>531%</s1>, compared to the year ended December 31, 2024. This change was primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation from 2024 to 2025."
+},
+{
+"id": 1353,
+"page": 162,
+"src": "Other income (expense), net was not material for the periods presented."
+},
+{
+"id": 1354,
+"page": 163,
+"src": "Provision for income taxes for the year ended December 31, 2025 increased by <s1>$19</s1> million compared to the year ended December 31, 2024. The increase was largely driven by an increase in foreign taxes associated with our international operations."
+},
+{
+"id": 1355,
+"page": 163,
+"src": "Comparison of the Years Ended December 31, 2023 and 2024"
+},
+{
+"id": 1356,
+"page": 163,
+"src": "Revenue for the year ended December 31, 2024 increased by <s1>$345</s1> million, or <s1>841%</s1>, compared to the year ended December 31, 2023. Consumption-based and subscription-based revenue increased by approximately $249 million and $96 million, respectively, for the year ended December 31, 2024 compared to the year ended December 31, 2023. The increase was primarily driven by growth in new customers and reflected the broader commercial availability of our AI platform following the launch of the Claude 3 family of Opus, Sonnet, and Haiku models in 2024, which expanded the range of supported use cases and drove adoption. The number of customers with $100,000 or more of revenue on a TTM basis grew from approximately 20 as of December 31, 2023 to approximately 200 as of December 31, 2024. Total revenue from these customers grew from approximately $37 million to $220 million and represented approximately 90% and 57% of total revenue for the years ended December 31, 2023 and 2024, respectively."
+},
+{
+"id": 1357,
+"page": 163,
+"src": "Compute and infrastructure expenses for the year ended December 31, 2024 increased by $2.1 billion, or 482%, compared to the year ended December 31, 2023. The increase primarily reflected the staged delivery of committed compute under our CSP arrangements entered into in 2023, with the substantial majority of that compute delivered in tranches during 2024. Compute and infrastructure expenses as a percentage of revenue decreased as revenue scaled against a compute base that is committed in advance and does not fluctuate with in-period demand."
+},
+{
+"id": 1358,
+"page": 164,
+"src": "Personnel expenses for the year ended December 31, 2024 increased by <s1>$359</s1> million, or <s1>378%</s1>, compared to the year ended December 31, 2023. The increase was primarily driven by a $164 million increase in cash compensation and a $163 million increase in stock-based compensation expense, both as a result of headcount growth."
+},
+{
+"id": 1359,
+"page": 164,
+"src": "Sales, marketing, and partnerships expenses for the year ended December 31, 2024 increased by <s1>$41</s1> million, or <s1>2,050%</s1>, compared to the year ended December 31, 2023. The increase was primarily driven by a $39 million increase in marketing and advertising expenses reflecting higher media and public relations spend to support product launches."
+},
+{
+"id": 1360,
+"page": 164,
+"src": "Other operating and administrative expenses for the year ended December 31, 2024 increased by $285 million, or 460%, compared to the year ended December 31, 2023. The increase was primarily driven by a $165 million increase in vendor costs related to data quality and performance evaluation services, a $30 million increase in professional services costs, a $28 million increase in information technology and cloud software costs, and a $24 million increase in facility and occupancy costs due to headcount growth."
+},
+{
+"id": 1361,
+"page": 164,
+"src": "Interest income for the year ended December 31, 2024 increased by <s1>$37</s1> million, or <s1>54%</s1>, compared to the year ended December 31, 2023. The increase was primarily due to higher average cash and cash equivalents balances, driven by the growth of our money market funds portfolio."
+},
+{
+"id": 1362,
+"page": 164,
+"src": "Change in Fair Value of Convertible Notes, Derivative Liabilities, and SAFEs ⟪P⟫ Other Income (Expense), Net"
+},
+{
+"id": 1363,
+"page": 164,
+"src": "Change in fair value of convertible notes, derivative liabilities, and SAFEs for the year ended December 31, 2024 increased by <s1>$4.4</s1> billion, or <s1>420%</s1>, compared to the year ended December 31, 2023. The increase was primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation from 2023 through 2024."
+},
+{
+"id": 1364,
+"page": 165,
+"src": "To supplement our consolidated financial statements prepared and presented in accordance with GAAP, we use certain non-GAAP financial measures, as described below, to facilitate analysis of our operating performance and for internal planning and forecasting purposes."
+},
+{
+"id": 1365,
+"page": 165,
+"src": "We use Adjusted Operating Income (Loss), Adjusted Operating Margin, and Adjusted Net Income (Loss) to evaluate our operating performance, formulate business plans, prepare budgets and forecasts, and make strategic decisions, including those relating to operating expenses and the allocation of internal resources. By excluding certain items that management believes are not directly reflective of the ongoing operating performance of our business, we believe these non-GAAP financial measures provide investors, analysts, and others with meaningful insight and enhance their overall understanding of our business and financial performance by providing a more consistent and comparable overview of our financial performance across periods."
+},
+{
+"id": 1366,
+"page": 165,
+"src": "Other companies in our industry, including those with similar business models, may define or calculate similarly titled measures in different ways, which may limit the usefulness of these measures for direct comparison. In addition, other companies may not publish these or similar metrics. Further, these metrics have certain limitations in that they do not include the impact of certain expenses that are reflected on our consolidated statements of operations. Thus, our non-GAAP financial measures should not be viewed in isolation or as a replacement for the most directly comparable measures prepared in accordance with GAAP. We encourage investors and others to review our business, financial condition, and results of operations in their entirety, not to rely on any single financial measure, and to view our non-GAAP financial measures in conjunction with their respective most directly comparable financial measures calculated in accordance with GAAP, as well as our consolidated financial statements and accompanying notes included elsewhere in this prospectus."
+},
+{
+"id": 1367,
+"page": 165,
+"src": "Adjusted Operating Income (Loss) and Adjusted Operating Margin"
+},
+{
+"id": 1368,
+"page": 165,
+"src": "We define Adjusted Operating Income (Loss) as operating loss excluding (i) stock-based compensation expense, (ii) non-cash charitable contributions, and (iii) the Bartz settlement. We define Adjusted Operating Margin as Adjusted Operating Income (Loss) divided by revenue."
+},
+{
+"id": 1369,
+"page": 166,
+"src": "A reconciliation of our Adjusted Operating Income (Loss) and Adjusted Operating Margin to operating loss and operating margin, the most directly comparable GAAP financial measures, respectively, is presented below:"
+},
+{
+"id": 1370,
+"page": 166,
+"src": "Relates to non-cash charges from our donation matching program, the value of which is linked to employee equity awards and recorded in other operating and administrative expenses."
+},
+{
+"id": 1371,
+"page": 166,
+"src": "Excluded from our calculation of Adjusted Operating Income (Loss) as it is not indicative of ongoing operations."
+},
+{
+"id": 1372,
+"page": 166,
+"src": "We define Adjusted Net Income (Loss) as net loss excluding (i) stock-based compensation expense, (ii) non-cash charitable contributions, (iii) the Bartz settlement, (iv) the change in fair value of convertible notes, derivative liabilities, and SAFEs, and (v) change in fair value of certain mark-to-market financial instruments."
+},
+{
+"id": 1373,
+"page": 166,
+"src": "A reconciliation of Adjusted Net Income (Loss) to net loss, the most directly comparable GAAP financial measure, is presented below:"
+},
+{
+"id": 1374,
+"page": 166,
+"src": "Includes change in fair value of convertible notes, derivative liabilities, and SAFEs, which were $1.0 billion, $5.4 billion, $34.3 billion, $10.9 billion, and $72.4 billion for the years ended December 31, 2023, 2024, and 2025, and the six months ended June 30, 2025 and 2026, respectively, primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods."
+},
+{
+"id": 1375,
+"page": 166,
+"src": "Excluded from our calculation of Adjusted Net Income (Loss) as it is not indicative of ongoing operations."
+},
+{
+"id": 1376,
+"page": 166,
+"src": "Stock-based compensation expense"
+},
+{
+"id": 1377,
+"page": 166,
+"src": "Non-cash charitable contributions<s1>(1)</s1>"
+},
+{
+"id": 1378,
+"page": 166,
+"src": "Bartz settlement<s1>(2)</s1>"
+},
+{
+"id": 1379,
+"page": 166,
+"src": "Net loss<s1>(1)</s1>"
+},
+{
+"id": 1380,
+"page": 166,
+"src": "Non-cash charitable contributions<s1>(2)</s1>"
+},
+{
+"id": 1381,
+"page": 166,
+"src": "Bartz settlement<s1>(3)</s1>"
+},
+{
+"id": 1382,
+"page": 166,
+"src": "Change in fair value of certain mark-to-market financial instruments"
+},
+{
+"id": 1383,
+"page": 167,
+"src": "Quarterly Results of Operations"
+},
+{
+"id": 1384,
+"page": 167,
+"src": "The following table sets forth our unaudited quarterly consolidated statements of operations data for each of the quarterly periods indicated. The unaudited quarterly statements of operations data has been prepared on the same basis as our audited consolidated financial statements included elsewhere in this prospectus and includes all adjustments, consisting only of normal recurring adjustments that, in our opinion, are necessary to state fairly the results of operations for these periods. Our historical results are not necessarily indicative of the results that may be expected in the future and the results for any particular quarter are not necessarily indicative of the results to be expected for a full year or any other period. You should read the following unaudited quarterly consolidated results of operations in conjunction with our consolidated financial statements and related notes included elsewhere in this prospectus."
+},
+{
+"id": 1385,
+"page": 167,
+"src": "Quarterly Consolidated Statements of Operations"
+},
+{
+"id": 1386,
+"page": 167,
+"src": "Includes stock-based compensation expense of $105 million, $181 million, $305 million, $574 million, $924 million, and $1.3 billion for the three months ended March 31, 2025, June 30, 2025, September 30, 2025, December 31, 2025, March 31, 2026, and June 30, 2026, respectively."
+},
+{
+"id": 1387,
+"page": 167,
+"src": "Three Months Ended"
+},
+{
+"id": 1388,
+"page": 167,
+"src": "March 31, 2025"
+},
+{
+"id": 1389,
+"page": 167,
+"src": "June 30, 2025"
+},
+{
+"id": 1390,
+"page": 167,
+"src": "September 30, 2025"
+},
+{
+"id": 1391,
+"page": 167,
+"src": "December 31, 2025"
+},
+{
+"id": 1392,
+"page": 167,
+"src": "March 31, 2026"
+},
+{
+"id": 1393,
+"page": 167,
+"src": "June 30, 2026"
+},
+{
+"id": 1394,
+"page": 167,
+"src": "Operating income (loss)"
+},
+{
+"id": 1395,
+"page": 168,
+"src": "Quarterly Consolidated Statements of Operations, as a Percentage of Revenue"
+},
+{
+"id": 1396,
+"page": 168,
+"src": "Note: Totals of percentage of revenue may not foot due to rounding."
+},
+{
+"id": 1397,
+"page": 168,
+"src": "Quarterly Trends"
+},
+{
+"id": 1398,
+"page": 168,
+"src": "Revenue increased sequentially in each of the quarters presented, from <s1>$376 million</s1> for the <s1>three months ended March 31, 2025</s1> to <s1>$11.6 billion</s1> for the <s1>three months ended June 30, 2026</s1>. The increases in each quarter were driven by successive model and product releases that drove higher usage, expansion, and broader adoption across our offerings, with both consumption-based and subscription-based revenue contributing. Growth in customers generating meaningful revenue contributed across the periods: customers with $100,000 or more of revenue on a TTM basis grew from <s1>approximately 400 as of March 31, 2025</s1> to more than <s1>6,000</s1> as of <s1>June 30, 2026</s1>."
+},
+{
+"id": 1399,
+"page": 168,
+"src": "Compute and infrastructure expenses increased sequentially in each of the quarters presented, from <s1>$944 million</s1> for the <s1>three months ended March 31, 2025</s1> to <s1>$5.6 billion</s1> for the <s1>three months ended June 30, 2026</s1>, driven by the delivery of committed compute under our multi-year CSP arrangements. Because we typically procure compute 12 to 18 months in advance of availability, these expenses are generally fixed in the near term and increased as committed compute became available to us rather than in response to in-period demand."
+},
+{
+"id": 1400,
+"page": 169,
+"src": "Compute and infrastructure expenses as a percentage of revenue decreased from <s1>251%</s1> to <s1>48%</s1> over the same period, as revenue growth outpaced the growth of our committed compute cost base."
+},
+{
+"id": 1401,
+"page": 169,
+"src": "Personnel expenses increased sequentially in each of the quarters presented, driven by headcount growth and the associated increases in compensation, including stock-based compensation."
+},
+{
+"id": 1402,
+"page": 169,
+"src": "In the three months ended September 30, 2025, we recorded a <s1>$1.5 billion</s1> charge to settle the Bartz litigation. See Note 13 to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1403,
+"page": 169,
+"src": "Sales, marketing, and partnerships expenses increased sequentially in each of the quarters presented, with the most significant increases observed in the <s1>three months ended March 31, 2026</s1> and <s1>June 30, 2026</s1>. The increases were primarily driven by fees paid to channel partners, reflecting the growth of our business, and increased marketing and advertising expenses, reflecting higher media spend to support product launches."
+},
+{
+"id": 1404,
+"page": 169,
+"src": "Other operating and administrative expenses increased over the quarters presented<s1>, other than in the three months ended March 31, 2026, which reflected lower donation matching program charges than in the three months ended December 31, 2025.</s1> The overall increase reflected vendor costs related to data quality and performance evaluation services, information technology and cloud software costs, payment processing and platform fees, and professional services costs as our business scaled. The increase in the three months ended <s1>December 31, 2025</s1> was primarily driven by non-cash charges related to our donation matching program."
+},
+{
+"id": 1405,
+"page": 169,
+"src": "Operating Income (Loss)"
+},
+{
+"id": 1406,
+"page": 169,
+"src": "Our <s1>operating loss</s1> widened in the three months ended June 30, 2025, primarily driven by the delivery of additional committed compute under our CSP arrangements, the associated expenses of which grew faster than our revenue in the period, and in the three months ended September 30, 2025, which included the Bartz settlement. Our operating loss narrowed in the three months ended December 31, 2025 and March 31, 2026, and we generated operating income of <s1>$1.0 billion</s1> for the <s1>three months ended June 30, 2026</s1>, as revenue growth outpaced the growth in total operating expenses. <s1>We expect our operating results to continue to fluctuate from quarter to quarter, particularly as the amount of incremental compute we receive, and the associated expenses we incur, may vary from period to period.</s1>"
+},
+{
+"id": 1407,
+"page": 169,
+"src": "Interest income increased sequentially in each of the quarters presented, from <s1>$51 million</s1> for the three months ended March 31, 2025 to <s1>$762 million</s1> for the <s1>three months ended June 30, 2026</s1>, primarily driven by higher average cash and cash equivalents and short-term investments balances."
+},
+{
+"id": 1408,
+"page": 169,
+"src": "Changes in the fair value of our convertible notes, derivative liabilities, and SAFEs resulted in expense in each of the quarters presented, primarily driven by increases in the fair value of our outstanding convertible promissory notes resulting from increases in our enterprise valuation during each period. The expense was largest in the <s1>three months ended June 30, 2026</s1>, reflecting the increase in our enterprise valuation in connection with our Series H financing. We will continue to recognize changes in fair value until these instruments are converted into equity, repaid, or otherwise settled. See Note 4 and Note 9 to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1409,
+"page": 170,
+"src": "Other income (expense), net was not material for the quarters presented prior to 2026. Other income (expense), net of <s1>$(309) million</s1> and <s1>$(8.4) billion</s1> for the <s1>three months ended March 31, 2026</s1> and <s1>June 30, 2026</s1>, respectively, was primarily driven by the initial fair value recognition and subsequent change in fair value of the assets and liabilities recognized under the note purchase agreements. See Note 4 to our consolidated financial statements included elsewhere in this prospectus."
+},
+{
+"id": 1410,
+"page": 170,
+"src": "Provision for income taxes was not material for the quarters presented."
+},
+{
+"id": 1411,
+"page": 170,
+"src": "Quarterly Adjusted Operating Income (Loss) and Adjusted Operating Margin"
+},
+{
+"id": 1412,
+"page": 170,
+"src": "Quarterly Adjusted Net Income (Loss)"
+},
+{
+"id": 1413,
+"page": 171,
+"src": "Includes change in fair value of convertible notes, derivative liabilities, and SAFEs, which were $5.7 billion, $5.2 billion, $9.2 billion, $14.2 billion, $12.8 billion, and $59.6 billion for the three months ended March 31, 2025, June 30, 2025, September 30, 2025, December 31, 2025, March 31, 2026, and June 30, 2026, respectively, primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods."
+},
+{
+"id": 1414,
+"page": 171,
+"src": "Liquidity and Capital Resources"
+},
+{
+"id": 1415,
+"page": 171,
+"src": "Since inception, we have financed our operations, corporate investments, and capital expenditures primarily through proceeds from the issuance of convertible promissory notes, redeemable convertible preferred stock, cash generated from sales, and SAFEs. To date, we have financed our compute and infrastructure primarily under arrangements with our CSPs, as well as through proceeds from the financing activities described above and cash generated from operations. As of June 30, 2026, we had cash and cash equivalents of <s1>$112.4 billion</s1>, <s1>$19.3 billion</s1> of short-term investments, and <s1>$3.2 billion</s1> available under the Credit Facility, as described below. Cash and cash equivalents consist of cash held in checking and interest-bearing accounts, money market funds, and other highly liquid investments with original maturities of three months or less from the date of purchase."
+}
+]

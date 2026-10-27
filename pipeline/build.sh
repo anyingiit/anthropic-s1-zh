@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# 从原文 + 译文数据重建 translation/ 下的 HTML、MD 与图片中文版。
+# 用法：pipeline/build.sh [--images]
+#   --images：同时用 image/out/*.png 重新导出 translation/图片中文版/*.jpg（JPEG 重编码会让文件字节变化，故默认不导出）。
+#   清洗 source/ 原文 → 切分 → 合并 tr/rev1/rev2/consist 译文 → 排版 → 叠加图片中文层。
+#   measure.json（原文每段文字的版面测量）使用存档；如需重新测量：
+#   node text/measure.js clean.html data/measure.json（需 playwright + Chromium）。
+# 依赖：python3, lxml, Pillow
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+P="$ROOT/pipeline"; OUT="$ROOT/translation"
+W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT
+cp -r "$P"/text/. "$W"/; cp "$P"/data/*.json "$W"/
+mkdir -p "$W/img"; cp -r "$P/image/spec" "$P/image/fit" "$P/image/out" "$W/img/"
+cp "$P/image/integrate_img.py" "$W/"
+cd "$W"
+python3 clean.py "$ROOT/source/Anthropic, PBC - S-1 (Q2).html"
+python3 segment.py >/dev/null
+python3 build_src.py >/dev/null
+for f in strings units units_raw; do cmp -s "$f.json" "$P/data/$f.json" || echo "注意：$f.json 与 pipeline/data 存档不同（原文或切分逻辑有变，需检查批次与译文的对应）"; done
+python3 merge.py zh_map.json
+python3 rebuild.py zh_map.json text.html
+python3 build_md.py zh_map.json text.md
+mkdir -p final
+python3 integrate_img.py text.html "final/Anthropic S-1 中文译文.html" text.md "final/Anthropic S-1 中文译文.md"
+cp "final/Anthropic S-1 中文译文.html" "final/Anthropic S-1 中文译文.md" "$OUT"/
+if [[ "${1:-}" == "--images" ]]; then
+  mkdir -p "$OUT/图片中文版"; cp final/图片中文版/*.jpg "$OUT/图片中文版/"
+fi
+cp glossary/GLOSSARY.md "$OUT/术语表.md"
+echo "已重建到 $OUT（用 git diff 查看变化）"

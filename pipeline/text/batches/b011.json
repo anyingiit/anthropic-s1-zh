@@ -1,0 +1,262 @@
+[
+{
+"id": 707,
+"page": 76,
+"src": "changes in, and continuing uncertainty in relation to, the legislative or regulatory environment with respect to our industry;"
+},
+{
+"id": 708,
+"page": 76,
+"src": "enforcement by government regulators, including investigations, proceedings, fines, orders, designations, or consent decrees;"
+},
+{
+"id": 709,
+"page": 76,
+"src": "increased legal and regulatory compliance costs in new and existing markets;"
+},
+{
+"id": 710,
+"page": 76,
+"src": "costs and timing of expenses related to the potential acquisition of businesses, talent, technologies, or intellectual property, including potentially significant amortization costs and possible write-downs;"
+},
+{
+"id": 711,
+"page": 77,
+"src": "catastrophic events, and resulting interruptions in the availability of our models, platform, and applications; and"
+},
+{
+"id": 712,
+"page": 77,
+"src": "general economic conditions in either U.S. or non-U.S. markets, including geopolitical uncertainty and instability and their effects on software spending."
+},
+{
+"id": 713,
+"page": 77,
+"src": "Any one or more of the factors above, or other factors in this “Risk Factors” section, may result in significant fluctuations in our results of operations or other key metrics, which may cause such results to fall below our financial guidance or other projections or the expectations of analysts or investors, and cause the market price of our Class A common stock to decline."
+},
+{
+"id": 714,
+"page": 77,
+"src": "Certain of our operating metrics are subject to assumptions and limitations. As a result, these metrics may not provide an accurate indication of our actual performance or future results."
+},
+{
+"id": 715,
+"page": 77,
+"src": "Certain of our operating metrics, such as Run-Rate Revenue, Net Revenue Retention, customer counts, and Claude’s success rate, are based on numerous assumptions and limitations, are calculated using data from internal systems and tools, have not been independently verified by third parties, are subject to inherent limitations in measurement, and may not accurately reflect actual results or provide an accurate indication of future or expected results."
+},
+{
+"id": 716,
+"page": 77,
+"src": "Run-Rate Revenue is not a substitute for revenue prepared in accordance with GAAP or a forecast of revenue. Because Run-Rate Revenue annualizes our consumption-based fees for a trailing 28-day period and our subscription-based fees for a single month, it assumes that activity during those measurement periods has continued at the same rate for a full year. Because it annualizes a short measurement period, Run-Rate Revenue measured during a period of seasonally higher or lower usage, such as the reduced usage we have typically experienced around holiday and vacation periods in the summer and winter, may differ significantly from Run-Rate Revenue measured at other times, and in each case may not correspond to the revenue we ultimately recognize over any quarter or fiscal year. Our actual historical revenue and future revenue may differ materially from this measure. Both our consumption-based and subscription-based revenue may fluctuate from period to period, and in particular, our consumption-based revenue may fluctuate significantly or decline if customers reduce, limit, or do not expand their usage or spend, or shift usage to lower-priced models, including in response to competitive offerings, pricing changes, changes in customer budgets or strategic priorities regarding AI investment, seasonality, or general economic conditions. In addition, sustaining and growing this revenue depends on our ability to continue to offer models at the frontier of AI capability, which we may not be able to do. <s1>Our ability or decision to remain at the frontier may also be affected by the safety and risk mitigation measures we implement in developing and releasing our models.</s1> Our recent Run-Rate Revenue growth has also been driven in part by rapid initial customer adoption and expansion often characteristic of an early-adoption period and the nascency of the AI market that may not be sustainable, and we expect our Run-Rate Revenue growth rate to decline over time, and it may decline significantly and more rapidly than we anticipate, as our revenue base increases, as the market matures, and as a result of other factors. <s1>In addition, our Run-Rate Revenue has included, and we expect will continue to include, amounts from customers that we subsequently determine are using our models, platform, and applications in violation of our usage policy or commercial terms. When we identify such usage, we seek to restrict or terminate the customer’s access; however, because our detection, investigation, and enforcement take time, our Run-Rate Revenue as of any measurement date includes amounts from customers that have not yet been restricted or terminated and whose revenue would not be expected to recur following restriction or termination of their access.</s1> Our continued enforcement efforts may reduce our revenue, Run-Rate Revenue, and growth rates in future periods. See “—Our results of operations may fluctuate significantly on a period-to-period basis, including as a result of strategic investment decisions and substantial compute-related expenditures, which could cause the market price of our Class A common stock to decline.” Accordingly, our Run-Rate Revenue as of any measurement date is not indicative of historical revenue and may not be indicative of our revenue for any future period."
+},
+{
+"id": 717,
+"page": 77,
+"src": "The determination of the number of customers with $100,000 or more of revenue on a TTM basis is based on our internal records and involves judgment, including in determining which accounts should be aggregated and treated as belonging to the same organization. We apply our most current customer records in calculating this metric, and our determination of which accounts belong to a single organization may change over time, including as a result of acquisitions and account consolidations. <s1>We do not separately define or internally track a category of “enterprise” customers, and our customers are not segmented or measured internally by reference</s1> ⟪P⟫ to whether a given customer is an “enterprise.” Because spending $100,000 or more on our products is generally characteristic of organizational rather than individual usage, we use the number of and revenue from customers with $100,000 or more of revenue on a TTM basis as our measure of enterprise adoption and engagement with Claude throughout this prospectus, including in references to “enterprise customers” and “enterprise adoption.” As a result, this measure may not precisely correspond to the population of organizations that would otherwise be characterized as enterprises, and may over- or understate that population."
+},
+{
+"id": 718,
+"page": 78,
+"src": "Certain success rates and similar AI performance metrics with respect to Claude referenced in this prospectus are measured using internal benchmarks developed and maintained by us. These benchmarks reflect our proprietary testing methodology and are based on tasks, data sets, and evaluation criteria selected by us. Performance results derived from these internal benchmarks may not be replicable by customers, researchers, or other third parties who evaluate our models using different tasks, data sets, evaluation criteria, or computing environments. Accordingly, such metrics may differ materially from performance outcomes experienced by any particular customer or user in their specific deployment environment or use case, and should not be relied upon as indicative of the results any customer or user will achieve. Because AI performance benchmarking methodologies vary significantly across developers, such performance metrics as we measure them may also not be comparable to similarly titled or analogous metrics reported by other AI developers, and direct comparison of such metrics across companies may be misleading."
+},
+{
+"id": 719,
+"page": 78,
+"src": "Investors should consider these metrics in light of the assumptions and processes used in calculating such metrics and the limitations as a result thereof. In addition, our internal systems and tools have a number of limitations, which could result in unexpected changes to our metrics, including the metrics we publicly disclose. Further, certain of our operating metrics are based in part on data reported to us by our third-party partners. If the internal systems and tools we use to track these metrics or if the data reported to us by our third-party partners undercount or overcount performance, or contain algorithmic or other technical errors, the data we report may not be accurate. While our operating metrics are based on what we believe to be reasonable estimates for the applicable period of measurement, there are inherent challenges in these measurements. We may also refine or change our methodology for tracking certain operating metrics from time to time, to the extent practicable, including to improve overall accuracy and alignment with management’s view of business and operating performance and as a result of acquisitions. Any of these updates may result in changes in certain business and operating trends and may impact comparability of these metrics across periods. Investors should not place undue reliance on these metrics as an indicator of our future or expected results. Moreover, these metrics may differ from similarly titled metrics presented by other companies and may not be comparable to such other metrics. See the sections titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and “Business” for more information regarding our operating metrics."
+},
+{
+"id": 720,
+"page": 78,
+"src": "The development, deployment, and use of AI technologies are subject to rapidly evolving and increasingly complex laws, regulations, and governmental scrutiny across multiple jurisdictions. Governments and regulatory authorities in the United States and in other countries in which we operate or distribute our models, platform, and applications have proposed, enacted, or are considering legislation, regulations, and guidance relating to AI model development and deployment, data usage and privacy, transparency, safety, consumer protection, content generation, intellectual property, cybersecurity, export controls, and competition. For example, the EU AI Regulation 2024/1689 (“EU AI Act”), which came into force in August 2024 and will become fully applicable following a transitional period, imposes a range of obligations on AI systems and general-purpose AI models placed on the market or put into service in the EU, including transparency, risk management, and governance requirements, and provides for significant penalties for non-compliance. In the United States, the regulatory framework for AI remains fragmented and uncertain, with evolving federal policy initiatives, continued debate regarding the scope and durability of executive actions, and a growing number of state-level laws and proposals addressing the development and use of AI. For example, several U.S. states, including New York and California, have passed AI safety laws. More generally, proposed legislation in the United States contemplates more expansive governmental oversight of AI, including potential nationalization, mandatory shutdown or discontinuation requirements for frontier AI systems or other strategic measures to prevent or manage the development of artificial superintelligence. <s1>Further, in June 2026, the U.S. federal</s1> ⟪P⟫ government issued an executive order establishing a voluntary framework for developers of frontier AI models to engage with the government prior to the deployment of such AI technologies, directing federal agencies to strengthen cyber defenses, and prioritizing enforcement against criminal misuse of AI; although that framework is voluntary and does not establish a mandatory governmental licensing, preclearance, or permitting requirement for the development or deployment of AI models, it reflects increasing federal attention to the national security implications of frontier AI and the order may be followed by further executive or legislative action. If executive or legislative action of this nature were enacted to regulate AI technologies, it could constrain how we operate our business."
+},
+{
+"id": 721,
+"page": 79,
+"src": "We have also advocated, and expect to continue to advocate, for regulation and oversight of frontier AI, including industry-wide standards primarily relevant to the use of AI to accelerate AI development, so that AI capabilities do not advance faster than the safety, alignment, and security practices needed to support them, and we have proposed working with the U.S. government and other frontier AI developers to establish safety standards. Regulatory or other measures of the kind we advocate, if adopted, would apply to us and could increase our compliance burdens, limit our product development or deployment flexibility, affect how and when we develop or release new models, or otherwise slow our growth. The effect that any such measures would have on the rate at which AI capabilities advance, and on our business, is uncertain and would depend on the specific requirements adopted and on the extent to which safety, alignment, and security practices advance together with model capabilities. There is no assurance that policymakers will adopt the approaches we support, and our advocacy has in the past drawn, and may continue to draw, criticism, heightened scrutiny, or other challenges."
+},
+{
+"id": 722,
+"page": 79,
+"src": "Regulatory approaches to AI also vary significantly by geography and may be influenced by local political, economic, social, or environmental considerations. In some jurisdictions, public concern regarding the potential displacement of labor by AI systems, the perceived societal impacts of automation, or the environmental footprint associated with AI development and deployment, has led, or could lead, to restrictive legislation or other governmental actions. In particular, to the extent the rate of job displacement rapidly increases due to the adoption of AI or for related reasons, whether actual or perceived, governments or other regulatory authorities may intervene to slow the rate of adoption of AI, restrict its use, or take other actions that increase the cost of developing, deploying, or commercializing AI systems. Even in the absence of any legal or regulatory requirements, we may from time to time voluntarily elect to take actions intended to ameliorate the impact of such displacement. Any such actions would represent additional costs and expenditures for which we may not receive a corresponding commercial benefit, and there can be no assurance that any such actions would be effective in reducing displacement-related harms or in mitigating the associated reputational, regulatory, or political risks."
+},
+{
+"id": 723,
+"page": 79,
+"src": "Increasingly restrictive AI regulation in the United States and other western jurisdictions could enable competitors operating in less regulated environments to innovate, scale, and deploy AI technologies more rapidly, potentially allowing such competitors to become more advanced and pose greater competitive or strategic threats over time. In particular, increasing strategic competition between the United States and China in AI development may lead to divergent regulatory approaches, with the potential for the United States to impose restrictions on AI companies’ interactions with Chinese entities or markets, and for China to impose reciprocal measures that limit access to or demand for U.S.-origin AI models, platforms, and applications."
+},
+{
+"id": 724,
+"page": 79,
+"src": "As a result of these and other regulatory developments, our business could be subject to a wide range of regulatory limitations, obligations, or restrictions, including, among other things:"
+},
+{
+"id": 725,
+"page": 79,
+"src": "limitations, conditions, or prohibitions on certain AI use cases, applications, or deployment contexts;"
+},
+{
+"id": 726,
+"page": 79,
+"src": "requirements to modify, restrict, delay, or withdraw specific models, features, or functionalities in particular markets or for specific customers; for example, in early 2026, the U.S. Department of War suggested it could invoke the Defense Production Act to compel us to remove the limitations we have placed on the use of our models for autonomous weapons and mass surveillance;"
+},
+{
+"id": 727,
+"page": 79,
+"src": "heightened transparency, documentation, auditing, governance, or human-oversight obligations;"
+},
+{
+"id": 728,
+"page": 79,
+"src": "restrictions on the collection, use, transfer, localization, or retention of data used to train or operate AI systems, based on intellectual property, privacy, or other frameworks;"
+},
+{
+"id": 729,
+"page": 80,
+"src": "mandated safety, risk-management, or evaluation frameworks, certifications, or approvals, including requirements for independent, third-party review or approval prior to model development, training, or release; for example, in September 2026, a state attorney general asked a court, in pending litigation alleging harm to minors, to enjoin an AI company from developing new AI models without independent, third-party guardrails and approval;"
+},
+{
+"id": 730,
+"page": 80,
+"src": "restrictions on data center development or expansion, including permitting, zoning, or limits on energy or water usage;"
+},
+{
+"id": 731,
+"page": 80,
+"src": "heightened energy efficiency, sustainability, or environmental compliance requirements;"
+},
+{
+"id": 732,
+"page": 80,
+"src": "limitations on cross-border deployment, access, or commercialization of AI models, including through export controls, national security determinations, or other governmental measures that could restrict our ability to sell our models, platform, and applications in certain markets or to certain customers; for example, in June 2026, the U.S. Department of Commerce imposed worldwide export restrictions on our Fable 5 and Mythos 5 models, which were subsequently lifted after we updated our safeguards, and other models may be subject to these or similar export restrictions in the future; for more information, see the section titled “—Governmental trade controls, including export and import controls, sanctions, customs requirements, and related regimes, could subject us to liability or loss of contracting privileges or limit our ability to compete in certain markets.”;"
+},
+{
+"id": 733,
+"page": 80,
+"src": "AI-specific taxes, fees, reporting obligations, or other financial burdens; or"
+},
+{
+"id": 734,
+"page": 80,
+"src": "outright bans or moratoria on activities material to our business or the businesses of our customers and partners."
+},
+{
+"id": 735,
+"page": 80,
+"src": "Because AI regulation is developing rapidly and in a fragmented manner, including as a result of political considerations, public sentiment, and geopolitical dynamics, we will not be able to fully anticipate how existing laws will be interpreted or enforced, how new legal frameworks will evolve, or whether regulatory regimes across jurisdictions will converge or diverge over time. Compliance with new or changing requirements may require substantial investment in research and development, compliance systems, operational processes, or localized offerings, and we may need to adjust or limit our activities in certain jurisdictions to address conflicting or inconsistent legal obligations. In addition, regulatory actions affecting our customers or partners, including restrictions on their ability to develop, deploy, or commercialize AI-enabled models, platforms, or applications, could indirectly reduce demand for our models, platform, and applications. Any failure, or perceived failure, to comply with applicable laws and regulations, or any significant increase in the cost or complexity of compliance, could result in litigation, enforcement actions, penalties, reputational harm, delayed or reduced adoption of our offerings, or other adverse effects on our business, financial condition, and results of operations."
+},
+{
+"id": 736,
+"page": 80,
+"src": "Additionally, as AI systems become more sophisticated, emerging debates regarding whether AI systems possess or could develop forms of sentience or moral status may lead to regulatory requirements, public pressure, or advocacy efforts that could constrain how we develop, train, deploy, or modify our models, increase our costs, or affect our reputation, regardless of the ultimate resolution of these philosophical and scientific questions. In addition, given our focus on developing frontier AI, and the way we approach model sentience and moral status, we may face heightened scrutiny or pressure in connection with these debates and could elect to adopt policies, safeguards, or limitations regarding model development, deployment, or modification that go beyond existing legal requirements, which could constrain our operations, increase costs, or limit the commercial potential of our models, platform, and applications. If we are unable to manage the foregoing risks, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 737,
+"page": 80,
+"src": "Our sales to government entities and highly regulated organizations are subject to challenges and risks."
+},
+{
+"id": 738,
+"page": 80,
+"src": "Our customers include U.S. and non-U.S. government agencies. Revenue from government agency contracts represented, in aggregate, approximately 1% of our revenue in each of the periods presented in this prospectus; however, the risks described below, including the governmental actions described in this risk factor, are not limited to revenue generated directly from government agencies and could affect our relationships with ⟪P⟫ commercial customers and partners. Sales to government agencies involve additional risks, including, but not limited to:"
+},
+{
+"id": 739,
+"page": 81,
+"src": "changes in government fiscal or procurement policies, or decreases in government funding available for procurement of goods and services generally, or for our federal government contracts specifically;"
+},
+{
+"id": 740,
+"page": 81,
+"src": "changes in government programs or applicable requirements;"
+},
+{
+"id": 741,
+"page": 81,
+"src": "our ability to agree on commercial terms with government entities, including with respect to the permitted use of our models, platform, and applications;"
+},
+{
+"id": 742,
+"page": 81,
+"src": "restrictions in the grant of personnel security clearances to our employees;"
+},
+{
+"id": 743,
+"page": 81,
+"src": "our ability to maintain facility clearances required to perform on classified contracts for U.S. government and non-U.S. government agencies, as applicable;"
+},
+{
+"id": 744,
+"page": 81,
+"src": "changes in the political environment, including before or after a change to the leadership within the government administration, and any resulting uncertainty or changes in policy or priorities and resultant funding;"
+},
+{
+"id": 745,
+"page": 81,
+"src": "changes in the government’s attitude towards us as a company or our technology;"
+},
+{
+"id": 746,
+"page": 81,
+"src": "appeals, disputes, or litigation relating to government procurement, including but not limited to bid protests by unsuccessful bidders on potential or actual awards of contracts to us or our partners by the government;"
+},
+{
+"id": 747,
+"page": 81,
+"src": "the adoption of new laws or regulations or changes to existing laws or regulations;"
+},
+{
+"id": 748,
+"page": 81,
+"src": "budgetary constraints, reductions in government spending, operating under continuing resolutions, disruptions from government shutdowns, or similar measures and constraints imposed by any lapses in appropriations for the federal government or certain of its departments and agencies;"
+},
+{
+"id": 749,
+"page": 81,
+"src": "influence by, or competition from, third parties with respect to pending, new, or existing contracts with government customers;"
+},
+{
+"id": 750,
+"page": 81,
+"src": "changes in legal obligations or political or social attitudes with respect to security or privacy issues;"
+},
+{
+"id": 751,
+"page": 81,
+"src": "potential delays or changes in the government appropriations or procurement processes, including as a result of events such as war, incidents of terrorism, natural disasters, and public health concerns; and"
+},
+{
+"id": 752,
+"page": 81,
+"src": "increased or unexpected costs or unanticipated delays caused by other factors outside of our control."
+},
+{
+"id": 753,
+"page": 81,
+"src": "Any such event or activity, among others, could cause governments and government agencies to delay, pause, or cancel contracts or seek to modify their contracts, or refrain from entering into contracts with us or purchasing our models, platform, and applications in the future, undermine our ability to pursue future contracts, damage our relationships with partners and customers who also sell models, platforms, or applications to governments, or reduce the size or timing of payment with respect to our services to or purchases from existing or new government customers. Any of the foregoing could have an adverse effect on our prospects, business, financial condition, and results of operations."
+},
+{
+"id": 754,
+"page": 81,
+"src": "For example, in February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate us as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the Federal Acquisition Supply Chain Security Act (“FASCSA”)—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged these Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and ⟪P⟫ <s1>A</s1><s2>nthropic PBC v. Department of War, et al.</s2> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. <s3>The defendants filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing en banc asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits.</s3> While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and in <s3>turn adversely affect</s3> our business, financial condition, and results of operations."
+},
+{
+"id": 755,
+"page": 82,
+"src": "Further, in June 2026, the U.S. Department of Commerce imposed worldwide export restrictions on our Fable 5 and Mythos 5 models, which we disabled for all customers until those restrictions were lifted, as described in the section titled “—Governmental trade controls, including export and import controls, sanctions, customs requirements, and related regimes, could subject us to liability or loss of contracting privileges or limit our ability to compete in certain markets.” Similar restrictions could be imposed again in the future."
+},
+{
+"id": 756,
+"page": 82,
+"src": "Each of the foregoing may result in significant reputational harm, including adverse media coverage, public scrutiny, and negative perceptions among existing and prospective customers, partners, employees, and investors, regardless of the ultimate outcome of the litigation. Such perceptions may lead customers, including commercial enterprises and international customers, to delay or forgo purchasing our models, platform, and applications, or to impose additional diligence, contractual restrictions, or termination rights in connection with engagements with us. Further, these developments may create uncertainty in the broader market regarding our long-term ability to operate in certain sectors, which could result in increased volatility in demand for our models, platform, and applications, reduced willingness of counterparties to enter into long-term or strategic arrangements with us, and fluctuations in investor sentiment, any of which could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 757,
+"page": 82,
+"src": "The bidding process for government contracts can be highly competitive, expensive, and time-consuming, often requiring significant upfront time and expense without any assurance that these efforts will generate revenue. Government agencies often undertake a significant evaluation process that results in a lengthy sales cycle. Some contracts with government agencies are structured in phases or include options, where each phase is subject to satisfaction of certain conditions and where the exercise of options is discretionary. As a result, the actual scope of work performed pursuant to any such contracts, in addition to related contract revenue, could be less than total contract value. In addition, product purchases by such organizations are frequently subject to budget constraints, multiple approvals, and unanticipated administrative, processing, and other delays. All of these factors can add further risk to business conducted with these customers and could lead to lower revenue results than originally anticipated."
+},
+{
+"id": 758,
+"page": 82,
+"src": "We also must comply with both local and international laws and regulations relating to the formation, administration, and performance of contracts. Contracts with government agencies are subject to extensive, evolving, and sometimes complex regulations which provide public sector customers rights, many of which are not typically found in commercial contracts. For example, government contracts generally include the ability of government agencies to terminate for convenience, which if exercised, would result in a lower contract value and lower than anticipated revenue generated by such arrangement. Any changes to the government ⟪P⟫ regulations applicable to government <s1>contracts</s1> could affect our ability to enter into, or the profitability of, contracts with government entities."
+}
+]

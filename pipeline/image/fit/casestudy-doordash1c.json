@@ -1,0 +1,292 @@
+{
+ "w": 1700,
+ "h": 2200,
+ "blocks": [
+  {
+   "bbox": [
+    1316,
+    134,
+    1558,
+    174
+   ],
+   "en": "Customer since 2023",
+   "zh": "自2023年起成为客户",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#ffffff",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#141414",
+   "pad": 2,
+   "size_fit": 25,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    118,
+    276,
+    1330,
+    470
+   ],
+   "en": "Supporting every employee, from coding to knowledge work",
+   "zh": "赋能每一位员工，\n从编程到知识工作",
+   "font": "sans",
+   "size": 80,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.19,
+   "bg": "#f5f5ed",
+   "pad": 6,
+   "size_fit": 80,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    184,
+    656,
+    1578,
+    922
+   ],
+   "en": "“The outcome that matters to us isn’t code merged, it’s customers seeing the product live faster. With Claude, our teams get from an idea to something real for customers in far less time.”",
+   "zh": "“对我们而言，真正重要的成果不是合并了多少代码，而是让客户更快看到产品上线。借助Claude，我们的团队能用少得多的时间，把一个想法变成交付给客户的真实成果。”",
+   "font": "serif",
+   "size": 46,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.53,
+   "bg": "#e9e6dd",
+   "pad": 4,
+   "size_fit": 46,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    201,
+    954,
+    700,
+    992
+   ],
+   "en": "Andy Fang, Co-Founder at DoorDash",
+   "zh": "Andy Fang，DoorDash联合创始人",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#e9e6dd",
+   "pad": 3,
+   "size_fit": 26,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    121,
+    1114,
+    260,
+    1148
+   ],
+   "en": "Results",
+   "zh": "成果",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#f5f5ed",
+   "pad": 2,
+   "size_fit": 25,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    871,
+    1115,
+    1000,
+    1149
+   ],
+   "en": "Impact",
+   "zh": "成效",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#f5f5ed",
+   "pad": 2,
+   "size_fit": 25,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    432,
+    1174,
+    830,
+    1276
+   ],
+   "en": "Claude Code and Claude Cowork are available to every corporate employee",
+   "zh": "Claude Code和Claude Cowork向每一位公司员工开放",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.3,
+   "bg": "#f5f5ed",
+   "pad": 3,
+   "size_fit": 25,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    434,
+    1324,
+    830,
+    1356
+   ],
+   "en": "Monthly Cowork users",
+   "zh": "Cowork月度用户",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.3,
+   "bg": "#f5f5ed",
+   "pad": 3,
+   "size_fit": 25,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    433,
+    1432,
+    830,
+    1500
+   ],
+   "en": "Launch timelines for major products cut by more than half",
+   "zh": "主要产品的上线周期缩短一半以上",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.3,
+   "bg": "#f5f5ed",
+   "pad": 3,
+   "size_fit": 25,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    122,
+    1555,
+    300,
+    1591
+   ],
+   "en": "Background",
+   "zh": "背景",
+   "font": "sans",
+   "size": 25,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#f5f5ed",
+   "pad": 2,
+   "size_fit": 25,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    121,
+    1594,
+    830,
+    1846
+   ],
+   "en": "DoorDash is one of the world's leading local commerce platforms, connecting consumers with businesses in their neighborhoods. An Anthropic customer since 2023, DoorDash uses Claude extensively across engineering, where coding is its biggest use, and knowledge work, where more than 7,000 employees now work in Claude Cowork every month.",
+   "zh": "DoorDash是全球领先的本地商务平台之一，为消费者与其所在社区的商家建立连接。DoorDash自2023年起成为Anthropic的客户，在工程和知识工作领域广泛使用Claude：在工程领域，编程是其最主要的用途；在知识工作领域，目前每月有超过7,000名员工使用Claude Cowork开展工作。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "#f5f5ed",
+   "pad": 3,
+   "size_fit": 27,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    870,
+    1150,
+    1582,
+    1440
+   ],
+   "en": "DoorDash first rolled out Claude Code to its engineering team in 2025, and use spread quickly across the company. One engineer finished a code migration in three weeks that would once have taken four engineers more than a quarter. Launch timelines for major products have been cut by more than half. Designers and product managers now ship production code alongside engineers, on an internal platform that runs security-approved Claude sessions.",
+   "zh": "DoorDash于2025年首先向其工程团队推出Claude Code，随后使用范围迅速扩展至全公司。一名工程师用三周时间完成了一项代码迁移，而这项工作以往需要四名工程师花费一个多季度。主要产品的上线周期已缩短一半以上。如今，设计师和产品经理与工程师一同交付生产代码，所依托的内部平台运行经安全审批的Claude会话。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "#f5f5ed",
+   "pad": 3,
+   "size_fit": 27,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    870,
+    1400,
+    1582,
+    1720
+   ],
+   "en": "Claude Cowork followed, building on the widespread use of Claude Code, and formalized with a company-wide rollout in 2026. Use grew as employees connected Claude to DoorDash's internal tools: weekly active users nearly doubled in the first month after rollout, and today more than 7,000 employees use Cowork every month—and almost half of them daily.",
+   "zh": "随后推出的Claude Cowork建立在Claude Code广泛使用的基础之上，并于2026年通过全公司范围的推广正式落地。随着员工将Claude连接至DoorDash的内部工具，使用量持续增长：推广后的第一个月，周活跃用户数几乎翻了一番；如今每月有超过7,000名员工使用Cowork，其中近一半每天使用。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.36,
+   "bg": "#f5f5ed",
+   "pad": 3,
+   "size_fit": 27,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

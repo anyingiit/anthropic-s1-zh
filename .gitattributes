@@ -1,0 +1,6 @@
+# 译文 HTML 与原文 HTML 单文件数 MB、几乎没有换行，不做文本 diff；修改请看 MD 或 pipeline/text 的 diff
+*.html -diff
+pipeline/data/*.json -diff
+*.jpg binary
+*.png binary
+*.woff2 binary

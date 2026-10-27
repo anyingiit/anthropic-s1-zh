@@ -1,0 +1,29 @@
+{
+ "w": 1700,
+ "h": 2200,
+ "blocks": [
+  {
+   "bbox": [
+    170,
+    496,
+    780,
+    862
+   ],
+   "en": "Risk Factors",
+   "zh": "风险\n因素",
+   "font": "sans",
+   "size": 128,
+   "weight": 700,
+   "color": "#141414",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.39,
+   "bg": "#f1eee7",
+   "pad": 6,
+   "italic": false,
+   "size_fit": 128,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

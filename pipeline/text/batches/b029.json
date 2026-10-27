@@ -1,0 +1,387 @@
+[
+{
+"id": 1801,
+"page": 211,
+"src": "A model alone is not an agent. Running one reliably in production is challenging, because agents must survive crashes and interruptions, act on systems with scoped and auditable credentials, and scale across variable workloads. Autonomous operation requires a harness, which provides the secure environment, credentials, memory, and orchestration loop a model needs to plan, call tools, verify its work, and complete a task safely on its own. Building and operating that infrastructure is specialized, continuous work that, until recently, each customer had to take on themselves. We offer two ways to run a harness on the Claude Platform:"
+},
+{
+"id": 1802,
+"page": 211,
+"src": "<s1>Agent SDK.</s1> This solution makes the same production-grade harness that powers Claude Code available to all developers, to run on their own compute. It provides built-in context management, session handling, multi-agent coordination, and prompt optimization, so customers can build and run sophisticated agents on their own infrastructure in a fraction of the time otherwise required."
+},
+{
+"id": 1803,
+"page": 211,
+"src": "<s1>Claude Managed Agents.</s1> An out-of-the-box solution in which we operate the harness on our customers’ behalf, on Anthropic-managed compute. We host the sandboxes, store the credentials, maintain the memory, and run the agent loop; customers define their agent’s tasks, tools, and guardrails. When a new model becomes available, customers do not need to rebuild their agent loop."
+},
+{
+"id": 1804,
+"page": 211,
+"src": "Direct Applications and Integrations"
+},
+{
+"id": 1805,
+"page": 211,
+"src": "Our platform primitives and models are the foundation for all of our products and support a wide range of use cases, from coding agents to specialized products in life sciences, finance, security, and more. Paired with our deep understanding of current and future capabilities of our models, this foundation allows us to rapidly deliver products that unlock value across many user types and workflows."
+},
+{
+"id": 1806,
+"page": 211,
+"src": "<s1>Claude Code.</s1> A coding agent, available as a terminal tool, desktop app, web interface, and mobile app, with native integrations for GitHub and popular IDEs (Integrated Development Environments). Claude Code handles multi-step software development tasks—planning, writing, editing, testing, debugging, and committing code—across large codebases with sustained context and supports parallel agent sessions, so a single developer can keep multiple tasks moving in parallel."
+},
+{
+"id": 1807,
+"page": 212,
+"src": "<s1>Claude Cowork.</s1> A knowledge work agent on desktop, web, and mobile, built on Claude Code’s agentic architecture. Users describe a task in plain language and Claude breaks it into steps and completes them across local files, connected apps, Chrome, and the desktop itself, clicking and typing through native applications when no integration exists. It returns finished documents, spreadsheets, presentations, and organized folders, with no terminal or code required. An open-source plugin system lets users install or build packages bundling skills, data connectors, and workflows."
+},
+{
+"id": 1808,
+"page": 212,
+"src": "<s1>Claude.ai.</s1> Our flagship conversational product, available on desktop, web, and mobile. Claude.ai is the broadest entry point to Claude, available to enterprises, teams, and individuals, offering access across our Claude model family with support for file uploads, projects for persistent context across conversations, memory, web search, and artifacts for real-time code and document rendering. Claude.ai delivers top-of-funnel demand generation for enterprise adoption. In September 2026, we began merging Claude Cowork and Claude.ai into a unified application, such that any request is automatically handled using the appropriate tools, drawing on Claude Cowork’s capabilities."
+},
+{
+"id": 1809,
+"page": 212,
+"src": "<s1>Claude Security.</s1> A defensive cybersecurity product, available in public beta to Claude Enterprise customers, that puts frontier vulnerability detection and patching into the hands of security teams. Claude Security reasons about code the way a security researcher does, tracing data flows and examining how components interact across a codebase to uncover complex, context-dependent vulnerabilities that pattern-based scanners can miss. Each finding is surfaced with a confidence rating, severity assessment, and reproduction steps. Users can move directly into Claude Code to review and apply the proposed patch, compressing the time from scan to fix."
+},
+{
+"id": 1810,
+"page": 212,
+"src": "<s1>Claude Tag</s1>. A collaborative agent that works alongside teams in productivity tools like Slack where users tag Claude into any channel or thread and delegate work in plain language. With the context of the surrounding conversation, enterprise software tools, shared documents, and channel-scoped memory, Claude returns answers, drafts, analyses, and pull requests directly in-thread, operating as an ambient teammate that knows when to proactively join the conversation. Claude Tag brings Claude into the multiplayer workflows where teams already coordinate, extending adoption from individuals to entire organizations."
+},
+{
+"id": 1811,
+"page": 212,
+"src": "<s1>Claude Design.</s1> Enables users to create polished designs, prototypes, presentations, and other visual work through natural language conversation and direct editing. Claude Design extends our platform into visual and creative work, broadening the range of professional tasks for which designers, marketers, founders, and go-to-market professionals can utilize Claude."
+},
+{
+"id": 1812,
+"page": 212,
+"src": "<s1>Claude Science</s1>. An AI workbench for scientific research that brings literature analysis, data processing, and manuscript preparation into a single desktop environment. Researchers describe an analysis in plain language, and Claude Science queries more than 60 scientific databases to complete it end-to-end. Claude Science executes computationally intensive workloads on a lab’s own machines, institutional computing clusters, or on-demand cloud resources, without requiring researchers to manage the underlying infrastructure. It returns publication-ready figures and manuscripts—with natively rendered scientific outputs, fully reproducible code, agent-powered verification, and traceable results. Claude Science extends Claude into scientific research, putting frontier capabilities directly in the hands of researchers working on some of the world’s hardest problems."
+},
+{
+"id": 1813,
+"page": 212,
+"src": "Customers can access each of these products through our Claude Enterprise offering. Claude Enterprise provides security and compliance controls, including SAML (Security Assertion Markup Language)-based single sign-on with SCIM (System for Cross-domain Identity Management) provisioning, role-based access controls, audit logging, a Compliance API, and configurations designed to support Health Insurance Portability and Accountability Act of 1996 (“HIPAA”) compliance for healthcare and regulated-data workloads—alongside a centralized administrative console for IT oversight, cost visibility, and controls."
+},
+{
+"id": 1814,
+"page": 212,
+"src": "Customers in regulated industries and beyond use our most capable models for sensitive work. These customers must keep their data private, and we must be able to detect misuse. In September 2026, we announced Enterprise Frontier Safeguards, which is designed to address both needs. The activity data we use for automated safety monitoring is stored in the customer’s own cloud account, under the customer’s encryption keys and access controls. Our automated systems review recent activity for signs of serious misuse and send ⟪P⟫ alerts of such misuse directly to the customer’s security team. No review by Anthropic employees is required. We developed Enterprise Frontier Safeguards with more than 100 customers in industries including financial services, healthcare, and the public sector. We are rolling out this feature in phases and, until the completion of the rollout, eligible customers receive zero data retention on Fable 5 and Fable 5.1, meaning that, except where needed to comply with applicable law or combat misuse or harm, we do not store their inputs or outputs after we process a request."
+},
+{
+"id": 1815,
+"page": 213,
+"src": "Vertical Solutions"
+},
+{
+"id": 1816,
+"page": 213,
+"src": "Beyond our horizontal platform and applications, we are building vertical solutions in industries where domain specificity and regulatory requirements make general-purpose tools insufficient. Our vertical solutions arrive purpose-built and are embedded with domain knowledge, controls designed to support industry-specific compliance requirements, and pre-configured data integrations that reduce time-to-value. Our vertical solutions are delivered through a range of channels, including our Claude Enterprise and Team plans, domain-specific connectors and plugins available on our individual subscription plans, Claude Platform, and, in the case of Claude for Education, institution-wide agreements. To date, we have launched seven vertical solutions:"
+},
+{
+"id": 1817,
+"page": 213,
+"src": "<s1>Claude for Financial Services.</s1> Provides finance professionals with pre-built, customizable AI agents for common finance workflows, such as drafting pitch books, reviewing earnings, running know-your-customer screenings, and conducting financial analysis. Claude for Financial Services plugs directly into the data sources those firms already use (e.g., market data, data warehouses) and runs inside the tools financial professionals utilize—such as Excel, PowerPoint, Word, Outlook, and Claude’s own apps."
+},
+{
+"id": 1818,
+"page": 213,
+"src": "<s1>Claude for Financial Advisors</s1>. Provides financial advisors and wealth management firms with pre-built, customizable workflows for common advisory tasks, such as preparing for client meetings, drafting follow-ups, reviewing portfolio rebalances, and preparing estate and tax briefs. Claude for Financial Advisors plugs directly into the systems advisors already use (e.g., custodial platforms, portfolio management and financial planning tools, and customer relationship management software), with advisor review built into each workflow to help firms meet their compliance requirements."
+},
+{
+"id": 1819,
+"page": 213,
+"src": "<s1>Claude for Healthcare.</s1> Gives providers, payers, and health technology companies frontier models with domain intelligence across clinical reasoning, medical coding, and long-horizon agentic operations and tools designed to support HIPAA compliance for medical and operational workflows. Claude for Healthcare also connects to industry systems including the Centers for Medicare & Medicaid Services Coverage Database, ICD-10, and National Provider Identifier (NPI) Registry, with agent skills for Fast Healthcare Interoperability Resources (FHIR) development and prior authorization reviews."
+},
+{
+"id": 1820,
+"page": 213,
+"src": "<s1>Claude for Life Sciences.</s1> Provides computational biologists, bioinformaticians, clinical trial managers, and regulatory affairs specialists with domain intelligence built into frontier models across organic chemistry, structural biology, lab protocols, and bioinformatics pipelines. Claude for Life Sciences supports work across the development chain, from early discovery and preclinical research through clinical trial operations and regulatory submissions. Claude plugs directly into the tools and databases researchers already use, such as electronic lab notebooks, data repositories, and scientific literature."
+},
+{
+"id": 1821,
+"page": 213,
+"src": "<s1>Claude for Legal.</s1> Provides legal professionals, in-house counsel, law firm attorneys, and legal operations teams with pre-built AI agents for common legal workflows. Claude for Legal plugs directly into the systems and tools legal professionals already rely on. Through MCP connectors, Claude for Legal connects to e-discovery and legal data intelligence platforms like Relativity, AI contracting platforms like Ironclad, legal research databases, deal rooms, and matter management systems. Each agent and workflow is configurable to a team’s own precedents, processes, escalation chains, risk calibration, and house style—with controls designed to support attorney-client privilege, ethical walls, and confidentiality obligations."
+},
+{
+"id": 1822,
+"page": 213,
+"src": "<s1>Claude for Education.</s1> Provides trusted AI solutions for higher education institutions and K-12 educators. Claude for Higher Education gives faculty, students, researchers, and administrators an AI partner for teaching, learning, research, and operations. This includes a learning mode for students, which is designed to strengthen critical thinking. Claude also helps university faculty across tasks such ⟪P⟫ as research, drafting assignments, and supporting administrative work, all with the security and compliance built for institutional requirements. Claude for Teachers gives verified K-12 educators in the United States free access to premium Claude capabilities, a library of teaching skills, and a direct connection to evidence-based curricula, mapped to academic standards in all 50 states. Claude helps with the paperwork, so teachers can spend more time with their students."
+},
+{
+"id": 1823,
+"page": 214,
+"src": "<s1>Claude for Government</s1>. Brings Claude models to U.S. government agencies for drafting, research, analysis, and coding in a FedRAMP High authorized environment, designed to support the data handling and auditability requirements of government customers. Government customers outside the United States, and customers with workloads in classified environments, can access Claude models through Amazon Bedrock, subject to the authorizations and availability of that platform."
+},
+{
+"id": 1824,
+"page": 214,
+"src": "Our Infrastructure"
+},
+{
+"id": 1825,
+"page": 214,
+"src": "Our infrastructure underpins our ability to train frontier models, serve inference at scale, manage internal usage of Claude, and deliver Claude to our customers with the performance and reliability that enterprise deployments require. We have built a differentiated infrastructure layer that allows us to train and deploy frontier models more efficiently across multiple hardware platforms. This infrastructure advantage compounds over time: as we bring optimizations to each chip family, every layer of our system benefits accordingly."
+},
+{
+"id": 1826,
+"page": 214,
+"src": "Multi-Chip Compute Approach"
+},
+{
+"id": 1827,
+"page": 214,
+"src": "We have built a deliberate and diversified compute sourcing strategy across multiple chip platforms that provides the following distinct advantages:"
+},
+{
+"id": 1828,
+"page": 214,
+"src": "We can secure compute from multiple providers rather than being constrained by any single provider."
+},
+{
+"id": 1829,
+"page": 214,
+"src": "We can select chips based on the best price-performance and efficiency characteristics for each workload, benefiting from the differentiated strengths of each platform."
+},
+{
+"id": 1830,
+"page": 214,
+"src": "We maintain collaborative relationships with each of our providers, and we influence roadmaps and features of future chip generations. Our chip platforms include:"
+},
+{
+"id": 1831,
+"page": 214,
+"src": "<s1>AWS Trainium.</s1> Our strategic collaboration with Amazon provides us with access to AI accelerators, including custom-designed Trainium chips, and compute infrastructure, as well as the opportunity to influence future generations of Trainium chips."
+},
+{
+"id": 1832,
+"page": 214,
+"src": "<s1>Google TPUs.</s1> Our partnerships with Google and Broadcom provide us with access to compute capacity powered by Google TPUs across multiple generations of the TPU platform."
+},
+{
+"id": 1833,
+"page": 214,
+"src": "<s1>NVIDIA GPUs.</s1> Our strategic partnership with NVIDIA Corporation (“NVIDIA”), together with our arrangements with Microsoft, SpaceXAI, Nscale, Lambda, and other cloud providers, provides us with access to compute capacity powered by NVIDIA GPUs, including NVIDIA Grace Blackwell and Vera Rubin GPU systems, as well as the opportunity to collaborate directly with NVIDIA on design and engineering to optimize future NVIDIA hardware for our workload profile."
+},
+{
+"id": 1834,
+"page": 214,
+"src": "<s1>AMD GPUs.</s1> Our relationship with AMD, together with our arrangements with approved manufacturers of AMD-based Helios rack-scale systems and third-party service providers, provides us with access to compute capacity powered by AMD Instinct™ GPUs, including AMD Instinct™ MI450 Series GPUs, as well as the opportunity to collaborate directly with AMD through a multi-year engineering collaboration."
+},
+{
+"id": 1835,
+"page": 214,
+"src": "We can onboard new chip platforms in a fraction of the time it once took. Historically, bringing a new chip platform into production required intense engineering effort over many months. By leveraging Claude, our engineering teams can now bring new chip platforms into production more quickly. This speed and efficiency also relies on the robust foundation we have already built across multiple chip families, including a proprietary orchestration layer designed to seamlessly test and measure performance against our actual workloads. As a result, we are able to adopt new AI accelerators as they ⟪P⟫ become available, expanding our access to compute capacity while reducing our dependence on any single hardware provider."
+},
+{
+"id": 1836,
+"page": 215,
+"src": "See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations —Liquidity and Capital Resources—Contractual Obligations—Infrastructure Service Arrangements” for more information regarding the terms of these arrangements."
+},
+{
+"id": 1837,
+"page": 215,
+"src": "Our Data Center Strategy"
+},
+{
+"id": 1838,
+"page": 215,
+"src": "Historically, we purchased compute under fixed-time agreements. As our compute requirements have scaled, we have transitioned to a hybrid model in which, in addition to purchasing compute as a cloud service, we also procure specialized AI accelerators directly and operate this hardware in dedicated data center facilities leased and operated on our behalf, to our specification. We refer to this additional source of compute as Anthropic Direct. This transition is driven in part by the scale of our compute requirements as well as the potential long-term economic advantages of direct infrastructure leasing and hosting. <s1>Our first data center facility became operational this year.</s1>"
+},
+{
+"id": 1839,
+"page": 215,
+"src": "Anthropic Direct also lets us separate our commitment to data center capacity from our commitment to the AI accelerators deployed inside it. Because data centers require longer lead times but represent a smaller fraction of total compute costs, this approach enables us to secure data center capacity early while deferring larger accelerator investments until our specific compute needs are more certain."
+},
+{
+"id": 1840,
+"page": 215,
+"src": "Our data center infrastructure strategy includes several contractual arrangements that, taken together, form a new source of compute to supplement the capacity we procure from our CSPs. Such arrangements include the following:"
+},
+{
+"id": 1841,
+"page": 215,
+"src": "<s1>Compute Infrastructure Equipment.</s1> We procure specialized AI accelerators and associated components, including CPUs and high-bandwidth memory, through master equipment leases, including the 2026 Lease Arrangement, pursuant to which we receive such hardware for deployment in dedicated data center facilities operated by others on our behalf. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations—Infrastructure Equipment Leases” for more information regarding the terms of these leases."
+},
+{
+"id": 1842,
+"page": 215,
+"src": "<s1>Data Centers.</s1> In certain of our data center infrastructure arrangements, third-party partners procure the underlying real estate, power, and data center facilities, while we lease capacity in those facilities and contract with specialized third-party operators for ongoing facility management. For example, we have entered into a colocation and services agreement with Fluidstack USA I Inc. (“Fluidstack”), under which Fluidstack provides data center development and operations services to us. We have also executed data center leases directly and expect to do so increasingly over time. To secure certain data center development projects, which require significant capital commitments in advance of deployment, we have in some cases relied, and expect to continue to rely, on arrangements with financing sources or partners who guarantee the lease obligations to support the development of data center capacity that is expected to host such partner’s chips or computing infrastructure. Our ability to expand compute and infrastructure capacity through these arrangements in the future may depend on the continued willingness and ability of a limited number of CSPs, partners, and financing sources to enter into and perform under them."
+},
+{
+"id": 1843,
+"page": 215,
+"src": "<s1>Electrical Power.</s1> Electrical power procurement requires separate arrangements with utility providers or, in some cases, development of behind-the-meter power generation capacity that supplies electricity directly to the facility rather than through the broader electric grid. Securing adequate power capacity for data center projects, whether through grid-connected or behind-the-meter arrangements, typically requires long lead times and significant financial commitments well in advance of when facilities become operational."
+},
+{
+"id": 1844,
+"page": 215,
+"src": "Our data center infrastructure projects are currently located primarily in the United States. As we continue to expand our global customer base and research operations<s1>, we are pursuing additional data center capacity internationally to support our full range of workloads.</s1>"
+},
+{
+"id": 1845,
+"page": 216,
+"src": "Multi-Cloud Distribution"
+},
+{
+"id": 1846,
+"page": 216,
+"src": "Claude is available across the three major cloud platforms via their dedicated AI service layers (Amazon Bedrock, Gemini Enterprise Agent Platform, and Microsoft Foundry), ensuring that organizations can deploy our models within the infrastructure they already use and trust, while providing enterprises with deployment flexibility and avoiding vendor lock-in."
+},
+{
+"id": 1847,
+"page": 216,
+"src": "Organizations around the world rely on Claude. We serve a breadth of customers, from the largest enterprises to AI-native companies, government and research institutions, as well as prosumers."
+},
+{
+"id": 1848,
+"page": 216,
+"src": "As of September 30, 2026, our customers with $100,000 or more of revenue on a TTM basis included every company in the Fortune 10, over 50% of the Fortune 500, and over 30% of the Global 2000. Across industries, enterprises deploy Claude in mission-critical production workflows—for example, underwriting insurance policies, writing clinical reports for life-saving drugs, detecting and remediating cybersecurity threats, and analyzing portfolios for asset managers. Claude has achieved particularly deep adoption in highly regulated sectors where the cost of unreliable AI is prohibitive and trust cannot be retrofitted."
+},
+{
+"id": 1849,
+"page": 216,
+"src": "In addition, leading AI-native companies build next-generation coding tools, design platforms, and productivity applications on Claude. Government and research institutions also apply Claude to work that ranges from materials science to energy security; mission-driven organizations use Claude to compress the expected timeline of scientific research, clinical workflows, and the delivery of public benefits."
+},
+{
+"id": 1850,
+"page": 216,
+"src": "Our customer base has grown rapidly in both the number and scale of customer relationships, with organizations expanding from initial use cases into enterprise-wide production deployments. As of September 30, 2026, we had more than 11,900 customers with $100,000 or more of revenue on a TTM basis, up from more than <s1>950 as of September 30, 2025.</s1>"
+},
+{
+"id": 1851,
+"page": 216,
+"src": "Our customers fall into two primary categories: enterprises and prosumers."
+},
+{
+"id": 1852,
+"page": 216,
+"src": "Enterprises"
+},
+{
+"id": 1853,
+"page": 216,
+"src": "Our enterprise customers include a wide range of organizations deploying AI at scale, from AI-native startups building products to the world’s largest organizations that require enterprise-grade security, governance, and compliance before a single workflow impacts production. We serve this full spectrum from a single composable platform, providing frictionless access to our frontier models as well as the controls customers require, such as single sign-on, audit logging, data retention policies, role-based access controls, and native deployment within their existing cloud infrastructure."
+},
+{
+"id": 1854,
+"page": 216,
+"src": "Software developers remain a critical adoption force within enterprises: they are simultaneously customers, the architects of applications built on our platform, and the internal champions of organization-wide adoption. Software developers use Claude Code and the Claude Platform to write, debug, and ship production-quality code faster—architecting systems, implementing features, building agentic workflows, and resolving complex issues in hours that previously took days. These production deployments surface the governance, reliability, and integration requirements that only emerge under real enterprise load, which creates feedback that flows back into our roadmap and deepens our customer relationships with every release."
+},
+{
+"id": 1855,
+"page": 216,
+"src": "Prosumers"
+},
+{
+"id": 1856,
+"page": 216,
+"src": "Knowledge workers, including researchers, developers, analysts, and writers, subscribe to Claude Pro and Claude Max to perform complex cognitive work, including drafting analyses, synthesizing research, writing and reviewing code, building financial models, and automating workflows. With Claude Cowork, non-technical prosumers build agentic workflows across their applications without writing code, accomplishing in minutes what previously required hours of manual effort."
+},
+{
+"id": 1857,
+"page": 216,
+"src": "Prosumers are some of our earliest adopters and often among our most discerning users. They test out capabilities within hours of the release of a model, push the latest version of Claude into use cases we may not have anticipated, and discover edge cases and failures that sharpen each successive version of a Claude model."
+},
+{
+"id": 1858,
+"page": 217,
+"src": "The adoption of Claude Code began with individual software developers who noticed the potential of autonomous coding agents before enterprise procurement teams had considered the category; Claude Code is now becoming the default choice inside many enterprise engineering organizations."
+},
+{
+"id": 1859,
+"page": 217,
+"src": "Prosumers serve as a powerful top-of-funnel engine—we have consistently seen that individuals who experience Claude’s value firsthand become advocates within their organizations, seeding adoption that accelerates from individual use to team-wide and ultimately organization-wide deployment."
+},
+{
+"id": 1860,
+"page": 217,
+"src": "How Claude Drives Value for Customers"
+},
+{
+"id": 1861,
+"page": 217,
+"src": "Customers realize value from Claude in three primary ways: more productive employees, faster processes, and <s1>embedded intelligence in their products</s1>. These outcomes are different expressions of the same intelligence, each drawing on the same models and primitives."
+},
+{
+"id": 1862,
+"page": 217,
+"src": "<s1>More Productive Employees.</s1> Adoption most often begins here. An individual experiences the impact that a frontier AI model can have on their own output—for instance, hours of financial analysis or code review completed in minutes—and that conviction spreads from the first user to their team, and from one team to the entire company. This happens for Claude Code in software development; Claude Cowork delivers this for knowledge workers more broadly. Our Claude Enterprise plan provides the governance, security, and administration to support adoption of Claude at organizational scale."
+},
+{
+"id": 1863,
+"page": 217,
+"src": "<s1>Faster Processes.</s1> As adoption deepens, Claude stops being something employees consult and starts being something the organization runs on. As organizations encode more of their workflows into Claude—their data, systems, conventions, and prior work—the platform becomes more valuable for them. Claude can draw on that accumulated context to suggest the next workflow worth automating, reducing the effort required for each successive deployment."
+},
+{
+"id": 1864,
+"page": 217,
+"src": "<s1>Embedded Intelligence.</s1> At the deepest level, Claude moves from an operational advantage to a commercial one. Product teams build on the Claude Platform to embed frontier AI into their own products, including customer-facing agents, AI-native features, and entirely new product lines that were not previously viable without AI capabilities. Claude is both a tool the organization uses and an ingredient in the value it delivers to its own customers."
+},
+{
+"id": 1865,
+"page": 217,
+"src": "Across all three dimensions, a significant share of expansion requires minimal to no new deployment at all. Each new version of a Claude model is designed to improve the performance of existing use cases: employees produce higher-quality work, encoded processes run with greater accuracy and reliability, and embedded products deliver more value to end users. <s1>As a result, customers can increase usage, utilize higher subscription tiers, and bring additional workflows onto the platform without a new sales cycle or procurement decision.</s1>"
+},
+{
+"id": 1866,
+"page": 217,
+"src": "Despite the pace of adoption, we believe we are in the earliest stages of penetrating the frontier AI opportunity. Most enterprises that use Claude today have deployed it across a small number of teams and use cases relative to the scope of work Claude can address today, and the scope of work we believe Claude can address in the future. We believe most knowledge workers globally have not yet used frontier AI. As each new version of a Claude model advances in capability, the range of tasks and workflows that become viable on the platform continues to expand. Because we operate the platform and offer applications, model advances reach our customers through <s1>several</s1> channels <s1>simultaneously.</s1>"
+},
+{
+"id": 1867,
+"page": 238,
+"src": "Our Culture, Values, and Talent"
+},
+{
+"id": 1868,
+"page": 238,
+"src": "<s1>Anthropic</s1> was founded by a team of researchers who believe that the most consequential technology in history demands an organization structurally committed to both capability and safety. That conviction reaches every dimension of the organization: how we hire staff, the research we perform, the policy positions we adopt, and the choices we make about the deployment of our models. As a result, we are able to achieve breakthroughs that we believe would be impossible in a culture where safety, model capability, and commercial success are treated as opposing forces."
+},
+{
+"id": 1869,
+"page": 238,
+"src": "All seven of Anthropic’s co-founders remain active leaders in the organization. It is uncommon to see this level of continuity among the founding team of a technology company, including other major frontier AI labs. The continuity reflects a genuinely mission-driven and high-trust team."
+},
+{
+"id": 1870,
+"page": 238,
+"src": "Our Culture"
+},
+{
+"id": 1871,
+"page": 238,
+"src": "Several features of our culture are distinctive and difficult for any organization to replicate:"
+},
+{
+"id": 1872,
+"page": 238,
+"src": "<s1>We Use What We Build</s1>. We are one of the most intensive users of our own technology. Over 90% of the contributions to our codebase in September 2026 were written by Claude, and Claude is embedded in workflows across all teams at the company. When every team relies on the product daily, the feedback loop between builder and user is compressed: deficiencies can be found rapidly, and improvements are felt company-wide."
+},
+{
+"id": 1873,
+"page": 238,
+"src": "<s1>Researching Both Safety and Capability</s1>. At the same time we advance frontier AI, we develop the policies and techniques designed to keep our models safe. We were the first frontier AI lab to adopt a formal Responsible Scaling Policy tying safety evaluations to capability thresholds, which was co-developed by the same researchers who build our models. Our alignment and mechanistic interpretability research are examples of active scientific fields that help us understand ever-more-capable versions of Claude."
+},
+{
+"id": 1874,
+"page": 238,
+"src": "<s1>We Optimize for Talent Density</s1>. As of September 30, 2026, with approximately 5,300 employees, our TTM revenue per employee was over $6.6 million—a reflection of extraordinary talent density and a culture built to compound it. Our employees are known internally as “Ants”—a nickname that captures the collaborative, ego-light culture of the team. Ants include many of the researchers and developers defining the frontier of AI, alongside proven operators across disciplines. Shared purpose paired with low ego translates directly into less organizational friction and greater impact per employee. Claude compounds that impact further: Ants use Claude across every function to take on work that would otherwise require substantially larger teams—allowing us to remain remarkably lean relative to our output."
+},
+{
+"id": 1875,
+"page": 238,
+"src": "<s1>Rigor Applied to Every Function</s1>. A majority of our workforce works in research, engineering, and product development. But the culture of intellectual rigor extends to non-technical functions as well: our policy team publishes detailed policy frameworks and proposals; our go-to-market team co-develops deployment architectures alongside customers; and our Applied AI engineers sit at the frontier of what is possible with agentic systems. Our teams operate in a truth-seeking environment where the best argument wins, not the loudest voice or the most senior title. The result is a company where the distance between a research insight and a released product is unusually short."
+},
+{
+"id": 1876,
+"page": 238,
+"src": "Our Values"
+},
+{
+"id": 1877,
+"page": 238,
+"src": "Our values guide daily decisions across the company—from hiring and research prioritization to product development and customer engagement. We chose them because they reflect how we actually work:"
+}
+]

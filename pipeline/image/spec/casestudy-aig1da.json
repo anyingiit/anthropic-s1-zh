@@ -1,0 +1,385 @@
+{
+ "blocks": [
+  {
+   "font": "sans",
+   "weight": 600,
+   "color": "#ffffff",
+   "align": "center",
+   "valign": "center",
+   "bg": "#171717",
+   "pad": 2,
+   "italic": false,
+   "bbox": [
+    1316,
+    134,
+    1560,
+    172
+   ],
+   "en": "Customer since 2023",
+   "zh": "自2023年起成为客户",
+   "size": 24,
+   "lh": 1.2
+  },
+  {
+   "font": "sans",
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 6,
+   "italic": false,
+   "bbox": [
+    118,
+    272,
+    1570,
+    372
+   ],
+   "en": "Reinventing commercial underwriting",
+   "zh": "重塑商业保险核保",
+   "size": 80,
+   "lh": 1.14
+  },
+  {
+   "font": "sans",
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 3,
+   "italic": false,
+   "bbox": [
+    121,
+    417,
+    224,
+    450
+   ],
+   "en": "Results",
+   "zh": "成果",
+   "size": 25,
+   "lh": 1.2
+  },
+  {
+   "font": "sans",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    432,
+    474,
+    826,
+    512
+   ],
+   "en": "AIG business lines using Claude¹",
+   "zh": "使用Claude的AIG业务线¹",
+   "size": 25,
+   "lh": 1.32
+  },
+  {
+   "font": "sans",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 3,
+   "italic": false,
+   "bbox": [
+    121,
+    610,
+    826,
+    681
+   ],
+   "en": "AIG Lexington’s Middle Market Property business, a large and fast-growing area of the company, saw:¹",
+   "zh": "AIG Lexington中型市场财产险业务（该公司规模大、\n增长快的业务领域）实现¹：",
+   "size": 25,
+   "lh": 1.44
+  },
+  {
+   "font": "sans",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    433,
+    701,
+    826,
+    740
+   ],
+   "en": "Quoted submissions",
+   "zh": "已报价投保申请",
+   "size": 25,
+   "lh": 1.32
+  },
+  {
+   "font": "sans",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    433,
+    812,
+    826,
+    849
+   ],
+   "en": "Time-to-quote",
+   "zh": "报价时间",
+   "size": 25,
+   "lh": 1.32
+  },
+  {
+   "font": "sans",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    433,
+    921,
+    826,
+    955
+   ],
+   "en": "Submissions bound",
+   "zh": "已承保投保申请",
+   "size": 25,
+   "lh": 1.32
+  },
+  {
+   "font": "serif",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    935,
+    515,
+    1580,
+    1015
+   ],
+   "en": "“The way we think about AI and the work we do with partners like Anthropic is simple: it has to create value for clients and colleagues. Every workflow we build should help our colleagues work faster, smarter and more consistently, while improving the experience and outcomes for our clients. That means better speed, sharper underwriting, more responsive claims service, faster turnaround times and greater confidence for the people and businesses we serve.”",
+   "zh": "“我们看待AI以及与Anthropic等合作伙伴开展合作的方式很简单：必须为客户和同事创造价值。我们构建的每一个工作流都应帮助同事更快、更智能、更一致地工作，同时改善客户的体验和成果。这意味着为我们服务的个人和企业带来更快的速度、更精准的核保、响应更及时的理赔服务、更短的周转时间以及更强的信心。”",
+   "size": 32,
+   "lh": 1.3
+  },
+  {
+   "font": "sans",
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 3,
+   "italic": false,
+   "bbox": [
+    955,
+    1060,
+    1500,
+    1095
+   ],
+   "en": "Eric Andersen, President & CEO at AIG",
+   "zh": "Eric Andersen，AIG总裁兼首席执行官",
+   "size": 24,
+   "lh": 1.2
+  },
+  {
+   "font": "sans",
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 3,
+   "italic": false,
+   "bbox": [
+    121,
+    1024,
+    282,
+    1060
+   ],
+   "en": "Background",
+   "zh": "背景",
+   "size": 25,
+   "lh": 1.2
+  },
+  {
+   "font": "serif",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    119,
+    1060,
+    828,
+    1422
+   ],
+   "en": "AIG is a leading global insurance organization that helps businesses and individuals in over 200 countries and jurisdictions protect their assets and manage risks. In 2023, AIG recognized that its underwriting process was slowed by the manual effort of taking in and reviewing data from insurance brokers, clients and third parties across many formats. It didn’t have the resources to review every applicable submission, which it believed represented missed opportunities for growth, so it set out to embed AI at the core of its underwriting business.",
+   "zh": "AIG是一家全球领先的保险机构，帮助200多个国家和司法管辖区的企业和个人保护资产、管理风险。2023年，AIG认识到，其核保流程因需人工接收和审阅来自保险经纪人、客户及第三方的多种格式数据而效率受限。AIG缺乏审阅每一份适用投保申请的资源，并认为这意味着错失增长机会，因此着手将AI嵌入其核保业务的核心。",
+   "size": 27,
+   "lh": 1.34
+  },
+  {
+   "font": "sans",
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 3,
+   "italic": false,
+   "bbox": [
+    119,
+    1450,
+    282,
+    1488
+   ],
+   "en": "Impact",
+   "zh": "成效",
+   "size": 25,
+   "lh": 1.2
+  },
+  {
+   "font": "serif",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    119,
+    1488,
+    828,
+    1814
+   ],
+   "en": "AIG collaborated with Anthropic to build workflows in a highly regulated industry. Beginning with the Claude 2.0 model, the company created Underwriting by AIG Assist with the intent to process and analyze data from every submission received in the lines of business where it is deployed. Underwriters used to spend weeks gathering data before starting a risk summary; now they can begin each review with a curated risk summary and full audit trail generated by Claude.",
+   "zh": "AIG与Anthropic合作，在一个受到高度监管的行业中构建工作流。自Claude 2.0模型起，该公司创建了Underwriting by AIG Assist，旨在处理和分析其所部署业务线收到的每一份投保申请的数据。核保人员过去需要花费数周时间收集数据才能着手撰写风险摘要；现在，他们在开始每次审阅时即可获得由Claude生成的精选风险摘要和完整审计追踪。",
+   "size": 27,
+   "lh": 1.34
+  },
+  {
+   "font": "serif",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    119,
+    1838,
+    828,
+    2056
+   ],
+   "en": "Where deployed, Underwriting by AIG Assist cut submission review time by more than 90% and enabled review of 100% of applicable submissions. In AIG’s Lexington Middle Market Property business, one of the company’s largest businesses in North America, Underwriting by AIG Assist enabled underwriters to review",
+   "zh": "在已部署的业务线中，Underwriting by AIG Assist将投保申请审阅时间缩短了90%以上，并实现了对100%适用投保申请的审阅。在AIG Lexington中型市场财产险业务（该公司在北美最大的业务之一）中，Underwriting by AIG Assist使核保人员审阅的投保申请数量增加了30%以上，",
+   "size": 27,
+   "lh": 1.34
+  },
+  {
+   "font": "serif",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    870,
+    1209,
+    1578,
+    1278
+   ],
+   "en": "over 30% more submissions and quote them 55% faster as of March 31, 2026.",
+   "zh": "报价速度提高了55%（截至2026年3月31日）。",
+   "size": 27,
+   "lh": 1.34
+  },
+  {
+   "font": "serif",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    869,
+    1307,
+    1578,
+    1672
+   ],
+   "en": "Over the last year, AIG has expanded Underwriting by AIG Assist to eight lines of business and is continuing to scale it across the company. The company also extended Claude to its claims organization. In early pilots, Claims by AIG Assist cut the time it takes AIG to respond to clients after a claim is filed from days to hours, and reduced coverage reviews from hours to minutes. Additionally, AIG is exploring providing access to Claude Code to its software engineers, deployed through Claude Enterprise together with the governance controls a regulated insurer requires.",
+   "zh": "过去一年，AIG已将Underwriting by AIG Assist扩展至八条业务线，并正在全公司范围内持续推广。该公司还将Claude扩展至其理赔部门。在早期试点中，Claims by AIG Assist将AIG在索赔提交后回应客户所需的时间从数天缩短至数小时，并将保险责任审查时间从数小时缩短至数分钟。此外，AIG正在探索向其软件工程师提供Claude Code的使用权限，通过Claude Enterprise部署，并配备受监管保险公司所需的治理控制措施。",
+   "size": 27,
+   "lh": 1.34
+  },
+  {
+   "font": "serif",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 4,
+   "italic": false,
+   "bbox": [
+    869,
+    1698,
+    1578,
+    2024
+   ],
+   "en": "Another area of exploration for AIG is enabling teams of purpose-built agents that could amplify what its underwriting teams can do, built and deployed with Anthropic’s help. For example, in one scenario under consideration, an agent takes in submissions and extracts data, another checks risk against underwriting guidelines, a third benchmarks pricing against portfolio targets, and a collaboration agent pulls their work together—with underwriters overseeing every decision.",
+   "zh": "AIG的另一个探索方向是组建由专用智能体构成的团队，这些智能体可能提升其核保团队的工作能力，并在Anthropic的协助下构建和部署。例如，在一个正在考虑的场景中，一个智能体接收投保申请并提取数据，另一个智能体对照核保准则检查风险，第三个智能体对照业务组合目标对定价进行基准比较，再由一个协作智能体汇总各方工作——全程由核保人员监督每一项决策。",
+   "size": 27,
+   "lh": 1.34
+  },
+  {
+   "font": "sans",
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "bg": "auto",
+   "pad": 3,
+   "italic": false,
+   "bbox": [
+    119,
+    2098,
+    306,
+    2129
+   ],
+   "en": "1. As of March 31, 2026",
+   "zh": "1. 截至2026年3月31日",
+   "size": 18,
+   "lh": 1.2
+  }
+ ],
+ "notes": "保留未译/未遮罩：AIG logo；成果表大号数字 8、+30%、-55%、+40%（纯数字，保留原图像素）；人名 Eric Andersen；产品名 Underwriting by AIG Assist、Claims by AIG Assist、Claude、Claude 2.0、Claude Code、Claude Enterprise。“Where deployed…”段跨左右两栏，中文整段翻译后在断栏处拆分为两个block。"
+}

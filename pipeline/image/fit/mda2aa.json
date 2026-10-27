@@ -1,0 +1,144 @@
+{
+ "w": 1872,
+ "h": 840,
+ "blocks": [
+  {
+   "bbox": [
+    400,
+    40,
+    1472,
+    98
+   ],
+   "en": "Rapid growth of enterprise customer base",
+   "zh": "企业客户群快速增长",
+   "font": "sans",
+   "size": 42,
+   "weight": 700,
+   "color": "#141414",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 42,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    540,
+    156,
+    1332,
+    206
+   ],
+   "en": "≥$100K TTM revenue customers",
+   "zh": "过去十二个月贡献收入≥10万美元的客户",
+   "font": "sans",
+   "size": 34,
+   "weight": 500,
+   "color": "#141414",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 34,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    95,
+    760,
+    355,
+    802
+   ],
+   "en": "Dec 31, 2023",
+   "zh": "2023年12月31日",
+   "font": "sans",
+   "size": 28,
+   "weight": 500,
+   "color": "#141414",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    568,
+    760,
+    828,
+    802
+   ],
+   "en": "Dec 31, 2024",
+   "zh": "2024年12月31日",
+   "font": "sans",
+   "size": 28,
+   "weight": 500,
+   "color": "#141414",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1036,
+    760,
+    1296,
+    802
+   ],
+   "en": "Dec 31, 2025",
+   "zh": "2025年12月31日",
+   "font": "sans",
+   "size": 28,
+   "weight": 500,
+   "color": "#141414",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1500,
+    760,
+    1760,
+    802
+   ],
+   "en": "Sept 30, 2026",
+   "zh": "2026年9月30日",
+   "font": "sans",
+   "size": 28,
+   "weight": 500,
+   "color": "#141414",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 28,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+[
+{
+"id": 837,
+"page": 94,
+"src": "War, terrorist attacks, and other acts of political violence, or any significant natural disaster, such as an earthquake, fire, hurricane, tornado, flood, or significant power outage, may disrupt our operations, mobile networks, the internet, data centers, or the operations of our partners or third-party service providers, and the impact of climate change may increase these risks. In particular, our corporate headquarters are located in the San Francisco Bay Area, a region known for seismic activity and increasingly for the threat of fires. In addition, any public health crises, pandemics, political crises, terrorist attacks, war and other political or social instability, other geopolitical developments, or other catastrophic events, whether in the United States or in non-U.S. geographies, may adversely affect our operations or macroeconomic conditions. For example, an act of terrorism, armed conflict, or escalation of geopolitical tensions could result in physical damage to or destruction of data centers and other critical infrastructure, whether owned or operated by us or our third-party providers, as well as disruptions to power, cooling, or network connectivity necessary to operate such facilities. The impact of any of the foregoing or other disruption to us, our partners, or other third parties may result in ⟪P⟫ system interruptions and degradation, reputational harm, delays in our product development, lengthy interruptions in our services, data breaches, malware, and other security or hacking incidents, all of which may adversely affect our business, financial condition, and results of operations. All of the aforementioned risks may be further increased if our disaster recovery plans prove to be inadequate. Further, the insurance we maintain may be insufficient to cover our losses resulting from such business interruptions, and any incidents may result in loss of, or increased costs of, such <s1>insurance</s1>."
+},
+{
+"id": 838,
+"page": 95,
+"src": "If we are unable to ensure that our models, platform, and applications interoperate with a variety of software applications that are developed by others, including our integration partners, we may become less competitive and our business, financial condition, and results of operations may be adversely affected."
+},
+{
+"id": 839,
+"page": 95,
+"src": "Our models, platform, and applications must integrate with a variety of hardware and software platforms, and we need to continuously modify and enhance our models, platform, and applications to adapt to changes in hardware, software, and browser technologies. In particular, we have developed our models, platform, and applications to be able to easily integrate with third-party applications, including the applications of software providers that compete with us as well as our partners, through the interaction of APIs. In general, we rely on the providers of such software systems to allow us access to their APIs to enable these integrations. We are typically subject to standard terms and conditions of such providers, which govern the distribution, operation, and fees of such software systems, and which are subject to change by such providers from time to time. Our business will be harmed if any provider of such software systems:"
+},
+{
+"id": 840,
+"page": 95,
+"src": "discontinues or limits our access to its software or APIs;"
+},
+{
+"id": 841,
+"page": 95,
+"src": "modifies its terms of service or other policies, including fees charged to, or other restrictions on us, or other software developers;"
+},
+{
+"id": 842,
+"page": 95,
+"src": "changes how information is accessed by us or our customers;"
+},
+{
+"id": 843,
+"page": 95,
+"src": "establishes more favorable relationships with one or more of our competitors; or"
+},
+{
+"id": 844,
+"page": 95,
+"src": "develops or otherwise favors its own competitive offerings over our models, platform, and applications."
+},
+{
+"id": 845,
+"page": 95,
+"src": "Further, we depend in part on operating systems, including mobile operating systems such as iOS and Android, and their respective application stores, such as Apple’s App Store and Google’s Play Store, to drive downloads of our Claude app. If such operating systems or application stores limit the availability of our app, make changes that degrade the functionality of our app, increase the cost of using our app, impose terms of use unsatisfactory to us, or modify their search or ratings algorithms in ways that are detrimental to us, or if our competitors’ placement in such mobile operating systems’ application store is more prominent than the placement of our app, our user growth could be adversely affected. Any changes in such operating systems and application stores that degrade the functionality of our app or give preferential treatment to our competitors’ apps could adversely affect our platform’s usage across devices. Some marketplaces have explored changing their policies regarding what content is acceptable within an application. If we are unable to adapt to such changes, this could adversely affect our platform’s access to and usage within those ecosystems. As new mobile devices and mobile platforms are released, there is no guarantee that certain mobile devices will continue to support our platform or effectively roll out updates to our apps. Additionally, in order to deliver a high-quality app, we need to ensure that our models, platform, and applications are designed to work effectively with a range of mobile technologies, systems, networks, and standards. We may not be successful in developing or maintaining relationships with key participants in the mobile industry that enhance users’ experience. If users encounter any difficulty accessing or using our apps on their mobile devices or if we are unable to adapt to changes in popular mobile operating systems, our prospects, business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 846,
+"page": 95,
+"src": "Third-party models, platforms, and applications are constantly evolving, and we may not be able to modify our models, platform, and applications to assure their compatibility with that of other third parties. In addition, some of our competitors may be able to disrupt the operations or compatibility of our models, platform, and applications with their models, platforms, or applications, or exert strong business influence on our ability to, and terms on which we operate our models, platform, and applications. Should any of our competitors modify ⟪P⟫ their products or standards in a manner that degrades the functionality of our models, platform, and applications or gives preferential treatment to competitive models, platforms, or applications, whether to enhance their competitive position or for any other reason, the interoperability of our models, platform, and applications with these products could decrease and our business, financial condition, and results of operations could be adversely affected. Further, if we are not permitted or able to integrate with these and other third-party applications in the future, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 847,
+"page": 96,
+"src": "Many of the risks we face are interconnected and may compound or trigger cascading adverse effects across our business, which could amplify their overall impact."
+},
+{
+"id": 848,
+"page": 96,
+"src": "Our business and operations are subject to numerous risks and uncertainties, as described in this “Risk Factors” section, many of which are interrelated, such that the occurrence of one risk event may exacerbate or trigger additional risk events, and the combined effect may be materially greater than the impact of any individual risk event in isolation. For example, unfavorable developments in intellectual property laws or adverse outcomes in copyright or other litigation could require us to modify, retrain, or limit the capabilities of our models, increasing costs and reducing the performance or competitiveness of our models, platform, and applications, which could in turn harm customer demand, revenue, and our reputation and brand. In addition, constraints on the availability or cost of compute could similarly limit our ability to develop and deploy advanced models, delay product launches, reduce service reliability, and adversely affect our revenue growth, while also affecting customer trust and perception of our offerings. If our revenue growth is limited and we do not have sufficient additional sources of capital, we may be unable to acquire necessary compute or invest in our talent to remain at the technological frontier or to support our customers, or we may face breaches of covenants or defaults under the A&R Credit Agreement and certain of our commercial agreements. If we were to breach covenants or default under the A&R Credit Agreement or certain of our commercial agreements, such an event could trigger cross-defaults, accelerate repayment obligations, restrict our access to capital, and further constrain our operations and growth, potentially magnifying other financial, operational, and reputational risks. Because these and other risks may interact in complex and unpredictable ways, particularly in a fast-moving industry characterized by technological change, evolving regulation, and emerging business models, we may not be able to foresee or effectively manage all potential consequences. If one risk triggers or intensifies others, or if multiple adverse events occur concurrently or in close succession, our prospects, reputation, business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 849,
+"page": 96,
+"src": "Risks Related to Privacy, Cybersecurity, and Intellectual Property"
+},
+{
+"id": 850,
+"page": 96,
+"src": "The application of certain copyright law doctrines and contractual interpretations of open-source licenses to modern AI model training are uncertain."
+},
+{
+"id": 851,
+"page": 96,
+"src": "The application of certain copyright law doctrines and contractual interpretations of open-source licenses to modern AI model training has not been authoritatively resolved by U.S. and non-U.S. courts as of this date. We have a good faith belief that we own or possess all sufficient legal rights and/or defenses to the training data used in or with our AI models, platform, and applications, which is based in part on our belief that our use or acquisition of the training data used in or with our AI models, platform, and applications constitutes “fair use” of such training data under copyright law doctrine. In addition, copyright laws in some jurisdictions outside the United States generally do not recognize fair use, and our reliance on analogous exceptions is subject to evolving conditions and to adverse or unsettled judicial interpretation in those jurisdictions. If a court of law disagrees with our belief that our use or acquisition of such training data constitutes fair use or otherwise concludes that it violates copyright law, for example, by adopting the reasoning in Bartz (as defined below), including without limitation in currently active litigation against us or another company in our industry, our business may be adversely affected. In particular, adverse rulings in litigation involving other AI developers, regardless of the specific facts, data practices, or legal theories at issue in those cases, could establish legal precedents or interpretations of copyright law that apply broadly across the industry and limit our ability to train, develop, or deploy AI models, even if our own data procurement and usage practices differ. Such outcomes could restrict access to certain categories of training data, narrow the scope of available legal defenses, or impose new licensing, compliance, or operational requirements across the AI industry. For example, if we cannot rely on the fair use doctrine to access copyrighted work for training our models, we may be required to pay significant fees to obtain a license to such training data or our ability to further develop our ⟪P⟫ models, platform, and applications and distribute models trained on such data at issue could be adversely affected. In addition, an adverse ruling against us or another company in our industry could result in injunctive relief that restricts our ability to use or distribute models trained on the data at issue or could require us to retrain affected models from scratch at substantial cost. If we are unable to manage the foregoing risks, our business, financial condition, and results of operations could be adversely affected."
+},
+{
+"id": 852,
+"page": 97,
+"src": "We are subject to complex and evolving laws, regulations, and other legal obligations related to privacy and data protection, and any actual or perceived failure to comply with such obligations could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 853,
+"page": 97,
+"src": "We are subject to a range of laws and regulations in the EU, the United States, and other jurisdictions, and other legal obligations relating to privacy, data protection, and the collection, use, transfer, storage, and other processing of data. These laws, regulations, and other legal obligations vary across jurisdictions, and include comprehensive frameworks such as the General Data Protection Regulation 2016/679 (“GDPR”), laws that impose sector-specific obligations, and those that impose specific requirements or restrictions on the handling of particular types of data, such as personal data that is considered sensitive. These obligations are not harmonized, continue to evolve in scope, present technical and operational complexities and challenges, and may conflict or impose overlapping or inconsistent obligations. Further, these laws and regulations, as well as other laws and regulations not originally enacted to address privacy or data protection, continue to evolve as they are applied to new technologies, including AI, and may be interpreted or enforced in ways that are inconsistent, unclear, novel, or subject to significant regulatory discretion. Additionally, plaintiffs, class action counsel, state Attorneys’ General, and other claimants continue to pursue claims against artificial intelligence companies relating to data handling, privacy, and cybersecurity; similar disputes could arise against us and they could take the form of privacy, cybersecurity, breach of contract, tort, or other claims. New or evolving laws, regulations, regulatory interpretations, claims, and novel or inconsistent application of existing laws and regulations to us, or our evolving contractual or other legal obligations, including those that arise as we seek to enter into new markets or product offerings, may require us to modify our models, platform, and applications, policies, and practices, delay or limit the development or deployment of certain features, increase compliance and litigation costs, and result in fines or penalties."
+},
+{
+"id": 854,
+"page": 97,
+"src": "Our compliance obligations and expenditures, and our exposure thereunder, may vary depending on both how customers access and use our models, platform, and applications, including through our first-party offerings or third-party distribution channels, and on the nature of data processed in connection with those offerings. For example, our costs and regulatory exposure may vary based on the demands we receive from individuals, regulators, and other parties seeking to exercise rights under privacy or data protection laws. We may be subject to additional obligations, restrictions, or exposure in connection with the processing of data that is considered sensitive under applicable laws. In connection with the development, deployment, and improvement of our services, including model training, improvement, and inference, we have faced, and may face in the future, operational errors or claims or assertions that our use or processing of data, such as personal, sensitive, or confidential data, is inconsistent with our obligations."
+},
+{
+"id": 855,
+"page": 97,
+"src": "Failure to secure data against risks to its confidentiality, integrity, or availability may result in legal obligations, such as notification obligations to individuals, regulators, or customers, which could result in additional legal and reputational risk."
+},
+{
+"id": 856,
+"page": 97,
+"src": "Any actual or perceived failure or inability by us, our personnel, or third parties acting on our behalf to comply with applicable privacy or data protection requirements, our contractual commitments, or our public statements regarding our data practices could result in investigations, litigation, fines, penalties, or other liability; require us to change our models, platform, and applications, policies, or practices; reduce customer demand or harm our reputation; require us to make public disclosures that could expose us to reputational and legal risks; and otherwise adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 857,
+"page": 97,
+"src": "We process personal and sensitive data for AI safety, and any actual or perceived failure to comply with the legal and regulatory obligations applicable to such processing could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 858,
+"page": 97,
+"src": "Our commitment to AI safety requires us in some cases to access, collect, and process personal and sensitive data. While our approach and mechanisms relating to handling personal and sensitive data are designed to ⟪P⟫ improve AI safety, they also subject us to compliance with evolving industry practices, laws and regulations, and increased risks related to the processing of sensitive data, such as increased risks of harm or litigation if we experience a security incident or unauthorized access to or processing of data. Further, laws and regulations not originally enacted to address AI safety are being applied to AI safety and may be increasingly interpreted or enforced in ways that are inconsistent, unclear, novel, or subject to significant regulatory discretion. Any actual or perceived failure to comply with AI safety requirements or our processing of personal or sensitive data for AI safety, or any actual or perceived security incident involving such data, could result in investigations, litigation, fines, penalties, or other liability; require us to change our policies or practices; reduce customer demand or harm our reputation; require us to make public disclosures that could expose us to reputational and legal risks; and otherwise adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 859,
+"page": 98,
+"src": "Any security breaches or other incidents, including those that affect our networks, systems, or data, or the networks, systems, or data of our service providers, suppliers, or customers, could adversely affect our business, financial condition, and results of operations."
+},
+{
+"id": 860,
+"page": 98,
+"src": "We store, handle, and otherwise process confidential, proprietary, and personal information, and our customers use our models, platform, and applications to process similarly sensitive information. We experience security risks, unintended exposure of or access to data, cyberattacks, and other attempts to gain unauthorized access to our information, sites, networks, systems, models, platform, and applications. <s1>These have resulted in, and may in the future result in, breaches</s1> of our security measures or those of our third-party service providers; unauthorized access to our sites, networks, systems, and accounts; unauthorized access to, and misappropriation of, personal, confidential, or proprietary information belonging to us, our customers, or others; viruses, worms, spyware, or other malware being served from our models, platform, and applications, networks, or systems; deletion or modification of content; the display of unauthorized content on our models, platform, and applications; interruption, disruption, or malfunction of operations; and other risks."
+},
+{
+"id": 861,
+"page": 98,
+"src": "<s1>We have in the past faced and in the future may face risks of phishing schemes and other cyberattacks,</s1> including by nation-states and state-sponsored actors, that continue to evolve in sophistication and volume, and may inherently be difficult to detect. Our proprietary model weights, corporate and financial data, and other core intellectual property represent particularly high-value targets for state-sponsored espionage and theft, and security researchers have identified frontier AI companies as priority targets for non-U.S. intelligence services. The efforts of such state-sponsored actors to <s1>target us will likely increase</s1> over time, especially as we develop models with next-generation capabilities, and they may specifically target models which have not, or have not yet, been released to the general public. For example, in light of its advanced cyber vulnerability discovery capabilities, state-sponsored actors may conduct cyberattacks specifically targeting Mythos."
+},
+{
+"id": 862,
+"page": 98,
+"src": "Our security capabilities continue to evolve, and certain aspects of our security program may not be sufficient to fully address the most sophisticated malicious actors, including well-resourced nation-state or state-sponsored groups, especially as those groups develop or obtain more powerful technology, which may include AI technology with offensive capabilities similar to those displayed by Mythos. While we are actively investing in and enhancing our security infrastructure and controls, we have operated in the past, and may in the future operate, for periods of time with known limitations or gaps in our defenses as we continue to mature our security posture, and no information security program can be expected to prevent all possible incidents. There can be no assurances that we will be able to prevent or adequately detect and defend against all cyberattacks or other cybersecurity incidents affecting our systems, including incidents caused by nation-state and state-sponsored actors. An unauthorized exfiltration of our model weights could enable adversaries to bypass significant research investment, eliminate key competitive advantages, and potentially raise national security concerns if such technology is acquired by malicious actors. Further, if our model weights were obtained by unauthorized actors, such actors may be able to deploy such models outside of our usage policies, safety mechanisms, or monitoring frameworks, which could enable harmful or misuse scenarios that our safeguards are designed to prevent and could subject us to regulatory, reputational, or public scrutiny for having developed such capabilities."
+},
+{
+"id": 863,
+"page": 98,
+"src": "We have faced and expect to face insider threat risks and vulnerabilities related to hiring processes, identity verification, remote work environments, and compromised devices that could enable unauthorized access to sensitive systems or information. We have been and expect that we will continue to be targeted by individuals seeking employment under false identities, or with ulterior or malicious motives for seeking employment with us and the third parties on which we rely. We also face the risk that employees, contractors, or other personnel ⟪P⟫ with authorized access to our systems, model weights, or other sensitive information may be compromised after joining us, including due to efforts by state-sponsored actors, competitors, or others to recruit, bribe, coerce, or otherwise induce such personnel, or to compromise their credentials or devices, in order to misappropriate sensitive information, enable unauthorized access, or introduce vulnerabilities into our systems, models, or products. Because personnel with authorized access to our model weights and other core intellectual property are particularly attractive targets, and because our remote and distributed work environment and our reliance on third-party vendors for certain key processes may limit our visibility into such conduct, we may be unable to prevent or timely detect these insider threats. In addition, in certain jurisdictions in which we operate or in which our vendors or the operators of facilities hosting our infrastructure are located, such personnel, vendors, or operators may be legally compelled to cooperate with government authorities, including intelligence and security agencies, in ways contrary to our interests, such as by providing access to our systems, data, or model weights. The laws of those jurisdictions may prohibit the affected parties from notifying us of such demands and may afford us limited or no ability to challenge them, and because such cooperation may be lawful where it occurs and involves personnel acting within their authorized access, our insider-threat and other security controls may not detect it."
+},
+{
+"id": 864,
+"page": 99,
+"src": "We have also seen, and expect to continue to see, industry-wide software supply chain vulnerabilities and attacks, which could affect our or third parties’ systems, or the security of our models, platform, and applications. Geopolitical tensions or armed conflicts around the world may increase these risks. As a result, we may be unable to prevent or timely detect all attempts to access or exfiltrate sensitive information, including by actors with substantial technical, financial, or geopolitical resources."
+},
+{
+"id": 865,
+"page": 99,
+"src": "As we continue to develop and deploy new features, including those incorporating AI, our systems are exposed to additional or evolving security risks, including those arising from emerging or imperfectly understood AI-specific threat vectors. Such AI-specific threats include prompt injection attacks that manipulate model behavior through malicious inputs, attempts to replicate or reverse engineer our proprietary models through systematic API queries, adversarial inputs designed to cause model failures or misclassifications, malicious corruption of training data that could compromise model integrity, and vulnerabilities in continuous integration and deployment pipelines that could allow insiders or other actors to inject malicious code that is subsequently propagated or amplified through AI-assisted development workflows. Such attacks may be difficult to detect, may not be addressed by traditional cybersecurity defenses, and may require specialized expertise, techniques, and infrastructure to mitigate. Further, features that rely on AI may be particularly susceptible to unanticipated vulnerabilities as both our understanding and the broader market’s understanding of AI-related security risks and mitigation techniques continue to develop. Our efforts to mitigate the foregoing risks may result in false positives and our mistakenly limiting or blocking certain users from accessing our technology, which could result in potential litigation or regulatory action."
+},
+{
+"id": 866,
+"page": 99,
+"src": "In addition, our agentic offerings interact with external tools, APIs, databases, code repositories, and other third-party systems, creating cybersecurity attack surfaces that are distinct from those applicable to traditional AI models. An adversary could manipulate the content of an external data source, API response, document, or web page processed by an agent to cause the agent to take harmful or unauthorized actions based on that manipulated input. An attacker could also attempt to compromise an active agent session and redirect the agent to perform malicious actions using the customer’s authenticated credentials and permissions. Because our agentic offerings are designed to take autonomous actions with real-world consequences, including executing code, modifying files, sending communications, and completing transactions, a successful exploitation of these agentic attack surfaces could result in data exfiltration, unauthorized transactions, code injection, or other adverse effects, potentially across multiple customer deployments simultaneously. Traditional cybersecurity defenses, including firewalls, input validation, and access controls, may not be fully effective against these novel threat vectors, and the security community’s understanding of agentic-specific attack surfaces is still developing."
+},
+{
+"id": 867,
+"page": 99,
+"src": "We have in the past discovered, and may in the future discover, errors, vulnerabilities, or other defects, such as hallucinations, in our models, platform, and applications only after deployment, including in connection with the development of new features, integrations, or capabilities. Such issues have resulted and may in the future result in service disruptions, degraded performance, unintended or harmful outputs, or the unauthorized disclosure of personal or proprietary information, including through security incidents that impact the networks, systems, and data of our customers. In addition, incidents impacting our customers may be caused by ⟪P⟫ customer misconfiguration or misuse, or by inadequate access controls or other security practices by our customers. Such incidents, even if caused by customer misconfigurations or misuse, or by a customer’s lack of adequate security controls, may impact our reputation or the reputation of our models, platform, and applications, and may subject us to liability exposure, disruption of commercial relationships, or other damage."
+},
+{
+"id": 868,
+"page": 100,
+"src": "Cyberattacks, including cyberattacks directed at our networks, our customers’ networks, or the networks of third parties with which we have relationships, have been, and may in the future continue to be, amplified through the use of AI, including our models, platform, and applications. Such capabilities may be used to automate or scale attacks, impersonate employees or members of senior management, or otherwise gain unauthorized access to our systems or those of our customers, partners, or vendors."
+},
+{
+"id": 869,
+"page": 100,
+"src": "Failures in our internal systems or controls, security breaches, failures to comply with our privacy or data protection commitments, or other incidents, whether resulting from malicious activity, human error, or system limitations, could adversely affect our reputation, brand, and business and impair our ability to attract and retain customers. Our offices and the data centers that host our infrastructure, many of which are operated by third parties, are also exposed to physical threats as well as failures by the operators of those facilities. A physical intrusion could damage equipment, interrupt our services, or provide a path to our systems and data, including our model weights, that bypasses our network defenses."
+}
+]
