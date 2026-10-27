@@ -17,7 +17,7 @@
       "2026-10-26T16:16:16Z"
     ],
     "captured_at_basis": "由维护者 Mac 上浏览器另存文件的修改时间推断（图片 16:11:47 起，PDF 16:12:54，HTML 16:16:15，UTC）；HTML 首行含 'saved from url' 注释，与 EDGAR 地址一致",
-    "capture_notes": "HTML 为浏览器“网页，完整”另存，保存时“沉浸式翻译”扩展处于激活状态，文件内含其注入的样式与属性（imt-*）；流水线 clean.py 会将其清除。PDF 为同一页面打印输出，仅作版面参考，未入库（见 files.pdf）。",
+    "capture_notes": "HTML 为浏览器“网页，完整”另存，保存时“沉浸式翻译”扩展处于激活状态，文件内含其注入的样式与属性（imt-*）；流水线 clean.py 会将其清除。PDF 为同一页面打印输出，仅作版面参考，未入库，压缩版作为 v1.0.0 Release 附件（见 files.pdf）。",
     "files": {
       "html": {
         "path": "source/Anthropic, PBC - S-1 (Q2).html",
@@ -26,10 +26,21 @@
       },
       "pdf": {
         "path": null,
-        "sha256": "71dda160876e76fb931fc515aa9e8904e6a97c157daf85c9f71f878a6c300541",
         "stored_in_repo": false,
-        "size_bytes": 169064083,
-        "note": "浏览器打印的 PDF（169MB）超过 GitHub 单文件 100MB 上限，未入库；原件在维护者 Mac ~/Downloads/Anthropic, PBC - S-1 (Q2).pdf，可用 sha256 校验"
+        "original": {
+          "size_bytes": 169064083,
+          "sha256": "71dda160876e76fb931fc515aa9e8904e6a97c157daf85c9f71f878a6c300541",
+          "location": "维护者 Mac ~/Downloads/Anthropic, PBC - S-1 (Q2).pdf（超过 GitHub 单文件上限，未上传）"
+        },
+        "release_asset": {
+          "url": "https://github.com/anyingiit/anthropic-s1-zh/releases/download/v1.0.0/anthropic-s1-source-0001628280-26-067168.pdf",
+          "release": "v1.0.0",
+          "size_bytes": 13704179,
+          "sha256": "9dc1677e3d3459fd669ae53b10d6a1a6ce63e518ec46956a9ab73fd34f3eed89",
+          "pages": 289,
+          "compression": "Ghostscript pdfwrite, CompatibilityLevel=1.6, PDFSETTINGS=/ebook"
+        },
+        "note": "浏览器打印的版面参考 PDF；Release 附件为压缩版（页数与文字不变，图片降采样）"
       },
       "assets_dir": "source/Anthropic, PBC - S-1 (Q2)_files/",
       "checksums": "source/SHA256SUMS"

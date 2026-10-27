@@ -22,7 +22,7 @@ Anthropic, PBC 于 2026-10-26 向美国证券交易委员会（SEC）递交的 F
 ## 目录结构
 
 ```
-source/        原文存档（只读）：HTML、图片资源 _files/、SHA256SUMS（PDF 太大未入库，见 metadata.json）
+source/        原文存档（只读）：HTML、图片资源 _files/、SHA256SUMS（PDF 太大未入库，压缩版见下）
 translation/   发布版译文
   Anthropic S-1 中文译文.html   与原文版式一致的译文（文字可复制，图片上叠加中文文字层）
   Anthropic S-1 中文译文.md     Markdown 版
@@ -39,6 +39,8 @@ pipeline/      重建译文所需的全部脚本、提示词与中间数据（�
 - 纯文本版：`translation/Anthropic S-1 中文译文.md`。
 
 ## 获取
+
+原文版面参考 PDF 的压缩版（13.7MB，289 页）作为 [v1.0.0 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/tag/v1.0.0) 附件提供：[下载](https://github.com/anyingiit/anthropic-s1-zh/releases/download/v1.0.0/anthropic-s1-source-0001628280-26-067168.pdf)。169MB 原件超过 GitHub 上限，留在维护者本机，校验和见 `metadata.json`。
 
 ```bash
 git clone https://github.com/anyingiit/anthropic-s1-zh.git
