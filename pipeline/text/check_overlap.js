@@ -11,7 +11,8 @@ const opt = k => { const i = args.indexOf(k); return i >= 0 ? args.splice(i, 2)[
 const spacing = opt('--spacing'), fonts = opt('--fonts'), file = args[0];
 
 (async () => {
-  const b = await chromium.launch();
+  // 关掉字体微调：Linux 默认把字宽取整，与 Mac 不同
+  const b = await chromium.launch({ args: ['--font-render-hinting=none'] });
   const p = await b.newPage({ viewport: { width: 1000, height: 1000 } });
   await p.goto('file://' + path.resolve(file), { waitUntil: 'load', timeout: 300000 });
   if (spacing) await p.addStyleTag({ content: `div.zh{letter-spacing:${spacing}}` });
