@@ -20,6 +20,7 @@
 | 版式修正 | `fix_layout.py` | v1.1.0 起：修复正文误上移、段落拆块、对齐、宽度、页眉居中等（审校清单 L1–L10 及同类），MD 去除伪上标；逐项日志写入 `layout_changes.tsv` |
 | 定点修正 | `postfix.py` | v1.1.0 起：处理不属于翻译单元的原文残留（Item 13–17 标题、表头“($)”“$15.0”）及 MD 缺失标题，每条校验命中次数 |
 | 校验 | `check.py batches/bNNN.json tr/bNNN.json` | 检查标记、`{{BLANK}}`、`⟪P⟫` 是否完整 |
+| 重叠检查 | `check_overlap.js 译文.html --spacing 0.02em --fonts fonts.css` | v1.1.1 起：浏览器渲染后找文字块互相压住的地方；`--spacing` 模拟比测量时略宽的字体（Mac 字体），发版前应为 0 处。本机没有 Georgia 时用 `--fonts` 注入（微软核心字体 `georgi32.exe` 用 cabextract 解出 TTF，写成 `@font-face{font-family:'Georgia'…}`） |
 
 `glossary/` 下 `GLOSSARY.md` 为定稿术语表（与 `translation/术语表.md` 相同），其余为三方草稿与冲突裁决记录。
 `next.py`、`sync.py`、`queue.json` 是当初调度并行代理用的队列工具。

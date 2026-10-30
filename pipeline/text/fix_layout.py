@@ -25,6 +25,9 @@ fix_layout.py -- 修复译文 HTML 的版式问题 L1-L10（及 G2 版式部分�
   L9   第 1 页封面三处小注 → 单元格内居中
   N1   (新增) 第 301 页脚注号"(10)"被并入正文 → 还原为 72pt 的脚注号 + 90pt 起的正文
   N2   (新增) 第 361-411 页"合并财务报表附注（续）"页眉偏左约 54pt → 整页居中
+  N4   (v1.1.1) 第 1 页"抄送"三栏：未翻译的人名地址被合并成一段自动折行（如"Scott Booth Anthropic, PBC"），
+       段宽恰好等于原文字宽，Mac 上 Georgia 稍宽就多折一行压住下一行 → 按原文逐行拆回，与同栏其他行一样居中
+  N5   (v1.1.1) 第 2 页标题"Anthropic, PBC"框宽恰好等于原文字宽，字体稍宽时"PBC"折到下一行 → nowrap（原文为单行 pre）
   N3   (新增, 需 --extra-centered-headers) 表头两行居中单元格译成单行后偏离居中 → 单元格内居中
   MD   (新增, 需 --md) zh.md 中由同一根因产生的 <sup>正文</sup>、空 <sup></sup>、G2 的 <br> 拆行
 """
@@ -385,6 +388,60 @@ def fix_N2(pg, page):
             sset(z, left='0.00pt', width=W, text_indent='0.00pt', text_align='center', text_align_last='center')
             log(pg, 'N2', z, 'running header centred')
 
+def _norm(t):
+    return re.sub(r'\s+', ' ', t.replace('\xa0', ' ')).strip()
+
+def fix_N4(pg, page, srcpage):
+    """cover page "cc" table (p.1): untranslated names/addresses that were merged into one wrapping
+    paragraph (e.g. "Scott Booth Anthropic, PBC") -> one line per source line again, centred like the
+    other lines of the column.  The merged paragraph is sized to the source text width, so a font only a
+    hair wider (Georgia on macOS) wraps one more line and runs into the next row."""
+    if pg != 1:
+        return
+    idx = src_index(srcpage)
+    for z in [e for e in page.iter('div') if is_zh(e) and in_td(e)]:
+        line = z.getparent()
+        c = idx.get(sig(line, page))
+        if not c:
+            continue
+        t = _norm(z.text_content())
+        src_lines, e = [], c[0]
+        while e is not None and len(' '.join(_norm(x.text_content()) for x in src_lines)) < len(t):
+            src_lines.append(e)
+            e = e.getnext()
+        texts = [_norm(''.join(f.text_content() for f in text_fonts(l))) for l in src_lines]
+        if len(src_lines) < 2 or ' '.join(texts) != t:
+            continue
+        cell = line.getparent()
+        ref = next(x for x in cell.iter('div') if is_zh(x) and sget(x, 'text-indent') == '0.00pt'
+                   and sget(x, 'text-align') == 'center')
+        prev = line
+        for i, (sl, txt) in enumerate(zip(src_lines, texts)):
+            nl = line if i == 0 else lxml.html.Element('div')
+            if i:
+                nl.set('style', line.get('style'))
+                sset(nl, top=sget(sl, 'top'))
+                prev.addnext(nl)
+                nz = lxml.html.Element('div'); nz.set('class', 'zh'); nl.append(nz)
+            else:
+                nz = z
+                for k in list(nz):
+                    nz.remove(k)
+            nz.set('style', ref.get('style'))
+            nz.text = txt
+            prev = nl
+        log(pg, 'N4', z, f'merged paragraph "{t}" -> {len(texts)} centred lines as in source')
+
+def fix_N5(pg, page):
+    """p.2 prospectus title "Anthropic, PBC": the box is exactly the measured source width, so a slightly
+    wider Helvetica wraps "PBC" onto the first body line.  The source line is white-space:pre -> nowrap."""
+    if pg != 2:
+        return
+    for z in page.iter('div'):
+        if is_zh(z) and z.text_content() == 'Anthropic, PBC' and sget(z, 'font-size') == '16pt' and in_td(z):
+            sset(z, white_space='nowrap')
+            log(pg, 'N5', z, 'title white-space:normal -> nowrap (source is a single pre line)')
+
 # N3 targets: (page, exact text of div.zh, occurrence on page) -- table header cells whose source is a
 # two-line centred header and whose single-line translation is now off-centre by >=3pt (measured by rendering).
 N3_TARGETS = [
@@ -484,6 +541,7 @@ def main():
         fix_G2(n, p, not a.no_g2_text)
         fix_L2_L3_L5(n, p, srcpages[n - 1])
         fix_L6(n, p); fix_L8(n, p); fix_L9(n, p); fix_N1(n, p); fix_N2(n, p)
+        fix_N4(n, p, srcpages[n - 1]); fix_N5(n, p)
         if a.extra_centered_headers:
             fix_N3(n, p)
 
