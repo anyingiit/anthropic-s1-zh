@@ -27,7 +27,10 @@ const FACES = [
 // 译文里有、固定字体子集里没有的汉字：这些字会退回系统字体，结果就又取决于机器了
 function missingChars(html) {
   const have = new Set(fs.readFileSync(path.join(FONTS, 'noto-cjk/chars.txt'), 'utf8'));
-  const text = html.replace(/data:[^"') ]+/g, '').replace(/<[^>]+>/g, '').replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, '');
+  // 数字字符引用（&#20159; 等）先换回字符，否则用引用写出的新字查不到
+  const text = html.replace(/data:[^"') ]+/g, '').replace(/<[^>]+>/g, '')
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d)).replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&[a-z]+;/gi, '');
   return [...new Set(text)].filter(c => /[⺀-鿿＀-￯　-〿]/.test(c) && !have.has(c));
 }
 
@@ -58,6 +61,22 @@ async function findOverlaps(file, { browser = 'chromium', spacings = ['0', '0.02
     await page.addStyleTag({ content: (systemFonts ? '' : FACES) + 'div.zh{letter-spacing:var(--check-spacing,0)}' +
       // 每页设了 content-visibility:auto，屏幕外的页不排版、量不到，检查时全部排出来
       "[style*='content-visibility']{content-visibility:visible!important}" });
+    // 有些文字块的字体只写了 Georgia, serif，里面却有汉字（如“150亿”）：这些汉字会退回机器上的宋体类字体。
+    // 检查时给这类字体列表末尾补上固定的中文字体（serif 补宋体类，其余补黑体类），和 Mac 上的退回方式一致
+    if (!systemFonts) {
+      const left = await page.evaluate(() => {
+        const CJK = /songti|stsong|noto|source han|simsun|pingfang|hiragino|yahei/i, HAN = /[\u2e80-\u9fff\uff00-\uffef\u3000-\u303f]/;
+        const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        const els = new Set();
+        for (let n; (n = w.nextNode());) if (HAN.test(n.data)) els.add(n.parentElement);
+        for (const el of els) {
+          const f = getComputedStyle(el).fontFamily;
+          if (!CJK.test(f)) el.style.fontFamily = f + (/\bserif\s*$/.test(f) && !/sans-serif\s*$/.test(f) ? ", 'Noto Serif CJK SC'" : ", 'Noto Sans CJK SC'");
+        }
+        return [...els].filter((el) => !CJK.test(getComputedStyle(el).fontFamily)).length;
+      });
+      if (left) throw new Error(`${left} 处汉字没有固定的中文字体`);
+    }
     // 先把所有替换字体都加载完，避免量到系统字体的字宽
     const failed = await page.evaluate(async () => {
       await Promise.allSettled([...document.fonts].map(f => f.load()));
