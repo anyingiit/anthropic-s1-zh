@@ -7,6 +7,17 @@
 ### 新增
 - 原文 PDF 压缩版（13.7MB）作为 v1.0.0 Release 附件，`metadata.json` 与 README 记录下载地址和校验和。
 
+## [1.1.1] - 2026-10-30
+
+只改版式（HTML），译文文字与 MD 不变。
+
+### 修正
+- 第 1 页“抄送”三栏：未翻译的人名、地址被合并成一段自动折行，段宽恰好等于原文字宽。Mac 上的 Georgia 比测量时略宽，“Scott Booth Anthropic, PBC”多折一行，“PBC”压在“548 Market Street”上；左栏电话号码折成“493-”“9300”两行。改为按原文逐行排列，与同栏其他行一样居中（6 处，`fix_layout.py` N4）。
+- 第 2 页招股说明书标题“Anthropic, PBC”框宽恰好等于原文字宽，字体稍宽时“PBC”会折到正文第一行上；改为不折行，与原文单行一致（N5）。
+
+### 新增
+- `pipeline/text/check_overlap.js`：在浏览器里渲染译文 HTML，找出不同文字块的行互相压住的地方；可加大字距模拟比测量时更宽的字体（`--spacing 0.02em`），找出“恰好卡边、换台电脑就重叠”的位置。v1.1.0 在 0.02em 下有 3 处（即上面两项），v1.1.1 在 0.03em 下为 0。
+
 ## [1.1.0] - 2026-10-27
 
 依据外部审校问题清单（6 一般 + 24 轻微 + 10 版式 + 4 待判断）逐条核实后修订，处理结果见 [`docs/v1.1.0/译文问题清单（处理结果）.md`](docs/v1.1.0/译文问题清单（处理结果）.md)。原文不变（提交号 0001628280-26-067168），页码标记仍为 421 个。
@@ -43,6 +54,7 @@
 - 41 张含文字的图片完成中文化（初译、一审、终审），HTML 版为可复制的叠加文字层，MD 版为渲染图。
 - 术语表 v1.0.0（约 2,300 条）。
 
-[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.0...HEAD
+[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/anyingiit/anthropic-s1-zh/releases/tag/v1.0.0

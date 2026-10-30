@@ -47,15 +47,15 @@
     }
   },
   "translation": {
-    "version": "1.1.0",
-    "released": "2026-10-27",
+    "version": "1.1.1",
+    "released": "2026-10-30",
     "language": "zh-Hans",
     "based_on_source_accession": "0001628280-26-067168",
     "official": false,
     "files": {
       "html": {
         "path": "translation/Anthropic S-1 中文译文.html",
-        "sha256": "9ca4999aba6b72a777e2894b9e4bba516f57a01c685add016afda0186700f46c",
+        "sha256": "5abaa2f7f8c03f06c7b2df98fcfc2c861bf59dc539fca0bbbab2599f57af1e22",
         "note": "保留原版绝对定位排版；图片引用 ../source/…_files/，并叠加可复制的中文文字层"
       },
       "markdown": {
@@ -75,7 +75,8 @@
         "text_rules": 69,
         "strings_changed": 71,
         "layout_changes": 190
-      }
+      },
+      "layout_changes_v1_1_1": 7
     },
     "process": "文本：每批初译 → 一审（rev1）→ 终审（rev2）→ 全文术语一致性检查（consist）；图片：初译 → 一审 → 终审。均由多个 AI 代理完成，未经人工逐句校对。",
     "review_records": "docs/审校记录/；v1.1.0 外部审校处理结果见 docs/v1.1.0/",
@@ -84,6 +85,11 @@
         "version": "1.0.0",
         "released": "2026-10-26",
         "git_commit": "795795b"
+      },
+      {
+        "version": "1.1.0",
+        "released": "2026-10-27",
+        "git_commit": "ea84712"
       }
     ]
   },
@@ -97,6 +103,6 @@
   "translator": "Claude（Anthropic）多代理流水线；维护者 winshyon（GitHub @anyingiit）",
   "build": {
     "script": "pipeline/build.sh",
-    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 均于 2026-10-27 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
+    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 于 2026-10-27、v1.1.1 于 2026-10-30 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
   }
 }
