@@ -1,0 +1,213 @@
+{
+ "w": 1872,
+ "h": 1212,
+ "blocks": [
+  {
+   "bbox": [
+    0,
+    2,
+    1210,
+    50
+   ],
+   "en": "Fastest enterprise adoption of any technology in history",
+   "zh": "有史以来所有技术中最快的企业采用",
+   "font": "sans",
+   "size": 40,
+   "weight": 700,
+   "color": "#101010",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 40,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    0,
+    90,
+    330,
+    128
+   ],
+   "en": "Revenue over time",
+   "zh": "收入走势",
+   "font": "sans",
+   "size": 30,
+   "weight": 500,
+   "color": "#101010",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 30,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1605,
+    130,
+    1872,
+    192
+   ],
+   "en": "$17.0B",
+   "zh": "170亿美元",
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "color": "#d97757",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 4,
+   "italic": false,
+   "size_fit": 46,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    1605,
+    200,
+    1872,
+    232
+   ],
+   "en": "Q3’26 Revenue",
+   "zh": "2026年第三季度收入",
+   "font": "sans",
+   "size": 24,
+   "weight": 700,
+   "color": "#22211d",
+   "align": "center",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 24,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    990,
+    964,
+    1270,
+    992
+   ],
+   "en": "Claude Code GA",
+   "zh": "Claude Code正式发布",
+   "font": "sans",
+   "size": 23,
+   "weight": 400,
+   "color": "#25241f",
+   "align": "right",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 23,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    0,
+    1053,
+    150,
+    1118
+   ],
+   "en": "Commercial launch",
+   "zh": "商业化\n发布",
+   "font": "sans",
+   "size": 23,
+   "weight": 700,
+   "color": "#101010",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.38,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 23,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    590,
+    1053,
+    778,
+    1118
+   ],
+   "en": "Claude Enterprise plan",
+   "zh": "Claude\nEnterprise方案",
+   "font": "sans",
+   "size": 23,
+   "weight": 400,
+   "color": "#232321",
+   "align": "center",
+   "valign": "top",
+   "lh": 1.38,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 23,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    800,
+    1053,
+    970,
+    1118
+   ],
+   "en": "Model Context Protocol",
+   "zh": "模型上下文\n协议",
+   "font": "sans",
+   "size": 23,
+   "weight": 400,
+   "color": "#242422",
+   "align": "center",
+   "valign": "top",
+   "lh": 1.38,
+   "bg": "#ffffff",
+   "pad": 3,
+   "italic": false,
+   "size_fit": 23,
+   "shrunk": false,
+   "overflow": false
+  },
+  {
+   "bbox": [
+    0,
+    1186,
+    170,
+    1212
+   ],
+   "en": "March 2023",
+   "zh": "2023年3月",
+   "font": "sans",
+   "size": 23,
+   "weight": 400,
+   "color": "#101010",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.1,
+   "bg": "#ffffff",
+   "pad": 2,
+   "italic": false,
+   "size_fit": 23,
+   "shrunk": false,
+   "overflow": false
+  }
+ ]
+}

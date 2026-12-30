@@ -8,7 +8,7 @@ fix_layout.py -- 修复译文 HTML 的版式问题 L1-L10（及 G2 版式部分�
 
 - 不修改输入文件；只输出新文件。
 - 按页用 lxml 解析并修改，只把"有改动的页"重新序列化后拼回原始文本；
-  已验证 lxml 对本文件 421 页逐页往返序列化与原文逐字节一致，所以未改动的页、以及页外的所有字节保持原样。
+  已验证 lxml 对本文件（v1 421 页、v2.0.0 429 页）逐页往返序列化与原文逐字节一致，所以未改动的页、以及页外的所有字节保持原样。
 - 每处改动都写入 --log（页码、问题编号、元素、改动前后），供核对。
 
 修复项（默认全部执行，括号内为清单编号）:
@@ -28,6 +28,7 @@ fix_layout.py -- 修复译文 HTML 的版式问题 L1-L10（及 G2 版式部分�
   N4   (v1.1.1) 第 1 页"抄送"三栏：未翻译的人名地址被合并成一段自动折行（如"Scott Booth Anthropic, PBC"），
        段宽恰好等于原文字宽，Mac 上 Georgia 稍宽就多折一行压住下一行 → 按原文逐行拆回，与同栏其他行一样居中
   N5   (v1.1.1) 第 2 页标题"Anthropic, PBC"框宽恰好等于原文字宽，字体稍宽时"PBC"折到下一行 → nowrap（原文为单行 pre）
+  N6   (v2.0.0) 表格中未翻译、与原文单行完全相同的英文（如 424B4 封面承销商名单）→ nowrap，避免字体稍宽时折行压住下一行
   N3   (新增, 需 --extra-centered-headers) 表头两行居中单元格译成单行后偏离居中 → 单元格内居中
   MD   (新增, 需 --md) zh.md 中由同一根因产生的 <sup>正文</sup>、空 <sup></sup>、G2 的 <br> 拆行
 """
@@ -167,7 +168,8 @@ GREY_DOT_STYLE = "font-family:'Times New Roman', serif;color:#b4b4b4"
 
 def fix_L4_L10(pg, page):
     """lock-up table (pp.318-319): text black, only leader dots grey + Times New Roman."""
-    if pg not in (318, 319):
+    # v2.0.0：不再按页码（v1 为 318–319），改为只处理含浅灰译文单元格的页
+    if not any(is_zh(e) and in_td(e) and sget(e, 'color') == '#b4b4b4' for e in page.iter('div')):
         return
     for z in [e for e in page.iter('div') if is_zh(e) and in_td(e)]:
         if sget(z, 'color') == '#b4b4b4':
@@ -201,9 +203,8 @@ def fix_L4_L10(pg, page):
                     log(pg, 'L10', sp, 'leader dots font-family -> Times New Roman')
 
 def fix_G2(pg, page, g2_text=True):
-    """merge the 3 per-line divs of the FY26 (p318) / Q2 (p319) earnings-release cell into one."""
-    if pg not in (318, 319):
-        return
+    """merge the 3 per-line divs of the FY26 (p318) / Q2 (p319) earnings-release cell into one.
+    v2.0.0: no page gate (424B4 cells are already single divs, so this is a no-op there)."""
     for td in page.iter('td'):
         zs = [e for e in td.iter('div') if is_zh(e)]
         if len(zs) != 3 or not zs[0].text_content().startswith('紧随我们公开发布'):
@@ -330,17 +331,13 @@ def fix_L2_L3_L5(pg, page, srcpage):
                 log(pg, 'L5', z, f'width {before} -> {STD[fsz][2] - l:.2f}pt')
 
 def fix_L6(pg, page):
-    if pg != 33:
-        return
-    for z in page.iter('div'):
+    for z in page.iter('div'):   # v1: p.33; v2.0.0: located by text
         if is_zh(z) and z.text_content() == '合并财务及其他数据概要' and sget(z, 'text-align') == 'center':
             sset(z, left='72.00pt', width='468.00pt', text_align='left', text_align_last='left')
             log(pg, 'L6', z, 'chapter heading centre -> left 72pt')
 
 def fix_L8(pg, page):
-    if pg != 180:
-        return
-    for z in page.iter('div'):
+    for z in page.iter('div'):   # v1: p.180; v2.0.0: located by text
         if is_zh(z) and z.text_content() == '合计(4)(5)' and sget(z, 'font-size') == '6.175pt':
             sp = z[0]
             tail = sp.tail
@@ -353,18 +350,14 @@ def fix_L8(pg, page):
             log(pg, 'L8', z, 'base font 6.175 -> 9.5pt; (4)(5) wrapped as superscript span')
 
 def fix_L9(pg, page):
-    if pg != 1:
-        return
-    for z in page.iter('div'):
+    for z in page.iter('div'):   # v1: p.1 (S-1 cover; absent from the 424B4)
         if is_zh(z) and in_td(z) and z.text_content() in ('（注册成立或组织所在州或其他司法管辖区）', '（主要标准行业分类代码）', '（美国国税局雇主识别号）'):
             W = sget(z.getparent(), 'width')
             sset(z, left='0.00pt', width=W, text_indent='0.00pt', text_align='center', text_align_last='center')
             log(pg, 'L9', z, f'cover note -> centred in {W} cell')
 
 def fix_N1(pg, page):
-    if pg != 301:
-        return
-    for z in page.iter('div'):
+    for z in page.iter('div'):   # v1: p.301; v2.0.0: located by text
         if is_zh(z) and (z.text or '').startswith('(10)') and sget(z, 'left') == '72.00pt':
             line = z.getparent()
             ref = None
@@ -396,7 +389,8 @@ def fix_N4(pg, page, srcpage):
     paragraph (e.g. "Scott Booth Anthropic, PBC") -> one line per source line again, centred like the
     other lines of the column.  The merged paragraph is sized to the source text width, so a font only a
     hair wider (Georgia on macOS) wraps one more line and runs into the next row."""
-    if pg != 1:
+    # v1: p.1 (S-1 cover "cc" table); v2.0.0: only on a page that has that table (none in the 424B4)
+    if not any(is_zh(e) and in_td(e) and e.text_content().strip() == '抄送：' for e in page.iter('div')):
         return
     idx = src_index(srcpage)
     for z in [e for e in page.iter('div') if is_zh(e) and in_td(e)]:
@@ -435,12 +429,27 @@ def fix_N4(pg, page, srcpage):
 def fix_N5(pg, page):
     """p.2 prospectus title "Anthropic, PBC": the box is exactly the measured source width, so a slightly
     wider Helvetica wraps "PBC" onto the first body line.  The source line is white-space:pre -> nowrap."""
-    if pg != 2:
-        return
-    for z in page.iter('div'):
+    for z in page.iter('div'):   # v1: p.2; v2.0.0: p.1, located by text
         if is_zh(z) and z.text_content() == 'Anthropic, PBC' and sget(z, 'font-size') == '16pt' and in_td(z):
             sset(z, white_space='nowrap')
             log(pg, 'N5', z, 'title white-space:normal -> nowrap (source is a single pre line)')
+
+def fix_N6(pg, page, srcpage):
+    """v2.0.0: untranslated single-line table text (e.g. the underwriter names on the 424B4 cover) is set in
+    a box exactly as wide as the source text, so a slightly wider font (Georgia on macOS) wraps it into the
+    row below.  When the text equals its one source line and is plain ASCII -> nowrap, as in the source (pre)."""
+    idx = None
+    for z in [e for e in page.iter('div') if is_zh(e) and in_td(e)]:
+        t = _norm(z.text_content())
+        if not t or not t.isascii() or sget(z, 'white-space') == 'nowrap' or not re.search(r'[A-Za-z]{2}', t):
+            continue
+        if idx is None:
+            idx = src_index(srcpage)
+        c = idx.get(sig(z.getparent(), page))
+        if not c or _norm(''.join(f.text_content() for f in text_fonts(c[0]))) != t:
+            continue
+        sset(z, white_space='nowrap')
+        log(pg, 'N6', z, 'untranslated single source line: white-space normal -> nowrap')
 
 # N3 targets: (page, exact text of div.zh, occurrence on page) -- table header cells whose source is a
 # two-line centred header and whose single-line translation is now off-centre by >=3pt (measured by rendering).
@@ -529,7 +538,7 @@ def main():
     starts = [m.start() for m in PAGE_RE.finditer(raw)]
     doc = lxml.html.document_fromstring(raw)
     pages = pages_of(doc)
-    assert len(pages) == len(starts) == 421, (len(pages), len(starts))
+    assert len(pages) == len(starts), (len(pages), len(starts))   # v1: 421 pages; v2.0.0 (424B4): 429
     orig = [lxml.html.tostring(p, encoding='unicode', with_tail=False) for p in pages]
     for i, s in enumerate(orig):          # round-trip guarantee
         assert raw[starts[i]:starts[i] + len(s)] == s, f'page {i+1} does not round-trip'
@@ -541,7 +550,7 @@ def main():
         fix_G2(n, p, not a.no_g2_text)
         fix_L2_L3_L5(n, p, srcpages[n - 1])
         fix_L6(n, p); fix_L8(n, p); fix_L9(n, p); fix_N1(n, p); fix_N2(n, p)
-        fix_N4(n, p, srcpages[n - 1]); fix_N5(n, p)
+        fix_N4(n, p, srcpages[n - 1]); fix_N5(n, p); fix_N6(n, p, srcpages[n - 1])
         if a.extra_centered_headers:
             fix_N3(n, p)
 

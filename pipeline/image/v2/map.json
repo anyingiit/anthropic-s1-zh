@@ -1,0 +1,629 @@
+[
+ {
+  "v2": "a2026-07x21xcoverxheader.jpg",
+  "v1": "a2026-10x24coverxheadera.jpg",
+  "diff": 0.01,
+  "size": [
+   2292,
+   172
+  ],
+  "size1": [
+   4775,
+   358
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart1c.jpg",
+  "v1": "a2026-10x25pg1a.jpg",
+  "diff": 0.01,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart2c.jpg",
+  "v1": "a2026-10x25pg2a.jpg",
+  "diff": 0.25,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart3c.jpg",
+  "v1": "a2026-10x25pg3a.jpg",
+  "diff": 0.0,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart4c.jpg",
+  "v1": "a2026-10x25pg4a.jpg",
+  "diff": 0.01,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart5c.jpg",
+  "v1": "a2026-10x25pg5a.jpg",
+  "diff": 0.01,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart6c.jpg",
+  "v1": "a2026-10x25pg6a.jpg",
+  "diff": 0.01,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart7c.jpg",
+  "v1": "a2026-10x25pg7a.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart8c.jpg",
+  "v1": "a2026-10x25pg8a.jpg",
+  "diff": 0.01,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart9h.jpg",
+  "v1": "a2026-10x24riska.jpg",
+  "diff": 15.73,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "coverart10e.jpg",
+  "v1": "a2026-10x24mdaa.jpg",
+  "diff": 12.14,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "prospectussummarycover1b.jpg",
+  "v1": "a2026-10x24prospectusa.jpg",
+  "diff": 0.0,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": true
+ },
+ {
+  "v2": "prosummary1ba.jpg",
+  "v1": "business2a.jpg",
+  "diff": 0.0,
+  "size": [
+   1872,
+   991
+  ],
+  "size1": [
+   1872,
+   991
+  ],
+  "identical": true
+ },
+ {
+  "v2": "riskfactorscover1b.jpg",
+  "v1": "a2026-10x24riska.jpg",
+  "diff": 0.0,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": true
+ },
+ {
+  "v2": "mdacover1b.jpg",
+  "v1": "a2026-10x24mdaa.jpg",
+  "diff": 0.0,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": true
+ },
+ {
+  "v2": "mda1i.jpg",
+  "v1": null,
+  "diff": null,
+  "size": [
+   1872,
+   1212
+  ],
+  "size1": null,
+  "identical": false
+ },
+ {
+  "v2": "mda2b.jpg",
+  "v1": "mda2aa.jpg",
+  "diff": 0.0,
+  "size": [
+   1872,
+   840
+  ],
+  "size1": [
+   1872,
+   840
+  ],
+  "identical": true
+ },
+ {
+  "v2": "a2026-10x29xgraphicsxcompu.jpg",
+  "v1": "mda3aa.jpg",
+  "diff": 11.28,
+  "size": [
+   1872,
+   1044
+  ],
+  "size1": [
+   1872,
+   1044
+  ],
+  "identical": false
+ },
+ {
+  "v2": "mda4c.jpg",
+  "v1": "mda4aa.jpg",
+  "diff": 4.57,
+  "size": [
+   1872,
+   892
+  ],
+  "size1": [
+   1872,
+   892
+  ],
+  "identical": false
+ },
+ {
+  "v2": "businesscover1b.jpg",
+  "v1": "a2026-10x24businessa.jpg",
+  "diff": 0.0,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": true
+ },
+ {
+  "v2": "business1b.jpg",
+  "v1": "a2026-09x27xgraphicsxcompe.jpg",
+  "diff": 0.0,
+  "size": [
+   1872,
+   1067
+  ],
+  "size1": [
+   1872,
+   1067
+  ],
+  "identical": true
+ },
+ {
+  "v2": "business4b.jpg",
+  "v1": "business4a.jpg",
+  "diff": 0.0,
+  "size": [
+   1872,
+   964
+  ],
+  "size1": [
+   1872,
+   964
+  ],
+  "identical": true
+ },
+ {
+  "v2": "business5c.jpg",
+  "v1": "business5b.jpg",
+  "diff": 0.07,
+  "size": [
+   1872,
+   1100
+  ],
+  "size1": [
+   1872,
+   1100
+  ],
+  "identical": false
+ },
+ {
+  "v2": "accenturecasestudy1c.jpg",
+  "v1": "a2026-10x25xcasestudyxaccea.jpg",
+  "diff": 0.29,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "aigcasestudy1d.jpg",
+  "v1": "casestudy-aig1da.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "bristolcasestudy1d.jpg",
+  "v1": "casestudiesbristol3da.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "doordashcasestudy1d.jpg",
+  "v1": "casestudy-doordash1c.jpg",
+  "diff": 0.05,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "casestudy-internationalres.jpg",
+  "v1": "casestudy-internationalres.jpg",
+  "diff": 0.04,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "janestreetcasestudy1d.jpg",
+  "v1": "casestudy-janestreet1da.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "legoracasestudy1d.jpg",
+  "v1": "casestudy-legora1ca.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "lillycasestudy1e.jpg",
+  "v1": "casestudy-lilly1ba.jpg",
+  "diff": 0.8,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "mercadolibrecasestudy1d.jpg",
+  "v1": "casestudy-mercadolibrex21da.jpg",
+  "diff": 0.27,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "mozillacasestudy1d.jpg",
+  "v1": "casestudy-mozilla1da.jpg",
+  "diff": 0.03,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "paypalcasestudy1d.jpg",
+  "v1": "casestudy-paypal1da.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "rakutencasestudy1e.jpg",
+  "v1": "casestudy-rakuten1ba.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "salesforcecasestudy1c.jpg",
+  "v1": "casestudy-salesforce1b.jpg",
+  "diff": 0.02,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "sapcasestudy1d.jpg",
+  "v1": "casestudy-sap1c.jpg",
+  "diff": 0.08,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "shopifycasestudy1c.jpg",
+  "v1": "casestudy-shopify1ca.jpg",
+  "diff": 0.03,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "travelerscasestudy1c.jpg",
+  "v1": "casestudy-travelers1ca.jpg",
+  "diff": 0.08,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "ustcasestudy1d.jpg",
+  "v1": "casestudy-ust1ca.jpg",
+  "diff": 0.12,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "verizoncasestudy1d.jpg",
+  "v1": "casestudy-verizon1da.jpg",
+  "diff": 1.07,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "walmartcasestudy1f.jpg",
+  "v1": "casestudy-walmart1ca.jpg",
+  "diff": 0.07,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "shybirdcasestudy1f.jpg",
+  "v1": "a2026-09x17xcasestudyxshyb.jpg",
+  "diff": 0.74,
+  "size": [
+   5100,
+   6600
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "governancecover.jpg",
+  "v1": "a2026-10x24governancea.jpg",
+  "diff": 0.16,
+  "size": [
+   1836,
+   2376
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ },
+ {
+  "v2": "backcover.jpg",
+  "v1": "a2026-10x24backxcovera.jpg",
+  "diff": 0.0,
+  "size": [
+   1836,
+   2376
+  ],
+  "size1": [
+   5100,
+   6600
+  ],
+  "identical": false
+ }
+]

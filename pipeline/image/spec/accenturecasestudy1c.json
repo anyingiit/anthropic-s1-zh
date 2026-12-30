@@ -1,0 +1,325 @@
+{
+ "blocks": [
+  {
+   "bbox": [
+    1316,
+    134,
+    1560,
+    172
+   ],
+   "en": "Customer since 2025",
+   "zh": "自2025年起成为客户",
+   "font": "sans",
+   "size": 24,
+   "weight": 600,
+   "color": "#ffffff",
+   "align": "center",
+   "valign": "center",
+   "lh": 1.2,
+   "bg": "#171717",
+   "pad": 2,
+   "italic": false
+  },
+  {
+   "bbox": [
+    118,
+    276,
+    1045,
+    462
+   ],
+   "en": "Catalyzing the future of professional services",
+   "zh": "加速开启\n专业服务的未来",
+   "font": "sans",
+   "size": 80,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.14,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    121,
+    545,
+    224,
+    578
+   ],
+   "en": "Results",
+   "zh": "成果",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    433,
+    604,
+    826,
+    672
+   ],
+   "en": "Accenture professionals trained on Anthropic",
+   "zh": "接受Anthropic培训的\nAccenture专业人员",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.32,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    433,
+    722,
+    826,
+    822
+   ],
+   "en": "improvement in security scan test coverage with Accenture’s Cyber.AI, powered by Claude",
+   "zh": "借助由Claude驱动的Accenture\nCyber.AI，安全扫描测试\n覆盖率得到提升",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.32,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    121,
+    872,
+    240,
+    927
+   ],
+   "en": "7x",
+   "zh": "7倍",
+   "font": "sans",
+   "size": 44,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "center",
+   "lh": 1.1,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    433,
+    872,
+    826,
+    1002
+   ],
+   "en": "return on AI investment reported by a broadband provider that is a joint Accenture and Anthropic customer",
+   "zh": "一家宽带服务商（Accenture与\nAnthropic的共同客户）报告的\nAI投资回报",
+   "font": "sans",
+   "size": 25,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.32,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    935,
+    652,
+    1600,
+    952
+   ],
+   "en": "“This exciting expansion of our partnership with Anthropic will help our clients accelerate the shift from experimenting with AI to using it as a catalyst for reinvention across the enterprise.”",
+   "zh": "“我们与Anthropic的合作伙伴关系实现了令人振奋的扩展，这将帮助我们的客户加速转变：从试验AI，转向将AI作为推动整个企业重塑的催化剂。”",
+   "font": "serif",
+   "size": 38,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    955,
+    985,
+    1500,
+    1016
+   ],
+   "en": "Julie Sweet, Chair and CEO at Accenture",
+   "zh": "Julie Sweet，Accenture董事长兼首席执行官",
+   "font": "sans",
+   "size": 24,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    120,
+    1049,
+    280,
+    1086
+   ],
+   "en": "Background",
+   "zh": "背景",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    120,
+    1086,
+    828,
+    1372
+   ],
+   "en": "Accenture helps the world’s leading enterprises reinvent by building their digital core and unleashing the power of AI to create value at speed for organizations across industries. The company brings together the talents of over 800,000 people with proprietary assets and platforms, deep process and industry expertise, and leading ecosystem relationships to deliver end-to-end solutions and measurable outcomes at scale.",
+   "zh": "Accenture通过帮助全球领先企业构建数字核心、释放AI的力量，为各行业的组织快速创造价值，助力其实现重塑。该公司汇聚逾800,000名员工的才智，依托专有资产与平台、深厚的流程及行业专业知识以及领先的生态系统合作关系，规模化交付端到端解决方案和可衡量的成果。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    118,
+    1402,
+    220,
+    1439
+   ],
+   "en": "Impact",
+   "zh": "成效",
+   "font": "sans",
+   "size": 26,
+   "weight": 600,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    119,
+    1439,
+    828,
+    1762
+   ],
+   "en": "In December 2025, Accenture and Anthropic announced a major expansion of their partnership, forming the Accenture Anthropic Business Group to help enterprises move to full-scale AI deployment. Accenture started with its own AI deployment, rolling out Claude Code to tens of thousands of developers and expanding Claude Enterprise users across the company. Accenture has more than 18,000 certified Claude practitioners across Anthropic’s foundational, technical, and specialized certification tracks.",
+   "zh": "2025年12月，Accenture与Anthropic宣布大幅扩展双方的合作伙伴关系，成立Accenture Anthropic Business Group，帮助企业实现全面规模化的AI部署。Accenture首先从自身的AI部署入手，向数万名开发人员推广Claude Code，并在全公司范围内扩大Claude Enterprise用户群。Accenture拥有逾18,000名经认证的Claude从业人员，覆盖Anthropic的基础、技术及专业三类认证路径。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    119,
+    1794,
+    828,
+    2116
+   ],
+   "en": "Alongside Accenture’s internal transformation, the Accenture Anthropic Business Group brings this same approach to clients and has forward-deployed engineers who embed Claude directly in client environments. Accenture has created a Claude Center of Excellence and an Innovation Hub where Global 2000 clients can prototype and validate use cases. The two companies are also jointly developing an offering that helps CIOs bring AI to their engineering organizations.",
+   "zh": "在推进Accenture内部转型的同时，Accenture Anthropic Business Group将同样的方法带给客户，并配备前置部署工程师，将Claude直接嵌入客户环境。Accenture已设立Claude卓越中心和创新中心，供全球2000强客户进行原型开发和用例验证。两家公司还在联合开发一项产品，帮助首席信息官（CIO）将AI引入其工程团队。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    870,
+    1140,
+    1580,
+    1466
+   ],
+   "en": "Accenture and Anthropic are also building industry offerings for regulated industries—financial services, life sciences, healthcare, and the public sector. In cybersecurity, that work is already shipping with Cyber.AI, a security product with Claude as its reasoning engine. Accenture is deploying Cyber.AI in its own global IT infrastructure to help secure 1,600 applications and 500,000+ APIs, cutting scan turnaround from days to under an hour and lifting test coverage from about 10% to over 80%.",
+   "zh": "Accenture与Anthropic还在为受监管行业——金融服务、生命科学、医疗健康和公共部门——打造行业产品。在网络安全领域，相关成果已通过Cyber.AI投入应用；Cyber.AI是一款以Claude为推理引擎的安全产品。Accenture正在自身全球IT基础设施中部署Cyber.AI，帮助保护1,600个应用程序和500,000多个API，将扫描周转时间从数天缩短至一小时以内，并将测试覆盖率从约10%提升至80%以上。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    870,
+    1494,
+    1580,
+    1746
+   ],
+   "en": "Accenture and Anthropic’s partnership is already delivering results for clients. A large U.S. broadband provider rebuilt how it markets and sells to business customers on Claude. In its first year, the client reported a 7x return on its AI investment and 55% faster speed to market. The cost of validating a sales lead fell 86%, while accuracy rose from 13% to 97%.",
+   "zh": "Accenture与Anthropic的合作伙伴关系已在为客户创造成果。美国一家大型宽带服务商基于Claude重构了其面向企业客户的营销和销售方式。首年内，该客户报告其AI投资回报达7倍，产品上市速度加快55%。销售线索验证成本下降86%，准确率则从13%提升至97%。",
+   "font": "serif",
+   "size": 27,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.33,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  }
+ ],
+ "notes": "保留英文：accenture logo、Accenture/Anthropic/Claude/Claude Code/Claude Enterprise/Cyber.AI/Accenture Anthropic Business Group等公司及产品名、人名Julie Sweet；数字45,000与“10% → 80%”为纯数字统计，保留不遮罩。"
+}

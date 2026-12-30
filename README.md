@@ -1,6 +1,6 @@
-# Anthropic, PBC S-1 招股说明书 · 中文译文（非官方）
+# Anthropic, PBC 招股说明书 · 中文译文（非官方）
 
-Anthropic, PBC 于 2026-10-26 向美国证券交易委员会（SEC）递交的 Form S-1 注册声明（初步招股说明书）的简体中文译文，保留原版排版。
+Anthropic, PBC 首次公开发行最终版招股说明书（Form 424B4，2026-11-19 向美国证券交易委员会（SEC）提交）的简体中文译文，保留原版排版。
 
 > **非官方译文**，仅供参考。如有出入，以 SEC EDGAR 上的英文原文为准。本译文由 AI 多代理流水线完成翻译与审校，未经人工逐句校对，不构成任何投资建议。
 
@@ -8,29 +8,31 @@ Anthropic, PBC 于 2026-10-26 向美国证券交易委员会（SEC）递交的 F
 
 | 项目 | 值 |
 |---|---|
-| 译文版本 | **v1.1.1**（2026-10-30；修正封面等处字体稍宽时的文字重叠，见 [CHANGELOG](CHANGELOG.md)） |
-| 术语表版本 | v1.1.0（约 2,300 条） |
-| 原文 | Form S-1，首次递交，SEC 申报日 2026-10-26 |
-| EDGAR 提交号 | 0001628280-26-067168（CIK 2130357） |
-| 原文地址 | <https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm> |
-| 原文采集时间 | 2026-10-26 16:16 UTC（推断，见下） |
+| 译文版本 | **v2.0.0**（2026-12-30；原文由 S-1 初稿换成 424B4 最终版，见 [CHANGELOG](CHANGELOG.md)） |
+| 术语表版本 | v2.0.0（约 2,330 条） |
+| 原文 | Form 424B4（依据第 424(b)(4) 条规则提交的最终招股说明书），招股说明书日期 2026-11-18，SEC 申报日 2026-11-19 |
+| EDGAR 提交号 | 0001628280-26-074944（CIK 2130357） |
+| 原文地址 | <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm> |
+| 原文采集时间 | 2026-12-30 18:09 UTC（从 EDGAR 直接下载） |
+| 上一版 | v1.1.1，基于 2026-10-26 的 S-1 初稿（提交号 0001628280-26-067168），原文存档在 `source/archive/` |
 
 机器可读的元信息见 [`metadata.json`](metadata.json)，版本变化见 [`CHANGELOG.md`](CHANGELOG.md)。
 
-**关于采集时间**：原文是在维护者的 Mac 上用浏览器整页另存的，各文件修改时间为 2026-10-26 16:11:47–16:16:16 UTC（图片先落盘，HTML 最后），据此记为采集时间。保存时“沉浸式翻译”浏览器扩展处于激活状态，原文 HTML 中带有其注入的样式与属性，流水线会先清除。
+**关于原文副本**：EDGAR 上的 `anthropicpbc-424b4.htm` 外面包着一层 SGML 提交格式，图片与网页放在同一目录。`pipeline/text/prep_edgar.py` 去掉这层外壳和 EDGAR 的统计脚本，把图片地址改成同名 `_files/` 目录，得到 `source/` 里能直接用浏览器打开的副本；文字一字未改，图片与 EDGAR 逐字节相同。下载文件的校验和记在 `source/SHA256SUMS` 末行。
 
 ## 目录结构
 
 ```
-source/        原文存档（只读）：HTML、图片资源 _files/、SHA256SUMS（PDF 太大未入库，压缩版见下）
-translation/   发布版译文
+source/        原文存档（只读）：424B4 的 HTML、图片资源 _files/、SHA256SUMS
+  archive/S-1 2026-10-26/        v1 所据 S-1 初稿的原文存档（PDF 太大未入库，压缩版见下）
+translation/   发布版译文（文件名沿用 v1，以免已有链接失效）
   Anthropic S-1 中文译文.html   与原文版式一致的译文（文字可复制，图片上叠加中文文字层）
   Anthropic S-1 中文译文.md     Markdown 版
-  图片中文版/                    41 张含文字图片的中文渲染图（MD 版引用）
+  图片中文版/                    43 张含文字图片的中文渲染图（MD 版引用）
   术语表.md                      全项目统一术语
-docs/审校记录/  文本 rev1/rev2/一致性检查记录与逐图审校记录
+docs/审校记录/  文本 rev1/rev2/一致性检查记录与逐图审校记录（v1 在 审校记录/、图片审校记录/，v2.0.0 在 v2.0.0/）
 docs/v1.1.0/    v1.1.0 外部审校问题清单及逐条处理结果
-pipeline/      重建译文所需的全部脚本、提示词与中间数据（见 pipeline/README.md）
+pipeline/      重建译文所需的全部脚本、提示词与中间数据（v1 数据在各 v1/ 子目录，见 pipeline/README.md）
 ```
 
 ## 阅读
@@ -40,7 +42,7 @@ pipeline/      重建译文所需的全部脚本、提示词与中间数据（�
 
 ## 获取
 
-原文版面参考 PDF 的压缩版（13.7MB，289 页）作为 [v1.0.0 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/tag/v1.0.0) 附件提供：[下载](https://github.com/anyingiit/anthropic-s1-zh/releases/download/v1.0.0/anthropic-s1-source-0001628280-26-067168.pdf)。169MB 原件超过 GitHub 上限，留在维护者本机，校验和见 `metadata.json`。
+424B4 原文没有另存 PDF。v1 所据 S-1 初稿的版面参考 PDF 压缩版（13.7MB，289 页）作为 [v1.0.0 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/tag/v1.0.0) 附件提供：[下载](https://github.com/anyingiit/anthropic-s1-zh/releases/download/v1.0.0/anthropic-s1-source-0001628280-26-067168.pdf)。169MB 原件超过 GitHub 上限，留在维护者本机，校验和见 `metadata.json`。
 
 ```bash
 git clone https://github.com/anyingiit/anthropic-s1-zh.git
@@ -50,9 +52,9 @@ git clone https://github.com/anyingiit/anthropic-s1-zh.git
 
 ## 维护与发版
 
-1. 修改译文：编辑 `pipeline/text/rev2/bNNN.json`（终审稿，优先级最高）或在 `pipeline/text/consist/` 增加 `cNN.fix.json`（批量替换可仿照 `pipeline/text/fixes/` 写规则生成）；不属于翻译单元的文字与版式问题在 `pipeline/text/postfix.py`、`pipeline/text/fix_layout.py` 中处理；术语改 `pipeline/text/glossary/GLOSSARY.md`。
+1. 修改译文：编辑 `pipeline/text/v2/rev2/dNNN.json`（终审稿，优先级最高）或在 `pipeline/text/v2/consist/` 增加 `vNN.fix.json`（覆盖前面所有来源；批量替换可仿照 `pipeline/text/v1/fixes/` 写规则生成）；不属于翻译单元的文字与版式问题在 `pipeline/text/postfix.py`、`pipeline/text/fix_layout.py` 中处理；术语改 `pipeline/text/glossary/GLOSSARY.md`。
 2. 运行 `pipeline/build.sh` 重建 `translation/`，用 `git diff`（看 MD 的变化）检查。
 3. 按语义化版本递增版本号，同时更新 `metadata.json`（版本、日期、sha256）与 `CHANGELOG.md`，打 tag `vX.Y.Z`。
    - 修订：错译、措辞、格式修正 → PATCH（1.0.1）
    - 术语表的系统性调整、新增章节译文 → MINOR（1.1.0）
-   - 原文更新（S-1/A 修订稿等，提交号变化）→ MAJOR（2.0.0），并在 `source/` 存入新原文、记录其采集时间
+   - 原文更新（提交号变化）→ MAJOR（如 2.0.0），旧原文移入 `source/archive/`，在 `source/` 存入新原文、记录其采集时间

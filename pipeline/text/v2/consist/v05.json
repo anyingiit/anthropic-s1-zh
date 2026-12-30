@@ -1,0 +1,159 @@
+[
+ {
+  "en": "super intelligence",
+  "zh": "超级智能",
+  "manual": true,
+  "items": [
+   {
+    "id": 79,
+    "batch": "d001",
+    "src": "“<s1>accelerators</s1>” refer to processors purpose-built or adapted for the large-scale computations required to pre-train, post-train, refine, and run super intelligence models. These processors are significantly more efficient and faster than general-purpose processors for these workloads.",
+    "zh": "“<s1>加速器</s1>”指专为超级智能模型预训练、后训练、优化及运行所需的大规模计算而构建或改造的处理器。对于该等工作负载而言，这些处理器的效率和速度显著高于通用处理器。"
+   },
+   {
+    "id": 84,
+    "batch": "d001",
+    "src": "“<s1>artificial intelligence</s1>” or “<s1>AI</s1>” refers to a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments. For purposes of this prospectus, we use the terms “artificial intelligence,” “AI,” “super intelligence,” and “SI” interchangeably.",
+    "zh": "“<s1>人工智能</s1>”或“<s1>AI</s1>”指一种基于机器的系统，其从数据中学习或通过数据进行训练，并为实现明确或隐含的目标、以不同程度的自主性处理该等数据，以推断模式、生成输出（例如预测、内容、建议及决策），并作用于物理或虚拟环境。就本招股说明书而言，我们交替使用“人工智能”“AI”“超级智能”和“SI”这几个术语。"
+   },
+   {
+    "id": 116,
+    "batch": "d001",
+    "src": "“<s1>super intelligence</s1>” or “<s1>SI</s1>” refers to a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments. For purposes of this prospectus, to avoid confusion, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably. On September 29, 2026, the President of the United States issued Executive Order 14434, which directs federal executive departments and agencies to use the terms “Super Intelligence” and “SI” in place of “Artificial Intelligence” and “AI.”",
+    "zh": "“<s1>超级智能</s1>”或“<s1>SI</s1>”指一种基于机器的系统，其从数据中学习或通过数据进行训练，并为实现明确或隐含的目标、以不同程度的自主性处理该等数据，以推断模式、生成输出（例如预测、内容、建议及决策），并作用于物理或虚拟环境。就本招股说明书而言，为避免混淆，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。2026年9月29日，美国总统发布第14434号行政令，指示联邦行政部门及机构使用“超级智能”（“Super Intelligence”）和“SI”替代“人工智能”（“Artificial Intelligence”）和“AI”。"
+   },
+   {
+    "id": 119,
+    "batch": "d001",
+    "src": "<s1>1</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+    "zh": "<s1>1</s1> 就本招股说明书而言，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。"
+   },
+   {
+    "id": 123,
+    "batch": "d001",
+    "src": "For the first time in history, intelligence is something humans can build. The cognitive capability to reason, analyze, synthesize, decide, and create is producible at scale and accessible on demand. We believe this abundance of super intelligence<s1>1</s1> will rapidly transform every sector of the global economy in ways greater than the impact of industrialization, electricity, semiconductors, and the internet. If this technology truly delivers on its potential—with the risks well managed—it could significantly accelerate global growth and dramatically improve quality of life for people around the world.",
+    "zh": "有史以来第一次，智能成为人类可以构建之物。推理、分析、综合、决策和创造的认知能力可以规模化地生产，并可按需获取。我们相信，这种超级智能<s1>1</s1>的充裕将迅速变革全球经济的每一个行业，其影响将超过工业化、电力、半导体和互联网。如果这项技术真正发挥其潜力（同时风险得到妥善管理），它可能会显著加速全球增长，并大幅改善世界各地人们的生活质量。"
+   },
+   {
+    "id": 128,
+    "batch": "d001",
+    "src": "<s1>Frontier & Safety Research.</s1> We believe that sustained, focused research at the frontier of intelligence is required to build the most capable and safest super intelligence systems. Our frontier capabilities and safety research are deeply integrated and directly shape model design, training, and deployment, helping us produce systems that are more reliable, steerable, and well suited for real-world deployment, particularly in demanding enterprise environments. We translate our research leadership into innovation velocity and have consistently released better models, platform capabilities, and applications. Each version of a Claude model assists in building the next, helping to compress development timelines and produce compounding improvements in the ⟪P⟫ speed at which we innovate. We refer to this recursive dynamic as “closing the loop,” and we believe it is one of the most significant structural advantages in frontier intelligence.",
+    "zh": "<s1>前沿与安全研究。</s1>我们相信，要构建能力最强、最安全的超级智能系统，必须在智能的前沿开展持续而专注的研究。我们的前沿能力研究与安全研究深度融合，直接影响模型的设计、训练和部署，帮助我们打造更可靠、更可控、更适合现实世界部署的系统，尤其是在要求严苛的企业环境中。我们将研究领先优势转化为创新速度，持续推出更优秀的模型、平台能力和应用。每一版Claude模型都协助构建下一版，有助于缩短开发周期，⟪P⟫并使我们的创新速度获得复利式提升。我们将这一递归动态称为“闭环”，并认为这是前沿智能领域最重要的结构性优势之一。"
+   },
+   {
+    "id": 147,
+    "batch": "d002",
+    "src": "While the potential benefits of super intelligence are extraordinary, its rapid advancement will impact the economy and society in ways that could create significant disruption, particularly if these technologies are not developed and deployed responsibly. For example, bad actors have already conducted high-profile cyberattacks using frontier model capabilities to discover vulnerabilities, generate malware, and evade detection tools; other risks associated with misuse, including in the domain of biology, could result in even greater harm. Frontier models deployed at scale also have the potential to concentrate power and wealth both within and between countries in ways that could erode trust, harm society, and destabilize the geopolitical order. Misaligned models could corrupt institutional decision-making or cause large-scale harm through autonomous actions that are not visible or understandable to their users and operators. We believe that companies at the frontier must invest in safety and alignment to help ensure the responsible diffusion of this technology. We also believe that safety, alignment, and ethical behavior resonate particularly strongly with enterprises, where rigorous safeguards, predictable model behavior, and demonstrable accountability have become decisive criteria in selecting a partner for mission-critical workloads.",
+    "zh": "尽管超级智能的潜在益处非凡，但其快速发展将以可能造成重大冲击的方式影响经济和社会，尤其是在这些技术未以负责任的方式开发和部署的情况下。例如，不法分子已经利用前沿模型的能力实施了引人注目的网络攻击，以发现漏洞、生成恶意软件并规避检测工具；与滥用相关的其他风险（包括生物领域的风险）可能造成更大的危害。规模化部署的前沿模型还可能以侵蚀信任、危害社会和破坏地缘政治秩序稳定的方式，在国家内部及国家之间集中权力和财富。未对齐的模型可能通过其用户和运营者无法察觉或理解的自主行动，破坏机构决策或造成大规模危害。我们相信，处于前沿的公司必须在安全与对齐方面进行投入，以帮助确保这项技术的负责任普及。我们还相信，安全、对齐及合乎伦理的行为在企业中尤其能引起强烈共鸣——在企业为关键任务型工作负载选择合作伙伴时，严格的安全保障措施、可预测的模型行为以及可证明的问责机制已成为决定性标准。"
+   },
+   {
+    "id": 150,
+    "batch": "d002",
+    "src": "We believe we have reached an inflection point where Claude and other super intelligence systems can function as genuine collaborators in professional work. They quickly complete substantive tasks that might otherwise occupy a skilled professional for several hours, a full day, or longer. These systems are also becoming increasingly capable of performing tasks that were previously too difficult or costly to complete or surfacing original insights and analyses. We refer to these systems that work alongside humans to perform complex, multi-step work at professional levels as Virtual Collaborators. Virtual Collaborators carry the access rights, system connections, and context that their organizations grant them, which allows them to function more accurately and reliably. They can navigate and use internal tools and execute workflows that span multiple steps that require sustained reasoning. Virtual Collaborators are AI designed to be embedded where work gets done, and our aim is to continue extending them to knowledge workers globally, a population that is estimated to exceed one billion in 2028.<s1>5</s1>",
+    "zh": "我们相信，我们已到达一个拐点，Claude及其他超级智能系统能够在专业工作中充当真正的协作者。它们能够快速完成原本可能需要一名熟练专业人员花费数小时、一整天或更长时间的实质性任务。这些系统也日益能够执行以往过于困难或成本过高而无法完成的任务，或提出原创的洞见与分析。我们将这些与人类并肩工作、以专业水平执行复杂多步骤工作的系统称为虚拟协作者。虚拟协作者拥有其所在组织授予的访问权限、系统连接和上下文，这使其能够更准确、更可靠地运作。它们能够浏览和使用内部工具，并执行跨越多个步骤、需要持续推理的工作流。虚拟协作者是旨在嵌入实际工作场景的AI，我们的目标是继续将其推广至全球知识工作者——据估计，这一群体在2028年将超过10亿人。<s1>5</s1>"
+   },
+   {
+    "id": 157,
+    "batch": "d002",
+    "src": "The speed and depth of our enterprise customer adoption are powerful evidence of Claude’s position at the frontier of super intelligence. Our customer base as of September 30, 2026 includes:",
+    "zh": "我们企业客户采用的速度和深度，是Claude处于超级智能前沿地位的有力证明。截至2026年9月30日，我们的客户群包括："
+   },
+   {
+    "id": 183,
+    "batch": "d002",
+    "src": "We believe the diffusion of super intelligence through the global economy represents one of the largest opportunities in history to improve how humans live and work, and it is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible. Our core advantages, the speed and scale of enterprise adoption of Claude, and our unprecedented financial model enable us to continue investing aggressively to build a future enabled by this technology that benefits humanity broadly. Elements of our growth strategy include:",
+    "zh": "我们相信，超级智能在全球经济中的普及代表着历史上改善人类生活和工作方式的最大机遇之一，而这一进程才刚刚开始。我们认为，世界才刚刚开始使用当今前沿模型的能力，Claude能做什么与其被使用的广泛程度之间的差距，与前沿领域的持续进步一道，构成我们最大的增长机遇之一。近年来Claude的能力已显著演进，我们预计其将继续快速进步。这不仅将带来不断扩大的潜在市场，还将带来对世界不断扩大的影响范围。我们致力于确保这种影响尽可能积极。我们的核心优势、企业采用Claude的速度和规模，以及我们前所未有的财务模型，使我们能够继续积极投资，构建一个由这项技术赋能、广泛造福人类的未来。我们增长战略的要素包括："
+   },
+   {
+    "id": 195,
+    "batch": "d002",
+    "src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative super intelligence exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a public benefit corporation (“PBC”) gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose that we promote. Our specific public benefit purpose is the responsible development and maintenance of advanced AI for the long-term benefit of humanity (the “Company Purpose”). In addition, a financially disinterested trust, which we refer to as the Long-Term Benefit Trust (the “LTBT”) and ⟪P⟫ which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission.",
+    "zh": "我们新颖的资本与公司治理结构经过精心设计，与其他上市公司存在显著差异。我们努力帮助人类安全地迈入这样一个时代：变革性超级智能对广泛的人类活动产生巨大且可能具有决定性的影响。作为公益公司（“PBC”）运营，使我们的董事会拥有必要的裁量空间，以平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们所推动的特定公共利益宗旨。我们的特定公共利益宗旨是为人类的长期利益负责任地开发和维护先进AI（“公司宗旨”）。此外，一个无财务利害关系的信托——我们称之为长期利益信托（“LTBT”），⟪P⟫一般有权选举和罢免董事会法定成员中的多数——旨在为恰当实现这一平衡提供激励和洞见。我们还相信，我们的七位联合创始人具备独特的条件，能够担当我们使命的守护者。"
+   },
+   {
+    "id": 199,
+    "batch": "d002",
+    "src": "In 2023, we implemented an innovative governance structure featuring the LTBT, which is designed to ensure that we are managed in a manner that responsibly balances our tripartite goals as a PBC: the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose. The LTBT is intended to operate as an independent body of five financially disinterested voting trustees (“Trustees”) with expertise in super intelligence safety, national security, public policy, and social enterprise. Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock does not otherwise have voting rights on matters submitted to stockholders generally.",
+    "zh": "2023年，我们实施了以LTBT为特色的创新治理结构，旨在确保我们以负责任地平衡作为PBC的三重目标的方式进行管理，即：股东的金钱利益、受我们行为重大影响者的最佳利益以及公司宗旨。LTBT拟作为一个独立机构运作，由五名在超级智能安全、国家安全、公共政策及社会企业领域具备专业知识的无财务利害关系的有表决权受托人（“受托人”）组成。通过一类特殊的普通股，即T类普通股，LTBT一般有权选举和罢免T类董事，T类董事合计将构成董事会法定成员的多数。除此之外，我们的T类普通股对一般提交股东表决的事项不享有表决权。"
+   },
+   {
+    "id": 431,
+    "batch": "d004",
+    "src": "<s1>6</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+    "zh": "<s1>6</s1> 就本招股说明书而言，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。"
+   },
+   {
+    "id": 436,
+    "batch": "d004",
+    "src": "In addition, our models have been and may continue to be deployed in high-risk or sensitive contexts, such as healthcare, scientific and biomedical research, drug discovery and development, legal, finance, government, or other critical decision-making environments, <s1>and in connection with hardware, whe</s1>re undesirable model behaviors—which are inherently non-deterministic and may manifest in unpredictable ways, such as errors, inaccuracies, biased or unsolicited views, or hallucinations—could lead to serious harm, liability, or reputational or other damage. More broadly, the long-term effects of regular super intelligence<s2>6</s2> interaction on mental health, cognitive development, and social behavior are not yet fully understood, and if such long-term harms do materialize in the future, we could face significant liability, reputational harm, and adverse effects on our business, financial condition, and results of operations.",
+    "zh": "此外，我们的模型已经并可能继续被部署于高风险或敏感场景，例如医疗保健、科学和生物医学研究、药物发现与开发、法律、金融、政府或其他关键决策环境，<s1>以及与硬件相关的场景，在</s1>这些场景中，不良的模型行为（其本质上具有非确定性，并可能以不可预测的方式表现出来，例如错误、不准确、带有偏见或未经请求的观点或幻觉）可能导致严重损害、责任或声誉或其他损失。更广泛地说，经常与超级智能<s2>6</s2>互动对心理健康、认知发展和社会行为的长期影响尚未被充分了解，如果此类长期危害在未来确实出现，我们可能面临重大责任、声誉损害，以及对我们的业务、财务状况及经营业绩的不利影响。"
+   },
+   {
+    "id": 1085,
+    "batch": "d016",
+    "src": "<s1>7</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+    "zh": "<s1>7</s1> 就本招股说明书而言，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。"
+   },
+   {
+    "id": 1094,
+    "batch": "d016",
+    "src": "our expectations concerning relationships with third parties and access to compute and infrastructure, including potential conflicts of interest with cloud service providers and chip partners that develop competing super intelligence<s1>7</s1> offerings;",
+    "zh": "我们对与第三方关系以及获取算力及基础设施的预期，包括与开发具有竞争性的超级智能<s1>7</s1>产品与服务的云服务提供商和芯片合作伙伴之间潜在的利益冲突；"
+   },
+   {
+    "id": 1193,
+    "batch": "d016",
+    "src": "<s1>8</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+    "zh": "<s1>8</s1> 就本招股说明书而言，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。"
+   },
+   {
+    "id": 1196,
+    "batch": "d016",
+    "src": "Anthropic was founded in 2021 by a team of researchers responsible for many of the breakthroughs that define super intelligence.<s1>8</s1> We are first and foremost a research lab—our mission is <s2>the responsible development and maintenance of advanced AI for the long-term benefit of humanity</s2>. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier intelligence and shape the standards for its safe and responsible development. Our frontier intelligence, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest enterprise adoption of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to <s2>$17.0 billion</s2> for the <s2>three months ended September 30, 2026</s2>.",
+    "zh": "Anthropic由一支研究人员团队于2021年创立，该团队曾取得诸多定义超级智能的突破性成果。<s1>8</s1>我们首先是一家研究实验室——我们的使命是<s2>为了人类的长远利益，负责任地开发和维护先进AI</s2>。这一使命指引着我们的关注重点——它与我们的人才与文化、前沿与安全研究、算力策略以及企业战略一起，构成使我们脱颖而出的核心优势之一。这些优势使我们能够持续推进前沿智能，并为其安全、负责任的开发树立标准。我们的前沿智能——Claude——通过我们的模型、平台及应用交付给客户。Claude实现了有史以来所有技术中最快的企业采用，这体现在我们的收入从2023年第一季度商业化发布时的0美元，增长至<s2>截至2026年9月30日止三个月</s2>的<s2>170亿美元</s2>。"
+   },
+   {
+    "id": 1613,
+    "batch": "d021",
+    "src": "<s1>10</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+    "zh": "<s1>10</s1> 就本招股说明书而言，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。"
+   },
+   {
+    "id": 1615,
+    "batch": "d021",
+    "src": "For the first time in history, intelligence is something humans can build. The cognitive capability to reason, analyze, synthesize, decide, and create is producible at scale and accessible on demand. We believe this abundance of super intelligence<s1>10</s1> will rapidly transform every sector of the global economy in ways greater than the impact of industrialization, electricity, semiconductors, and the internet. If this technology truly delivers on its potential—with the risks well managed—it could significantly accelerate global growth and dramatically improve quality of life for people around the world.",
+    "zh": "有史以来第一次，智能成为人类可以构建之物。推理、分析、综合、决策和创造的认知能力可以规模化地生产，并可按需获取。我们相信，这种超级智能<s1>10</s1>的充裕将迅速变革全球经济的每一个行业，其影响将超过工业化、电力、半导体和互联网。如果这项技术真正发挥其潜力（同时风险得到妥善管理），它可能会显著加速全球增长，并大幅改善世界各地人们的生活质量。"
+   },
+   {
+    "id": 1907,
+    "batch": "d024",
+    "src": "Further, we have obtained certification under ISO/IEC 42001, an international standard established by the International Organization for Standardization (“ISO”) and the International Electrotechnical Commission (“IEC”), following an independent third-party audit of our AI management system, covering risk identification, assessment, and mitigation processes for the responsible development and deployment of AI. Compliance documentation, including our ISO/IEC 42001 certificate and SOC 2 (System and Organization Controls 2) reporting, is available upon request through the trust center page of our website. We also provide pre-deployment model access to external evaluators, including government AI evaluation bodies such as the U.S. Center for Advancing Innovation and Standards for Super Intelligence (the “CAISSI”) and the U.K. AI Security Institute, for recent frontier models, as described in our model system cards.",
+    "zh": "此外，在独立第三方对我们的AI管理体系（涵盖为负责任地开发和部署AI而进行的风险识别、评估和缓解流程）进行审核后，我们已获得ISO/IEC 42001认证，ISO/IEC 42001是由国际标准化组织（“ISO”）和国际电工委员会（“IEC”）制定的一项国际标准。合规文件（包括我们的ISO/IEC 42001证书以及SOC 2（系统与组织控制2）报告）可应要求通过我们网站的信任中心页面获取。如我们的模型系统卡所述，对于近期的前沿模型，我们还向外部评估方提供部署前的模型访问权限，其中包括政府AI评估机构，例如美国超级智能创新与标准推进中心（“CAISSI”）和英国AI安全研究所。"
+   },
+   {
+    "id": 1994,
+    "batch": "d025",
+    "src": "<s1>18</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+    "zh": "<s1>18</s1> 就本招股说明书而言，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。"
+   },
+   {
+    "id": 1995,
+    "batch": "d025",
+    "src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative super intelligence<s1>18</s1> exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a PBC gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose. In addition, a financially disinterested LTBT, which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission.",
+    "zh": "我们新颖的资本及公司治理结构经过精心设计，与其他上市公司存在显著差异。我们致力于帮助人类安全地迈入一个变革性超级智能<s1>18</s1>对广泛的人类事业施加巨大且可能具有决定性影响的时代。作为PBC运营，使我们的董事会拥有必要的自由度，以平衡股东的金钱利益、受我们行为重大影响者的最佳利益以及公司宗旨。此外，无财务利害关系的LTBT一般有权选举和罢免董事会法定成员的多数，其设计旨在为恰当实现这一平衡提供激励和洞见。我们还相信，我们的七位联合创始人具备独特条件，能够担当我们使命的守护者。"
+   },
+   {
+    "id": 2238,
+    "batch": "d027",
+    "src": "<s1>20</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+    "zh": "<s1>20</s1> 就本招股说明书而言，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。"
+   },
+   {
+    "id": 2248,
+    "batch": "d027",
+    "src": "At Anthropic, we strive to build a team that is aligned with our mission and values. Executive compensation reflects our overall compensation philosophy, which prioritizes competitive pay that targets the 90th percentile of the super intelligence<s1>20</s1> development market, consistent pay for the same role, level, and location, and simplicity of plan design. In 2025, we offered a competitive mix of base salary, long-term equity incentive awards (including stock options and RSUs), and other benefits to attract and retain top talent in a competitive market environment.",
+    "zh": "在Anthropic，我们致力于打造一支认同我们使命和价值观的团队。高管薪酬体现了我们的整体薪酬理念，该理念优先考虑以超级智能<s1>20</s1>开发市场第90百分位为目标的有竞争力的薪酬、同一岗位、职级和地点的薪酬一致性以及计划设计的简洁性。2025年，我们提供了由基本工资、长期股权激励奖励（包括股票期权和RSU）及其他福利构成的有竞争力的薪酬组合，以在竞争激烈的市场环境中吸引并留住顶尖人才。"
+   }
+  ]
+ }
+]

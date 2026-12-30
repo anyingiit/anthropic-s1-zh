@@ -1,0 +1,425 @@
+{
+ "blocks": [
+  {
+   "bbox": [
+    365,
+    50,
+    1507,
+    106
+   ],
+   "en": "Significant increase in revenue per dollar of compute",
+   "zh": "每一美元算力所产生的收入显著提升",
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  },
+  {
+   "bbox": [
+    38,
+    182,
+    262,
+    216
+   ],
+   "en": "$ in billions",
+   "zh": "单位：十亿美元",
+   "font": "sans",
+   "size": 26,
+   "weight": 700,
+   "color": "#141412",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    123,
+    243,
+    365,
+    278
+   ],
+   "en": "In-period revenue",
+   "zh": "当期收入",
+   "font": "sans",
+   "size": 27,
+   "weight": 400,
+   "color": "#141412",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    122,
+    296,
+    445,
+    367
+   ],
+   "en": "Compute and infrastructure expenses",
+   "zh": "算力及基础设施费用",
+   "font": "sans",
+   "size": 27,
+   "weight": 400,
+   "color": "#141412",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    122,
+    389,
+    362,
+    458
+   ],
+   "en": "In-period revenue / compute",
+   "zh": "当期收入/算力",
+   "font": "sans",
+   "size": 27,
+   "weight": 400,
+   "color": "#141412",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    857,
+    228,
+    1152,
+    310
+   ],
+   "en": "compute efficiency gain since Q1’25",
+   "zh": "自2025年第一季度以来\n算力效率提升",
+   "font": "sans",
+   "size": 27,
+   "weight": 400,
+   "color": "#141412",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.18,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    594,
+    208,
+    844,
+    322
+   ],
+   "en": "4.3x",
+   "zh": "4.3倍",
+   "size": 94,
+   "weight": 500,
+   "color": "#141412",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "#dedcd0",
+   "pad": 0,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1428,
+    155,
+    1532,
+    189
+   ],
+   "en": "2.08x",
+   "zh": "2.08倍",
+   "size": 32,
+   "weight": 600,
+   "color": "#72716c",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "auto",
+   "pad": 1,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1699,
+    279,
+    1803,
+    313
+   ],
+   "en": "1.72x",
+   "zh": "1.72倍",
+   "size": 32,
+   "weight": 600,
+   "color": "#72716c",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "auto",
+   "pad": 1,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1134,
+    389,
+    1238,
+    423
+   ],
+   "en": "1.40x",
+   "zh": "1.40倍",
+   "size": 32,
+   "weight": 600,
+   "color": "#72716c",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "auto",
+   "pad": 1,
+   "italic": false
+  },
+  {
+   "bbox": [
+    860,
+    632,
+    964,
+    666
+   ],
+   "en": "0.69x",
+   "zh": "0.69倍",
+   "size": 32,
+   "weight": 600,
+   "color": "#72716c",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "auto",
+   "pad": 1,
+   "italic": false
+  },
+  {
+   "bbox": [
+    612,
+    636,
+    716,
+    670
+   ],
+   "en": "0.68x",
+   "zh": "0.68倍",
+   "size": 32,
+   "weight": 600,
+   "color": "#72716c",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "auto",
+   "pad": 1,
+   "italic": false
+  },
+  {
+   "bbox": [
+    340,
+    673,
+    444,
+    707
+   ],
+   "en": "0.57x",
+   "zh": "0.57倍",
+   "size": 32,
+   "weight": 600,
+   "color": "#72716c",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "auto",
+   "pad": 1,
+   "italic": false
+  },
+  {
+   "bbox": [
+    68,
+    732,
+    172,
+    766
+   ],
+   "en": "0.40x",
+   "zh": "0.40倍",
+   "size": 32,
+   "weight": 600,
+   "color": "#72716c",
+   "font": "sans",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.0,
+   "bg": "auto",
+   "pad": 1,
+   "italic": false
+  },
+  {
+   "bbox": [
+    15,
+    946,
+    225,
+    986
+   ],
+   "en": "Q1’25",
+   "zh": "2025年第一季度",
+   "font": "sans",
+   "size": 26,
+   "weight": 500,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    286,
+    946,
+    496,
+    986
+   ],
+   "en": "Q2’25",
+   "zh": "2025年第二季度",
+   "font": "sans",
+   "size": 26,
+   "weight": 500,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    558,
+    946,
+    768,
+    986
+   ],
+   "en": "Q3’25",
+   "zh": "2025年第三季度",
+   "font": "sans",
+   "size": 26,
+   "weight": 500,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    830,
+    946,
+    1040,
+    986
+   ],
+   "en": "Q4’25",
+   "zh": "2025年第四季度",
+   "font": "sans",
+   "size": 26,
+   "weight": 500,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1103,
+    946,
+    1313,
+    986
+   ],
+   "en": "Q1’26",
+   "zh": "2026年第一季度",
+   "font": "sans",
+   "size": 26,
+   "weight": 500,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1374,
+    946,
+    1584,
+    986
+   ],
+   "en": "Q2’26",
+   "zh": "2026年第二季度",
+   "font": "sans",
+   "size": 26,
+   "weight": 500,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  },
+  {
+   "bbox": [
+    1647,
+    946,
+    1857,
+    986
+   ],
+   "en": "Q3’26",
+   "zh": "2026年第三季度",
+   "font": "sans",
+   "size": 26,
+   "weight": 500,
+   "color": "#141412",
+   "align": "center",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 3,
+   "italic": false
+  }
+ ],
+ "notes": "保留未译：柱状金额标签（$0.4…$17.0）为数字，原样保留不遮罩；“$”金额单位已由图例“单位：十亿美元”说明。倍数标签（0.40x…2.08x、1.72x）及大号“4.3x”按全书图片惯例改为“倍”（终审）。说明框文字按语义强制分两行。v2：最终版新增2026年第三季度一列，图表整体重排，所有图表内 block 按最终版重新定位；最终版倍数标签全部为灰色（v1 的 2.08x 为黑色）。"
+}

@@ -1,8 +1,31 @@
 # 流水线
 
-`build.sh` 用仓库内的原文与译文数据重建 `translation/`。2026-10-27 验证：重建出的 HTML、MD 与 v1.0.0 发布版逐字节一致（图片路径调整后）。
+`build.sh` 用仓库内的原文与译文数据重建 `translation/`。2026-10-27 验证：重建出的 HTML、MD 与 v1.0.0 发布版逐字节一致（图片路径调整后）；2026-12-30 验证 v2.0.0 同样逐字节一致。
 
 依赖：Python 3、`lxml`、`Pillow`；重新测量版面时另需 Node.js + Playwright。
+
+## v2.0.0 的目录变化
+
+v2.0.0 的原文换成 424B4 最终版。下面各表描述的是 v1 的做法；v2.0.0 沿用同一套步骤，只是数据换了位置：
+
+| 位置 | 内容 |
+|---|---|
+| `text/prep_edgar.py` | 新增：把 EDGAR 下载的 `anthropicpbc-424b4.htm` 整理成 `source/` 里的本地副本（去 SGML 外壳与统计脚本、改图片路径），然后照常 `clean.py` |
+| `text/v1/` | v1 的 `batches/ tr/ rev1/ rev2/ consist/ fixes/ queue.json` 和 v1 的 `merge.py`，只作存档，不再参与构建 |
+| `text/v2/batches/dNNN.json` | 与 v1 原文逐条比对后，新增或改动的 1,205 条，分 36 批 |
+| `text/v2/carry.json` | 原文未变、直接沿用 v1 译文的 2,738 条（单元 id → 译文） |
+| `text/v2/tr/ rev1/ rev2/` | 初译、一审、二审；提示词为 `V2_TRANSLATE_PROMPT.md`、`V2_REVIEW1_PROMPT.md`、`V2_REVIEW2_PROMPT.md` |
+| `text/v2/consist/` | 一致性检查（`vNN.json` 任务、`vNN.log.md` 记录、`vNN.fix.json` 修正；`v90.fix.json` 为人工补充），提示词 `V2_CONSIST_PROMPT.md`，说明见 `consist_notes.md` |
+| `text/v2/glossary/` | `V2_ADDENDUM.md`（新增约定 21–24 与新术语，已并入 `glossary/GLOSSARY.md`）和每批的术语摘录 |
+| `text/v2/tools/` | 生成批次、比对、一致性任务和术语检查的脚本。写的是当时工作目录的绝对路径，重跑前需改路径 |
+| `text/merge.py` | v2 版：carry → 每批 rev2 > rev1 > tr → `v2/consist/v*.fix.json`（按文件名顺序覆盖）→ `zh_map.json` |
+| `text/segment.py` | 修正：字距小于 6pt 的相邻字段合并为一个字段（424B4 里有这类排版） |
+| `text/fix_layout.py` | 页码判断改为按内容定位（v2 有 429 页）；新增 N6：表格中未翻译、与原文单行相同的英文（如封面承销商名单）不折行 |
+| `text/postfix.py` | 去掉 424B4 中已不存在的 Item 13–17 处理（G3） |
+| `image/v1/` | v1 的 OCR、队列与提示词 |
+| `image/v2/` | 新旧图片对应表 `map.json`、差异报告 `report.json`、OCR 结果与脚本、提示词 `V2_IMG_*`；`image/spec fit out src log` 已换成 v2 的 45 张图 |
+
+重叠检查没有 Georgia 时，可直接用 `text/measure.js` 第 7–14 行的 `@font-face`（指向 `text/fonts/`）写一份 `fonts.css`，把 `url(fonts/` 改成绝对路径。
 
 ## 文本（`text/`）
 

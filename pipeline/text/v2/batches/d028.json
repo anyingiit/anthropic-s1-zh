@@ -1,0 +1,426 @@
+[
+ {
+  "id": 2428,
+  "page": 294,
+  "src": "<s1>Restricted Stock.</s1> Restricted stock may be granted under our 2026 Plan. RSAs are grants of shares of our Class A common stock that are subject to various restrictions, including restrictions on transferability and forfeiture provisions. Shares of restricted stock will vest and the restrictions on such shares will lapse, in accordance with terms and conditions established by the administrator. Such terms may include, among other things, vesting upon the achievement of specific performance goals determined by the administrator and/or continued service. The administrator, in its sole discretion, may accelerate the time at which any restrictions will lapse or be removed. Recipients of RSAs generally will have voting and dividend rights with respect to such shares upon grant without regard to vesting, unless the administrator provides otherwise. Shares of restricted stock that do not vest for any reason will be subject to our right of repurchase or forfeited by the recipient. The specific terms will be set forth in an award agreement.",
+  "mode": "update",
+  "old_src": "<s1>Restricted Stock.</s1> Restricted stock may be granted under our 2026 Plan. RSAs are grants of shares of our Class A common stock that are subject to various restrictions, including restrictions on transferability and forfeiture ⟪P⟫ provisions. Shares of restricted stock will vest and the restrictions on such shares will lapse, in accordance with terms and conditions established by the administrator. Such terms may include, among other things, vesting upon the achievement of specific performance goals determined by the administrator and/or continued service. The administrator, in its sole discretion, may accelerate the time at which any restrictions will lapse or be removed. Recipients of RSAs generally will have voting and dividend rights with respect to such shares upon grant without regard to vesting, unless the administrator provides otherwise. Shares of restricted stock that do not vest for any reason will be subject to our right of repurchase or forfeited by the recipient. The specific terms will be set forth in an award agreement.",
+  "old_zh": "<s1>限制性股票。</s1>限制性股票可根据我们的2026年计划授予。限制性股票奖励（RSA）是授予我们A类普通股股份，该等股份受各种限制约束，包括对可转让性的限制及没收⟪P⟫条款。限制性股票股份将根据管理人确定的条款和条件归属，且该等股份上的限制将随之失效。除其他外，该等条款可能包括在实现管理人确定的特定业绩目标和/或持续服务时归属。管理人可自行决定加快任何限制失效或解除的时间。除管理人另有规定外，RSA获授人一般在授予时即对该等股份享有表决权和股息权，而无论是否已归属。因任何原因未归属的限制性股票股份将受我们回购权的约束或由获授人没收。具体条款将载于奖励协议中。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2431,
+  "page": 294,
+  "src": "<s1>Outside Director Limitations.</s1> Stock awards granted during a single fiscal year under our 2026 Plan or otherwise, taken together with any cash fees paid during such fiscal year for services on our board of directors, shall not exceed $1,000,000 in total value for any non-employee director, except with respect to the first year of service in which case any stock awards granted and cash fees paid will not exceed $2,000,000 in total value (calculating the value of any such stock awards, in each case, based on the grant-date fair value of such stock awards for financial reporting purposes). Such applicable limit includes the value of any stock awards that are granted in lieu of all or a portion of any annual committee cash retainers or other similar cash-based payments. Stock awards granted to an individual while they were serving in the capacity as an employee or while they were an independent contractor but not a non-employee director will not count for purposes of the limitations described above.",
+  "mode": "update",
+  "old_src": "<s1>Outside Director Limitations.</s1> Stock awards granted during a single fiscal year under our 2026 Plan or otherwise, taken together with any cash fees paid during such fiscal year for services on our board of directors, shall not exceed $1,000,000 in total value for any non-employee director, except with respect to the first year of service in which case any stock awards granted and cash fees paid will not exceed $2,000,000 in total value (calculating the value of any such stock awards, in each case, based on the grant date fair value of such stock awards for financial reporting purposes). Such applicable limit includes the value of any stock awards that are granted in lieu of all or a portion of any annual committee cash retainers or other similar cash-based payments. Stock awards granted to an individual while they were serving in the capacity as an employee or while they were an independent contractor but not a non-employee director will not count for purposes of the limitations described above.",
+  "old_zh": "<s1>外部董事授予限额。</s1>对于任何非雇员董事，在单一财政年度内根据我们的2026年计划或以其他方式授予的股票奖励，连同在该财政年度内就其在董事会任职所支付的任何现金费用，总价值不得超过100万美元；但任职首年除外，在此情况下，所授予的任何股票奖励及所支付的现金费用总价值将不超过200万美元（在每种情况下，任何此类股票奖励的价值均按该等股票奖励用于财务报告目的的授予日公允价值计算）。该适用限额包括为代替全部或部分年度委员会现金聘用费或其他类似现金付款而授予的任何股票奖励的价值。个人在以雇员身份任职期间，或在作为独立承包商但并非非雇员董事期间获授予的股票奖励，不计入上述限额。",
+  "ratio": 0.999,
+  "diff": [
+   "[grant date] → [grant-date]"
+  ]
+ },
+ {
+  "id": 2433,
+  "page": 294,
+  "src": "<s1>Certain Adjustments.</s1> In the event of a stock split, reverse stock split, stock dividend, combination, consolidation, recapitalization (including a recapitalization through a large nonrecurring cash dividend or distribution of property, including shares of a subsidiary), or reclassification of the shares, subdivision of the shares, a rights offering, a reorganization, merger, spin-off, split-up, repurchase, or exchange of common stock or other securities of the company or other significant corporate transaction, or other change affecting the common stock, the administrator, in order to prevent dilution, diminution, or enlargement of the benefits or potential benefits intended to be made available under our 2026 Plan, will, in such manner as it may deem equitable, adjust the number, kind, and class of securities that may be delivered under our 2026 Plan and/or the number, class, kind, and price of securities covered by each outstanding award, and the terms and conditions of any outstanding award (including, without limitation, any applicable performance targets or criteria with respect thereto).",
+  "mode": "update",
+  "old_src": "<s1>Certain Adjustments.</s1> In the event of a stock split, reverse stock split, stock dividend, combination, consolidation, recapitalization (including a recapitalization through a large nonrecurring cash dividend or distribution of property, including shares of a subsidiary) or reclassification of the shares, subdivision of the shares, a rights offering, a reorganization, merger, spin-off, split-up, repurchase, or exchange of common stock or other securities of the company or other significant corporate transaction, or other change affecting the common stock occurs, the administrator, in order to prevent dilution, diminution, or enlargement of the benefits or potential benefits intended to be made available under our 2026 Plan, will, in such manner as it may deem equitable, adjust the number, kind, and class of securities that may be delivered under our 2026 Plan and/or the number, class, kind, and price of securities covered by each outstanding award, and the terms and conditions of any outstanding award (including, without limitation, any applicable performance targets or criteria with respect thereto).",
+  "old_zh": "<s1>若干调整。</s1>如发生股票拆分、反向股票拆分、股票股利、股份合并、整合、资本重组（包括通过大额非经常性现金股利或财产分配（包括子公司股份）进行的资本重组）或股份重新分类、股份细分、配股、重组、合并、分拆、分立、回购或交换本公司普通股或其他证券，或其他重大公司交易，或发生影响普通股的其他变动，则为防止根据我们的2026年计划拟提供的利益或潜在利益被摊薄、减少或扩大，管理人将以其认为公平的方式，调整根据我们的2026年计划可交付证券的数量、种类和类别，和/或每项尚未行使奖励所涵盖证券的数量、类别、种类和价格，以及任何尚未行使奖励的条款和条件（包括但不限于与之相关的任何适用业绩目标或标准）。",
+  "ratio": 0.996,
+  "diff": [
+   "[subsidiary)] → [subsidiary),]",
+   "[stock occurs,] → [stock,]"
+  ]
+ },
+ {
+  "id": 2434,
+  "page": 294,
+  "src": "<s1>Dissolution or Liquidation.</s1> In the event of a proposed winding up, dissolution, or liquidation of the company, the administrator will notify participants as soon as practicable prior to the effective date of such proposed ⟪P⟫ transaction and all awards will terminate immediately prior to the consummation of such proposed transaction, to the extent not previously exercised or settled.",
+  "mode": "update",
+  "old_src": "<s1>Dissolution or Liquidation.</s1> In the event of a proposed winding up, dissolution, or liquidation of the company, the administrator will notify participants as soon as practicable prior to the effective date of such proposed transaction and all awards will terminate immediately prior to the consummation of such proposed transaction, to the extent not previously exercised or settled.",
+  "old_zh": "<s1>解散或清算。</s1>如本公司拟进行清盘、解散或清算，管理人将在该拟议交易生效日期之前尽快通知参与者，且所有奖励在此前未行使或未结算的范围内，将于该拟议交易完成前即刻终止。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 2435,
+  "page": 295,
+  "src": "<s1>Corporate Transaction.</s1> Our 2026 Plan provides that, in the event of certain significant corporate transactions, including: (1) a transfer of all or substantially all of our assets; (2) a merger, consolidation, or other capital reorganization or business combination transaction of the company with or into another corporation, entity, or person; or (3) the consummation of a transaction, or series of related transactions, in which any person becomes the beneficial owner, directly or indirectly, of more than 50% of the company’s then-outstanding capital stock, each outstanding award will be treated as the administrator determines. Such determination, without the consent of any participant, may provide that such awards will be (i) continued if we are the surviving corporation; (ii) assumed by the surviving corporation or its parent; (iii) substituted by the surviving corporation or its parent for a new award; (iv) cancelled in exchange for a payment equal to the excess of the fair market value of our shares subject to such award over the exercise price or purchase price paid for such shares; (v) subject to full or partial acceleration of vesting, settlement, payment, and/or expiration as of immediately prior to the corporate transaction; (vi) subject to full or partial lapse of forfeiture, repurchase, or reacquisition rights with respect to shares previously acquired pursuant to any awards as of immediately prior to the corporate transaction; (vii) in the case of outstanding options and/or stock appreciation rights, allowed to be exercised prior to the occurrence of the corporate transaction and terminated (for no consideration) upon the consummation of such corporate transaction if not exercised prior thereto; or (viii) cancelled in exchange for no consideration.",
+  "mode": "update",
+  "old_src": "<s1>Corporate Transaction.</s1> Our 2026 Plan provides that, in the event of certain significant corporate transactions, including: (1) a transfer of all or substantially all of our assets; (2) a merger, consolidation or other capital reorganization or business combination transaction of the company with or into another corporation, entity or person; or (3) the consummation of a transaction, or series of related transactions, in which any person becomes the beneficial owner, directly or indirectly, of more than 50% of the company’s then outstanding capital stock, each outstanding award will be treated as the administrator determines. Such determination, without the consent of any participant, may provide that such awards will be (i) continued if we are the surviving corporation; (ii) assumed by the surviving corporation or its parent; (iii) substituted by the surviving corporation or its parent for a new award; (iv) cancelled in exchange for a payment equal to the excess of the fair market value of our shares subject to such award over the exercise price or purchase price paid for such shares; (v) subject to full or partial acceleration of vesting, settlement, payment, and/or expiration as of immediately prior to the corporate transaction; (vi) subject to full or partial lapse of forfeiture, repurchase or reacquisition rights with respect to shares previously acquired pursuant to any awards as of immediately prior to the corporate transaction; (vii) in the case of outstanding options and/or stock appreciation rights, allowed to be exercised prior to the occurrence of the corporate transaction and terminated (for no consideration) upon the consummation of such corporate transaction if not exercised prior thereto; or (viii) cancelled in exchange for no consideration.",
+  "old_zh": "<s1>公司交易。</s1>我们的2026年计划规定，如发生若干重大公司交易，包括：(1)转让我们的全部或几乎全部资产；(2)本公司与另一公司、实体或个人进行合并、整合或其他资本重组或企业合并交易，或本公司并入另一公司、实体或个人；或(3)完成一项交易或一系列相关交易，而任何人士因此直接或间接成为本公司当时已发行股本50%以上的实益拥有人，则每项尚未行使的奖励将按管理人的决定处理。该决定无需征得任何参与者同意，可规定该等奖励将：(i)在我们为存续公司的情况下继续有效；(ii)由存续公司或其母公司承继；(iii)由存续公司或其母公司以新奖励替代；(iv)予以注销，以换取一笔付款，金额等于受该奖励约束的我们股份的公允市场价值超出该等股份行权价格或已付购买价格的差额；(v)在紧接公司交易之前全部或部分加速归属、结算、支付和/或到期；(vi)在紧接公司交易之前，针对此前根据任何奖励取得的股份所享有的没收、回购或重新取得权利全部或部分失效；(vii)如属尚未行使的期权和/或股票增值权，允许在公司交易发生前行使，如在此之前未行使，则于该公司交易完成时（无偿）终止；或(viii)予以无偿注销。",
+  "ratio": 0.999,
+  "diff": [
+   "[consolidation] → [consolidation,]",
+   "[entity] → [entity,]",
+   "[then outstanding] → [then-outstanding]",
+   "[repurchase] → [repurchase,]"
+  ]
+ },
+ {
+  "id": 2437,
+  "page": 295,
+  "src": "Under our 2026 Plan, a “change in control” is generally (1) a merger, consolidation, or any other corporate reorganization in which the shares of capital stock of the company immediately before the transaction cease to represent immediately after such transaction at least a majority of the voting power of the continuing or surviving entity in substantially the same proportions immediately after such transaction as in effect before such transaction; (2) with certain limited exceptions, the consummation of the sale, transfer, or other disposition of all or substantially all of our assets; (3) a change in the effective control of the company which occurs on the date that a majority of our board members are replaced during any 12-month period by directors whose appointment or election is not endorsed by a majority of the members of our board of directors prior to the date of the appointment or election; or (4) the consummation of any transaction as a result of which any person or company becomes the beneficial owner, directly or indirectly, of at least 50% of the total voting power represented by our then-outstanding voting securities. No transaction shall constitute a change in control (i) as the result of the initial effectiveness of our amended and restated certificate of incorporation <s1>that will become effective immediately prior to the completion of this offering,</s1> (ii) pursuant to Section (3) above until after the time at which both the Class F Sunset Time and the Class T Sunset Time have occurred, as such terms are defined in the company’s amended and restated certificate of incorporation t<s1>hat will become effective immediately prior to the completion of this offering</s1>, (iii) if its primary purpose is to change the jurisdiction of the company’s incorporation or to create a holding company owned in substantially the same proportions by the persons who held company securities immediately before such transactions, or (iv) if required for compliance with Section 409A of the Code, a transaction will not be a change in control unless it is also a “change in the ownership or effective control of” the company or “a change in the ownership of a substantial portion of the assets of” the company as determined under applicable Treasury regulations.",
+  "mode": "update",
+  "old_src": "Under our 2026 Plan, a “change in control” is generally (1) a merger, consolidation, or any other corporate reorganization in which the shares of capital stock of the company immediately before the transaction cease to represent immediately after such transaction at least a majority of the voting power of the continuing or surviving entity in substantially the same proportions immediately after such transaction as in effect before such transaction; (2) with certain limited exceptions, the consummation of the sale, transfer or other disposition of all or substantially all of our assets; (3) a change in the effective control of the company which occurs on the date that a majority of our board members are replaced during any 12-month period by directors whose appointment or election is not endorsed by a majority of the members of our board of directors prior to the date of the appointment or election; or (4) the consummation of any transaction as a result of which any person or company becomes the beneficial owner, directly or indirectly, of at least 50% of the total voting power represented by our then outstanding voting securities. No transaction shall constitute a change in control (i) as the result of the initial effectiveness of the company’s amended and restated certificate of incorporation that will become effective immediately prior to the effectiveness of the registration statement of which this prospectus forms a part, (ii) pursuant to Section (3) above until after the time at which both the Class F Sunset Time and the Class T Sunset Time have occurred, as such terms are defined in the company’s amended and restated certificate of incorporation that will become effective immediately prior to the effectiveness of the registration statement of which this prospectus forms a part, (iii) if its primary purpose is to change the jurisdiction of the company’s incorporation or to create a holding company owned in substantially the same proportions by the persons who held company securities immediately before such transactions, or (iv) if required for compliance with Section 409A of the Code, a transaction will not be a change in control unless it is also a “change in the ownership or effective control of” the company or “a change in the ownership of a substantial portion of the assets of” the company as determined under applicable Treasury regulations.",
+  "old_zh": "根据我们的2026年计划，“控制权变更”一般指：(1)合并、整合或任何其他公司重组，而在紧接该交易前的本公司股本股份，在紧接该交易之后不再按与交易前基本相同的比例代表持续经营实体或存续实体至少过半数的投票权；(2)除若干有限例外情况外，完成出售、转让或以其他方式处置我们的全部或几乎全部资产；(3)本公司的实际控制权发生变更，该变更发生于在任何12个月期间内我们的过半数董事会成员被其委任或选举未获我们董事会过半数成员在委任或选举日期前认可的董事所取代之日；或(4)完成任何交易，而任何个人或公司因该交易直接或间接成为我们当时已发行有表决权证券所代表总投票权至少50%的实益拥有人。以下交易不构成控制权变更：(i)因本公司经修订及重述的公司注册证书（将在本招股说明书构成其一部分的注册声明生效前即刻生效）首次生效而发生的交易；(ii)在F类日落时点和T类日落时点（该等术语定义见本公司将在本招股说明书构成其一部分的注册声明生效前即刻生效的经修订及重述的公司注册证书）均已发生之前，依据上文第(3)项发生的交易；(iii)主要目的是变更本公司的注册司法管辖区，或设立一家由在紧接该等交易前持有本公司证券的人士按基本相同比例拥有的控股公司的交易；或(iv)如为遵守《税收法典》第409A条所需，除非某项交易根据适用的美国财政部条例确定亦构成本公司的“所有权或实际控制权变更”或本公司“相当大部分资产的所有权变更”，否则该交易将不构成控制权变更。",
+  "ratio": 0.964,
+  "diff": [
+   "[transfer] → [transfer,]",
+   "[then outstanding] → [then-outstanding]",
+   "[the company’s] → [our]",
+   "[that] → [<s1>that]",
+   "[effectiveness] → [completion]",
+   "[the registration statement of which] → []",
+   "[prospectus forms a part,] → [offering,</s1>]",
+   "[that] → [t<s1>hat]",
+   "[effectiveness] → [completion]",
+   "[the registration statement of which] → []",
+   "[prospectus forms a part,] → [offering</s1>,]"
+  ]
+ },
+ {
+  "id": 2439,
+  "page": 295,
+  "src": "<s1>Amendment or Termination.</s1> Our administrator has the authority to amend, alter, suspend, or terminate our 2026 Plan, provided such action does not materially impair the existing rights of any participant unless otherwise provided in our 2026 Plan or mutually agreed otherwise. Our 2026 Plan will continue in effect until terminated by the administrator, but no options that qualify as incentive stock options may be granted after 10 ⟪P⟫ years from the earlier of the board or stockholder approval of our 2026 Plan. We will obtain stockholder approval of any amendment to our 2026 Plan as required by applicable law or listing requirements.",
+  "mode": "update",
+  "old_src": "<s1>Amendment or Termination.</s1> Our administrator has the authority to amend, alter, suspend, or terminate our 2026 Plan, provided such action does not materially impair the existing rights of any participant unless otherwise provided in our 2026 Plan or mutually agreed otherwise. Our 2026 Plan will continue in effect until terminated by the administrator, but no options that qualify as incentive stock options may be granted after 10 years from the earlier of the board or stockholder approval of our 2026 Plan. We will obtain stockholder approval of any amendment to our 2026 Plan as required by applicable law or listing requirements.",
+  "old_zh": "<s1>修订或终止。</s1>我们的管理人有权修订、变更、暂停或终止我们的2026年计划，前提是该等行动不会对任何参与者的现有权利造成重大损害，除非我们的2026年计划另有规定或双方另行同意。我们的2026年计划将持续有效，直至由管理人终止，但自董事会或股东批准我们的2026年计划之日（以较早者为准）起满10年后，不得再授予符合激励性股票期权条件的期权。对于我们的2026年计划的任何修订，我们将按照适用法律或上市要求获得股东批准。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 2441,
+  "page": 296,
+  "src": "<s1>General.</s1> Our board of directors adopted our 2021 Plan on January 28, 2021 and last amended our 2021 Plan effective as of May 28, 2026. Our 2021 Plan was terminated effective as of the day immediately prior to the day the registration statement of which this prospectus forms a part became effective, and no new awards will be granted under our 2021 Plan following this offering, but previously granted awards will continue to be subject to the terms and conditions of our 2021 Plan and the award agreements evidencing such awards.",
+  "mode": "update",
+  "old_src": "<s1>General.</s1> Our board of directors adopted our 2021 Plan on January 28, 2021 and last amended our 2021 Plan effective as of May 28, 2026. Our 2021 Plan will be terminated effective as of the day immediately prior to the day the registration statement of which this prospectus forms a part becomes effective, and no new awards will be granted under our 2021 Plan following this offering, but previously granted awards will continue to be subject to the terms and conditions of our 2021 Plan and the award agreements evidencing such awards.",
+  "old_zh": "<s1>概述。</s1>我们的董事会于2021年1月28日采纳了我们的2021年计划，并最近一次修订了我们的2021年计划，自2026年5月28日起生效。我们的2021年计划将于本招股说明书构成其一部分的注册声明生效之日的前一日起终止，本次发行后将不会根据我们的2021年计划授予新的奖励，但此前已授予的奖励将继续受我们的2021年计划以及证明该等奖励的奖励协议的条款和条件约束。",
+  "ratio": 0.99,
+  "diff": [
+   "[will be] → [was]",
+   "[becomes] → [became]"
+  ]
+ },
+ {
+  "id": 2442,
+  "page": 296,
+  "src": "<s1>Share Reserve.</s1> We have reserved for issuance pursuant to our 2021 Plan an aggregate of 3,864,826,090 shares of our Class A common stock. In general, if an award granted under our 2021 Plan (i) expires or is terminated, cancelled, or otherwise forfeited by a participant, (ii) a share subject to an award is withheld in satisfaction of the exercise price and/or tax withholding due in connection with such award, or (iii) a share previously issued pursuant to an award is forfeited or repurchased at the original purchase price paid for the share, then the number of unissued shares subject to any such award, and any such withheld, forfeited, or repurchased shares, will again become available for awards under our 2021 Plan. Now that our 2026 Plan has become effective, such shares will again become available for awards under our 2026 Plan.",
+  "mode": "update",
+  "old_src": "<s1>Share Reserve.</s1> We have reserved for issuance pursuant to our 2021 Plan an aggregate of <s2>3,864,826,090</s2> shares of our Class A common stock. In general, if an award granted under our 2021 Plan (i) expires or is terminated, cancelled, or otherwise forfeited by a participant, (ii) a share subject to an award is withheld in satisfaction of the exercise price and/or tax withholding due in connection with such award, or (iii) a share previously issued pursuant to an award is forfeited or repurchased at the original purchase price paid for the share, then the number of unissued shares subject to any such award, and any such withheld, forfeited, or repurchased shares, will again become available for awards under our 2021 Plan. Following the effectiveness of our 2026 Plan, such shares will again become available for awards under our 2026 Plan.",
+  "old_zh": "<s1>股份储备。</s1>我们已根据我们的2021年计划预留合计<s2>3,864,826,090</s2>股A类普通股以供发行。一般而言，如(i)根据我们的2021年计划授予的奖励到期或被终止、注销或以其他方式被参与者没收，(ii)受奖励约束的股份被预扣以支付与该奖励相关的行权价格和/或应缴预扣税款，或(iii)此前根据奖励发行的股份被没收或按就该股份支付的原购买价格被回购，则受任何该等奖励约束的未发行股份数量，以及任何该等被预扣、没收或回购的股份，将再次可用于根据我们的2021年计划授予奖励。在我们的2026年计划生效后，该等股份将再次可用于根据我们的2026年计划授予奖励。",
+  "ratio": 0.972,
+  "diff": [
+   "[<s2>3,864,826,090</s2>] → [3,864,826,090]",
+   "[Following the effectiveness of] → [Now that]",
+   "[Plan,] → [Plan has become effective,]"
+  ]
+ },
+ {
+  "id": 2447,
+  "page": 296,
+  "src": "<s1>Corporate Transaction.</s1> Our 2021 Plan provides that in the event of (i) a transfer of all or substantially all of our assets, (ii) a merger, consolidation, or other capital reorganization or business combination transaction of us with or into another corporation, entity, or person, or (iii) the consummation of a transaction, or series of related transactions, in which any “person” becomes the “beneficial owner,” directly or indirectly, of more than 50% of our then-outstanding capital stock (each, a “Corporate Transaction”), the administrator may, in its sole and absolute discretion and without the need for the consent of any participant, take one or more of the following actions contingent upon the occurrence of that Corporate Transaction with respect to outstanding awards granted under our 2021 Plan which provide for: (A) the continuation of such awards by us (if we are the surviving corporation); (B) the assumption of such awards by the surviving corporation or its parent; (C) the substitution by the surviving corporation or its parent of new options or equity awards for such awards; (D) the cancellation of such awards in exchange for a payment to the participants equal to the excess of (1) the fair market value of the shares or units subject to such awards as of the closing date of such Corporate Transaction over (2) the exercise price or purchase price paid or to be paid for the shares or units representing shares subject to the awards, as applicable; or (E) the cancellation of any outstanding awards or an outstanding right to purchase restricted stock, in either case, for no consideration.",
+  "mode": "update",
+  "old_src": "<s1>Corporate Transaction.</s1> Our 2021 Plan provides that in the event of (i) a transfer of all or substantially all of our assets, (ii) a merger, consolidation, or other capital reorganization or business combination transaction of us with or into another corporation, entity, or person, or (iii) the consummation of a transaction, or series of related transactions, in which any “person” becomes the “beneficial owner,” directly or indirectly, of more than 50% of our then outstanding capital stock (each, a “Corporate Transaction”), the administrator may, in its sole and absolute discretion and without the need for the consent of any participant, take one or more of the following actions contingent upon the occurrence of that Corporate Transaction with respect to outstanding awards granted under our 2021 Plan which provide for: (A) the continuation of such awards by us (if we are the surviving corporation); (B) the assumption of such awards by the surviving corporation or its parent; (C) the substitution by the surviving corporation or its parent of new options or equity awards for such awards; (D) the cancellation of such awards in exchange for a payment to the participants equal to the excess of (1) the fair market value of the shares or units subject to such awards as of the closing date of such Corporate Transaction over (2) the exercise price or purchase price paid or to be paid for the shares or units representing shares subject to the awards, as applicable; or (E) the cancellation of any outstanding awards or an outstanding right to purchase restricted stock, in either case, for no consideration.",
+  "old_zh": "<s1>公司交易。</s1>我们的2021年计划规定，如发生(i)转让我们的全部或几乎全部资产，(ii)我们与另一公司、实体或个人进行合并、整合或其他资本重组或企业合并交易，或我们并入另一公司、实体或个人，或(iii)完成一项交易或一系列相关交易，而任何“人士”因此直接或间接成为我们当时已发行股本50%以上的“实益拥有人”（各称为“公司交易”），则管理人可全权绝对酌情决定，且无需征得任何参与者同意，就根据我们的2021年计划授予的尚未行使奖励，采取以下一项或多项以该公司交易发生为条件的行动，包括：(A)由我们继续维持该等奖励（如我们为存续公司）；(B)由存续公司或其母公司承继该等奖励；(C)由存续公司或其母公司以新的期权或股权奖励替代该等奖励；(D)注销该等奖励，以换取向参与者支付一笔款项，金额等于(1)受该等奖励约束的股份或单位截至该公司交易交割日的公允市场价值超出(2)就受该等奖励约束的股份或代表股份的单位已支付或将支付的行权价格或购买价格（如适用）的差额；或(E)注销任何尚未行使的奖励或尚未行使的购买限制性股票的权利，在任何一种情况下均为无偿注销。",
+  "ratio": 0.999,
+  "diff": [
+   "[then outstanding] → [then-outstanding]"
+  ]
+ },
+ {
+  "id": 2450,
+  "page": 297,
+  "src": "<s1>General.</s1> Our ESPP was adopted by our board of directors on September 1, 2026, and approved by our stockholders on October 22<s2>,</s2> 2026. Our ESPP became effective as of the day immediately prior to the day the registration statement of which this prospectus forms a part was declared effective.",
+  "mode": "update",
+  "old_src": "<s1>General.</s1> Our ESPP was adopted by our board of directors on September 1, 2026, and approved by our stockholders on October 22<s2>,</s2> 2026. Our ESPP will become effective as of the day immediately prior to the day the registration statement of which this prospectus forms a part is effective.",
+  "old_zh": "<s1>概述。</s1>我们的ESPP由我们的董事会于2026年9月1日采纳，并于2026年10月22日<s2>，</s2>经我们的股东批准。我们的ESPP将于本招股说明书构成其一部分的注册声明生效之日的前一日起生效。",
+  "ratio": 0.967,
+  "diff": [
+   "[will become] → [became]",
+   "[is] → [was declared]"
+  ]
+ },
+ {
+  "id": 2451,
+  "page": 297,
+  "src": "Our ESPP includes two components: a 423 component and a non-423 component. We intend the 423 component to qualify as an “employee stock purchase plan” within the meaning of Section 423 of the Code. The non-423 component authorizes grants of purchase rights that do not comply with Section 423 of the Code.",
+  "mode": "update",
+  "old_src": "Our ESPP includes two components: a 423 component and a non‑423 component. We intend the 423 component to qualify as an “employee stock purchase plan” within the meaning of Section 423 of the Code. The non-423 component authorizes grants of purchase rights that do not comply with Section 423 of the Code.",
+  "old_zh": "我们的ESPP包括两个部分：423部分和非423部分。我们拟使423部分符合《税收法典》第423条所指的“员工股票购买计划”的条件。非423部分授权授予不符合《税收法典》第423条规定的购买权。",
+  "ratio": 0.997,
+  "diff": [
+   "[non‑423] → [non-423]"
+  ]
+ },
+ {
+  "id": 2452,
+  "page": 297,
+  "src": "<s1>Share Reserve.</s1> The maximum aggregate number of shares that may be issued under our ESPP is <s2>128,038,713</s2> shares of our Class A common stock.",
+  "mode": "update",
+  "old_src": "<s1>Share Reserve.</s1> The maximum aggregate number of shares that may be issued under our ESPP is <s2>{{BLANK}}</s2>shares of our Class A common stock.",
+  "old_zh": "<s1>股份储备。</s1>根据我们的ESPP可发行的股份最高合计数量为<s2>{{BLANK}}</s2>股A类普通股。",
+  "ratio": 0.923,
+  "diff": [
+   "[<s2>{{BLANK}}</s2>shares] → [<s2>128,038,713</s2> shares]"
+  ]
+ },
+ {
+  "id": 2455,
+  "page": 297,
+  "src": "<s1>Eligibility.</s1> Generally, all regular employees, including executive officers, employed by us or by any of our designated affiliates and specified service providers (including non-U.S. service providers) or our designated affiliates may participate in our ESPP.",
+  "mode": "update",
+  "old_src": "<s1>Eligibility.</s1> Generally, all regular employees, including executive officers, employed by us or by any of our designated affiliates and specified service providers (including non-U.S. service providers) of the company or our designated affiliates may participate in our ESPP.",
+  "old_zh": "<s1>参与资格。</s1>一般而言，受雇于我们或我们任何指定关联公司的所有正式员工（包括高级管理人员），以及本公司或我们指定关联公司的特定服务提供者（包括非美国服务提供者），均可参与我们的ESPP。",
+  "ratio": 0.972,
+  "diff": [
+   "[of the company] → []"
+  ]
+ },
+ {
+  "id": 2456,
+  "page": 297,
+  "src": "Employees may have to satisfy one or more of the following service requirements before participating in the 423 components of our ESPP, as determined by the administrator, including: (1) continuous service with us or one of our affiliates for at least two years (or such lesser period of time as may be determined by our board of directors), (2) being customarily employed for more than 20 hours per week (or such lesser period of time as may be determined by our board of directors), (3) being customarily employed for more than five months per calendar year (or such lesser period of time as may be determined by our board of directors), (4) is not a highly compensated employee within the meaning of Section 423(b)(4)(D) of the Code, or (5) such other criteria as our board of directors may determine to be consistent with Section 423 of the Code. No employee may purchase shares under the 423 component of our ESPP at a rate in excess of $25,000 worth of our Class A common stock based on the fair market value per share of our Class A common stock at the beginning of an offering for each year such a purchase right is outstanding. Finally, no employee will be eligible for the grant of any purchase rights under the 423 component of our ESPP if immediately after such rights are granted, such employee has voting power over 5% or more of our outstanding capital stock measured by vote or value under Section 424(d) of the Code.",
+  "mode": "update",
+  "old_src": "Employees may have to satisfy one or more of the following service requirements before participating in the 423 components of our ESPP, as determined by the administrator, including: (1) continuous service with us or one of our affiliates for at least two years (or such lesser period of time as may be determined by our board of directors), (2) being customarily employed for more than 20 hours per week (or such lesser period of time as may be determined by our board of directors), (3) being customarily employed for more than five months per calendar year (or such lesser period of time as may be determined by our board of directors), (4) is not a highly compensated employee within the meaning of Section 423(b)(4)(D) of the Code, or (5) such other criteria as our board of directors may determine to be consistent with Section 423 of the Code. No employee may purchase shares under the 423 component of our ESPP at a rate in excess of $25,000 worth of our Class A common stock based on the fair market value per share of our Class A common stock at the beginning of an offering for each year such a purchase right is outstanding. Finally, no employee will be eligible for the grant of any purchase rights under the 423 component of our ESPP if immediately after such rights are granted, such employee has voting power over 5% or more of our outstanding capital stock measured by vote or value under Section 424(d) of the Code.{{BLANK}}",
+  "old_zh": "在参与我们ESPP的423部分之前，员工可能须满足管理人确定的以下一项或多项服务要求，包括：(1)在我们或我们的一家关联公司连续服务至少两年（或我们的董事会确定的较短期限），(2)通常每周受雇超过20小时（或我们的董事会确定的较短时间），(3)通常每个日历年受雇超过五个月（或我们的董事会确定的较短期限），(4)并非《税收法典》第423(b)(4)(D)条所指的高薪员工，或(5)我们的董事会可能确定的符合《税收法典》第423条的其他标准。在该购买权尚未行使的每一年，任何员工根据我们ESPP的423部分购买股份的额度均不得超过按认购期开始时我们A类普通股每股公允市场价值计算的价值25,000美元的A类普通股。最后，如任何员工在紧接获授购买权后，根据《税收法典》第424(d)条按投票权或价值衡量，拥有我们已发行股本5%或以上的投票权，则该员工将无资格根据我们ESPP的423部分获授任何购买权。{{BLANK}}",
+  "ratio": 0.997,
+  "diff": [
+   "[Code.{{BLANK}}] → [Code.]"
+  ]
+ },
+ {
+  "id": 2461,
+  "page": 298,
+  "src": "<s1>Dissolution or Liquidation.</s1> In the event of a dissolution or liquidation of the company, any offering then in progress will be shortened by setting a new purchase date prior to the consummation of such proposed dissolution or liquidation. Our board of directors will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+  "mode": "update",
+  "old_src": "<s1>Dissolution or Liquidation.</s1> In the event of a dissolution or liquidation of the company, any offering then in progress will be shortened by setting a new purchase date prior to the consummation of such proposed dissolution or liquidation. The board of directors will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+  "old_zh": "<s1>解散或清算。</s1>如本公司解散或清算，任何当时正在进行的认购期将通过在该拟议解散或清算完成前设定新的购买日而予以缩短。董事会将通知每位参与者购买日已变更，且参与者的购买权将于新的购买日自动行使，除非参与者在该日期之前已退出该认购期。",
+  "ratio": 0.994,
+  "diff": [
+   "[The] → [Our]"
+  ]
+ },
+ {
+  "id": 2462,
+  "page": 298,
+  "src": "<s1>Corporate Transactions.</s1> Our ESPP provides that in the event of certain significant corporate transactions, including: (1) a transfer of all or substantially all of our assets; (2) a merger, consolidation, or other capital, reorganization or business combination transaction of the company with or into another corporation, entity, or person; or (3) the consummation of a transaction, or series of related transactions, in which any person becomes the beneficial owner, directly or indirectly, of more than 50% of our then-outstanding capital stock, a successor corporation may assume, continue, or substitute each outstanding purchase right. If the successor corporation does not assume, continue, or substitute the purchase right, the participants’ accumulated contributions will be used to purchase shares prior to the corporate transaction and the purchase rights will terminate immediately after such purchase. The administrator will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+  "mode": "update",
+  "old_src": "<s1>Corporate Transactions.</s1> Our ESPP provides that in the event of certain significant corporate transactions, including: (1) a transfer of all or substantially all of our assets; (2) a merger, consolidation, or other capital, reorganization or business combination transaction of the company with or into another corporation, entity, or person; or (3) the consummation of a transaction, or series of related transactions, in which any person becomes the beneficial owner, directly or indirectly, of more than 50% of our then outstanding capital stock, a successor corporation may assume, continue, or substitute each outstanding purchase right. If the successor corporation does not assume, continue, or substitute the purchase right, the participants’ accumulated contributions will be used to purchase shares prior to the corporate transaction and the purchase rights will terminate immediately after such purchase. The administrator will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+  "old_zh": "<s1>公司交易。</s1>我们的ESPP规定，如发生若干重大公司交易，包括：(1)转让我们的全部或几乎全部资产；(2)本公司与另一公司、实体或个人进行合并、整合或其他资本重组或企业合并交易，或本公司并入另一公司、实体或个人；或(3)完成一项交易或一系列相关交易，而任何人士因此直接或间接成为我们当时已发行股本50%以上的实益拥有人，则继承公司可承继、继续维持或替代每项尚未行使的购买权。如继承公司未承继、继续维持或替代购买权，参与者的累计缴款将用于在公司交易前购买股份，且购买权将在该次购买后立即终止。管理人将通知每位参与者购买日已变更，且参与者的购买权将于新的购买日自动行使，除非参与者在该日期之前已退出该认购期。",
+  "ratio": 0.999,
+  "diff": [
+   "[then outstanding] → [then-outstanding]"
+  ]
+ },
+ {
+  "id": 2472,
+  "page": 299,
+  "src": "From May 2026 to June 2026, we sold an aggregate of 77,637,878 shares of our Series H-1 redeemable convertible preferred stock at a purchase price of $589.0095 per share, for an aggregate purchase price of $45,729,447,703. The following table summarizes purchases of our Series H-1 redeemable convertible preferred stock by related persons:",
+  "mode": "update",
+  "old_src": "From May 2026 to June 2026, we sold an aggregate of 77,637,878 shares of our Series H-1 redeemable convertible preferred stock at a purchase price of $589.0095 per share, for an aggregate purchase price of <s1>$45,729,447,703</s1>. The following table summarizes purchases of our Series H-1 redeemable convertible preferred stock by related persons:",
+  "old_zh": "2026年5月至2026年6月，我们以每股589.0095美元的购买价格出售了合计77,637,878股H-1轮可赎回可转换优先股，总购买价格为<s1>45,729,447,703美元</s1>。下表汇总了关联人购买我们H-1轮可赎回可转换优先股的情况：",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>$45,729,447,703</s1>.] → [$45,729,447,703.]"
+  ]
+ },
+ {
+  "id": 2476,
+  "page": 299,
+  "src": "From January 2026 to February 2026, we sold an aggregate of 90,510,425 shares of our Series G-1 redeemable convertible preferred stock at a purchase price of $259.1364 per share, for an aggregate purchase price of $23,454,545,698. The following table summarizes purchases of our Series G-1 redeemable convertible preferred stock by related persons:",
+  "mode": "update",
+  "old_src": "From January 2026 to February 2026, we sold an aggregate of 90,510,425 shares of our Series G-1 redeemable convertible preferred stock at a purchase price of $259.1364 per share, for an aggregate purchase price of $23,454,545,69<s1>8</s1>. The following table summarizes purchases of our Series G-1 redeemable convertible preferred stock by related persons:",
+  "old_zh": "2026年1月至2026年2月，我们以每股259.1364美元的购买价格出售了合计90,510,425股G-1轮可赎回可转换优先股，总购买价格为23,454,545,69<s1>8</s1>美元。下表汇总了关联人购买我们G-1轮可赎回可转换优先股的情况：",
+  "ratio": 1.0,
+  "diff": [
+   "[$23,454,545,69<s1>8</s1>.] → [$23,454,545,698.]"
+  ]
+ },
+ {
+  "id": 2485,
+  "page": 300,
+  "src": "From August 2025 to September 2025, we sold an aggregate of 92,219,720 shares of our Series F-1 redeemable convertible preferred stock at a purchase price of $140.9676 per share, for an aggregate purchase price of $12,999,992,602. The following table summarizes purchases of our Series F-1 redeemable convertible preferred stock by related persons:",
+  "mode": "update",
+  "old_src": "From August 2025 to September 2025, we sold an aggregate of 92,219,720 shares of our Series F-1 redeemable convertible preferred stock at a purchase price of $140.9676 per share, for an aggregate purchase price of <s1>$12,999,992,602</s1>. The following table summarizes purchases of our Series F-1 redeemable convertible preferred stock by related persons:",
+  "old_zh": "2025年8月至2025年9月，我们以每股140.9676美元的购买价格出售了合计92,219,720股F-1轮可赎回可转换优先股，总购买价格为<s1>12,999,992,602美元</s1>。下表汇总了关联人购买我们F-1轮可赎回可转换优先股的情况：",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>$12,999,992,602</s1>.] → [$12,999,992,602.]"
+  ]
+ },
+ {
+  "id": 2503,
+  "page": 301,
+  "src": "In April 2026, we facilitated a tender offer whereby a syndicate of stockholders commenced a tender offer to purchase shares of our Class A common stock from certain of our securityholders for <s1>$25.9136</s1> per share in cash. Dario Amodei and Daniela Amodei, who are both executive officers and members of our board of directors, Krishna Rao, one of our executive officers, and Holden Karnofsky, the spouse of Daniela Amodei, sold shares of our Class A common stock in the tender offer. An aggregate of <s1>179,883,540</s1> shares of our Class A common stock were tendered in total pursuant to the tender offer for an aggregate purchase price of $4,661,437,298.",
+  "mode": "update",
+  "old_src": "In April 2026, we facilitated a tender offer whereby a syndicate of stockholders commenced a tender offer to purchase shares of our Class A common stock from certain of our securityholders for <s1>$25.9136</s1> per share in cash. Dario Amodei and Daniela Amodei, who are both executive officers and members of our board of directors, Krishna Rao, one of our executive officers, and Holden Karnofsky, the spouse of Daniela Amodei, sold shares of our Class A common stock in the tender offer. An aggregate of <s1>179,883,540 shares of our Class A common stock were tendered in total pursuant to the tender offer for an aggregate purchase price of $4,661,437,298.</s1>",
+  "old_zh": "2026年4月，我们协助开展了一项要约收购，由一个股东财团发起要约收购，以每股<s1>25.9136美元</s1>的现金价格向我们的若干证券持有人购买A类普通股。Dario Amodei和Daniela Amodei（二人均为高级管理人员及董事会成员）、我们的高级管理人员之一Krishna Rao以及Daniela Amodei的配偶Holden Karnofsky在该要约收购中出售了其持有的A类普通股。<s1>根据该要约收购，共计179,883,540股A类普通股被提交出售，总购买价为4,661,437,298美元。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>179,883,540] → [<s1>179,883,540</s1>]",
+   "[$4,661,437,298.</s1>] → [$4,661,437,298.]"
+  ]
+ },
+ {
+  "id": 2510,
+  "page": 302,
+  "src": "Holden Karnofsky, the spouse of Daniela Amodei, our executive officer and Chairperson of our board of directors, has been employed by us since January 2025. During 2025 and 2026 through October 31, 2026, Mr. Karnofsky received total non-equity compensation, including base salary and other compensation, of $430,213 and $428,801, respectively. During this time, Mr. Karnofsky received options to purchase <s1>179,500</s1> shares of our Class A common stock and RSUs covering <s1>761,700</s1> shares of our Class A common stock. <s1>Mr. Karnofsky’s total compensation and benefits were in line with employees of comparable experience who held similar roles.</s1>",
+  "mode": "update",
+  "old_src": "Holden Karnofsky, the spouse of Daniela Amodei, our executive officer and Chairperson of our board of directors, has been employed by us since January 2025. During 2025 and 2026 to date, Mr. Karnofsky received total cash compensation, including base salary, bonus, and other compensation, of $430,213 and <s1>${{BLANK}},</s1> respectively. During this time, Mr. Karnofsky received options to purchase <s1>179,500</s1> shares of our Class A common stock and RSUs covering <s1>761,700</s1> shares of our Class A common stock. <s1>Mr. Karnofsky’s total compensation and benefits were in line with employees of comparable experience that held similar roles.</s1>",
+  "old_zh": "Holden Karnofsky是我们的高级管理人员兼董事会主席Daniela Amodei的配偶，自2025年1月起受雇于我们。在2025年及2026年迄今，Karnofsky先生获得的现金薪酬总额（包括基本工资、奖金及其他薪酬）分别为430,213美元和<s1>{{BLANK}}美元</s1>。在此期间，Karnofsky先生获得了可购买<s1>179,500</s1>股A类普通股的期权，以及涵盖<s1>761,700</s1>股A类普通股的RSU。<s1>Karnofsky先生的薪酬及福利总额与担任类似职位、经验相当的员工一致。</s1>",
+  "ratio": 0.949,
+  "diff": [
+   "[to date,] → [through October 31, 2026,]",
+   "[cash] → [non-equity]",
+   "[salary, bonus,] → [salary]",
+   "[<s1>${{BLANK}},</s1>] → [$428,801,]",
+   "[that] → [who]"
+  ]
+ },
+ {
+  "id": 2512,
+  "page": 302,
+  "src": "Immediately prior to the completion of this offering, we will enter into the Stockholders’ Agreement with the LTBT and the Founder LLC. The Stockholders’ Agreement contains provisions relating to the composition of our board of directors, which are discussed under the sections titled “Management—Board of Directors,” “Management—Committees of the Board of Directors—Nominating and Corporate Governance Committee,” and “Our Governance Structure and Its Goals—Long-Term Benefit Trust—Election and Removal of Directors.”",
+  "mode": "update",
+  "old_src": "Immediately prior to the completion of this offering, we will enter into the Stockholders’ Agreement with the LTBT and the Founder LLC. The Stockholders’ Agreement contains provisions relating to the composition of our board of directors, which are discussed under the sections titled “Management—Board of Directors,” “Management—Committees of the Board of Directors—Nominating and Corporate Governance Committee” and “Our Governance Structure and Its Goals—Long-Term Benefit Trust—Election and Removal of Directors.”",
+  "old_zh": "紧接本次发行完成前，我们将与LTBT及Founder LLC订立股东协议。股东协议载有与我们董事会构成有关的条款，相关内容在“管理层—董事会”“管理层—董事会下设委员会—提名及公司治理委员会”及“我们的治理结构及其目标—长期利益信托—董事的选举和罢免”各节中讨论。",
+  "ratio": 0.999,
+  "diff": [
+   "[Committee”] → [Committee,”]"
+  ]
+ },
+ {
+  "id": 2513,
+  "page": 302,
+  "src": "Under the Stockholders’ Agreement, the Founder LLC and the LTBT will agree to vote their shares and take other actions to give effect to the board composition, director nomination, and director removal provisions described under the sections titled “Management—Board of Directors,” “Management—Committees of the Board of Directors—Nominating and Corporate Governance Committee,” and “Our Governance Structure and Its Goals—Long-Term Benefit Trust—Election and Removal of Directors.”",
+  "mode": "update",
+  "old_src": "Under the Stockholders’ Agreement, the Founder LLC and the LTBT will agree to vote their shares and take other actions to give effect to the board composition, and director nomination and removal, provisions described under the sections titled “Management—Board of Directors,” “Management—Committees of the Board of Directors—Nominating and Corporate Governance Committee,” and “Our Governance Structure and Its Goals—Long-Term Benefit Trust—Election and Removal of Directors.”",
+  "old_zh": "根据股东协议，Founder LLC和LTBT将同意以其股份进行投票并采取其他行动，以落实“管理层—董事会”“管理层—董事会下设委员会—提名及公司治理委员会”及“我们的治理结构及其目标—长期利益信托—董事的选举和罢免”各节所述的董事会构成及董事提名与罢免条款。",
+  "ratio": 0.984,
+  "diff": [
+   "[] → [director nomination,]",
+   "[nomination and removal,] → [removal]"
+  ]
+ },
+ {
+  "id": 2519,
+  "page": 303,
+  "src": "In connection with the structuring and negotiation of our governance structure prior to this offering, we have paid or reimbursed, or will pay or reimburse, legal fees incurred by the Founder LLC, which we expect to be approximately $5,000,000.",
+  "mode": "update",
+  "old_src": "In connection with the structuring and negotiation of our governance structure prior to this offering, we have paid or reimbursed, or will pay or reimburse, legal fees incurred by the Founder LLC, which we expect to be <s1>approximately ${{BLANK}}.</s1>",
+  "old_zh": "就本次发行前我们治理结构的设计和谈判而言，我们已支付或报销、或将支付或报销Founder LLC产生的法律费用，我们预计该等费用<s1>约为{{BLANK}}美元。</s1>",
+  "ratio": 0.963,
+  "diff": [
+   "[<s1>approximately ${{BLANK}}.</s1>] → [approximately $5,000,000.]"
+  ]
+ },
+ {
+  "id": 2521,
+  "page": 303,
+  "src": "We provide funding to the LTBT, which holds all of our Class T common stock, to support its operations and the compensation of its Trustees. In the years ended December 31, 2023, 2024, and 2025, we paid <s1>$2,716,750</s1>, <s1>$0</s1>, and <s1>$906,089</s1> to the LTBT, respectively. During the nine months ended September 30, 2026, we paid <s1>$8,425,213</s1> to the LTBT. The LTBT is accounted for as a consolidated VIE on our balance sheet (see Note 1 to our consolidated financial statements included elsewhere in this prospectus).",
+  "mode": "update",
+  "old_src": "We provide funding to the LTBT, which holds all of our Class T common stock, to support its operations and the compensation of its Trustees. In the years ended December 31, 2023, 2024, and 2025, w<s1>e paid $2,716,750, $0, and $906,089 to the LTBT, respectively. During the nine months ended September 30, 2026, we paid $8,425,213</s1> to the LTBT. The LTBT is accounted for as a consolidated VIE on our balance sheet (see Note 1 to our consolidated financial statements included elsewhere in this prospectus).",
+  "old_zh": "我们向持有全部T类普通股的LTBT提供资金，以支持其运营及其受托人的薪酬。<s1>截至2023年、2024年及2025年12月31日止年度，我们分别向LTBT支付了2,716,750美元、0美元和906,089美元。截至2026年9月30日止九个月，我们向LTBT支付了8,425,213美元</s1>。LTBT在我们的资产负债表中作为合并可变利益实体（VIE）进行会计处理（参见载于本招股说明书其他部分的合并财务报表附注1）。",
+  "ratio": 1.0,
+  "diff": [
+   "[w<s1>e] → [we]",
+   "[$2,716,750, $0,] → [<s1>$2,716,750</s1>, <s1>$0</s1>,]",
+   "[$906,089] → [<s1>$906,089</s1>]",
+   "[$8,425,213</s1>] → [<s1>$8,425,213</s1>]"
+  ]
+ },
+ {
+  "id": 2522,
+  "page": 303,
+  "src": "Participation in our Initial Public Offering",
+  "mode": "new"
+ },
+ {
+  "id": 2523,
+  "page": 303,
+  "src": "Certain members of our board of directors and entities affiliated or associated with them have indicated an interest in purchasing shares of our Class A common stock in this offering at the initial public offering price at an aggregate purchase price of up to <s1>$305 million</s1>. Because these indications of interest are not binding agreements or commitments to purchase, the underwriters could determine to sell more, fewer, or no shares to any of these individuals or entities and these individuals or entities could determine to purchase more, fewer, or no shares in this offering. The underwriters will receive the same underwriting discounts and commissions on shares of our Class A common stock purchased by these individuals or entities as they will from other shares of our Class A common stock sold to the public in this offering. Any shares purchased by these individuals or entities will be subject to lock-up restrictions described in the section titled “Shares Eligible for Future Sale.” For more information, see the section titled “Principal and Selling Stockholders.”",
+  "mode": "new"
+ },
+ {
+  "id": 2528,
+  "page": 303,
+  "src": "We have adopted an amended and restated certificate of incorporation, which will become effective immediately prior to the completion of this offering, and which will contain provisions that limit the liability of our directors and certain officers for monetary damages to the fullest extent permitted by the DGCL. Consequently, our directors and certain officers will not be personally liable to us or our stockholders for monetary damages for any breach of fiduciary duties as directors and officers, except liability for the following:",
+  "mode": "update",
+  "old_src": "We expect to adopt an amended and restated certificate of incorporation, which will become effective immediately prior to the completion of this offering, and which will contain provisions that limit the liability of our directors and certain officers for monetary damages to the fullest extent permitted by the DGCL. Consequently, our directors and certain officers will not be personally liable to us or our stockholders for monetary damages for any breach of fiduciary duties as directors and officers, except liability for the following:",
+  "old_zh": "我们预计将采纳经修订及重述的公司注册证书，该证书将于紧接本次发行完成前生效，并将载有在DGCL允许的最大范围内限制我们的董事及若干高级职员金钱损害赔偿责任的条款。因此，我们的董事及若干高级职员将不会因作为董事和高级职员违反任何信义义务而对我们或我们的股东承担金钱损害赔偿的个人责任，但以下责任除外：",
+  "ratio": 0.988,
+  "diff": [
+   "[expect to adopt] → [have adopted]"
+  ]
+ },
+ {
+  "id": 2535,
+  "page": 304,
+  "src": "In addition, we have adopted amended and restated bylaws, which will become effective immediately prior to the completion of this offering, and which will provide that we will indemnify, to the fullest extent permitted by law, any person who is or was a party or is threatened to be made a party to any action, suit, or proceeding by reason of the fact that they are or were one of our directors or officers or are or were serving at our request as a director or officer of another corporation, partnership, joint venture, trust, or other enterprise. Our amended and restated bylaws will <s1>provide</s1> that we may indemnify to the fullest extent permitted by law any person who is or was a party or is threatened to be made a party to any action, suit, or proceeding by reason of the fact that they are or were one of our employees or agents or are or were serving at our request as an employee or agent of another corporation, partnership, joint venture, trust, or other enterprise. Our amended and restated bylaws will also provide that we must advance expenses incurred by or on behalf of a director or officer in advance of the final disposition of any action or proceeding, subject to limited exceptions.",
+  "mode": "update",
+  "old_src": "In addition, we expect to adopt amended and restated bylaws, which will become effective immediately prior to the completion of this offering, and which will provide that we will indemnify, to the fullest extent permitted by law, any person who is or was a party or is threatened to be made a party to any action, suit, or proceeding by reason of the fact that they are or were one of our directors or officers or are or were serving at our request as a director or officer of another corporation, partnership, joint venture, trust, or other enterprise. Our amended and restated bylaws are expected to provide that we may indemnify to the fullest extent permitted by law any ⟪P⟫ person who is or was a party or is threatened to be made a party to any action, suit, or proceeding by reason of the fact that they are or were one of our employees or agents or are or were serving at our request as an employee or agent of another corporation, partnership, joint venture, trust, or other enterprise. Our amended and restated bylaws will also provide that we must advance expenses incurred by or on behalf of a director or officer in advance of the final disposition of any action or proceeding, subject to limited exceptions.",
+  "old_zh": "此外，我们预计将采纳经修订及重述的章程细则，该章程细则将于紧接本次发行完成前生效，并将规定：对于因其现在或曾经是我们的董事或高级职员、或现在或曾经应我们的要求担任另一家公司、合伙企业、合营企业、信托或其他企业的董事或高级职员，而现在或曾经是任何诉讼、起诉或程序的当事方或面临被列为当事方威胁的任何人士，我们将在法律允许的最大范围内对其作出赔偿。我们经修订及重述的章程细则预计将规定，对于因其现在或曾经是我们的雇员或代理人、或现在或曾经应我们的要求担任另一家公司、合伙企业、合营企业、信托或其他企业的雇员或代理人，⟪P⟫而现在或曾经是任何诉讼、起诉或程序的当事方或面临被列为当事方威胁的任何人士，我们可能在法律允许的最大范围内对其作出赔偿。我们经修订及重述的章程细则亦将规定，在任何诉讼或程序最终处理之前，我们必须预先支付董事或高级职员本人或其代表所产生的费用，但有限的例外情况除外。",
+  "ratio": 0.987,
+  "diff": [
+   "[expect to adopt] → [have adopted]",
+   "[are expected to provide] → [will <s1>provide</s1>]",
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2536,
+  "page": 304,
+  "src": "<s1>Further, we have entered into or will enter into indemnification agreements with each of our directors and executive officers that may be broader than the specific indemnification provisions contained in the DGCL.</s1> These indemnification agreements require us, among other things, to indemnify our directors and executive officers against liabilities that may arise by reason of their status or service. These indemnification agreements also require us to advance all expenses incurred by the directors and executive officers in investigating or defending any such action, suit, or proceeding. We believe that these agreements are necessary to attract and retain qualified individuals to serve as directors and executive officers.",
+  "mode": "update",
+  "old_src": "Further, we have entered into or will enter into indemnification agreements with each of our directors and executive officers that may be broader than the specific indemnification provisions contained in the DGCL. These indemnification agreements require us, among other things, to indemnify our directors and executive officers against liabilities that may arise by reason of their status or service. These indemnification agreements also require us to advance all expenses incurred by the directors and executive officers in investigating or defending any such action, suit, or proceeding. We believe that these agreements are necessary to attract and retain qualified individuals to serve as directors and executive officers.",
+  "old_zh": "此外，我们已经或将与我们的每位董事及高级管理人员订立赔偿协议，该等协议的范围可能比DGCL所载的具体赔偿条款更广。该等赔偿协议除其他外要求我们就董事及高级管理人员因其身份或服务而可能产生的责任对其作出赔偿。该等赔偿协议亦要求我们垫付董事及高级管理人员在调查或抗辩任何此类诉讼、起诉或程序中产生的全部费用。我们认为，该等协议对于吸引和留住合格人士担任董事及高级管理人员是必要的。",
+  "ratio": 1.0,
+  "diff": [
+   "[Further,] → [<s1>Further,]",
+   "[DGCL.] → [DGCL.</s1>]"
+  ]
+ },
+ {
+  "id": 2537,
+  "page": 304,
+  "src": "The limitation of liability and indemnification provisions included in our amended and restated certificate of incorporation, amended and restated bylaws, <s1>and indemnification agreements that we have entered into or will enter into with our directors and executive officer</s1>s may discourage stockholders from bringing a lawsuit against our directors and executive officers for breach of their fiduciary duties. They may also reduce the likelihood of derivative litigation against our directors and executive officers, even though an action, if successful, might benefit us and other stockholders. Further, a stockholder’s investment may be adversely affected to the extent that we pay the costs of settlement and damage awards against directors and executive officers as required by these indemnification provisions. We cannot predict whether, when, or the amount of any future claims for indemnification in connection with any settlement or judgment. Under Delaware law and our amended and restated certificate of incorporation, in the absence of a conflict of interest, no failure to satisfy the balancing obligations associated with our status as a PBC shall, for purposes of the exculpation, advancement, and indemnification rights of our directors and officers, constitute an act or omission not in good faith, or a breach of the duty of loyalty.",
+  "mode": "update",
+  "old_src": "The limitation of liability and indemnification provisions that are expected to be included in our amended and restated certificate of incorporation, amended and restated bylaws, and indemnification agreements that we have entered into or will enter into with our directors and executive officers may discourage stockholders from bringing a lawsuit against our directors and executive officers for breach of their fiduciary duties. They may also reduce the likelihood of derivative litigation against our directors and executive officers, even though an action, if successful, might benefit us and other stockholders. Further, a stockholder’s investment may be adversely affected to the extent that we pay the costs of settlement and damage awards against directors and executive officers as required by these indemnification provisions. We cannot predict whether, when, or the amount of any future claims for indemnification in connection with any settlement or judgment. Under Delaware law and our amended and restated certificate of incorporation, in the absence of a conflict of interest, no failure to satisfy the balancing obligations associated with our status as a PBC shall, for purposes of the exculpation, advancement, and indemnification rights of our directors and officers, constitute an act or omission not in good faith, or a breach of the duty of loyalty.",
+  "old_zh": "预计将纳入我们经修订及重述的公司注册证书、经修订及重述的章程细则以及我们已经或将与董事及高级管理人员订立的赔偿协议中的责任限制及赔偿条款，可能会阻碍股东因董事及高级管理人员违反信义义务而对其提起诉讼。该等条款亦可能降低针对我们的董事及高级管理人员提起派生诉讼的可能性，即使该等诉讼如果胜诉可能会使我们和其他股东受益。此外，如果我们按照该等赔偿条款的要求支付针对董事及高级管理人员的和解费用及损害赔偿金，股东的投资可能会受到不利影响。我们无法预测未来是否会出现与任何和解或判决有关的赔偿索赔、何时出现或其金额。根据特拉华州法律以及我们经修订及重述的公司注册证书，在不存在利益冲突的情况下，就我们董事及高级职员的免责、费用垫付及赔偿权利而言，未能履行与我们作为公益公司（PBC）的地位相关的平衡义务，不构成非善意的作为或不作为，亦不构成违反忠实义务。",
+  "ratio": 0.991,
+  "diff": [
+   "[that are expected to be] → []",
+   "[and] → [<s1>and]",
+   "[officers] → [officer</s1>s]"
+  ]
+ },
+ {
+  "id": 2540,
+  "page": 304,
+  "src": "We have also agreed to enter into indemnification agreements with the Founder LLC and the LTBT providing for indemnification, to the fullest extent permitted by law, of those entities and their related persons in connection with specified matters relating to, among other things, their ownership of our capital stock and the exercise of their rights and obligations under our governance documents, without limitation of other indemnification agreements to which we may be a party.",
+  "mode": "new",
+  "similar_old_src": "We have agreed to reimburse or advance to the Founder LLC and the LTBT their reasonable and documented out-of-pocket expenses, including legal fees, incurred in connection with specified matters relating to, among other things, their ownership of our capital stock and the exercise of their rights and obligations under our governance documents. We have also agreed to enter into indemnification agreements with the Founder LLC and the LTBT providing for indemnification, to the fullest extent permitted by law, of those entities and their related persons in connection with those same matters, without limitation of other indemnification agreements to which we may be a party.",
+  "similar_old_zh": "我们已同意向Founder LLC和LTBT报销或垫付其就特定事项产生的合理且有凭证的实付费用（包括法律费用），该等事项除其他外涉及其对我们股本的所有权以及其根据我们的治理文件行使权利和履行义务。我们亦已同意与Founder LLC和LTBT订立赔偿协议，规定在法律允许的最大范围内，就上述相同事项向该等实体及其关联人作出赔偿，且不限制我们可能作为订约方的其他赔偿协议。"
+ },
+ {
+  "id": 2541,
+  "page": 304,
+  "src": "The underwriting agreement <s1>provides</s1> for indemnification by the underwriters of us and our officers and directors for certain liabilities.",
+  "mode": "update",
+  "old_src": "The underwriting agreement will provide for indemnification by the underwriters of us and our officers and directors for certain liabilities.",
+  "old_zh": "承销协议将规定承销商就若干责任对我们以及我们的高级职员和董事作出赔偿。",
+  "ratio": 0.978,
+  "diff": [
+   "[will provide] → [<s1>provides</s1>]"
+  ]
+ }
+]

@@ -1,16 +1,18 @@
-# casestudy-internationalres.jpg 初译日志
+# casestudy-internationalres.jpg 更新日志（v1 → 424B4）
 
-19 个文本块，无溢出、无缩小。
+## 差异核对
+- report.json 仅 1 个差异框 [156,1722,770,1762]，命中 block 14；无 orphan。
+- 自行对新旧原图做全图像素差分（阈值 60），差异仅在 y=1728–1753、x=167–757 这一行，与差异框一致；其余 block 的 en 与最终版原图/OCR 逐一核对，无变化。
+- 该行改动为排版：“etc. —and” → “etc.—and”（删去破折号前空格），中文含义不变。
 
-## 保留英文
-- International Rescue Committee 黄色 logo（图形文字，不遮罩）。
-- 组织名 International Rescue Committee 按名称规则保留英文，正文首次括注“国际救援委员会，IRC”；IRC、Claude、Claude for Nonprofits 保留。
-- 人名 Katherine Rodrigues 保留，职务译为“政策与规划高级总监”。
-- 数字 464 为纯数字，不遮罩；8x→8倍、20.5M+→2,050万+ 遮罩重排（字重 600 与 464 一致）。
+## 改动
+- 改：block 14「Claude also gave staff real-time data…」｜en 中 “etc. —and” → “etc.—and”；zh、bbox、样式不变。
+- 新增：无
+- 删除：无
 
-## 难点
-- 标题意译“以前沿AI赋能\n一线人道主义救援”，按原文两行强制分行。
-- “Customer since 2025” 黑色胶囊，手工给 bg #141414、白字，与 accea 案例译法一致（自2025年起成为客户）。
-- 引语框底色 #e9e6dd（auto 取色正确）；原文开引号悬挂，中文未做悬挂处理。
-- 指标标签 “People served in 2025 across 40 countries” 在“国家”后用 \n 分行，避免断词。
-- 术语：frontier AI/intelligence→前沿AI/前沿智能；seats→席位；business development→业务拓展；脚注日期按 GUIDE 换算。
+## 渲染检查
+- 19 个块，shrunk 0，overflow 0；改动行区域无残留英文笔画；复查 2 轮。
+- 备注：当前渲染器的中文自动换行与 v1 渲染图略有差异（如右栏「Claude has cut administrative…」块多折出一行“时。”，仍在 bbox 内、未溢出）。spec 未改，属渲染环境差异，未处理。
+
+## 未解决问题
+- 无
