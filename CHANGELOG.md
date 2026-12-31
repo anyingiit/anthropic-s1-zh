@@ -5,6 +5,7 @@
 ## [未发布]
 
 ### 新增
+- README 顶部的版型对照图：原版与译版 429 页逐页并排，附生成脚本 `pipeline/compare/`。
 - 原文 PDF 压缩版（13.7MB）作为 v1.0.0 Release 附件，`metadata.json` 与 README 记录下载地址和校验和。
 
 ## [2.0.1] - 2026-12-31

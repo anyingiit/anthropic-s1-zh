@@ -49,6 +49,20 @@ v2.0.0 的原文换成 424B4 最终版。下面各表描述的是 v1 的做法�
 `glossary/` 下 `GLOSSARY.md` 为定稿术语表（与 `translation/术语表.md` 相同），其余为三方草稿与冲突裁决记录。
 `next.py`、`sync.py`、`queue.json` 是当初调度并行代理用的队列工具。
 
+## 版型对照图（`compare/`）
+
+README 顶部的对照图由一条命令生成。版式变了就重跑一次（4 核约 4 分钟），换新版原文也不用改脚本：
+
+```bash
+python3 pipeline/compare/make_poster.py
+```
+
+- 输入 `source/` 的原文 HTML 和 `translation/` 的译文 HTML，输出 `docs/版型对照/` 下的高清图和缩小版。两边页数、页面方向或尺寸不一致时，脚本会报错并列出页码。
+- `render_pages.py` 逐页截图：WeasyPrint 把 HTML 转成 PDF，poppler 的 `pdftoppm` 再转成图片，不需要浏览器。`typeset.py` 补上 WeasyPrint 不支持的两端对齐，中文按 `line_spacing.py` 的规则断行，因此断行位置可能与浏览器差几个字，段落、表格和图片的位置相同。
+- 哪些页放大显示，由 `make_poster.py` 开头的 `FEATURES` 决定。图上的页码是从封面数起的页序，不是页脚印的页码。
+- 依赖：`pip install weasyprint lxml Pillow fonttools brotli`；`apt-get install poppler-utils fonts-noto-cjk fonts-liberation`。
+- 高清图约 26MB，每次重新提交都会让仓库变大这么多，只改文字时不必重跑。
+
 ## 图片（`image/`）
 
 `ocr.py`/`ocr.json` 提取原图文字，`spec/` 为每图文本块规格，`fit/` 为终审后的中文文本块与字号，`render_img.js` 渲染出 `out/*.png`，`integrate_img.py` 把中文层叠加到译文 HTML 并为 MD 导出 JPG。`log/` 为逐图审校日志。
