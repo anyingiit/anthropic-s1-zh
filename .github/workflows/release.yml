@@ -151,7 +151,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          persist-credentials: false
+          # 各 tag 的 metadata.json 是用到时才下载的（blob:none），仓库私有，所以要留着只读令牌
+          persist-credentials: true
           fetch-depth: 0
           filter: blob:none
           sparse-checkout: pipeline/release
