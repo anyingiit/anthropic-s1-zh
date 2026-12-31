@@ -82,10 +82,11 @@ jobs:
         with:
           persist-credentials: false
 
+      # 字体要和以往版本一致（download.py 会查）：不装 fonts-noto-cjk-extra，它的中等字重会改变标题
       - name: Dependencies
         run: |
           sudo apt-get update -qq
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra fonts-liberation fonts-inter
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-cjk fonts-inter fonts-liberation fonts-dejavu-core
           python3 -m venv /tmp/venv
           /tmp/venv/bin/pip install --quiet -r pipeline/release/requirements.txt
           npm --prefix pipeline/release ci --ignore-scripts
@@ -96,7 +97,8 @@ jobs:
 
       - name: PDF
         run: |
-          docker run --rm --ipc=host --network none -v "$PWD:$PWD" -w "$PWD" -v /usr/share/fonts:/usr/share/fonts:ro "$IMAGE" \
+          docker run --rm --ipc=host --network none -v "$PWD:$PWD" -w "$PWD" -v /usr/share/fonts:/usr/share/fonts:ro \
+            -v "$PWD/pipeline/release/fonts.conf:/etc/fonts/local.conf:ro" "$IMAGE" \
             node pipeline/release/pdf.cjs "dist/$NAME.html" "dist/$NAME.pdf"
           sudo chown -R "$USER" dist
           /tmp/venv/bin/python pipeline/release/download.py pdf dist

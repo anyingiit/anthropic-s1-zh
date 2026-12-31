@@ -220,8 +220,23 @@ def fix_pdf(path, title, meta):
         pdf.save(path, object_stream_mode=pikepdf.ObjectStreamMode.generate, compress_streams=True)
 
 
-def check_pdf(path, pages):
-    """页数、页面尺寸、每页的「非官方」标记、文字层、书签、页内链接、元数据、标签结构"""
+# 内嵌字体只应是这些；多出别的（如 Medium、SemiBold 字重）说明打印环境的字体变了，标题会和以往版本不同
+FONTS = {"Inter-Regular", "Inter-Bold", "NotoSansCJKsc-Regular", "NotoSansCJKsc-Bold", "NotoSansCJKjp-Regular",
+         "NotoSerifCJKsc-Regular", "NotoSerifCJKsc-Bold", "LiberationSans-Bold", "LiberationSerif",
+         "LiberationSerif-Bold", "LiberationSerif-Italic", "DejaVuSans"}
+
+
+def embedded_fonts(reader):
+    names = set()
+    for i in range(1, len(reader.xref_objStm) + sum(map(len, reader.xref.values())) + 1):
+        obj = reader.get_object(i)
+        if isinstance(obj, dict) and obj.get("/Type") == "/FontDescriptor":
+            names.add(str(obj["/FontName"]).lstrip("/").split("+")[-1])
+    return names
+
+
+def check_pdf(path, pages, titles):
+    """页数、页面尺寸、每页的「非官方」标记、文字层、书签、字体、页内链接、元数据、标签结构"""
     from pypdf import PdfReader
 
     def need(ok, msg):
@@ -236,7 +251,10 @@ def check_pdf(path, pages):
         need(not re.search("[\u2e80-\u2fdf]", text), f"第 {i} 页的文字层还有部首字符")
         size = (round(float(p.mediabox.width)), round(float(p.mediabox.height)))
         need(size in ((612, 810), (792, 630)), f"第 {i} 页尺寸 {size}，应为 612×810pt（原文横版页 792×630pt）")
-    need(r.outline, "没有章节书签")
+    marks = [x.title for part in r.outline if isinstance(part, list) for x in part]
+    need(marks == titles, f"的章节书签和目录不同：{[m for m in marks if m not in titles][:3] or len(marks)}")
+    fonts = embedded_fonts(r)
+    need("Inter-Regular" in fonts and fonts <= FONTS, f"内嵌的字体和以往版本不同：{', '.join(sorted(fonts - FONTS)) or '缺少 Inter'}")
     dests = r.named_destinations
     lost = {str(a["/Dest"]) for p in r.pages for a in (x.get_object() for x in p.get("/Annots", []))
             if a.get("/Subtype") == "/Link" and "/Dest" in a and dests.get(str(a["/Dest"])) is None}
@@ -259,8 +277,12 @@ def main():
         done = [base + ".html"]
     else:
         doc = read(base + ".html")
+        titles = [html.unescape(t) for t in re.findall(r'<h2 class="dl-ch">([^<]+)</h2>', doc)]
         fix_pdf(base + ".pdf", re.search(r"<title>([^<]+)</title>", doc).group(1), meta)
-        check_pdf(base + ".pdf", doc.count('<div class="s1-sheet"') + 2)
+        try:
+            check_pdf(base + ".pdf", doc.count('<div class="s1-sheet"') + 2, titles)
+        except ValueError as e:
+            sys.exit(f"::error::{e}")  # 在 Actions 页面顶部直接显示原因
         done = [base + ".html", base + ".pdf"]
         with open(os.path.join(out, "SHA256SUMS"), "w") as f:
             for p in done:
