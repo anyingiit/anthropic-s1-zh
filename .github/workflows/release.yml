@@ -114,7 +114,7 @@ jobs:
           retention-days: 7
           if-no-files-found: error
 
-      # 以下只在 PR 上运行：给 PR 页面的预览做准备。archive: false 是不打成 zip，这样点链接就在浏览器里打开
+      # 以下只在 PR 上运行：给 PR 页面的预览做准备。archive: false 是不打成 zip，这样点链接就在浏览器里打开；overwrite 是为了能重新运行
       - name: Preview pages and pictures
         if: github.event_name == 'pull_request'
         env:
@@ -129,15 +129,15 @@ jobs:
       - id: html
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with: { path: "dist/${{ env.NAME }}.html", archive: false, retention-days: 7, if-no-files-found: error }
+        with: { path: "dist/${{ env.NAME }}.html", archive: false, overwrite: true, retention-days: 7, if-no-files-found: error }
       - id: pdf
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with: { path: "dist/${{ env.NAME }}.pdf", archive: false, retention-days: 7, if-no-files-found: error }
+        with: { path: "dist/${{ env.NAME }}.pdf", archive: false, overwrite: true, retention-days: 7, if-no-files-found: error }
       - id: markdown
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with: { path: "preview/${{ env.NAME }}-markdown.html", archive: false, retention-days: 7, if-no-files-found: error }
+        with: { path: "preview/${{ env.NAME }}-markdown.html", archive: false, overwrite: true, retention-days: 7, if-no-files-found: error }
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: github.event_name == 'pull_request'
         with:
@@ -145,6 +145,7 @@ jobs:
           path: |
             preview/images
             preview/sizes.json
+          overwrite: true
           retention-days: 1
           if-no-files-found: error
 
