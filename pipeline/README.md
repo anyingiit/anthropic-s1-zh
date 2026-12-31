@@ -1,6 +1,6 @@
 # 流水线
 
-`build.sh` 用仓库内的原文与译文数据重建 `translation/`。2026-10-27 验证：重建出的 HTML、MD 与 v1.0.0 发布版逐字节一致（图片路径调整后）；2026-12-30 验证 v2.0.0、2026-12-31 验证 v2.0.1 同样逐字节一致。
+`build.sh` 用仓库内的原文与译文数据重建 `translation/`。2026-10-27 验证：重建出的 HTML、MD 与 v1.0.0 发布版逐字节一致（图片路径调整后）；2026-12-30 验证 v2.0.0、2026-12-31 验证 v2.0.1、v2.0.2 同样逐字节一致。
 
 依赖：Python 3、`lxml`、`Pillow`；重新测量版面和重叠检查另需 Node.js，Playwright 版本锁定在仓库根目录的 `package.json`（`npm ci`）。
 
@@ -42,7 +42,8 @@ v2.0.0 的原文换成 424B4 最终版。下面各表描述的是 v1 的做法�
 | 排版 | `rebuild.py`、`build_md.py` | → 译文 HTML / MD |
 | 版式修正 | `fix_layout.py` | v1.1.0 起：修复正文误上移、段落拆块、对齐、宽度、页眉居中等（审校清单 L1–L10 及同类），MD 去除伪上标；逐项日志写入 `layout_changes.tsv` |
 | 定点修正 | `postfix.py` | v1.1.0 起：处理不属于翻译单元的原文残留（Item 13–17 标题、表头“($)”“$15.0”）及 MD 缺失标题，每条校验命中次数 |
-| 放宽行距 | `line_spacing.py` | v2.0.1 起：HTML 的最后一步。按 `data/char_widths.json` 的字宽估算每段译文的行数，把比英文少出的高度分给行距（正文最多 1.6 倍、表格 1.45 倍），段落位置不变；规则见脚本开头，逐段日志写入 `line_spacing.tsv` |
+| 放宽行距 | `line_spacing.py` | v2.0.1 起。按 `data/char_widths.json` 的字宽估算每段译文的行数，把比英文少出的高度分给行距（正文最多 1.6 倍、表格 1.45 倍），段落位置不变；规则见脚本开头，逐段日志写入 `line_spacing.tsv` |
+| 译者声明 | `notice.py` | v2.0.2 起：最后一步，在 HTML 和 MD 开头加译者声明，版本号等取自 `metadata.json`。声明不在任何一页里面，不影响版式；去掉后与没加声明的文件逐字节相同 |
 | 校验 | `check.py batches/bNNN.json tr/bNNN.json` | 检查标记、`{{BLANK}}`、`⟪P⟫` 是否完整 |
 | 重叠检查 | `npm ci` 后 `node pipeline/text/check_overlap.js 译文.html` | v1.1.1 起：在 Chromium（≈Chrome）和 WebKit（≈Safari）里渲染译文，找文字块互相压住的地方；默认同时查原字距和加宽 0.02em（模拟比测量时略宽的字体，如 Mac 的 Georgia），发版前应为 0 处。字体固定用 `text/check-fonts/`（见那里的 README），结果不随机器变；`--system-fonts` 改用本机字体。CI（`.github/workflows/check.yml`）在每次改动译文时运行 `npm test`，并反向验证在 v1.1.0 上查得出已知的 3 处 |
 

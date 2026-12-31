@@ -9,7 +9,7 @@ Anthropic, PBC 首次公开发行最终版招股说明书（Form 424B4，2026-11
 ## 在线阅读与下载
 
 - [在线阅读](https://douseful.eu.org/translations/anthropic-s1/)
-- [下载 PDF](https://douseful.eu.org/translations/anthropic-s1/v2.0.1/files/anthropic-s1-zh-unofficial-v2.0.1.pdf)（15MB）
+- [下载 PDF 或 HTML](https://github.com/anyingiit/anthropic-s1-zh/releases/latest)（最新 Release 的附件）
 
 单文件 HTML、Markdown 和历史版本见[阅读与下载](docs/阅读与下载.md)。
 
@@ -23,7 +23,7 @@ Anthropic, PBC 首次公开发行最终版招股说明书（Form 424B4，2026-11
 
 | 项目 | 值 |
 |---|---|
-| 译文版本 | **v2.0.1**（2026-12-31） |
+| 译文版本 | **v2.0.2**（2026-12-31） |
 | 对应原文 | Form 424B4，SEC 提交号 0001628280-26-074944 |
 
 每版改了什么见[更新日志](CHANGELOG.md)，原文出处和以前的版本见[原文与版本](docs/原文与版本.md)。

@@ -33,9 +33,9 @@
     }
   },
   "translation": {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "released": "2026-12-31",
-    "summary": "放宽原版版式的行距，正文不再拥挤（只改版式）",
+    "summary": "译文 HTML 和 Markdown 开头加上译者声明（非官方、AI 翻译），译文和版式不变",
     "language": "zh-Hans",
     "based_on_source_accession": "0001628280-26-074944",
     "official": false,
@@ -48,12 +48,12 @@
     "files": {
       "html": {
         "path": "translation/Anthropic S-1 中文译文.html",
-        "sha256": "712afb046f7693f435eab4abe5663b7e482794c6a7ed3c8b441ce5044d6d9180",
+        "sha256": "a8ea6699bfd70c3c1323568f85b5ac4e38c49f1cdc3222457f8934fceb1772cb",
         "note": "保留原版绝对定位排版；图片引用 ../source/…_files/，并叠加可复制的中文文字层"
       },
       "markdown": {
         "path": "translation/Anthropic S-1 中文译文.md",
-        "sha256": "0276e650e6607447c96dccbbd48d3cf02d05ffd40f31436f7285a9deb8fe1dd3",
+        "sha256": "66685e8f854084c4fa25b54f27e8bfe95dec68be48049839e1e50b1b29c8b558",
         "note": "图片链接 translation/图片中文版/*.jpg（中文渲染图）"
       },
       "translated_images_dir": "translation/图片中文版/",
@@ -85,7 +85,7 @@
         "S2": 292,
         "S3": 5
       },
-      "overlap_check": "v2.0.0：check_overlap.js 字距 +0em 与 +0.02em 均为 0 处；v2.0.1（放宽行距后，博客仓库的 s1-overlap 测试，Chromium，固定字体）：+0em 与 +0.02em 均为 0 处"
+      "overlap_check": "v2.0.0：check_overlap.js 字距 +0em 与 +0.02em 均为 0 处；v2.0.1（放宽行距后，博客仓库的 s1-overlap 测试，Chromium，固定字体）：+0em 与 +0.02em 均为 0 处；v2.0.2（本仓库 CI，Chromium 和 WebKit，固定字体）：+0em 与 +0.02em 均为 0 处"
     },
     "process": "文本：与 v1 原文逐条比对，未变的 2,738 条沿用 v1 译文；新增或改动的 1,205 条分 36 批，每批初译 → 一审（rev1）→ 二审（rev2，对抗式复核）→ 全文术语一致性检查（consist）；图片：有改动的 26 张初译 → 一审 → 终审。均由多个 AI 代理完成，未经人工逐句校对。",
     "review_records": "docs/审校记录/（v2.0.0 在 docs/审校记录/v2.0.0/）；v1.1.0 外部审校处理结果见 docs/v1.1.0/",
@@ -123,6 +123,11 @@
         "version": "2.0.0",
         "released": "2026-12-30",
         "git_commit": "d63f58b"
+      },
+      {
+        "version": "2.0.1",
+        "released": "2026-12-31",
+        "git_commit": "ba0c539"
       }
     ]
   },
@@ -137,7 +142,7 @@
   "translator": "Claude（Anthropic）多代理流水线；维护者 winshyon（GitHub @anyingiit）",
   "build": {
     "script": "pipeline/build.sh",
-    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 于 2026-10-27、v1.1.1 于 2026-10-30、v2.0.0 于 2026-12-30、v2.0.1 于 2026-12-31 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
+    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 于 2026-10-27、v1.1.1 于 2026-10-30、v2.0.0 于 2026-12-30、v2.0.1、v2.0.2 于 2026-12-31 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
   },
   "previous_sources": [
     {

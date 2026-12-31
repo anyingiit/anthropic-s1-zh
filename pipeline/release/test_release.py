@@ -2,7 +2,8 @@
 import json, os, re, sys, tempfile, unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import blog, check, download  # noqa: E402
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "text"))
+import blog, check, download, notice  # noqa: E402
 
 LOG = """# 更新日志
 
@@ -111,6 +112,28 @@ class Blog(unittest.TestCase):
         self.assertEqual(self.compare({"v2.0.1": "c9"}), ["error"], "tag 被挪动")
         self.assertEqual(self.compare({"v2.0.1": "c1"}, sha256={"html": "x", "markdown": "m"}), ["error"], "译文不同")
         self.assertEqual(self.compare({"v2.0.0": "c1"}), ["error", "notice"], "来源 tag 不存在")
+
+
+class Notice(unittest.TestCase):
+    """译文文件开头的译者声明：一定有，而且不碰到任何一页"""
+
+    def setUp(self):
+        self.meta = json.loads(check.read(check.ROOT, "metadata.json"))
+        files = self.meta["translation"]["files"]
+        self.html, self.md = (check.read(check.ROOT, files[k]["path"]) for k in ("html", "markdown"))
+
+    def test_present_once_and_before_first_page(self):
+        for text, block, first in ((self.html, notice.html_block(self.meta), download.PAGE_START), (self.md, notice.md_block(self.meta), "![](")):
+            self.assertEqual(text.count(block), 1, "声明和 metadata.json 对不上：先改版本号，再运行 pipeline/build.sh")
+            self.assertLess(text.index(block) + len(block), text.index(first) + 1)
+            for word in ("非官方中文译本", "AI 翻译", "未经人工逐句校对", "v" + self.meta["translation"]["version"], self.meta["source"]["url"]):
+                self.assertIn(word, block)
+
+    def test_pages_and_chapters_unchanged(self):
+        titles = self.meta["translation"]["chapter_titles"]
+        self.assertNotIn(notice.BEGIN, notice.strip(self.html) + notice.strip(self.md))
+        self.assertEqual(download.split_pages(self.html), download.split_pages(notice.strip(self.html)))
+        self.assertEqual(download.chapters(self.md, titles), download.chapters(notice.strip(self.md), titles))
 
 
 class Download(unittest.TestCase):

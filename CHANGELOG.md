@@ -4,10 +4,16 @@
 
 ## [未发布]
 
+## [2.0.2] - 2026-12-31
+
+译文文件开头加上译者声明，单独传出去也看得出是非官方译本。译文文字和版式不变。
+
 ### 变更
 - README 精简为简介、阅读与下载、翻译说明、版本信息、目录结构和获取，补上原文权利归属；其余内容移到 `docs/阅读与下载.md`、`docs/原文与版本.md`、`docs/维护与发版.md`。
 
 ### 新增
+- 译文 HTML 和 MD 开头的译者声明：非官方中文译本、AI 翻译、未经人工逐句校对、以 SEC 英文原文为准（`pipeline/text/notice.py`）。HTML 的声明放在第 1 页之前，不在任何一页里面；去掉声明后，两个文件和 v2.0.1 逐字节相同。
+- Release 开始附带单文件 HTML、PDF 和校验和。
 - MIT 许可证和 `docs/版权说明.md`：MIT 只覆盖维护者自己的工具、文档和翻译工作，不覆盖招股说明书原文、图片和商标；补上 `pipeline/text/fonts/` 里 Gelasio 字体的许可文本。
 - README 顶部的版型对照图：原版与译版 429 页逐页并排，附生成脚本 `pipeline/compare/`。
 - 重叠检查 `check_overlap.js` 默认在 Chromium 和 WebKit（≈Safari）里都查，字体固定用仓库里的 `pipeline/text/check-fonts`，Playwright 版本由 `package.json` 锁定；新增 CI（`.github/workflows/check.yml`）在每次改动译文时运行，并反向验证在 v1.1.0 上查得出已知的 3 处。
@@ -98,7 +104,8 @@
 - 41 张含文字的图片完成中文化（初译、一审、终审），HTML 版为可复制的叠加文字层，MD 版为渲染图。
 - 术语表 v1.0.0（约 2,300 条）。
 
-[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.1...HEAD
+[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.2...HEAD
+[2.0.2]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.1...v2.0.0
 [1.1.1]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.0...v1.1.1
