@@ -92,7 +92,8 @@
 - 41 张含文字的图片完成中文化（初译、一审、终审），HTML 版为可复制的叠加文字层，MD 版为渲染图。
 - 术语表 v1.0.0（约 2,300 条）。
 
-[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.0...HEAD
+[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.1...v2.0.0
 [1.1.1]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.0.0...v1.1.0
