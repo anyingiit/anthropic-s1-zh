@@ -16,6 +16,8 @@ const { chromium } = require("playwright");
   await page.addStyleTag({ content: '[id][style$="position:absolute;top:0pt"]:empty { top: 1pt !important; }' });
   // 各章的隐藏标题（只给书签用）紧贴页顶，字形会越过页边、在上一页也画一次，书签文字就重复成两遍；同样挪下 1pt
   await page.addStyleTag({ content: ".dl-ch { margin-top: 1pt !important; }" });
+  // 标题页和译者声明的西文固定用 Inter，和以往版本一致；不指定的话会随打印环境的系统字体变
+  await page.addStyleTag({ content: 'body { font-family: Inter, "Noto Sans CJK SC", sans-serif !important; }' });
   // 页面大小、页边和每页底部的「非官方」标记都由 download.html 的 @page 规则决定（读者自己打印也一样）
   await page.pdf({ path: out, preferCSSPageSize: true, printBackground: true, outline: true, tagged: true });
   await browser.close();

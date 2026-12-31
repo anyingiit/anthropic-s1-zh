@@ -71,7 +71,7 @@ jobs:
     name: Build downloads
     needs: check
     if: needs.check.outputs.build == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # 固定系统版本，字体包的版本才不会跟着变
     timeout-minutes: 20
     env:
       # 版本要和 pipeline/release/package.json 里的 playwright 一致
@@ -97,8 +97,7 @@ jobs:
 
       - name: PDF
         run: |
-          docker run --rm --ipc=host --network none -v "$PWD:$PWD" -w "$PWD" -v /usr/share/fonts:/usr/share/fonts:ro \
-            -v "$PWD/pipeline/release/fonts.conf:/etc/fonts/local.conf:ro" "$IMAGE" \
+          docker run --rm --ipc=host --network none -v "$PWD:$PWD" -w "$PWD" -v /usr/share/fonts:/usr/share/fonts:ro "$IMAGE" \
             node pipeline/release/pdf.cjs "dist/$NAME.html" "dist/$NAME.pdf"
           sudo chown -R "$USER" dist
           /tmp/venv/bin/python pipeline/release/download.py pdf dist
