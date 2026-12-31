@@ -3,7 +3,7 @@ import json, os, re, sys, tempfile, unittest, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "text"))
-import blog, check, download, notice  # noqa: E402
+import blog, check, download, notice, preview  # noqa: E402
 
 LOG = """# 更新日志
 
@@ -178,6 +178,43 @@ class Download(unittest.TestCase):
                 self.assertEqual(len(links), len(download.IMAGE.findall(source)))
                 self.assertNotIn("../", "".join(links))
                 self.assertEqual(set(z.namelist()), {f"{stem}/{n}" for n in [stem + ".md", *links]}, "配图齐全，不多不少")
+
+
+class Preview(unittest.TestCase):
+    """PR 页面的预览：preview.py"""
+    MD = "# 甲\n\n一\n\n<!-- 原文第 1 页 -->\n\n二\n\n<!-- 原文第 2 页 -->\n\n三\n"
+
+    def test_split_at_pages(self):
+        parts = preview.split(self.MD, 50)
+        self.assertEqual("".join(parts), self.MD)
+        self.assertEqual(len(parts), 3)
+        self.assertTrue(all(p.rstrip().endswith("-->") for p in parts[:-1]))
+        self.assertEqual(preview.split(self.MD), [self.MD])
+        with open(os.path.join(download.ROOT, "translation/Anthropic S-1 中文译文.md"), encoding="utf-8") as f:
+            md = f.read()
+        parts = preview.split(md)
+        self.assertEqual("".join(parts), md)
+        self.assertLess(max(len(p.encode()) for p in parts), 400_000)
+
+    def test_embeds_local_images(self):
+        with tempfile.TemporaryDirectory() as d:
+            from PIL import Image
+            Image.new("RGB", (4, 4), "red").save(os.path.join(d, "图 1.png"))
+            page = preview.embed('<p><a href="x"><img src="%E5%9B%BE%201.png" alt="a"></a><img src="https://e.com/b.png"></p>', d)
+            self.assertRegex(page, r'^<p><img src="data:image/jpeg;base64,[^"]+" alt="a"><img src="https://e.com/b.png"></p>$')
+            with self.assertRaises(FileNotFoundError):
+                preview.embed('<img src="缺.png">', d)
+
+    def test_comment(self):
+        env = {"VERSION": "v2.0.2", "SHA": "a" * 40, "DAYS": "7", "IMAGES": "https://e.com/raw/b",
+               "HTML_URL": "https://e.com/1", "PDF_URL": "https://e.com/2", "MARKDOWN_URL": "https://e.com/3"}
+        body = preview.comment({"html": 1048576, "pdf": 2097152, "markdown": 524288}, env)
+        self.assertTrue(body.startswith(preview.MARK + "\n"))
+        for text in ("[**打开 HTML**](https://e.com/1)<br>1.0 MB", "[**打开 PDF**](https://e.com/2)<br>2.0 MB",
+                     '<a href="https://e.com/3"><img src="https://e.com/raw/b/markdown.jpg"'):
+            self.assertIn(text, body)
+        with open(os.path.join(os.path.dirname(preview.__file__), "preview.sh"), encoding="utf-8") as f:
+            self.assertIn(preview.MARK, f.read())  # 两处的标记要一致，否则每次都会新发一条
 
 
 if __name__ == "__main__":

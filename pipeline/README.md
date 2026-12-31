@@ -88,6 +88,7 @@ for p in serif sans; do npm pack @fontsource/noto-$p-sc@5.3.1 && tar xzf fontsou
 |---|---|
 | `check.py` | 版本号、CHANGELOG、日期、sha256 是否一致，这个版本发过没有，取出 Release 说明 |
 | `download.py`、`download.html`、`pdf.cjs` | 用 `translation/` 生成 Release 附件：单文件 HTML、PDF、Markdown 连同配图的 zip（PDF 用 Playwright 的 Chromium 打印，再修正文字层和元数据） |
+| `preview.py`、`preview.cjs`、`preview.sh` | 只在 PR 上用：在 PR 页面发一条预览评论，有三张预览图和三个链接，点开就能看到生成的 HTML、PDF 和排好版的 Markdown |
 | `publish.sh` | 建草稿、传附件、公开，自动打 tag |
 | `blog.py` | 核对博客记录的来源和本仓库的 tag 是否一致、有没有落后 |
 | `test_release.py` | 上面脚本的测试 |
