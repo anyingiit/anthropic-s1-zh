@@ -81,7 +81,7 @@ for p in serif sans; do npm pack @fontsource/noto-$p-sc@5.3.1 && tar xzf fontsou
 
 ## 发版（`release/`）
 
-由 `.github/workflows/release.yml` 调用，步骤见根目录 README「维护与发版」。
+由 `.github/workflows/release.yml` 调用，步骤见[维护与发版](../docs/维护与发版.md)。
 
 | 文件 | 作用 |
 |---|---|
