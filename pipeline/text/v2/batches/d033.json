@@ -1,0 +1,392 @@
+[
+ {
+  "id": 2988,
+  "page": 345,
+  "src": "This prospectus relates to an “Exempt Offer” in accordance with the Offered Securities Rules of the Dubai Financial Services Authority (the “DFSA”). This prospectus is intended for distribution only to persons of a type specified in the Offered Securities Rules of the DFSA. It must not be delivered to, or relied on by, any other person. The DFSA has no responsibility for reviewing or verifying any documents in connection with Exempt Offers. The DFSA has not approved this prospectus nor taken steps to verify the information set forth herein and has no responsibility for the prospectus. The shares of Class A common stock to which this prospectus relates may be illiquid or subject to restrictions on their resale. Prospective purchasers of the shares of Class A common stock should conduct their own due diligence on the shares of Class A common stock. If you do not understand the contents of this prospectus, you should consult an authorized financial advisor.",
+  "mode": "update",
+  "old_src": "This prospectus relates to an “Exempt Offer” in accordance with the Offered Securities Rules of the Dubai Financial Services Authority (the “DFSA”). This prospectus is intended for distribution only to persons of a type specified in the Offered Securities Rules of the DFSA. It must not be delivered to, or relied on by, any other ⟪P⟫ person. The DFSA has no responsibility for reviewing or verifying any documents in connection with Exempt Offers. The DFSA has not approved this prospectus nor taken steps to verify the information set forth herein and has no responsibility for the prospectus. The shares of Class A common stock to which this prospectus relates may be illiquid or subject to restrictions on their resale. Prospective purchasers of the shares of Class A common stock should conduct their own due diligence on the shares of Class A common stock. If you do not understand the contents of this prospectus, you should consult an authorized financial advisor.",
+  "old_zh": "本招股说明书涉及根据迪拜金融服务管理局（“DFSA”）《发售证券规则》进行的“豁免要约”。本招股说明书仅拟分发给DFSA《发售证券规则》中所规定类型的人士，不得交付给任何其他⟪P⟫人士，亦不得由任何其他人士依赖。DFSA不负责审查或核实与豁免要约有关的任何文件。DFSA未批准本招股说明书，也未采取措施核实其中所载的信息，且不对本招股说明书承担责任。本招股说明书所涉及的A类普通股股份可能缺乏流动性或其转售可能受到限制。A类普通股股份的潜在购买者应自行对A类普通股股份进行尽职调查。如果您不理解本招股说明书的内容，应咨询获授权的财务顾问。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2990,
+  "page": 345,
+  "src": "In certain Member States of the European Economic Area (each, a “Covered EEA Country”), we will offer a certain number of shares of our Class A common stock to persons which are not qualified investors as defined under Article 2 of the Prospectus Regulation (the “European retail offering”) pursuant to a separate prospectus, which complies with the requirements of the Prospectus Regulation <s1>and was approved by the</s1> German Federal Financial Supervisory Authority (<s2>Bundesanstalt für Finanzdienstleistungsaufsicht</s2>) in accordance with the Prospectus Regulation (the “European prospectus”).",
+  "mode": "update",
+  "old_src": "In certain Member States of the European Economic Area (each, a “Covered EEA Country”), we will offer a certain number of shares of our Class A common stock to persons which are not qualified investors as defined under Article 2 of the Prospectus Regulation (the “European retail offering”) pursuant to a separate prospectus, which complies with the requirements of the Prospectus Regulation and is expected to be approved by a national competent authority of a Covered EEA Country in accordance with the Prospectus Regulation (the “European prospectus”).",
+  "old_zh": "在欧洲经济区的若干成员国（每一个均为“涵盖的欧洲经济区国家”），我们将根据一份单独的招股说明书（“欧洲招股说明书”），向不属于《招股说明书条例》第2条所定义的合格投资者的人士发售一定数量的我们的A类普通股股份（“欧洲零售发售”），该招股说明书符合《招股说明书条例》的要求，并预计将由某一涵盖的欧洲经济区国家的国家主管机关根据《招股说明书条例》予以批准。",
+  "ratio": 0.887,
+  "diff": [
+   "[and is expected to be] → [<s1>and was]",
+   "[a national competent authority of a Covered EEA Country] → [the</s1> German Federal Financial Supervisory Authority (<s2>Bundesanstalt für Finanzdienstleistungsaufsicht</s2>)]"
+  ]
+ },
+ {
+  "id": 2995,
+  "page": 346,
+  "src": "In the case of any shares of Class A common stock being offered to a financial intermediary as that term is used in Article 5 of the Prospectus Regulation, each such financial intermediary will be deemed to have represented, acknowledged, and agreed that the shares acquired by it in the offer have not been acquired on a nondiscretionary basis on behalf of, nor have they been acquired with a view to their offer or resale to, persons in circumstances which may give rise to an offer of any shares of Class A common stock to the public other than their offer or resale in a Member State to qualified investors as so defined or in circumstances in which the prior consent of the representatives has been obtained to each such proposed offer or resale. We, the underwriters and their affiliates, and others will rely upon the truth and accuracy of the foregoing representation, warranty, and agreement.",
+  "mode": "update",
+  "old_src": "In the case of any shares of Class A common stock being offered to a financial intermediary as that term is used in Article 5 of the Prospectus Regulation, each such financial intermediary will be deemed to have represented, acknowledged, and agreed that the shares acquired by it in the offer have not been acquired on a nondiscretionary basis on behalf of, nor have they been acquired with a view to their offer or resale to, persons in circumstances which may give rise to an offer of any shares of Class A common stock to the public other than their offer or resale in a Member State to qualified investors as so defined or in circumstances in which the prior consent of the representatives has been obtained to each such proposed offer or resale. The company, the underwriters and their affiliates, and others will rely upon the truth and accuracy of the foregoing representation, warranty, and agreement.",
+  "old_zh": "如果任何A类普通股股份被发售给金融中介机构（该术语的含义见《招股说明书条例》第5条），则每一该等金融中介机构将被视为已声明、确认并同意，其在要约中购入的股份，既非在可能导致向公众提出任何A类普通股股份要约的情况下以非全权委托基础代表任何人士购入，亦非为在该等情况下向任何人士发售或转售而购入；但前述向公众提出的要约不包括在成员国向如此定义的合格投资者发售或转售，或在每一该等拟议发售或转售均已事先取得承销商代表同意的情况下进行的发售或转售。本公司、承销商及其关联方以及其他人士将依赖上述声明、保证和同意的真实性和准确性。",
+  "ratio": 0.994,
+  "diff": [
+   "[The company,] → [We,]"
+  ]
+ },
+ {
+  "id": 2998,
+  "page": 346,
+  "src": "This prospectus has not been and will not be registered as a prospectus with any registrar of companies in India. This prospectus has not been and will not be reviewed or approved by any regulatory authority in India, including the Securities and Exchange Board of India, any registrar of companies in India or any stock exchange in India. This prospectus and this offering of the shares of Class A common stock are not and should not be construed as an invitation, offer or sale of any securities to the public in India. Other than in compliance with the private placement exemptions under applicable laws and regulations in India, including the Companies Act, 2013, as amended, the shares of Class A common stock have not been, and will not be, offered or sold to the public or any member of the public in India. This prospectus is strictly personal to the recipient and neither this prospectus nor the offering of the shares of Class A common stock is calculated to result, directly or indirectly, in the shares of Class A common stock becoming available for subscription or purchase by persons other than those receiving the invitation or offer. Each investor is deemed to have acknowledged, represented and agreed that it is eligible to invest in the shares of Class A common stock under applicable laws, rules and regulations in India, without the requirement to obtain any prior approval, and that it is not prohibited or prevented under any law, rule or regulation in India from acquiring, owning or selling the shares of Class A common stock.",
+  "mode": "update",
+  "old_src": "This prospectus has not been and will not be registered as a prospectus with any registrar of companies in India. This prospectus has not been and will not be reviewed or approved by any regulatory authority in India, including the Securities and Exchange Board of India, any registrar of companies in India or any stock exchange in India. This prospectus and this offering of the shares of Class A common stock are not and should not be construed as an invitation, offer or sale of any securities to the public in India. Other than in compliance with the private placement exemptions under applicable laws and regulations in India, including the Companies Act, 2013, as amended, the shares of Class A common stock have not been, and will not be, offered or sold to the ⟪P⟫ public or any member of the public in India. This prospectus is strictly personal to the recipient and neither this prospectus nor the offering of the shares of Class A common stock is calculated to result, directly or indirectly, in the shares of Class A common stock becoming available for subscription or purchase by persons other than those receiving the invitation or offer. Each investor is deemed to have acknowledged, represented and agreed that it is eligible to invest in the shares of Class A common stock under applicable laws, rules and regulations in India, without the requirement to obtain any prior approval, and that it is not prohibited or prevented under any law, rule or regulation in India from acquiring, owning or selling the shares of Class A common stock.",
+  "old_zh": "本招股说明书未曾且将不会作为招股说明书在印度的任何公司注册处注册。本招股说明书未曾且将不会经印度任何监管机构（包括印度证券交易委员会、印度任何公司注册处或印度任何证券交易所）审查或批准。本招股说明书及本次A类普通股股份发行不是且不应被解释为向印度公众发出的任何证券的邀请、要约或出售。除遵守印度适用法律法规（包括经修订的《2013年公司法》）项下的私募配售豁免外，A类普通股股份未曾且将不会向印度公众⟪P⟫或任何公众成员发售或出售。本招股说明书严格仅供收件人个人使用，本招股说明书及A类普通股股份的发行均无意直接或间接导致A类普通股股份可供接收邀请或要约的人士以外的人士认购或购买。每名投资者均被视为已确认、声明并同意，其根据印度适用法律、规则和法规有资格投资A类普通股股份，无需取得任何事先批准，且其不受印度任何法律、规则或法规禁止或阻止购入、拥有或出售A类普通股股份。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 3002,
+  "page": 347,
+  "src": "In the State of Israel, this prospectus shall not be regarded as an offer to the public to purchase shares of Class A common stock under the Israeli Securities Law, 5728-1968, which requires a prospectus to be published and authorized by the Israel Securities Authority, if it complies with certain provisions of Section 15 of the Israeli Securities Law, 5728-1968, including, inter alia, if: (i) the offer is made, distributed or directed to not more than 35 investors, subject to certain conditions (the “Addressed Investors”), or (ii) the offer is made, distributed or directed to certain qualified investors defined in the First Addendum of the Israeli Securities Law, 5728-1968, subject to certain conditions (the “Qualified Investors”). The Qualified Investors shall not be taken into account in the count of the Addressed Investors and may be offered to purchase securities in addition to the 35 Addressed Investors. We have not and will not take any action that would require us to publish a prospectus in accordance with and subject to the Israeli Securities Law, 5728-1968. We have not and will not distribute this prospectus or make, distribute or direct an offer to subscribe for our Class A common stock to any person within the State of Israel, other than to Qualified Investors and up to 35 Addressed Investors.",
+  "mode": "update",
+  "old_src": "In the State of Israel this prospectus shall not be regarded as an offer to the public to purchase shares of Class A common stock under the Israeli Securities Law, 5728-1968, which requires a prospectus to be published and authorized by the Israel Securities Authority, if it complies with certain provisions of Section 15 of the Israeli Securities Law, 5728-1968, including, inter alia, if: (i) the offer is made, distributed or directed to not more than 35 investors, subject to certain conditions (the “Addressed Investors”), or (ii) the offer is made, distributed or directed to certain qualified investors defined in the First Addendum of the Israeli Securities Law, 5728-1968, subject to certain conditions (the “Qualified Investors”). The Qualified Investors shall not be taken into account in the count of the Addressed Investors and may be offered to purchase securities in addition to the 35 Addressed Investors. We have not and will not take any action that would require it to publish a prospectus in accordance with and subject to the Israeli Securities Law, 5728-1968. We have not and will not distribute this prospectus or make, distribute or direct an offer to subscribe for our Class A common stock to any person within the State of Israel, other than to Qualified Investors and up to 35 Addressed Investors.",
+  "old_zh": "在以色列国，如果本招股说明书符合以色列《证券法》（5728-1968）第15条的若干规定，则本招股说明书不应被视为根据该法向公众发出的购买A类普通股股份的要约（该法要求发布招股说明书并须经以色列证券管理局授权），包括（除其他外）如果：(i)该要约向不超过35名投资者提出、分发或针对其作出，且须遵守若干条件（“特定投资者”）；或(ii)该要约向以色列《证券法》（5728-1968）第一附录所定义的若干合格投资者提出、分发或针对其作出，且须遵守若干条件（“合格投资者”）。合格投资者不计入特定投资者的人数，且除35名特定投资者外，还可向合格投资者提出购买证券的要约。我们未曾且将不会采取任何将要求其根据并依照以色列《证券法》（5728-1968）发布招股说明书的行动。除向合格投资者和最多35名特定投资者分发外，我们未曾且将不会向以色列国境内的任何人士分发本招股说明书，或提出、分发或针对其作出认购我们A类普通股的要约。",
+  "ratio": 0.998,
+  "diff": [
+   "[Israel] → [Israel,]",
+   "[it] → [us]"
+  ]
+ },
+ {
+  "id": 3005,
+  "page": 347,
+  "src": "No prospectus or other offering material or document in connection with the offer and sale of shares of Class A common stock offered by this prospectus has been or will be registered with the Securities Commission of Malaysia (the “Malaysian Commission”) for the Malaysian Commission’s approval pursuant to the Capital Markets and Services Act 2007. Accordingly, this prospectus and any other document or material in connection with the offer or sale, or invitation for subscription or purchase, of the shares of Class A common stock may not be circulated or distributed, nor may the shares of Class A common stock be offered or sold, or be made the subject of an invitation for subscription or purchase, whether directly or indirectly, to persons in Malaysia other than (i) a closed-end fund approved by the Malaysian Commission; (ii) a holder of a Capital Markets Services License; (iii) a person who acquires shares of Class A common stock, as principal, if the offer is on terms that the shares of Class A common stock may only be acquired at a consideration of not less than RM250,000 (or its equivalent in foreign currencies) for each transaction; (iv) an individual whose total net personal assets or total net joint assets with his or her spouse exceeds RM3 million (or its equivalent in foreign currencies), excluding the value of the primary residence of the individual; (v) an individual who has a gross annual income exceeding RM300,000 (or its equivalent in foreign currencies) per annum in the preceding 12 months; (vi) an individual who, jointly with his or her spouse, has a gross annual income of RM400,000 (or its equivalent in foreign currencies), per annum in the preceding 12 months; (vii) a corporation with total net assets exceeding RM10 million (or its equivalent in foreign currencies) based on the last audited accounts; (viii) a partnership with total net assets exceeding RM10 million (or its equivalent in foreign currencies); (ix) a bank licensee or insurance licensee as defined in the Labuan Financial Services and Securities Act 2010; (x) an Islamic bank licensee or takaful licensee as defined in the Labuan Financial Services and Securities Act 2010; and (xi) any other person as may be specified by the Malaysian Commission; provided that, in each of the preceding categories (i) to (xi), the distribution of the shares of Class A common stock is made by a holder of a Capital Markets Services License who carries on the business of dealing in securities. The distribution in Malaysia of this prospectus is subject to Malaysian laws. This prospectus does not constitute and may not be used for the purpose of a public offering or an issue, offer for subscription or purchase, or invitation to subscribe for or purchase any securities ⟪P⟫ requiring the registration of a prospectus with the Malaysian Commission under the Capital Markets and Services Act 2007.",
+  "mode": "update",
+  "old_src": "No prospectus or other offering material or document in connection with the offer and sale of shares of Class A common stock offered by this prospectus has been or will be registered with the Securities Commission of Malaysia (the “Malaysian Commission”) for the Malaysian Commission’s approval pursuant to the Capital Markets and Services Act 2007. Accordingly, this prospectus and any other document or material in connection with the offer or sale, or invitation for subscription or purchase, of the shares of Class A common stock may not be circulated or distributed, nor may the shares of Class A common stock be offered or sold, or be made the subject of an invitation for subscription or purchase, whether directly or indirectly, to persons in Malaysia other than (i) a closed-end fund approved by the Malaysian Commission; (ii) a holder of a Capital Markets Services License; (iii) a person who acquires shares of Class A common stock, as principal, if the offer is on terms that the shares of Class A common stock may only be acquired at a consideration of not less than RM250,000 (or its ⟪P⟫ equivalent in foreign currencies) for each transaction; (iv) an individual whose total net personal assets or total net joint assets with his or her spouse exceeds RM3 million (or its equivalent in foreign currencies), excluding the value of the primary residence of the individual; (v) an individual who has a gross annual income exceeding RM300,000 (or its equivalent in foreign currencies) per annum in the preceding twelve months; (vi) an individual who, jointly with his or her spouse, has a gross annual income of RM400,000 (or its equivalent in foreign currencies), per annum in the preceding twelve months; (vii) a corporation with total net assets exceeding RM10 million (or its equivalent in foreign currencies) based on the last audited accounts; (viii) a partnership with total net assets exceeding RM10 million (or its equivalent in foreign currencies); (ix) a bank licensee or insurance licensee as defined in the Labuan Financial Services and Securities Act 2010; (x) an Islamic bank licensee or takaful licensee as defined in the Labuan Financial Services and Securities Act 2010; and (xi) any other person as may be specified by the Malaysian Commission; provided that, in each of the preceding categories (i) to (xi), the distribution of the shares of Class A common stock is made by a holder of a Capital Markets Services License who carries on the business of dealing in securities. The distribution in Malaysia of this prospectus is subject to Malaysian laws. This prospectus does not constitute and may not be used for the purpose of a public offering or an issue, offer for subscription or purchase, or invitation to subscribe for or purchase any securities requiring the registration of a prospectus with the Malaysian Commission under the Capital Markets and Services Act 2007.",
+  "old_zh": "与本招股说明书所发售的A类普通股股份的发售和出售有关的招股说明书或其他发售材料或文件，未曾且将不会根据《2007年资本市场与服务法》向马来西亚证券监督委员会（“马来西亚证监会”）注册以取得马来西亚证监会的批准。因此，本招股说明书及与A类普通股股份的发售或出售或认购或购买邀请有关的任何其他文件或材料，不得直接或间接向马来西亚境内的人士传阅或分发，A类普通股股份亦不得直接或间接向马来西亚境内的人士发售或出售，或成为认购或购买邀请的标的，但以下人士除外：(i)经马来西亚证监会批准的封闭式基金；(ii)资本市场服务执照持有人；(iii)作为主事人购入A类普通股股份的人士，前提是要约条款规定每笔交易仅可以不低于250,000林吉特（或其⟪P⟫等值外币）的对价购入A类普通股股份；(iv)个人净资产总额或与其配偶的共同净资产总额超过300万林吉特（或其等值外币）的个人，不包括该个人主要住所的价值；(v)在过去十二个月内年总收入超过300,000林吉特（或其等值外币）的个人；(vi)在过去十二个月内与其配偶共同年总收入达400,000林吉特（或其等值外币）的个人；(vii)根据最近一期经审计账目，净资产总额超过1,000万林吉特（或其等值外币）的公司；(viii)净资产总额超过1,000万林吉特（或其等值外币）的合伙企业；(ix)《2010年纳闽金融服务和证券法》所定义的银行持牌人或保险持牌人；(x)《2010年纳闽金融服务和证券法》所定义的伊斯兰银行持牌人或伊斯兰保险（takaful）持牌人；及(xi)马来西亚证监会可能指定的任何其他人士；前提是，在上述第(i)至(xi)项的每一类别中，A类普通股股份的分销均由从事证券交易业务的资本市场服务执照持有人进行。本招股说明书在马来西亚的分发受马来西亚法律约束。本招股说明书不构成且不得用于公开发售或发行、要约认购或购买或邀请认购或购买任何根据《2007年资本市场与服务法》须向马来西亚证监会注册招股说明书的证券。",
+  "ratio": 0.997,
+  "diff": [
+   "[⟪P⟫] → []",
+   "[twelve] → [12]",
+   "[twelve] → [12]",
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 3019,
+  "page": 348,
+  "src": "Accordingly, this prospectus, and any other document or material in connection with the offer or sale, or invitation for subscription or purchase of the shares of Class A common stock, may not be circulated or ⟪P⟫ distributed in the Philippines, and the shares of Class A common stock may not be offered or sold, or be made the subject of an invitation for subscription or purchase, to persons in the Philippines, other than (i) to qualified investors in transactions that are exempt from the registration requirements of the SRC; and (ii) by persons licensed to make such offers or sales in the Philippines.",
+  "mode": "update",
+  "old_src": "Accordingly, this prospectus, and any other document or material in connection with the offer or sale, or invitation for subscription or purchase of the shares of Class A common stock, may not be circulated or distributed in the Philippines, and the shares of Class A common stock may not be offered or sold, or be made the subject of an invitation for subscription or purchase, to persons in the Philippines, other than (i) to qualified investors in transactions that are exempt from the registration requirements of the SRC; and (ii) by persons licensed to make such offers or sales in the Philippines.",
+  "old_zh": "因此，本招股说明书及与A类普通股股份的发售或出售或认购或购买邀请有关的任何其他文件或材料，不得在菲律宾传阅或分发，A类普通股股份亦不得向菲律宾境内的人士发售或出售，或成为认购或购买邀请的标的，但以下情况除外：(i)在豁免遵守SRC注册要求的交易中向合格投资者发售或出售；及(ii)由获许可在菲律宾进行该等发售或出售的人士发售或出售。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 3021,
+  "page": 349,
+  "src": "In the State of Qatar, the offer contained in this prospectus is made on an exclusive basis to the specifically intended recipient thereof, upon that person’s request and initiative, for personal use only and shall in no way be construed as a general offer for the sale of the shares of Class A common stock to the public or an attempt to do business as a bank, an investment company or otherwise in the State of Qatar. This prospectus and the underlying securities have not been approved or licensed by the Qatar Central Bank or the Qatar Financial Center Regulatory Authority or any other regulator in the State of Qatar. The information contained in this prospectus shall only be shared with any third parties in the State of Qatar on a need-to-know basis for the purpose of evaluating the offering. Any distribution of this prospectus by the recipient to third parties in the State of Qatar beyond the terms hereof is not permitted and shall be at the liability of such recipient.",
+  "mode": "update",
+  "old_src": "In the State of Qatar, the offer contained in this prospectus is made on an exclusive basis to the specifically intended recipient thereof, upon that person’s request and initiative, for personal use only and shall in no way be construed as a general offer for the sale of the shares of Class A common stock to the public or an attempt to do business as a bank, an investment company or otherwise in the State of Qatar. This prospectus and the underlying securities have not been approved or licensed by the Qatar Central Bank or the Qatar Financial Center Regulatory Authority or any other regulator in the State of Qatar. The information contained in this prospectus shall only be shared with any third parties in the State of Qatar on a need to know basis for the purpose of evaluating the offering. Any distribution of this prospectus by the recipient to third parties in the State of Qatar beyond the terms hereof is not permitted and shall be at the liability of such recipient.",
+  "old_zh": "在卡塔尔国，本招股说明书所载要约仅应特定目标接收人的请求并在其主动要求下，以排他性方式向其提出，仅供个人使用，且绝不应被解释为向公众出售A类普通股股份的一般要约，或在卡塔尔国以银行、投资公司或其他身份开展业务的尝试。本招股说明书及相关证券未获卡塔尔中央银行、卡塔尔金融中心监管局或卡塔尔国任何其他监管机构批准或许可。本招股说明书所载信息仅可为评估本次发行之目的，在需要知悉的基础上与卡塔尔国的任何第三方共享。接收人超出本文条款向卡塔尔国第三方分发本招股说明书的行为均不被允许，且应由该接收人承担责任。",
+  "ratio": 0.998,
+  "diff": [
+   "[need to know] → [need-to-know]"
+  ]
+ },
+ {
+  "id": 3025,
+  "page": 349,
+  "src": "This prospectus has not been registered as a prospectus with the Monetary Authority of Singapore. Accordingly, the shares of Class A common stock may not be offered or sold, or made the subject of an invitation for subscription or purchase, nor may this prospectus or any other document or material in connection with the offer or sale, or invitation for subscription or purchase of the shares of Class A common stock be circulated, whether directly or indirectly, to any person in Singapore other than (i) to an institutional investor (as defined in Section 4A of the Securities and Futures Act 2001 of Singapore, as modified or amended from time to time (the “SFA”)) pursuant to Section 274 of the SFA or (ii) to an accredited investor (as defined in Section 4A of the SFA) pursuant to and in accordance with the conditions specified in Section 275 of the SFA.",
+  "mode": "update",
+  "old_src": "This prospectus has not been registered as a prospectus with the Monetary Authority of Singapore. Accordingly, the shares of Class A common stock may not be offered or sold, or made the subject of an invitation for subscription or purchase, nor may this prospectus or any other document or material in connection with the ⟪P⟫ offer or sale, or invitation for subscription or purchase of the shares of Class A common stock be circulated, whether directly or indirectly, to any person in Singapore other than (i) to an institutional investor (as defined in Section 4A of the Securities and Futures Act 2001 of Singapore, as modified or amended from time to time (the “SFA”)) pursuant to Section 274 of the SFA or (ii) to an accredited investor (as defined in Section 4A of the SFA) pursuant to and in accordance with the conditions specified in Section 275 of the SFA.",
+  "old_zh": "本招股说明书未作为招股说明书在新加坡金融管理局注册。因此，A类普通股股份不得向新加坡境内的任何人士要约或出售，亦不得成为认购或购买邀请的标的，且本招股说明书或与A类普通股股份的要约或出售、⟪P⟫认购或购买邀请有关的任何其他文件或材料均不得直接或间接向新加坡境内的任何人士分发，但以下情形除外：(i) 根据SFA第274条向机构投资者（定义见新加坡《2001年证券及期货法》（经不时修改或修订，“SFA”）第4A条）进行；或 (ii) 根据并按照SFA第275条规定的条件向认可投资者（定义见SFA第4A条）进行。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 3039,
+  "page": 350,
+  "src": "The shares of Class A common stock offered by this prospectus have not been and will not be registered under the Financial Investments Services and Capital Markets Act of Korea and the decrees and regulations thereunder (the “FSCMA”), and the shares of Class A common stock have been and will be offered in Korea as a private placement under the FSCMA. Except in connection with the aforementioned private placement and except as otherwise permitted under the applicable laws and regulations of Korea, including the FSCMA and the Foreign Exchange Transaction Law of Korea and the decrees and regulations thereunder (the “FETL”), none of the shares of Class A common stock may be offered, sold or delivered, directly or indirectly, or offered or sold to any person for re-offering or resale, directly or indirectly, in Korea or to any resident of Korea. The shares of Class A common stock have not been listed on any of securities exchanges in the world including, without limitation, the Korea Exchange in Korea. Furthermore, the purchaser of the shares of Class A common stock will comply with all applicable regulatory requirements (including but not limited to requirements under the FETL) in connection with the purchase of shares of Class A common stock. By the purchase of shares of Class A common stock, the relevant holder thereof will be deemed to represent and warrant that if it is in Korea or is a resident of Korea, it purchased the shares of Class A common stock pursuant to the applicable laws and regulations of Korea.",
+  "mode": "update",
+  "old_src": "The shares of Class A common stock offered by this prospectus have not been and will not be registered under the Financial Investments Services and Capital Markets Act of Korea and the decrees and regulations thereunder (the “FSCMA”), and the shares of Class A common stock have been and will be offered in Korea as a private placement under the FSCMA. Except in connection with the aforementioned private placement and except as otherwise permitted under the applicable laws and regulations of Korea, including the FSCMA and the Foreign Exchange Transaction Law of Korea and the decrees and regulations thereunder (the “FETL”), none of the shares of Class A common stock may be offered, sold or delivered, directly or indirectly, or offered or sold to any person for re-offering or resale, directly or indirectly, in Korea or to any resident of Korea. The shares of Class A common stock have not been listed on any of securities exchanges in the world including, without limitation, the Korea Exchange in Korea. Furthermore, the purchaser of the shares of Class A common stock will comply with all applicable regulatory requirements (including but not limited to requirements under the ⟪P⟫ FETL) in connection with the purchase of shares of Class A common stock. By the purchase of shares of Class A common stock, the relevant holder thereof will be deemed to represent and warrant that if it is in Korea or is a resident of Korea, it purchased the shares of Class A common stock pursuant to the applicable laws and regulations of Korea.",
+  "old_zh": "本招股说明书所发售的A类普通股股份未曾且将不会根据韩国《金融投资服务和资本市场法》及其项下的法令和法规（“FSCMA”）进行注册，且A类普通股股份已经并将根据FSCMA以私募配售方式在韩国发售。除与上述私募配售有关的情形外，以及除韩国适用法律法规（包括FSCMA和韩国《外汇交易法》及其项下的法令和法规（“FETL”））另行允许的情形外，任何A类普通股股份均不得在韩国境内或向任何韩国居民直接或间接要约、出售或交付，亦不得直接或间接向任何人士要约或出售以供其在韩国境内或向任何韩国居民再要约或转售。A类普通股股份未曾在全球任何证券交易所上市，包括但不限于韩国的韩国交易所。此外，A类普通股股份的购买者将就购买A类普通股股份遵守所有适用的监管要求（包括但不限于⟪P⟫FETL项下的要求）。通过购买A类普通股股份，其相关持有人将被视为声明和保证，如其位于韩国或为韩国居民，其系根据韩国适用法律法规购买A类普通股股份。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 3041,
+  "page": 350,
+  "src": "Except pursuant to the Swiss public offering described in the European prospectus filed with the Swiss prospectus office for automatic acceptance in accordance with Article 54(2) of the Swiss Financial Services Act (“FinSA”), the shares of Class A common stock may not be publicly offered in Switzerland. In addition, our Class A common stock will not be listed on any trading venue in Switzerland.",
+  "mode": "update",
+  "old_src": "Except pursuant to the Swiss public offering described in the European prospectus approved by the German Federal Financial Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufsicht – Bafin) and filed with a Swiss prospectus office for automatic acceptance in accordance with Article 54(2) of the Swiss Financial Services Act (“FinSA”), the shares of Class A common stock may not be publicly offered in Switzerland. In addition, our Class A common stock will not be listed on any trading venue in Switzerland.",
+  "old_zh": "除根据经德国联邦金融监管局（Bundesanstalt für Finanzdienstleistungsaufsicht – Bafin）批准并依据《瑞士金融服务法》（“FinSA”）第54(2)条向瑞士招股说明书审查机构备案以获自动接受的欧洲招股说明书中所述的瑞士公开发售外，A类普通股股份不得在瑞士公开发售。此外，我们的A类普通股将不会在瑞士的任何交易场所上市。",
+  "ratio": 0.86,
+  "diff": [
+   "[approved by the German Federal Financial Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufsicht – Bafin) and] → []",
+   "[a] → [the]"
+  ]
+ },
+ {
+  "id": 3045,
+  "page": 350,
+  "src": "The shares of Class A common stock have not been and will not be registered with the Financial Supervisory Commission of Taiwan pursuant to relevant securities laws and regulations and may not be sold, issued or offered within Taiwan through a public offering or in circumstances which constitute an offer within the meaning of the Securities and Exchange Act of Taiwan that requires a registration or approval of the Financial ⟪P⟫ Supervisory Commission of Taiwan. No person or entity in Taiwan has been authorized to offer, sell, give advice regarding or otherwise intermediate the offering and sale of the shares of Class A common stock in Taiwan.",
+  "mode": "update",
+  "old_src": "The shares of Class A common stock have not been and will not be registered with the Financial Supervisory Commission of Taiwan pursuant to relevant securities laws and regulations and may not be sold, issued or offered within Taiwan through a public offering or in circumstances which constitute an offer within the meaning of the Securities and Exchange Act of Taiwan that requires a registration or approval of the Financial Supervisory Commission of Taiwan. No person or entity in Taiwan has been authorized to offer, sell, give advice regarding or otherwise intermediate the offering and sale of the shares of Class A common stock in Taiwan.",
+  "old_zh": "A类普通股股份未曾且将不会根据相关证券法律法规在台湾金融监督管理委员会注册，且不得在台湾境内通过公开发售或在构成台湾《证券交易法》所指的须经台湾金融监督管理委员会注册或批准的要约的情况下出售、发行或要约。台湾境内的任何人士或实体均未获授权在台湾境内要约、出售A类普通股股份、就A类普通股股份的发售和出售提供建议或以其他方式担任中介。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 3051,
+  "page": 351,
+  "src": "This prospectus has been prepared on the basis that: (i) any offering of the shares of Class A common stock which are the subject of this prospectus to the public in the United Kingdom falls within one or more of the exceptions specified in Part 1 of Schedule 1 to The Public Offers and Admissions to Trading Regulations 2024 (the “POATRs”); and (ii) the shares of Class A common stock which are the subject of this prospectus will not be admitted to trading on a regulated market in the United Kingdom for the purposes of Rule 1.4.1 of the Prospectus Rules: Admission to Trading on a Regulated Market sourcebook forming part of the Financial Conduct Authority’s Handbook of Rules and Guidance (the “PRM”). Accordingly, there will not be a prospectus (as defined in the POATRs) prepared or published for the purposes of the POATRs or the PRM in connection with this offering. This prospectus does not constitute a prospectus for the purposes of the POATRs or the PRM.",
+  "mode": "update",
+  "old_src": "This prospectus has been prepared on the basis that: (i) any offering of the shares of Class A common stock which are the subject of this prospectus to the public in the United Kingdom falls within one or more of the exceptions specified in Part 1 of Schedule 1 to The Public Offers and Admissions to Trading Regulations 2024 (the “POATRs”); and (ii) the shares of Class A common stock which are the subject of this prospectus will not be admitted to trading on a regulated market in the United Kingdom for the purposes of Rule 1.4.1 of the Prospectus Rules: Admission to Trading on a Regulated Market sourcebook forming part of the Financial Conduct Authority’s Handbook of Rules and Guidance (the “PRM”). Accordingly, there will not be a prospectus ⟪P⟫ (as defined in the POATRs) prepared or published for the purposes of the POATRs or the PRM in connection with this offering. This prospectus does not constitute a prospectus for the purposes of the POATRs or the PRM.",
+  "old_zh": "本招股说明书的编制基于以下前提：(i) 在英国向公众进行的、以本招股说明书为标的的A类普通股股份的任何发售，均属于《2024年公开发售及获准交易条例》（“POATRs”）附表1第1部分规定的一项或多项例外情形；及 (ii) 作为本招股说明书标的的A类普通股股份将不会为构成英国金融行为监管局《规则和指引手册》一部分的《招股说明书规则：在受监管市场获准交易》（“PRM”）第1.4.1条之目的而获准在英国的受监管市场交易。因此，将不会就本次发行为POATRs或PRM之目的编制或发布招股说明书⟪P⟫（定义见POATRs）。本招股说明书不构成为POATRs或PRM之目的的招股说明书。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 3055,
+  "page": 351,
+  "src": "This prospectus is only for distribution to and directed at: (a) in the United Kingdom: (i) persons having professional experience in matters relating to investments falling within article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (as amended) (the “Order”); (ii) high net worth entities falling within article 49(2)(a) to (d) of the Order; and (iii) persons to whom an invitation or inducement to engage in investment activity (within the meaning of section 21 of FSMA) in connection with the issue or sale ⟪P⟫ of any shares of Class A common stock may otherwise lawfully be communicated or caused to be communicated; and (b) persons who are outside the United Kingdom or to whom this prospectus may otherwise be distributed and directed in compliance with all applicable laws and regulations (all such persons together being referred to as “Relevant Persons”). Shares of Class A common stock will only be available to, and any invitation, offer, or agreement to subscribe for, purchase, or otherwise acquire such shares of Class A common stock will only be made to or with, Relevant Persons. Any person who is not a Relevant Person should not act or rely on this prospectus or any of its contents.",
+  "mode": "update",
+  "old_src": "This prospectus is only for distribution to and directed at: (a) in the United Kingdom: (i) persons having professional experience in matters relating to investments falling within article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (as amended) (the “Order”); (ii) high net worth entities falling within article 49(2)(a) to (d) of the Order; and (iii) persons to whom an invitation or inducement to engage in investment activity (within the meaning of section 21 of FSMA) in connection with the issue or sale of any shares of Class A common stock may otherwise lawfully be communicated or caused to be communicated; and (b) persons who are outside the United Kingdom or to whom this prospectus may otherwise be distributed and directed in compliance with all applicable laws and regulations (all such persons together being referred to as “Relevant Persons”). Shares of Class A common stock will only be available to, and any invitation, offer, or agreement to subscribe for, purchase, or otherwise acquire such shares of Class A common stock will only be made to or with, Relevant Persons. Any person who is not a Relevant Person should not act or rely on this prospectus or any of its contents.",
+  "old_zh": "本招股说明书仅向以下人士分发并仅针对以下人士：(a) 在英国：(i) 在投资相关事项方面具有专业经验、属于《2000年金融服务和市场法（金融推广）2005年令》（经修订）（“该令”）第19(5)条范围内的人士；(ii) 属于该令第49(2)(a)至(d)条范围内的高净值实体；及 (iii) 可以其他方式合法地向其传达或促使向其传达与任何A类普通股股份的发行或出售有关的参与投资活动的邀请或诱导（定义见FSMA第21条）的人士；以及 (b) 位于英国境外的人士，或可在遵守所有适用法律法规的情况下以其他方式向其分发本招股说明书并针对其的人士（所有该等人士统称为“相关人士”）。A类普通股股份将仅向相关人士提供，且任何认购、购买或以其他方式取得该等A类普通股股份的邀请、要约或协议将仅向相关人士作出或与相关人士订立。任何非相关人士均不应依据本招股说明书或其任何内容行事或依赖本招股说明书或其任何内容。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 3056,
+  "page": 353,
+  "src": "Concurrent Private Placement",
+  "mode": "new"
+ },
+ {
+  "id": 3057,
+  "page": 353,
+  "src": "Each of Google LLC, NVIDIA, AMD, Broadcom, Micron, Microsoft, and TSMC has entered into an agreement with us pursuant to which they have agreed, severally and not jointly, to purchase an aggregate of <s1>$26.0 billion</s1> of our Class N common stock in a private placement at a price per share equal to the initial public offering price. Based on the initial public offering price of <s1>$83.00</s1> per share, these investors will purchase <s1>313,253,007</s1> shares of our Class N common stock. Google’s purchase in the concurrent private placement constitutes its exercise in full of its option under the Google 2026 NPA to purchase our Class N common stock in connection with this offering and will reduce the remaining amount available under the Google 2026 NPA. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations —Liquidity and Capital Resources—Convertible Notes—Google.” AMD’s purchase in the concurrent private placement will satisfy a portion of its commitment to purchase our Class N common stock under the Hardware Supply Agreement. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—AMD Agreement.”",
+  "mode": "new",
+  "similar_old_src": "The delivery of shares of our Class N common stock upon conversion of our outstanding convertible promissory notes could result in dilution to our existing stockholders. Following this offering, assuming the conversion of our outstanding convertible promissory notes into an aggregate of <s1>{{BLANK}}</s1> shares of our Class N common stock, based upon the aggregate principal and accrued and unpaid interest on such notes as of September 30, 2026, and an assumed initial public offering price of $<s1>{{BLANK}}</s1> per share (which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus), holders of our outstanding convertible promissory notes would collectively hold in the aggregate approximately <s1>{{BLANK}}</s1>% of our Class N common stock, which represents <s1>{{BLANK}}</s1>% of our total outstanding common stock following this offering. Pursuant to the terms of the Amazon Notes, to the extent that the full amount of such notes cannot convert into shares of our Class N common stock in connection with this offering as a result of the ownership cap applicable to the Amazon Notes, which may be waived at Amazon’s election, the remaining balance of such notes will automatically convert, subject to Amazon’s ownership cap, into shares of our Class N common stock at the applicable conversion price at the end of each fiscal quarter following this offering or, if such remaining balance of such notes does not convert before the applicable maturity date because of the applicable ownership cap, such balance will be repaid in cash at such maturity date. For more information about our convertible promissory notes, see the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes.”",
+  "similar_old_zh": "在我们发行在外的可转换本票转换时交付N类普通股，可能导致我们现有股东的股权被摊薄。本次发行后，假设我们发行在外的可转换本票转换为合计<s1>{{BLANK}}</s1>股N类普通股（基于截至2026年9月30日该等票据的本金总额及应计未付利息，以及假定首次公开发行价格每股<s1>{{BLANK}}</s1>美元（即本招股说明书封面所载预计发行价格区间的中间值）），我们发行在外的可转换本票的持有人将合计持有我们约<s1>{{BLANK}}</s1>%的N类普通股，占本次发行后我们发行在外普通股总数的<s1>{{BLANK}}</s1>%。根据Amazon票据的条款，如果由于适用于Amazon票据的持股上限（Amazon可选择豁免该上限），该等票据的全部金额无法在本次发行中转换为N类普通股，则该等票据的剩余余额将在本次发行后每个财政季度末，在受Amazon持股上限限制的前提下，按适用的转换价格自动转换为N类普通股；或者，如果该等票据的剩余余额因适用的持股上限而未能在适用到期日前转换，则该余额将于该到期日以现金偿还。有关我们可转换本票的更多信息，参见“管理层对财务状况及经营业绩的讨论与分析—流动性及资本资源—可转换票据”一节。"
+ },
+ {
+  "id": 3058,
+  "page": 353,
+  "src": "We will receive all of the proceeds from, and will not pay any underwriting discounts or commissions with respect to, the shares that are sold in the concurrent private placement. Our agreements with these investors are contingent upon, and are scheduled to close immediately subsequent to, the completion of this offering as well as the satisfaction of certain conditions, <s1>including the receipt of the requisite approval of our stockholders, which we have obtained.</s1> The completion of this offering is not contingent on the completion of the concurrent private placement. The shares of Class N common stock sold in the concurrent private placement will not be registered in this offering, and will be “restricted securities” under the Securities Act and may be resold only pursuant to an effective registration statement or an available exemption from registration. These shares will not be subject to market standoff agreements with us or lock-up agreements with the underwriters. The shares of our Class A common stock issuable upon conversion of the shares of our Class N common stock purchased by Google in the concurrent private placement will be registrable shares under the Google RRA, subject to certain limitations on the timing of any public filing of a registration statement. See the sections titled “Shares Eligible for Future Sale—Concurrent Private Placement Shares” and “Description of Capital Stock—Registration Rights—Registration Rights of Google” for additional information.",
+  "mode": "new"
+ },
+ {
+  "id": 3060,
+  "page": 354,
+  "src": "Wilson Sonsini Goodrich & Rosati, P.C., Palo Alto, California, which has acted as our counsel in connection with this offering, will pass upon the validity of the shares of our Class A common stock being offered by this prospectus. Certain members of, and investment partnerships comprised of members of, and persons associated with, Wilson Sonsini Goodrich & Rosati, P.C., directly or indirectly own less than 0.01% of our outstanding capital stock. Certain legal matters in connection with this offering will be passed upon for the underwriters by Freshfields US LLP, Redwood City, California. Orrick, Herrington & Sutcliffe LLP acted as our counsel with respect to certain executive compensation and equity matters. The LTBT’s principal legal counsel, John Morley, and Cleary Gottlieb Steen & Hamilton LLP served as legal advisors to the LTBT in connection with certain governance matters set forth in this prospectus. Cravath, Swaine & Moore LLP served as legal advisor to the co-founders in connection with certain governance matters set forth in this prospectus.",
+  "mode": "update",
+  "old_src": "Wilson Sonsini Goodrich & Rosati, P.C., Palo Alto, California, which has acted as our <s1>counsel</s1> in connection with this offering, will pass upon the validity of the shares of our Class A common stock being offered by this prospectus. Certain members of, and investment partnerships comprised of members of, and persons associated with, Wilson Sonsini Goodrich & Rosati, P.C., directly or indirectly own less than 0.01% of our outstanding capital stock. Certain legal matters in connection with this offering will be passed upon for the underwriters by Freshfields US LLP, Redwood City, California. Orrick, Herrington & Sutcliffe LLP acted as our counsel with respect to certain executive compensation and equity matters. The Long-Term Benefit Trust’s principal legal counsel, John Morley, and Cleary Gottlieb Steen & Hamilton LLP served as legal advisors to the LTBT in connection with certain governance matters set forth in this prospectus. Cravath, Swaine & Moore LLP served as legal advisor to the co-founders in connection with certain governance matters set forth in this prospectus.",
+  "old_zh": "就本次发行担任我们<s1>法律顾问</s1>的Wilson Sonsini Goodrich & Rosati, P.C.（加利福尼亚州Palo Alto）将就本招股说明书所发售的我们A类普通股股份的有效性出具意见。Wilson Sonsini Goodrich & Rosati, P.C.的若干成员、由其成员组成的投资合伙企业以及与其有关联的人士直接或间接持有我们已发行股本不足0.01%。与本次发行有关的若干法律事项将由Freshfields US LLP（加利福尼亚州Redwood City）代表承销商出具意见。Orrick, Herrington & Sutcliffe LLP曾就若干高管薪酬及股权事项担任我们的法律顾问。长期利益信托的首席法律顾问John Morley以及Cleary Gottlieb Steen & Hamilton LLP曾就本招股说明书所载的若干治理事项担任LTBT的法律顾问。Cravath, Swaine & Moore LLP曾就本招股说明书所载的若干治理事项担任联合创始人的法律顾问。",
+  "ratio": 0.991,
+  "diff": [
+   "[<s1>counsel</s1>] → [counsel]",
+   "[Long-Term Benefit Trust’s] → [LTBT’s]"
+  ]
+ },
+ {
+  "id": 3067,
+  "page": 354,
+  "src": "We have provided Grant Thornton LLP with a copy of the foregoing disclosures and have requested that Grant Thornton LLP furnish us with a letter addressed to the SEC stating whether it agrees with the statements made by us as set forth above. A copy of Grant Thornton LLP’s letter, dated October 26, 2026, is filed as Exhibit 16.1 to the registration statement of which this prospectus forms a part.",
+  "mode": "update",
+  "old_src": "We have provided Grant Thornton LLP with a copy of the foregoing disclosures and have requested that Grant Thornton LLP furnish us with a letter addressed to the SEC stating whether it agrees with the statements made by us as set forth above. A copy of Grant Thornton LLP’s letter, <s1>dated October 26, 2026,</s1> is filed as Exhibit 16.1 to the registration statement of which this prospectus forms a part.",
+  "old_zh": "我们已向Grant Thornton LLP提供上述披露的副本，并已要求Grant Thornton LLP向我们提供一封致SEC的函件，说明其是否同意我们在上文所作的陈述。Grant Thornton LLP<s1>日期为2026年10月26日的</s1>函件副本已作为本招股说明书构成其一部分的注册声明的附件16.1提交。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>dated] → [dated]",
+   "[2026,</s1>] → [2026,]"
+  ]
+ },
+ {
+  "id": 3073,
+  "page": 355,
+  "src": "We have filed with the SEC a registration statement on Form S-1 under the Securities Act with respect to the shares of our Class A common stock offered by this prospectus. This prospectus, which constitutes a part of the registration statement, does not contain all of the information set forth in the registration statement, some of which is contained in exhibits to the registration statement as permitted by the rules and regulations of the SEC. For further information with respect to us and our Class A common stock, we refer you to the registration statement, including the exhibits filed as a part of the registration statement. Statements contained in this prospectus concerning the contents of any contract or any other document are not necessarily complete. If a contract or document has been filed as an exhibit to the registration statement, please see the copy of the contract or document that has been filed. Each statement in this prospectus relating to a contract or document filed as an exhibit is qualified in all respects by the filed exhibit. The SEC maintains a website that contains reports, proxy and information statements, and other information about issuers, like us, that file electronically with the SEC. The address of that website is www.sec.gov.",
+  "mode": "update",
+  "old_src": "We have <s1>submitted</s1> with the SEC a registration statement on Form S-1 under the Securities Act with respect to the shares of our Class A common stock offered by this prospectus. This prospectus, which constitutes a part of the registration statement, does not contain all of the information set forth in the registration statement, some of which is contained in exhibits to the registration statement as permitted by the rules and regulations of the SEC. For further information with respect to us and our Class A common stock, we refer you to the registration statement, including the exhibits filed as a part of the registration statement. Statements contained in this prospectus concerning the contents of any contract or any other document are not necessarily complete. If a contract or document has been filed as an exhibit to the registration statement, please see the copy of the contract or document that has been filed. Each statement in this prospectus relating to a contract or document filed as an exhibit is qualified in all respects by the filed exhibit. The SEC maintains a website that contains reports, proxy and information statements, and other information about issuers, like us, that file electronically with the SEC. The address of that website is www.sec.gov.",
+  "old_zh": "我们已根据《证券法》就本招股说明书所发售的我们A类普通股股份向SEC<s1>提交</s1>表格S-1注册声明。本招股说明书构成该注册声明的一部分，并未包含注册声明所载的全部信息，其中部分信息按SEC规则和法规的允许载于注册声明的附件中。有关我们及我们A类普通股的更多信息，请参阅注册声明，包括作为注册声明一部分提交的附件。本招股说明书中有关任何合同或任何其他文件内容的陈述不一定完整。如某合同或文件已作为注册声明的附件提交，请参阅已提交的该合同或文件副本。本招股说明书中与作为附件提交的合同或文件有关的每项陈述，在所有方面均以所提交的附件为准。SEC设有一个网站，其中载有以电子方式向SEC提交文件的发行人（如我们）的报告、委托书和信息声明及其他信息。该网站的地址为www.sec.gov。",
+  "ratio": 0.997,
+  "diff": [
+   "[<s1>submitted</s1>] → [filed]"
+  ]
+ },
+ {
+  "id": 3123,
+  "page": 359,
+  "src": "We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audits we are required to obtain an understanding of internal control over financial reporting but not for the purpose of expressing an opinion on the effectiveness of the Company’s internal control over financial reporting. Accordingly, we express no such opinion.",
+  "mode": "update",
+  "old_src": "We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audits we are required to obtain an understanding of internal control over financial reporting but not for the purpose of expressing an opinion on the effectiveness of the Company’s internal <s1>control over financial reporting. Accordingly, we express no such opinion.</s1>",
+  "old_zh": "我们按照PCAOB的准则执行了审计工作。该等准则要求我们计划和执行审计工作，以对财务报表是否不存在由于错误或舞弊导致的重大错报获取合理保证。本公司无须对其财务报告内部控制进行审计，我们也未受聘执行此类审计。作为审计工作的一部分，我们须了解财务报告内部控制，但目的并非对本公司财务报告<s1>内部控制的有效性发表意见。因此，我们不发表此类意见。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>control] → [control]",
+   "[opinion.</s1>] → [opinion.]"
+  ]
+ },
+ {
+  "id": 3133,
+  "page": 360,
+  "src": "As of September 30,",
+  "mode": "update",
+  "old_src": "As of September 30, 2026",
+  "old_zh": "截至2026年9月30日",
+  "ratio": 0.884,
+  "diff": [
+   "[2026] → []"
+  ]
+ },
+ {
+  "id": 3156,
+  "page": 360,
+  "src": "Redeemable convertible preferred stock, $0.00001 par value; 360,995, 728,289, and 1,040,441 shares authorized as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; 220,219, 544,322, and 853,394 shares issued and outstanding as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; aggregate liquidation preference of $2,874, $24,646, and $136,286 as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively",
+  "mode": "update",
+  "old_src": "Redeemable convertible preferred stock, $0.00001 par value; 360,995, 728,289, and 1,040,441 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; 220,219, 544,322, and 853,394 shares issued and outstanding as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; aggregate liquidation preference of $2,874, $24,646, and $136,286 as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively",
+  "old_zh": "可赎回可转换优先股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），法定股份分别为360,995股、728,289股及1,040,441股；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），已发行及发行在外股份分别为220,219股、544,322股及853,394股；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），清算优先权总额分别为2,874美元、24,646美元及136,286美元",
+  "ratio": 0.965,
+  "diff": [
+   "[June] → [September]",
+   "[June] → [September]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3160,
+  "page": 361,
+  "src": "Class A common stock, $0.00001 par value; 6,319,705, 8,162,757, and 10,906,112 shares authorized as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; 1,779,060, 1,901,267, and 2,168,788 shares issued and outstanding as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively",
+  "mode": "update",
+  "old_src": "Class A common stock, $0.00001 par value; 6,319,705, 8,162,757, and 10,991,000 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; 1,779,060, 1,901,267, and 2,157,398 shares issued and outstanding as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively",
+  "old_zh": "A类普通股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），法定股份分别为6,319,705股、8,162,757股及10,991,000股；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），已发行及发行在外股份分别为1,779,060股、1,901,267股及2,157,398股",
+  "ratio": 0.938,
+  "diff": [
+   "[10,991,000] → [10,906,112]",
+   "[June] → [September]",
+   "[2,157,398] → [2,168,788]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3161,
+  "page": 361,
+  "src": "Class N common stock, $0.00001 par value; 2,148,900, 5,547,243, and 7,128,888 shares authorized as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; no shares issued and outstanding as of December 31, 2024 and 2025, and 30,643 shares issued and outstanding as of September 30, 2026 (unaudited)",
+  "mode": "update",
+  "old_src": "Class N common stock, $0.00001 par value; 2,148,900, 5,547,243, and 7,044,000 shares authorized as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively; no shares issued and outstanding as of December 31, 2024 and 2025, and 30,643 shares issued and outstanding as of June 30, 2026 (unaudited)",
+  "old_zh": "N类普通股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），法定股份分别为2,148,900股、5,547,243股及7,044,000股；截至2024年12月31日及2025年12月31日，无已发行及发行在外股份；截至2026年6月30日（未经审计），已发行及发行在外股份为30,643股",
+  "ratio": 0.947,
+  "diff": [
+   "[7,044,000] → [7,128,888]",
+   "[June] → [September]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3162,
+  "page": 361,
+  "src": "Class T common stock, $0.00001 par value; 0 shares authorized and issued as of December 31, 2024 and 2025 and September 30, 2026 (unaudited)",
+  "mode": "update",
+  "old_src": "Class T common stock, $0.00001 par value; 0 shares authorized and issued as of December 31, 2024 and 2025 and June 30, 2026 (unaudited)",
+  "old_zh": "T类普通股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），法定股份及已发行股份均为0股",
+  "ratio": 0.96,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3201,
+  "page": -1,
+  "src": "Net unrealized gain on available-for-sale securities (unaudited)",
+  "mode": "update",
+  "old_src": "Net unrealized loss on available-for-sale securities (unaudited)",
+  "old_zh": "可供出售证券未实现亏损净额（未经审计）",
+  "ratio": 0.938,
+  "diff": [
+   "[loss] → [gain]"
+  ]
+ },
+ {
+  "id": 3203,
+  "page": -1,
+  "src": "Balance as of September 30, 2025 (unaudited)",
+  "mode": "update",
+  "old_src": "Balance as of June 30, 2025 (unaudited)",
+  "old_zh": "截至2025年6月30日的余额（未经审计）",
+  "ratio": 0.867,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3210,
+  "page": -1,
+  "src": "Balance as of September 30, 2026 (unaudited)",
+  "mode": "update",
+  "old_src": "Balance as of June 30, 2026 (unaudited)",
+  "old_zh": "截至2026年6月30日的余额（未经审计）",
+  "ratio": 0.867,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3225,
+  "page": 364,
+  "src": "Prepayments for leased assets and equipment",
+  "mode": "new"
+ },
+ {
+  "id": 3253,
+  "page": 366,
+  "src": "Under the new presentation, expenses are presented by major categories, including compute and infrastructure; personnel; sales, marketing, and partnerships; Bartz settlement; and other operating and administrative. In addition, the Company combined or separately presented certain captions on its consolidated balance sheets and consolidated statements of cash flows. These reclassifications and certain other prior period amounts have been recast for all prior periods presented to conform to the current period presentation. These reclassifications affect presentation only and did not impact total assets, total liabilities, total stockholders’ equity (deficit), total operating loss, net loss, or net cash provided by (used in) operating, investing, or financing activities.",
+  "mode": "update",
+  "old_src": "Under the new presentation, expenses are presented by major categories, including compute and infrastructure; personnel; sales, marketing, and partnerships; Bartz settlement; and other operating and administrative. In addition, the Company combined certain captions on its consolidated balance sheets and consolidated statements of cash flows. These reclassifications and certain other prior period amounts have been recast for all prior periods presented to conform to the current period presentation. These reclassifications affect presentation only and did not impact total assets, total liabilities, total stockholders’ equity (deficit), total operating loss, net loss, or net cash provided by (used in) operating, investing, or financing activities.",
+  "old_zh": "在新的列报方式下，费用按主要类别列报，包括算力及基础设施；人员；销售、营销及合作伙伴；Bartz和解费用；以及其他经营及行政。此外，本公司对其合并资产负债表和合并现金流量表中的若干项目进行了合并列示。该等重分类及若干其他以前期间金额已针对所列报的所有以前期间进行重新列示，以符合本期列报。该等重分类仅影响列报，并未影响资产总计、负债合计、股东权益（亏损）合计、经营亏损总额、净亏损，或经营、投资或筹资活动提供（使用）的现金净额。",
+  "ratio": 0.984,
+  "diff": [
+   "[] → [or separately presented]"
+  ]
+ },
+ {
+  "id": 3255,
+  "page": 366,
+  "src": "The accompanying interim consolidated balance sheet as of <s1>September 30, 2026</s1> and the interim consolidated statements of operations, comprehensive loss, redeemable convertible preferred stock and stockholders’ deficit, and cash flows for the <s1>nine months ended</s1> <s1>September 30,</s1> 2025 and 2026 and the related notes to such interim consolidated financial statements are unaudited. These unaudited interim consolidated financial statements are presented in accordance with the rules and regulations of the U.S. Securities and Exchange Commission and do not include all disclosures normally required in annual consolidated financial statements prepared in accordance with GAAP. In management’s opinion, the unaudited interim consolidated financial statements have been prepared on the same basis as the annual consolidated financial statements and reflect all normal and recurring adjustments necessary for the fair statement of the Company’s financial position as of <s1>September 30,</s1> 2026 and the Company’s consolidated results of operations and cash flows for the <s1>nine months ended</s1> <s1>September 30,</s1> 2025 and 2026. The results of operations for the <s1>nine months ended</s1> <s1>September 30, 2026</s1> are not necessarily indicative of the results to be expected for the full year or any other future interim or annual period.",
+  "mode": "update",
+  "old_src": "The accompanying interim consolidated balance sheet as of June 30, 2026 and the interim consolidated statements of operations, comprehensive loss, redeemable convertible preferred stock and stockholders’ deficit, and cash flows for the six months ended June 30, 2025 and 2026 and the related notes to such interim consolidated financial statements are unaudited. These unaudited interim consolidated financial statements are presented in accordance with the rules and regulations of the U.S. Securities and Exchange Commission and do not include all disclosures normally required in annual consolidated financial statements prepared in accordance with <s1>GAAP.</s1> In management’s opinion, the unaudited interim consolidated financial statements have been prepared on the same basis as the annual consolidated financial statements <s1>and reflect all normal and recurring adjustments necessary for the fair statement</s1> of the Company’s financial position as of June 30, 2026 and the Company’s consolidated results of operations and cash flows for the six months ended June 30, 2025 and 2026. The results of operations for the six months ended June 30, 2026 are not necessarily indicative of the results to be expected for the full year or any other future interim or annual period.",
+  "old_zh": "随附的截至2026年6月30日的中期合并资产负债表，以及截至2025年及2026年6月30日止六个月的中期合并经营报表、综合亏损表、可赎回可转换优先股及股东亏损表和现金流量表，以及该等中期合并财务报表的相关附注均未经审计。该等未经审计的中期合并财务报表系根据美国证券交易委员会的规则和条例列报，并未包括按照<s1>GAAP</s1>编制的年度合并财务报表通常要求的所有披露。管理层认为，未经审计的中期合并财务报表的编制基础与年度合并财务报表相同，<s1>并反映了为公允列报</s1>本公司截至2026年6月30日的财务状况以及本公司截至2025年及2026年6月30日止六个月的合并经营业绩和现金流量所必需的所有正常及经常性调整。截至2026年6月30日止六个月的经营业绩并不必然预示全年或任何其他未来中期或年度期间的预期业绩。",
+  "ratio": 0.973,
+  "diff": [
+   "[June] → [<s1>September]",
+   "[2026] → [2026</s1>]",
+   "[six] → [<s1>nine]",
+   "[ended June 30,] → [ended</s1> <s1>September 30,</s1>]",
+   "[<s1>GAAP.</s1>] → [GAAP.]",
+   "[<s1>and] → [and]",
+   "[statement</s1>] → [statement]",
+   "[June 30,] → [<s1>September 30,</s1>]",
+   "[six] → [<s1>nine]",
+   "[ended June 30,] → [ended</s1> <s1>September 30,</s1>]",
+   "[six] → [<s1>nine]",
+   "[ended June] → [ended</s1> <s1>September]",
+   "[2026] → [2026</s1>]"
+  ]
+ }
+]

@@ -5,8 +5,47 @@
 ## [未发布]
 
 ### 新增
+- README 顶部的版型对照图：原版与译版 429 页逐页并排，附生成脚本 `pipeline/compare/`。
 - 重叠检查 `check_overlap.js` 默认在 Chromium 和 WebKit（≈Safari）里都查，字体固定用仓库里的 `pipeline/text/check-fonts`，Playwright 版本由 `package.json` 锁定；新增 CI（`.github/workflows/check.yml`）在每次改动译文时运行，并反向验证在 v1.1.0 上查得出已知的 3 处。
 - 原文 PDF 压缩版（13.7MB）作为 v1.0.0 Release 附件，`metadata.json` 与 README 记录下载地址和校验和。
+
+## [2.0.1] - 2026-12-31
+
+只改版式（HTML），译文文字与 MD 不变。
+
+### 变更
+- 放宽行距：中文原来沿用英文的行距（正文为字号的 1.2 倍，封面和部分表格只有 1.0 倍），汉字挤成一片，而译文行数比英文少，省下的高度全空在段落下面。现在把这段空白分给行距，正文放宽到字号的约 1.6 倍（2,073 段），表格里的多行文字约 1.45 倍（292 段）。每段第一行、标题、表格、图片和分页的位置不变（`line_spacing.py`）。
+- 第 1、101、187、403 页共 5 段，放宽后会和上一段连成一片，段首下移 1.9–4.0pt，占用的是本段自己下方的空白。
+
+### 修正
+- 第 1 页右上角的提交说明按原文分成两行并右对齐，不再把“注册编号”断成两截（N7）。
+
+### 检查
+- 全书 429 页文字重叠检查（Chromium，固定字体，字距 +0em 与 +0.02em）：均为 0 处。WebKit 未查。
+
+### 已知问题
+- 154 段译文行数与英文一样多、下面又紧接别的内容，没有放宽的余地，保持原行距；多为表头、窄单元格和表格脚注，集中在第 39、176–180、184、327、367–373、393 页。
+- 表格脚注之间原文没有段间空白，放宽后仍比正文紧凑（如第 174–175、184–187、310–312 页）。
+
+## [2.0.0] - 2026-12-30
+
+原文由 2026-10-26 的 S-1 初稿换成 2026-11-19 提交的最终招股说明书（Form 424B4，提交号 0001628280-26-074944）。页码标记 429 个（v1 为 421 个）。
+
+### 变更
+- 原文：`source/` 换成 424B4（由 EDGAR 下载文件经 `prep_edgar.py` 整理，文字未改，图片逐字节相同，校验和见 `source/SHA256SUMS`）；S-1 初稿移到 `source/archive/S-1 2026-10-26/`。
+- 文本：3,943 个文本单元。与 v1 原文逐条比对，未变的 2,738 条沿用 v1 译文；新增或改动的 1,205 条分 36 批重新翻译，经一审（约 75 处修改，其中实质错误 10 处）、二审（对抗式复核，39 处修改）和全文术语一致性检查（10 处修正）。主要涉及最终发行条款、截至 2026 年 9 月 30 日止九个月的财务数据、同步私募配售，以及原文把多处 “AI” 改写为 “super intelligence / SI” 的用词。
+- 图片：45 张，其中 43 张含文字（HTML 中 44 处叠加层，一张图用了两次）。26 张有改动的图片（含 3 张新图）重新翻译并经一审、终审，其余沿用 v1 译文。
+- 术语表 v2.0.0：新增总体约定 21–24（super intelligence / SI 照原文区分、systems integrators 不再括注 SI、同步私募配售、九个月期间的译法）和 33 条新术语；“系统集成商（SI）”两条加注 v2 起不再括注。
+- 流水线：新增 `prep_edgar.py`；v1 数据移入 `pipeline/text/v1/`、`pipeline/image/v1/`，v2 数据在 `pipeline/text/v2/`、`pipeline/image/v2/`；`merge.py` 改为 v2 合并顺序；`segment.py` 合并间距很小的相邻字段；`fix_layout.py` 改为按内容定位（不再依赖 v1 页码），新增 N6（表格中未翻译的单行英文不折行，99 处，主要是封面承销商名单）；`postfix.py` 去掉 424B4 已不存在的 Item 13–17 处理。详见 `pipeline/README.md`。
+- 译文文件名沿用 v1（`Anthropic S-1 中文译文.html/.md`），以免已有链接失效。
+
+### 检查
+- 重叠检查（`check_overlap.js`）：字距 +0em、+0.02em 均为 0 处。
+- 英文残留：译文层以外只剩页码 “iii.”“vii.”，与 v1 相同。
+- 重建：`build.sh` 重建的 HTML、MD 与本版逐字节一致。
+
+### 已知问题
+- 字距加到 +0.03em 时，第 180 页一处表头日期会压到下面的数字（+0.02em 无此问题）。
 
 ## [1.1.1] - 2026-10-30
 
@@ -55,7 +94,9 @@
 - 41 张含文字的图片完成中文化（初译、一审、终审），HTML 版为可复制的叠加文字层，MD 版为渲染图。
 - 术语表 v1.0.0（约 2,300 条）。
 
-[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.1...HEAD
+[未发布]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/anyingiit/anthropic-s1-zh/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.1...v2.0.0
 [1.1.1]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/anyingiit/anthropic-s1-zh/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/anyingiit/anthropic-s1-zh/releases/tag/v1.0.0

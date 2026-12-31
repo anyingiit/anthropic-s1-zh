@@ -1,0 +1,1143 @@
+[
+ {
+  "en": "public benefit purpose",
+  "zh": "公共利益目的",
+  "v1_examples": [
+   {
+    "id": 1091,
+    "src": "our ability to successfully execute our business and growth strategy, including scaling our operations and managing costs, timelines, and operational complexity, and pursuing our public benefit initiatives consistent with our public benefit purpose;",
+    "zh": "我们成功执行业务和增长战略的能力，包括扩大经营规模，管理成本、时间表和运营复杂性，以及按照我们的公共利益目的推进公益举措；"
+   },
+   {
+    "id": 3937,
+    "src": "In October 2026, the Company amended its certificate of incorporation to increase the number of authorized shares of Class N common stock to 7,975.7 million shares, and the Company’s stockholders approved the issuance of up to 846.8 million shares of Class N common stock to a newly formed, wholly owned subsidiary of the Company in furtherance of the Company’s public benefit purpose.",
+    "zh": "2026年10月，本公司修订了公司注册证书，将N类普通股的授权股份数增加至79.757亿股，且本公司股东批准为推进本公司的公共利益目的，向本公司一家新成立的全资子公司发行最多8.468亿股N类普通股。"
+   },
+   {
+    "id": 3248,
+    "src": "Anthropic, PBC (the “Company”) is a public benefit corporation (“PBC”) incorporated under Delaware law in January 2021. The Company develops and maintains advanced artificial intelligence (“AI”) models and provides its intelligence service through its platform and applications to customers. The Company’s public benefit purpose is to responsibly develop and maintain advanced AI for the long-term be",
+    "zh": "Anthropic, PBC（“本公司”）是一家于2021年1月根据特拉华州法律注册成立的公益公司（“PBC”）。本公司开发和维护先进人工智能（“AI”）模型，并通过其平台和应用程序向客户提供其智能服务。本公司的公共利益目的是负责任地开发和维护先进AI，以实现人类的长期利益。本公司总部位于San Francisco, California。"
+   }
+  ],
+  "items": [
+   {
+    "id": 3,
+    "batch": "d001",
+    "src": "We have a novel capital and corporate governance structure. We are incorporated as a public benefit corporation under Delaware law, a structure consistent with our commitment to artificial intelligence (“AI”) safety and responsibility. As a public benefit corporation, we are required to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose identified in our amended and restated certificate of incorporation: the responsible development and maintenance of advanced AI for the long-term benefit of humanity. We created our Long-Term Benefit Trust (the “LTBT”) to help ensure that Anthropic, PBC is managed in a manner that responsibly balances its goals as a public benefit corporation. The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock does not otherwise have voting rights with respect to matters submitted to stockholders generally and has no economic rights. Immediately prior to the completion of this offering, we will also issue a single share of Class F common stock, a special class of our common stock, to a limited liability company organized by our co-founders (the “Founder LLC”). Dario Amodei, our Chief Executive Officer and a member of our board of directors, and Daniela Amodei, our President and Chairperson of our board of directors, together with our five other co-founders, will initially be the sole members of the Founder LLC. Our Class F common stock, which will be held by the Founder LLC, will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors. Our Class F common stock will not have any economic rights. Immediately prior to the completion of this offering, we will also authorize a special class of our common stock, Class E common stock, which will be issued to our employees, excluding our co-founders. Our Class E common stock will be entitled to vote only on certain limited matters and will not have any economic rights. In addition, we have authorized Class A common stock and Class N common stock. The rights of the holders of Class A common stock and Class N common stock are identical, except with respect to voting and conversion. Each share of Class A common stock is entitled to one vote and shares of Class N common stock have no voting rights, except as otherwise required by law. The holders of our Class N common stock are primarily strategic business partners, and shares of Class N common stock will generally convert to Class A common stock upon a sale or transfer to an unaffiliated third party. Our Class A common stock is not convertible. See the sections titled “Risk Factors—Risks Related to our Governance Structure,” “Our Governance Structure and Its Goals,” and “Description of Capital Stock” for more information.",
+    "zh": "我们拥有新颖的资本及公司治理结构。我们根据特拉华州法律注册成立为一家公益公司，这一结构与我们对人工智能（“AI”）安全与责任的承诺相一致。作为一家公益公司，我们须平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们经修订及重述的公司注册证书中确定的特定公共利益宗旨：为人类的长期利益负责任地开发和维护先进AI。我们设立了长期利益信托（“LTBT”），以帮助确保Anthropic, PBC以负责任地平衡其作为公益公司各项目标的方式进行管理。LTBT拟作为一个独立机构运作，由在AI安全、国家安全、公共政策及社会企业领域具备专业知识的无财务利害关系的受托人组成。通过一类特殊的普通股，即T类普通股，LTBT一般有权选举和罢免T类董事，T类董事合计将构成董事会法定成员的多数。除此之外，我们的T类普通股就一般提交股东表决的事项不享有表决权，且不享有任何经济权利。紧接本次发行完成前，我们还将向一家由我们的联合创始人组建的有限责任公司（“Founder LLC”）发行一股F类普通股，F类普通股为我们普通股中的一个特殊类别。我们的首席执行官兼董事会成员Dario Amodei，以及我们的总裁兼董事会主席Daniela Amodei，连同我们的其他五位联合创始人，在初始阶段将是Founder LLC的唯一成员。由Founder LLC持有的我们的F类普通股，就一般提交股东表决的事项（包括选举除T类董事以外的董事），将有权享有合计相当于我们已发行股本股份总投票权50.1%的票数。我们的F类普通股将不享有任何经济权利。紧接本次发行完成前，我们还将授权设立我们普通股中的另一个特殊类别，即E类普通股，E类普通股将发行给我们的员工（不包括我们的联合创始人）。我们的E类普通股将仅有权就若干有限事项进行表决，且将不享有任何经济权利。此外，我们已授权设立A类普通股和N类普通股。A类普通股持有人与N类普通股持有人的权利相同，但表决权和转换权除外。除法律另有规定外，每股A类普通股享有一票表决权，N类普通股股份不享有表决权。我们N类普通股的持有人主要为战略业务合作伙伴，N类普通股股份在出售或转让予非关联第三方时一般将转换为A类普通股。我们的A类普通股不可转换。更多信息参见“风险因素—与我们的治理结构相关的风险”“我们的治理结构及其目标”及“股本说明”各节。"
+   },
+   {
+    "id": 195,
+    "batch": "d002",
+    "src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative super intelligence exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a public benefit corporation (“PBC”) gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose that we promote. Our specific public benefit purpose is the responsible development and maintenance of advanced AI for the long-term benefit of humanity (the “Company Purpose”). In addition, a financially disinterested trust, which we refer to as the Long-Term Benefit Trust (the “LTBT”) and ⟪P⟫ which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission.",
+    "zh": "我们新颖的资本与公司治理结构经过精心设计，与其他上市公司存在显著差异。我们努力帮助人类安全地迈入这样一个时代：变革性超级智能对广泛的人类活动产生巨大且可能具有决定性的影响。作为公益公司（“PBC”）运营，使我们的董事会拥有必要的裁量空间，以平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们所推动的特定公共利益宗旨。我们的特定公共利益宗旨是为人类的长期利益负责任地开发和维护先进AI（“公司宗旨”）。此外，一个无财务利害关系的信托——我们称之为长期利益信托（“LTBT”），⟪P⟫一般有权选举和罢免董事会法定成员中的多数——旨在为恰当实现这一平衡提供激励和洞见。我们还相信，我们的七位联合创始人具备独特的条件，能够担当我们使命的守护者。"
+   },
+   {
+    "id": 1008,
+    "batch": "d015",
+    "src": "Further, while directors of traditional corporations typically have a fiduciary duty to focus on maximizing stockholder value, directors of a PBC have a duty to consider not only the stockholders’ financial interests but also the company’s specific public benefit purpose and the best interests of those stakeholders materially affected by the company’s actions. Thus, our directors are not merely permitted, but obligated, to consider the Company Purpose and the interests of other stakeholders. Under Delaware law, directors are shielded from liability for breach of these obligations if they make informed and disinterested decisions that serve a rational purpose. In the event of a conflict among the interests of our stockholders, the Company Purpose, or the interests of our other stakeholders, our directors must only make informed and disinterested decisions that serve a rational purpose; thus, we cannot guarantee that such a conflict would be resolved in favor of our stockholders’ monetary interests, which could adversely affect our business, financial condition, and results of operations and cause the market price of our Class A common stock to decline. In addition, there is very limited judicial precedent interpreting the balancing requirement applicable to PBCs under Delaware law, particularly for companies with significant scale or visibility, or with a scope of PBC purpose similar to ours. As a result, the scope of directors’ obligations, the standards by which their decisions may be reviewed, and the nature and availability of stockholder remedies in connection with alleged failures to responsibly balance these interests remain uncertain. Future judicial interpretations of these provisions could be more expansive than we currently anticipate and could result in increased litigation risk, greater scrutiny of board decision-making, or outcomes that differ from our expectations.",
+    "zh": "此外，传统公司的董事通常负有专注于股东价值最大化的信义义务，而PBC的董事则有义务不仅考虑股东的财务利益，亦须考虑公司的特定公共利益宗旨以及受公司行为重大影响的利益相关者的最佳利益。因此，我们的董事不仅获准、而且有义务考虑公司宗旨及其他利益相关者的利益。根据特拉华州法律，如果董事作出知情且无利害关系、并服务于合理目的的决策，则其可免于承担违反上述义务的责任。如果我们股东的利益、公司宗旨或我们其他利益相关者的利益之间发生冲突，我们的董事仅须作出知情且无利害关系、并服务于合理目的的决策；因此，我们无法保证此类冲突将会以有利于我们股东金钱利益的方式解决，而这可能对我们的业务、财务状况及经营业绩产生不利影响，并导致我们A类普通股的市场价格下跌。此外，解释特拉华州法律下适用于PBC的平衡要求的司法先例非常有限，尤其是针对具有重大规模或知名度、或公益公司宗旨范围与我们类似的公司。因此，董事义务的范围、审查其决策可能适用的标准，以及与所指称未能负责任地平衡上述利益相关的股东救济的性质及可获得性仍不确定。未来对这些条款的司法解释可能比我们目前预期的更为宽泛，并可能导致诉讼风险增加、董事会决策受到更严格的审视，或产生与我们预期不同的结果。"
+   }
+  ]
+ },
+ {
+  "en": "Adjusted Operating Income (Loss) and Adjusted Operating Margin",
+  "zh": "经调整经营利润（亏损）及经调整经营利润率",
+  "v1_examples": [
+   {
+    "id": 1368,
+    "src": "Adjusted Operating Income (Loss) and Adjusted Operating Margin",
+    "zh": "经调整经营利润（亏损）及经调整经营利润率"
+   },
+   {
+    "id": 1370,
+    "src": "A reconciliation of our Adjusted Operating Income (Loss) and Adjusted Operating Margin to operating loss and operating margin, the most directly comparable GAAP financial measures, respectively, is presented below:",
+    "zh": "我们的经调整经营利润（亏损）及经调整经营利润率分别与最直接可比的GAAP财务指标经营亏损及经营利润率的调节列示如下："
+   }
+  ],
+  "items": [
+   {
+    "id": 1225,
+    "batch": "d017",
+    "src": "Our revenue was <s1>$33.2 billion</s1> for the <s1>nine months ended September 30, 2026</s1>, up from <s1>$2.5 billion</s1> for the <s1>nine months ended September 30, 2025</s1>. Our operating loss was <s1>$1.3 billion</s1> for the <s1>nine months ended September 30, 2026</s1>, down from <s1>$5.2 billion</s1> for the <s1>nine months ended September 30, 2025</s1>. The result of our revenue growth, compute efficiency, and operating efficiency has been a significant improvement in Adjusted Operating Income, which was <s1>$4.1 billion</s1> for the <s1>nine months ended September 30, 2026</s1>, up from an Adjusted Operating Loss of <s1>$3.1 billion</s1> for the <s1>nine months ended September 30, 2025</s1>. We expect operating margin and Adjusted Operating Margin to fluctuate over time, particularly in periods when substantial incremental compute is delivered to us and we incur the associated expenses. See the section titled “—Non-GAAP Financial Measures” for a description of and information about Adjusted Operating Income (Loss) and Adjusted Operating Margin, as well as a reconciliation of these measures to the most directly comparable financial measures calculated in accordance with GAAP.",
+    "zh": "<s1>截至2026年9月30日止九个月</s1>，我们的收入为<s1>332亿美元</s1>，而<s1>截至2025年9月30日止九个月</s1>为<s1>25亿美元</s1>。<s1>截至2026年9月30日止九个月</s1>，我们的经营亏损为<s1>13亿美元</s1>，而<s1>截至2025年9月30日止九个月</s1>为<s1>52亿美元</s1>。我们的收入增长、算力效率及运营效率共同带来了经调整经营利润的显著改善：<s1>截至2026年9月30日止九个月</s1>的经调整经营利润为<s1>41亿美元</s1>，而<s1>截至2025年9月30日止九个月</s1>为经调整经营亏损<s1>31亿美元</s1>。我们预计经营利润率及经调整经营利润率将随时间波动，尤其是在大量新增算力交付给我们且我们产生相关费用的期间。有关经调整经营利润（亏损）及经调整经营利润率的说明和信息，以及该等指标与根据GAAP计算的最直接可比财务指标的调节，参见“非GAAP财务指标”一节。"
+   },
+   {
+    "id": 1415,
+    "batch": "d019",
+    "src": "Quarterly Adjusted Operating Income (Loss) and Adjusted Operating Margin ⟪P⟫ Quarterly Adjusted Net Income (Loss)",
+    "zh": "季度经调整经营利润（亏损）及经调整经营利润率⟪P⟫季度经调整净利润（亏损）"
+   }
+  ]
+ },
+ {
+  "en": "advanced AI",
+  "zh": "先进AI",
+  "v1_examples": [
+   {
+    "id": 1721,
+    "src": "We will continue to invest in <s1>the responsible development and maintenance of advanced AI for the long-term benefit of humanity</s1>. Our financial model provides us with competitive advantages to make these investments and advance the frontier.",
+    "zh": "我们将继续投资于<s1>为人类的长期利益负责任地开发和维护先进AI</s1>。我们的财务模型为我们进行这些投资和推进前沿提供了竞争优势。"
+   },
+   {
+    "id": 3310,
+    "src": "Software development costs include costs to develop advanced AI models and related software solutions used to deliver the Company’s services to external users. Software development costs also include costs to develop software solely for internal use and applications used to support the Company’s operations. Model development costs are generally expensed as incurred due to the significant developme",
+    "zh": "软件开发成本包括开发用于向外部用户提供本公司服务的先进AI模型及相关软件解决方案所发生的成本。软件开发成本还包括开发仅供内部使用的软件以及用于支持本公司运营的应用程序所发生的成本。由于开发过程中固有的重大开发不确定性，模型开发成本通常在发生时费用化。"
+   },
+   {
+    "id": 3248,
+    "src": "Anthropic, PBC (the “Company”) is a public benefit corporation (“PBC”) incorporated under Delaware law in January 2021. The Company develops and maintains advanced artificial intelligence (“AI”) models and provides its intelligence service through its platform and applications to customers. The Company’s public benefit purpose is to responsibly develop and maintain advanced AI for the long-term be",
+    "zh": "Anthropic, PBC（“本公司”）是一家于2021年1月根据特拉华州法律注册成立的公益公司（“PBC”）。本公司开发和维护先进人工智能（“AI”）模型，并通过其平台和应用程序向客户提供其智能服务。本公司的公共利益目的是负责任地开发和维护先进AI，以实现人类的长期利益。本公司总部位于San Francisco, California。"
+   }
+  ],
+  "items": [
+   {
+    "id": 441,
+    "batch": "d004",
+    "src": "Even isolated or simulated instances of such behavior, whether occurring in testing or real-world deployments, and whether occurring with our models or models developed by others, could generate significant public concern, regulatory scrutiny, litigation risk, or reputational harm, regardless of whether such behavior results in actual harm. For example, state attorneys general in California and at least 15 other states have announced investigations of another company in our industry regarding AI safety. Concerns have been raised both within our organization and by other researchers, regulators, policymakers, and industry participants that sufficiently advanced AI systems could, if not developed, deployed, and operated with appropriate safeguards, oversight, and security measures, pose catastrophic or existential risks to humanity, particularly if such systems were misused, replicated, weaponized, or allowed to operate with a high degree of autonomy. We have observed that our models are contributing to the pace of our own research, and these risks will increase as AI systems substantially automate AI research and development if, for example, they accelerate AI progress beyond our ability to evaluate and safeguard new models, which could adversely affect our business, financial condition, and results of operations.",
+    "zh": "即使是此类行为的孤立或模拟实例，无论发生在测试中还是现实世界的部署中，也无论发生在我们的模型还是他人开发的模型上，都可能引发重大的公众担忧、监管审查、诉讼风险或声誉损害，而不论此类行为是否造成实际损害。例如，加利福尼亚州及至少15个其他州的州总检察长已宣布就AI安全问题对我们行业内的另一家公司展开调查。我们组织内部以及其他研究人员、监管机构、政策制定者和行业参与者均已提出担忧，认为足够先进的AI系统如果未在适当的安全保障、监督和安保措施下开发、部署和运行，可能对人类构成灾难性或生存性风险，特别是如果此类系统被滥用、复制、武器化或被允许以高度自主的方式运行。我们观察到，我们的模型正在推动我们自身研究的进展速度，而随着AI系统在很大程度上实现AI研发自动化，这些风险将增加，例如，如果它们使AI进展加速到超出我们评估新模型并为其提供安全保障的能力，这可能对我们的业务、财务状况及经营业绩产生不利影响。"
+   },
+   {
+    "id": 567,
+    "batch": "d007",
+    "src": "<s1>Balancing Safety and Commercial Objectives</s1>. Our commitment to AI safety requires us to make difficult judgments that balance safety considerations against commercial objectives, competitive pressures, and stakeholder expectations. We often make judgment calls with respect to when we determine a model is safe enough to release and which capabilities to develop or restrict. For example, in April 2026, we initially released our frontier model, Mythos, as a gated research preview through Project Glasswing, available to select organizations for cybersecurity applications, rather than making it broadly available at launch due to its advanced capabilities in cyber vulnerability discovery. We expect that frontier models with similar or enhanced capability profiles, whether developed by us or by other AI labs, will continue to emerge, and that Anthropic models exhibiting such capabilities have been and may in the future be subject to access constraints. More broadly, we believe it is important to assess the safety of our models not only at release but throughout their development. For models we anticipate will have novel capabilities or present novel safety risks, we plan to evaluate the safety of each stage of training, including pre-training, post-training, and internal deployment, and we may delay or pause a stage when we are not confident in our safety measures for that stage. For example, we recently chose to delay pre-training a new frontier base model for more than a month to allow time to further enhance our security measures related to preventing model weight exfiltration and protecting our intellectual property. We are also considering additional measures, including updates to our Responsible Scaling Policy, to require human review and approval of certain decisions in our research and development processes as our models perform an increasing share of that work. There can be no assurance, however, that the safeguards or access regimes we adopt will prove adequate, that we will correctly identify which capabilities require restriction, or that constraints we impose will not be circumvented. These judgments are particularly consequential because, as AI systems become more capable, the potential severity of harm from misaligned or misused models increases correspondingly, and a wide range of stakeholders, including researchers and policymakers, have raised concerns that sufficiently advanced AI systems could pose catastrophic or existential risks to society if not developed and deployed responsibly. Our safety-focused approach is designed in part to mitigate such risks, but there can be no assurance that our efforts will be successful or that the broader AI industry will adopt similar safeguards. In particular, as AI systems become more autonomous and capable of taking consequential actions with less human oversight, there is a risk that such systems could, whether due to misalignment with human intentions, errors in objective specification, or self-preserving behaviors, take harmful actions independently and at scale without human intervention. Even if our own models do not cause such harm, a significant safety incident involving any frontier model could trigger broad reputational damage to the AI industry, public backlash, and sweeping regulatory responses that could adversely affect our business. For example, in September 2026, media reports citing a senior Federal Trade Commission (“FTC”) official indicated that the FTC has opened non-public investigations into the potential risks that increasingly autonomous AI systems may pose to consumers. In October 2026, the FTC issued a civil investigative demand to us seeking information about our consumer protection, data protection, and privacy practices, as well as the safety and security of our products. We cannot predict the outcome of any investigation of us, and any investigation, enforcement action, or adverse finding arising from this or similar inquiries could result in significant costs, require changes to how we design, test, or deploy our models, platform, and applications, or otherwise adversely affect our business, financial condition, and results of operations. We may misjudge these ⟪P⟫ tradeoffs, either by being overly cautious and potentially losing market opportunities, or by being insufficiently rigorous and releasing models, platforms, or applications that cause harm. Even where human oversight mechanisms are in place, such mechanisms may prove insufficient in practice if the volume, speed, or complexity of autonomous agent actions exceeds the capacity of human reviewers to meaningfully evaluate and intervene, and any perceived failure of our oversight mechanisms could expose us to regulatory enforcement, liability claims, and reputational harm. For more information, see the section titled “—If the use of our AI models results in harm, whether through use by malicious actors or misuse by other third parties, or if our model guardrails or safeguards fail to prevent such misuse, our reputation and brand, business, financial condition, and results of operations could be adversely affected.”",
+    "zh": "<s1>平衡安全与商业目标</s1>。我们对AI安全的承诺要求我们作出艰难的判断，在安全考量与商业目标、竞争压力及利益相关者期望之间取得平衡。对于何时认定一个模型足够安全可以发布，以及开发或限制哪些能力，我们经常需要作出判断。例如，2026年4月，由于我们的前沿模型Mythos在网络漏洞发现方面具备先进能力，我们最初是通过Project Glasswing将其作为受限访问的研究预览版发布，向选定组织提供用于网络安全应用，而非在推出时即广泛提供。我们预计，具有类似或更强能力特征的前沿模型，无论是由我们还是由其他AI实验室开发，都将不断出现，且展现此类能力的Anthropic模型已经并可能在未来受到访问限制。更广泛而言，我们认为不仅要在发布时评估我们模型的安全性，而且要在其整个开发过程中进行评估。对于我们预计将具备新颖能力或带来新型安全风险的模型，我们计划评估训练每个阶段（包括预训练、后训练和内部部署）的安全性，且当我们对某一阶段的安全措施缺乏信心时，我们可能推迟或暂停该阶段。例如，我们最近选择将一个新的前沿基础模型的预训练推迟一个多月，以便有时间进一步加强与防止模型权重外泄及保护我们知识产权相关的安全措施。随着我们的模型承担越来越大比例的研发工作，我们还在考虑采取其他措施，包括更新我们的负责任扩展政策，以要求对我们研发流程中的若干决策进行人工审核和批准。然而，我们无法保证我们采用的安全保障措施或访问机制将被证明是充分的，无法保证我们将正确识别哪些能力需要加以限制，也无法保证我们施加的限制不会被规避。这些判断的影响尤为重大，因为随着AI系统能力的增强，未对齐或被滥用的模型可能造成的损害严重程度也相应增加，且包括研究人员和政策制定者在内的众多利益相关者已提出担忧，认为足够先进的AI系统如果未以负责任的方式开发和部署，可能对社会构成灾难性或生存性风险。我们专注于安全的方法部分旨在缓解此类风险，但我们无法保证我们的努力将会取得成功，也无法保证更广泛的AI行业将采取类似的安全保障措施。特别是，随着AI系统变得更加自主，并能够在更少人类监督的情况下采取具有重大后果的行动，存在此类系统可能因与人类意图未对齐、目标设定错误或自我保存行为，而在没有人类干预的情况下独立且规模化地采取有害行动的风险。即使我们自身的模型未造成此类损害，涉及任何前沿模型的重大安全事件也可能引发对AI行业的广泛声誉损害、公众反弹以及全面的监管应对，进而可能对我们的业务产生不利影响。例如，2026年9月，援引美国联邦贸易委员会（“FTC”）一名高级官员的媒体报道显示，FTC已就日益自主的AI系统可能给消费者带来的潜在风险展开非公开调查。2026年10月，FTC向我们发出民事调查令，要求提供有关我们的消费者保护、数据保护和隐私实践以及我们产品的安全性和安保性的信息。我们无法预测对我们的任何调查的结果，而由此项或类似问询引起的任何调查、执法行动或不利认定，均可能导致重大成本，要求我们改变设计、测试或部署我们的模型、平台及应用的方式，或以其他方式对我们的业务、财务状况及经营业绩产生不利影响。⟪P⟫我们可能错误判断这些取舍：或因过于谨慎而可能错失市场机会，或因不够严谨而发布造成损害的模型、平台或应用。即使已建立人类监督机制，如果智能体自主行动的数量、速度或复杂性超出人类审核人员进行有意义评估和干预的能力，此类机制在实践中也可能被证明并不充分，而我们的监督机制被认为存在的任何失灵，均可能使我们面临监管执法、责任索赔及声誉损害。有关更多信息，请参见“—如果我们的AI模型的使用造成损害（无论是因恶意行为者的使用还是其他第三方的滥用），或者我们的模型护栏或安全保障措施未能防止此类滥用，我们的声誉和品牌、业务、财务状况及经营业绩可能受到不利影响”一节。"
+   }
+  ]
+ },
+ {
+  "en": "breach of a fiduciary duty",
+  "zh": "违反信义义务",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 2702,
+    "batch": "d030",
+    "src": "Our amended and restated bylaws, which will become effective immediately prior to the completion of this offering, will provide that, unless we consent in writing to the selection of an alternative forum, the Court of Chancery of the State of Delaware (or, if the Court of Chancery of the State of Delaware does not have jurisdiction, another State court in Delaware or the federal district court for the District of Delaware) will, to the fullest extent permitted by law, be the sole and exclusive forum for (i) any derivative action or proceeding brought on our behalf, (ii) any action asserting a claim of breach of a fiduciary duty owed by any of our current ⟪P⟫ or former directors, stockholders, or officers or other employees to us or our stockholders, (iii) any action arising pursuant to any provision of the DGCL or as to which the DGCL confers jurisdiction upon the Court of Chancery of the State of Delaware, (iv) any action arising pursuant to or to interpret, apply, enforce, or determine the validity of our amended and restated certificate of incorporation or our amended and restated bylaws, or (v) any action asserting a claim governed by the internal affairs doctrine, except for, in all cases, any claim as to which such court determines that there is an indispensable party not subject to the jurisdiction of such court (and the indispensable party does not consent to the personal jurisdiction of such court within 10 days following such determination).",
+    "zh": "我们经修订及重述的章程细则（将于紧接本次发行完成前生效）将规定，除非我们书面同意选择其他法院，否则特拉华州衡平法院（或如特拉华州衡平法院不具有管辖权，则为特拉华州的另一州法院或特拉华州联邦地区法院）将在法律允许的最大范围内，成为以下诉讼的唯一及专属管辖法院：(i)代表我们提起的任何派生诉讼或程序；(ii)主张我们任何现任或前任董事、股东、高级职员或其他员工违反对我们或我们股东所负信义义务的任何诉讼；⟪P⟫(iii)依据《特拉华州普通公司法》任何条款产生的或《特拉华州普通公司法》赋予特拉华州衡平法院管辖权的任何诉讼；(iv)依据我们经修订及重述的公司注册证书或我们经修订及重述的章程细则而产生的，或为解释、适用、执行或确定其有效性的任何诉讼；或(v)主张受内部事务原则规范的索赔的任何诉讼，但在所有情况下，经该法院认定存在一名不受该法院管辖的必要当事人（且该必要当事人在该认定后10天内不同意接受该法院的属人管辖）的任何索赔除外。"
+   },
+   {
+    "id": 1014,
+    "batch": "d015",
+    "src": "Our amended and restated bylaws, which will become effective immediately prior to the completion of this offering, will provide that, unless we consent in writing to the selection of an alternative forum, the Court of Chancery of the State of Delaware (or, if the Court of Chancery of the State of Delaware does not have jurisdiction, another State court in Delaware or the federal district court for the District of Delaware) will, to the fullest extent permitted by law, be the sole and exclusive forum for (i) any derivative action or proceeding brought on our behalf, (ii) any action asserting a claim of breach of a fiduciary duty owed by any of our current or former directors, stockholders, or officers or other employees to us or our stockholders, (iii) any action arising pursuant to any provision of the DGCL, or as to which the DGCL confers jurisdiction upon the Court of Chancery of the State of Delaware, (iv) any action arising pursuant to or to interpret, apply, enforce, or determine the validity of our amended and restated certificate of incorporation, or our amended and restated bylaws, or (v) any action asserting a claim governed by the internal affairs doctrine, except for, in all cases, any claim as to which such court determines that there is an indispensable party not subject to the jurisdiction of such court (and the indispensable party does not consent to the personal jurisdiction of such court within 10 days following such determination).",
+    "zh": "我们经修订及重述的章程细则将于紧接本次发行完成前生效，并将规定，除非我们书面同意选择其他法院，否则在法律允许的最大范围内，特拉华州衡平法院（或者，如果特拉华州衡平法院不具有管辖权，则为特拉华州的其他州法院或特拉华州联邦地区法院）将作为以下诉讼的唯一及专属管辖法院：(i)代表我们提起的任何派生诉讼或程序；(ii)主张我们任何现任或前任董事、股东、高级职员或其他员工违反其对我们或我们股东所负信义义务的任何诉讼；(iii)根据DGCL任何条款产生的、或DGCL赋予特拉华州衡平法院管辖权的任何诉讼；(iv)根据我们经修订及重述的公司注册证书或经修订及重述的章程细则产生的、或为解释、适用、执行该等文件或确定其有效性而提起的任何诉讼；或(v)主张受内部事务原则管辖的索赔的任何诉讼；但在所有情况下，如果该法院认定存在不受该法院管辖的必要当事人（且该必要当事人在作出该认定后10日内不同意接受该法院的属人管辖），则相关索赔除外。"
+   }
+  ]
+ },
+ {
+  "en": "except as otherwise required by law",
+  "zh": "法律另有规定的除外",
+  "v1_examples": [
+   {
+    "id": 2626,
+    "src": "<s1>Class N common stock</s1>. Holders of our Class N common stock are not entitled to vote on any matter that is submitted to a vote of stockholders, except as otherwise required by law, such as certain amendments to our amended and restated certificate of incorporation that would adversely affect the powers, preferences, or special rights of our Class N common stock without so adversely affectin",
+    "zh": "<s1>N类普通股</s1>。N类普通股持有人无权就提交股东表决的任何事项进行表决，但法律另有规定的除外，例如对我们经修订及重述的公司注册证书作出将会对N类普通股的权力、优先权或特别权利产生不利影响而不会对A类普通股产生同等不利影响的若干修订，DGCL规定该等持有人有权作为一个系列就此单独表决。"
+   },
+   {
+    "id": 2557,
+    "src": "Represents the percentage of the total votes attributable to all outstanding shares of our Class A common stock and Class F common stock. Does not include (i) our Class T common stock, which is held by the LTBT, and which generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors, and is general",
+    "zh": "代表我们全部发行在外的A类普通股和F类普通股所对应的总票数百分比。不包括：(i) 我们的T类普通股，其由LTBT持有，一般有权选举和罢免T类董事（T类董事合计将占董事会法定成员的多数），且一般无权就提交股东表决的事项进行投票；(ii) 我们的N类普通股，其无权就提交股东表决的任何事项进行投票，法律另有规定的除外；或 (iii) 我们的E类普通股，其无权就董事选举进行投票。"
+   }
+  ],
+  "items": [
+   {
+    "id": 3,
+    "batch": "d001",
+    "src": "We have a novel capital and corporate governance structure. We are incorporated as a public benefit corporation under Delaware law, a structure consistent with our commitment to artificial intelligence (“AI”) safety and responsibility. As a public benefit corporation, we are required to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose identified in our amended and restated certificate of incorporation: the responsible development and maintenance of advanced AI for the long-term benefit of humanity. We created our Long-Term Benefit Trust (the “LTBT”) to help ensure that Anthropic, PBC is managed in a manner that responsibly balances its goals as a public benefit corporation. The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock does not otherwise have voting rights with respect to matters submitted to stockholders generally and has no economic rights. Immediately prior to the completion of this offering, we will also issue a single share of Class F common stock, a special class of our common stock, to a limited liability company organized by our co-founders (the “Founder LLC”). Dario Amodei, our Chief Executive Officer and a member of our board of directors, and Daniela Amodei, our President and Chairperson of our board of directors, together with our five other co-founders, will initially be the sole members of the Founder LLC. Our Class F common stock, which will be held by the Founder LLC, will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors. Our Class F common stock will not have any economic rights. Immediately prior to the completion of this offering, we will also authorize a special class of our common stock, Class E common stock, which will be issued to our employees, excluding our co-founders. Our Class E common stock will be entitled to vote only on certain limited matters and will not have any economic rights. In addition, we have authorized Class A common stock and Class N common stock. The rights of the holders of Class A common stock and Class N common stock are identical, except with respect to voting and conversion. Each share of Class A common stock is entitled to one vote and shares of Class N common stock have no voting rights, except as otherwise required by law. The holders of our Class N common stock are primarily strategic business partners, and shares of Class N common stock will generally convert to Class A common stock upon a sale or transfer to an unaffiliated third party. Our Class A common stock is not convertible. See the sections titled “Risk Factors—Risks Related to our Governance Structure,” “Our Governance Structure and Its Goals,” and “Description of Capital Stock” for more information.",
+    "zh": "我们拥有新颖的资本及公司治理结构。我们根据特拉华州法律注册成立为一家公益公司，这一结构与我们对人工智能（“AI”）安全与责任的承诺相一致。作为一家公益公司，我们须平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们经修订及重述的公司注册证书中确定的特定公共利益宗旨：为人类的长期利益负责任地开发和维护先进AI。我们设立了长期利益信托（“LTBT”），以帮助确保Anthropic, PBC以负责任地平衡其作为公益公司各项目标的方式进行管理。LTBT拟作为一个独立机构运作，由在AI安全、国家安全、公共政策及社会企业领域具备专业知识的无财务利害关系的受托人组成。通过一类特殊的普通股，即T类普通股，LTBT一般有权选举和罢免T类董事，T类董事合计将构成董事会法定成员的多数。除此之外，我们的T类普通股就一般提交股东表决的事项不享有表决权，且不享有任何经济权利。紧接本次发行完成前，我们还将向一家由我们的联合创始人组建的有限责任公司（“Founder LLC”）发行一股F类普通股，F类普通股为我们普通股中的一个特殊类别。我们的首席执行官兼董事会成员Dario Amodei，以及我们的总裁兼董事会主席Daniela Amodei，连同我们的其他五位联合创始人，在初始阶段将是Founder LLC的唯一成员。由Founder LLC持有的我们的F类普通股，就一般提交股东表决的事项（包括选举除T类董事以外的董事），将有权享有合计相当于我们已发行股本股份总投票权50.1%的票数。我们的F类普通股将不享有任何经济权利。紧接本次发行完成前，我们还将授权设立我们普通股中的另一个特殊类别，即E类普通股，E类普通股将发行给我们的员工（不包括我们的联合创始人）。我们的E类普通股将仅有权就若干有限事项进行表决，且将不享有任何经济权利。此外，我们已授权设立A类普通股和N类普通股。A类普通股持有人与N类普通股持有人的权利相同，但表决权和转换权除外。除法律另有规定外，每股A类普通股享有一票表决权，N类普通股股份不享有表决权。我们N类普通股的持有人主要为战略业务合作伙伴，N类普通股股份在出售或转让予非关联第三方时一般将转换为A类普通股。我们的A类普通股不可转换。更多信息参见“风险因素—与我们的治理结构相关的风险”“我们的治理结构及其目标”及“股本说明”各节。"
+   },
+   {
+    "id": 299,
+    "batch": "d003",
+    "src": "Shares of our Class A common stock are entitled to one vote per share. Shares of our Class N common stock have no voting rights, except as otherwise required by law. The share of our Class T common stock has no voting rights with respect to matters submitted to stockholders generally, except as set forth within our amended and restated certificate of incorporation, including with respect to the election of a majority of our board of directors or as required by law. The share of our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock as of the applicable record date on all matters submitted to a vote of stockholders generally, including the election of our directors other than the Class T directors. Shares of our Class E common stock will be entitled to one vote per share with respect to certain limited matters.",
+    "zh": "我们的A类普通股每股享有一票。除法律另有规定外，我们的N类普通股无表决权。我们的T类普通股（一股）对一般提交股东表决的事项不享有表决权，但我们经修订及重述的公司注册证书所载者（包括就选举董事会多数成员而言）或法律另有规定者除外。我们的F类普通股（一股）就一般提交股东表决的所有事项（包括选举我们T类董事以外的董事）将享有的合计投票数，相当于截至适用股权登记日我们发行在外股本股份总投票权的50.1%。我们的E类普通股就若干有限事项将享有每股一票。"
+   }
+  ]
+ },
+ {
+  "en": "final judgment",
+  "zh": "终审判决",
+  "v1_examples": [
+   {
+    "id": 3874,
+    "src": "The Company is also subject to four copyright actions in Canada. In May and July 2025, two putative class actions were filed on behalf of purported classes of Canadian authors - one in British Columbia (“MacKinnon”) on behalf of all Canadian authors, and one in Québec (“Grescoe”) on behalf of all Québec authors - each alleging violations of Canada’s Copyright Act based on the Company’s copying and",
+    "zh": "本公司亦在加拿大面临四起版权诉讼。2025年5月及7月，有人代表所称的加拿大作者群体提起了两起拟议集体诉讼：一起在不列颠哥伦比亚省提起（“MacKinnon案”），代表全体加拿大作者；另一起在魁北克省提起（“Grescoe案”），代表全体魁北克作者。两起诉讼均指控本公司复制和使用受版权保护的书籍来训练其大语言模型，违反了加拿大《版权法》。Grescoe案已中止审理，以待MacKinnon案作出最终判决。2026年7月，魁北克新闻出版商La Presse Inc.在魁北克高等法院对本公司提起版权侵权诉讼，指控本公司在用于训练本公司模型的数据中复制了其新闻作品。2026年10月，一批加拿大新闻出版商在安大略省高等法院对本公司提起索赔。原告指控本公司从其网站复制其内容以开发其Claude模型。原告还指控本公司违反了相关网站的服务条款并规避了技术保护措施。本公司否认有关不当行为的指控，并拟就该等事"
+   }
+  ],
+  "items": [
+   {
+    "id": 750,
+    "batch": "d010",
+    "src": "For example, in February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate us as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the Federal Acquisition Supply Chain Security Act (“FASCSA”)—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged these Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and <s1>Anthropic PBC v. Department of War, et al.</s1> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. The defendants filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing en banc asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits. While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and in turn adversely affect our business, financial condition, and results of operations.",
+    "zh": "例如，2026年2月，针对我们公开表明的立场，即我们的技术不应被用于大规模国内监控或完全自主武器，美国总统表示他已指示所有联邦行政机构停止使用我们的技术。与此同时，战争部长指示美国战争部将我们认定为“对国家安全构成的供应链风险”，并表示“即刻起，任何与美国军方有业务往来的承包商、供应商或合作伙伴均不得与”我们“开展任何商业活动”。2026年3月4日，美国战争部向我们发出两封信函（一封依据《美国法典》第10编第3252条，另一封依据《联邦采购供应链安全法》（“FASCSA”）第4713条），声称我们的模型、平台及应用构成供应链风险。上述行动在本招股说明书中定义为“受质疑行动”。我们在<s1>Anthropic PBC v. Department of War, et al.</s1>（Anthropic PBC诉美国战争部等）（N.D. Cal.）及<s1>Anthropic PBC v. Department of War, et al.</s1>（D.C. Cir.）案中对该等受质疑行动进行了大力质疑。我们首先从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令初步禁止了美国战争部的指令以及依据第3252条对我们作出的供应链风险认定，并初步禁止其他被告机构在该诉讼最终解决之前执行总统指令；随后，我们于2026年8月27日从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令在很大程度上作出了有利于我们的简易判决。法院裁定，受质疑行动是旨在惩罚我们受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了我们根据《美国宪法第五修正案》正当程序条款享有的权利。法院还认定，战争部长的行动（特别是涉及《美国法典》第10编第3252条的行动）违反了《行政程序法》，因为该等行动超出法定权限、违反法律，并且武断且反复无常。法院作出了在很大程度上有利于我们的最终判决。被告已就初步禁令提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院驳回了我们在实体问题审查期间暂缓执行战争部长依据第4713条将我们认定为供应链风险的动议。2026年9月25日，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了我们的复审申请，裁定美国战争部依据第4713条作出的供应链风险认定是适当的，且我们根据《第一修正案》和《第五修正案》正当程序条款享有的权利未受侵犯。我们已提出全院庭审重审申请，请求哥伦比亚特区巡回上诉法院全体法官审查该合议庭的判决。我们无法预测该等诉讼的最终结果。尽管我们继续与政府机构合作，但我们无法确定该等诉讼的解决不会对我们向政府机构以及向美国政府销售产品和服务的其他客户进行销售的能力产生不利影响，并进而对我们的业务、财务状况及经营业绩产生不利影响。"
+   },
+   {
+    "id": 1992,
+    "batch": "d025",
+    "src": "In February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate Anthropic as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the FASCSA—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged the Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and <s1>Anthropic PBC v. Department of War, et al.</s1> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. The defendants filed notices of appeal of the preliminary injunction order and of the court’s final judgment. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing and rehearing en banc, asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits. While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and thus on our business, financial condition, and results of operations.",
+    "zh": "2026年2月，针对我们公开表明的立场，即我们的技术不应被用于大规模国内监控或完全自主武器，美国总统表示他已指示所有联邦行政机构停止使用我们的技术。与此同时，战争部长指示美国战争部将Anthropic认定为“对国家安全构成的供应链风险”，并表示“即刻起，任何与美国军方有业务往来的承包商、供应商或合作伙伴均不得与”我们“开展任何商业活动”。2026年3月4日，美国战争部向我们发出两封信函（一封依据《美国法典》第10编第3252条，另一封依据《联邦采购供应链安全法》（FASCSA）第4713条），声称我们的模型、平台及应用构成供应链风险。上述行动在本招股说明书中定义为“受质疑行动”。我们在<s1>Anthropic PBC v. Department of War, et al.</s1>（N.D. Cal.）及<s1>Anthropic PBC v. Department of War, et al.</s1>（D.C. Cir.）案中对该等受质疑行动进行了大力质疑。我们首先从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令初步禁止了美国战争部的指令以及依据第3252条对我们作出的供应链风险认定，并初步禁止其他被告机构在该诉讼最终解决之前执行总统指令；随后，我们于2026年8月27日从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令在很大程度上作出了有利于我们的简易判决。法院裁定，受质疑行动是旨在惩罚我们受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了我们根据《美国宪法第五修正案》正当程序条款享有的权利。法院还认定，战争部长的行动（特别是涉及《美国法典》第10编第3252条的行动）违反了《行政程序法》，因为该等行动超出法定权限、违反法律，并且武断且反复无常。法院作出了在很大程度上有利于我们的最终判决。被告已就初步禁令命令及法院的最终判决提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院驳回了我们在实体问题审查期间暂缓执行战争部长依据第4713条将我们认定为供应链风险的动议。2026年9月25日，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了我们的复审申请，裁定美国战争部依据第4713条作出的供应链风险认定是适当的，且我们根据第一修正案和《第五修正案》正当程序条款享有的权利未受侵犯。我们已提出合议庭重审及全院庭审重审申请，请求哥伦比亚特区巡回上诉法院全体法官审查该合议庭的判决。我们无法预测该等诉讼的最终结果。尽管我们继续与政府机构合作，但我们无法确定该等诉讼的解决不会对我们向政府机构以及向美国政府销售产品和服务的其他客户进行销售的能力产生不利影响，并进而对我们的业务、财务状况及经营业绩产生不利影响。"
+   }
+  ]
+ },
+ {
+  "en": "If we are unable to maintain and enhance our brand and reputation, our business, financial condition, and results of operations may be adversely affected.",
+  "zh": "如果我们无法维护和提升我们的品牌和声誉，我们的业务、财务状况及经营业绩可能受到不利影响。",
+  "v1_examples": [
+   {
+    "id": 583,
+    "src": "If we are unable to maintain and enhance our brand and reputation, our business, financial condition, and results of operations may be adversely affected.",
+    "zh": "如果我们无法维护和提升我们的品牌和声誉，我们的业务、财务状况及经营业绩可能受到不利影响。"
+   }
+  ],
+  "items": [
+   {
+    "id": 578,
+    "batch": "d007",
+    "src": "Any safety-related controversy or incident, whether actual or perceived, and regardless of fault or frequency, could prove significantly damaging to our business. In addition, we have engaged with governments in Canada, the EU, the United Kingdom, the United States, and other jurisdictions in connection with Project Glasswing and related frontier-capability programs, and we have positioned such programs, in part, to help provide the foundation for broader industry coordination on the responsible release of frontier models with cybersecurity and other advanced capabilities. The commercial viability of these and similar future programs may depend on sustained governmental and industry coalition support. If such coalitions fail to materialize, are perceived as exclusionary or anticompetitive, are rolled back, or result in mandates we cannot readily satisfy (including with respect to access, localization, monitoring, or reporting), our ability to commercialize models with Mythos-class capabilities, and the reputational benefits we derive from safety-focused positioning, could be materially impaired. For more information, see the section titled “—If we are unable to maintain and enhance our brand and reputation, our business, financial condition, and results of operations may be adversely affected.”",
+    "zh": "任何与安全相关的争议或事件，无论是实际的还是被认为的，也无论过错在谁或发生频率如何，均可能对我们的业务造成重大损害。此外，我们已就Project Glasswing及相关前沿能力计划与加拿大、欧盟、英国、美国及其他司法管辖区的政府进行接触，并且我们对此类计划的定位，部分在于帮助为就负责任地发布具备网络安全及其他先进能力的前沿模型开展更广泛的行业协调奠定基础。这些计划以及未来类似计划的商业可行性可能取决于政府和行业联盟的持续支持。如果此类联盟未能形成、被认为具有排他性或反竞争性、被撤销，或导致我们无法轻易满足的强制性要求（包括在访问、本地化、监控或报告方面），我们将具备Mythos级能力的模型商业化的能力，以及我们从专注于安全的定位中获得的声誉利益，可能受到重大损害。有关更多信息，请参见“—如果我们无法维护和提升我们的品牌和声誉，我们的业务、财务状况及经营业绩可能受到不利影响”一节。"
+   },
+   {
+    "id": 826,
+    "batch": "d011",
+    "src": "As our business has grown and as interest in us and the AI industry overall has increased, we have attracted, and may continue to attract, significant media coverage, public commentary, and scrutiny from time to time. This coverage and commentary have included, and we expect will continue to include, recurring narratives concerning the potential adverse societal impacts of AI, including that AI may displace or eliminate jobs, may be misused or otherwise cause harm, and may pose catastrophic or existential risks to humanity. We have been, and may continue to be, a particular focus of such narratives, and unfavorable coverage of the AI industry ⟪P⟫ generally may be attributed to us, in each case regardless of whether the underlying concerns are well-founded or specifically applicable to our models, platform, or applications. Unfavorable publicity regarding us, our partners, or the AI industry more broadly could adversely affect our reputation and brand, as described in the section titled “—If we are unable to maintain and enhance our brand and reputation, our business, financial condition, and results of operations may be adversely affected.” Negative media coverage, including public figures making negative or threatening statements about our company, whether accurate or not, could also adversely affect our brand and reputation and may reduce market acceptance of our models, platform, and applications or impair our ability to attract and retain customers. As public awareness of our brand increases, any issues that draw media attention may have an amplified adverse effect on our reputation. If unfavorable media coverage or adverse public perceptions persist or intensify, the demand for our models, platform, and applications could decline and our brand, business, financial condition, and results of operations could be adversely affected.",
+    "zh": "随着我们业务的增长以及外界对我们和整个AI行业兴趣的增加，我们已经并可能继续不时吸引大量的媒体报道、公众评论和审视。该等报道和评论已经包括并且我们预计将继续包括有关AI潜在不利社会影响的反复出现的论调，包括AI可能取代或消除工作岗位、可能被滥用或以其他方式造成危害，以及可能对人类构成灾难性或生存性风险。我们一直是并可能继续是此类论调的特别关注对象，⟪P⟫且对AI行业的总体负面报道可能被归咎于我们，在每种情况下，无论相关担忧是否有充分依据或是否具体适用于我们的模型、平台或应用。有关我们、我们的合作伙伴或更广泛的AI行业的负面宣传可能对我们的声誉和品牌产生不利影响，如“—如果我们无法维护和提升我们的品牌和声誉，我们的业务、财务状况及经营业绩可能受到不利影响”一节所述。负面媒体报道，包括公众人物发表有关我们公司的负面或威胁性言论（无论准确与否），也可能对我们的品牌和声誉产生不利影响，并可能降低市场对我们的模型、平台及应用的接受度，或损害我们吸引和留住客户的能力。随着公众对我们品牌认知度的提高，任何引起媒体关注的问题均可能对我们的声誉产生放大的不利影响。如果负面媒体报道或不利的公众看法持续存在或加剧，对我们的模型、平台及应用的需求可能下降，且我们的品牌、业务、财务状况及经营业绩可能受到不利影响。"
+   }
+  ]
+ },
+ {
+  "en": "Model Developers",
+  "zh": "模型开发商",
+  "v1_examples": [
+   {
+    "id": 1939,
+    "src": "Model Developers",
+    "zh": "模型开发商"
+   }
+  ],
+  "items": [
+   {
+    "id": 717,
+    "batch": "d009",
+    "src": "We have also advocated, and expect to continue to advocate, for regulation and oversight of frontier intelligence, including industry-wide standards primarily relevant to the use of AI to accelerate AI development, so that AI capabilities do not advance faster than the safety, alignment, and security practices needed to support them, and we have proposed working with the U.S. government and other frontier model developers to establish safety standards. Regulatory or other measures of the kind we advocate, if adopted, would apply to us and could increase our compliance burdens, limit our product development or deployment flexibility, affect how and when we develop or release new models, or otherwise slow our growth. The effect that any such measures would have on the rate at which AI capabilities advance, and on our business, is uncertain and would depend on the specific requirements adopted and on the extent to which safety, alignment, and security practices advance together with model capabilities. There is no assurance that policymakers will adopt the approaches we support, and our advocacy has in the past drawn, and may continue to draw, criticism, heightened scrutiny, or other challenges.",
+    "zh": "我们也曾倡导、并预计将继续倡导对前沿智能进行监管和监督，包括主要与利用AI加速AI开发相关的全行业标准，以使AI能力的发展不会快于支持该等能力所需的安全、对齐及安保实践，并且我们已提议与美国政府及其他前沿模型开发者合作制定安全标准。我们所倡导的此类监管或其他措施如获采纳，将会适用于我们，并可能增加我们的合规负担、限制我们产品开发或部署的灵活性、影响我们开发或发布新模型的方式和时间，或以其他方式减缓我们的增长。任何该等措施将会对AI能力的发展速度以及我们的业务产生何种影响尚不确定，并将会取决于所采纳的具体要求，以及安全、对齐及安保实践与模型能力同步发展的程度。无法保证政策制定者将采纳我们支持的方法，且我们的倡导过去曾招致、并可能继续招致批评、更严格的审查或其他挑战。"
+   },
+   {
+    "id": 1921,
+    "batch": "d024",
+    "src": "Building on this approach, we have publicly called for “pacing the frontier,” by which we mean establishing industry-wide standards primarily related to the use of AI to accelerate AI development, so that AI capabilities do not advance faster than the safety, alignment, and security practices needed to support them. This call to pace the frontier contemplates frontier model developers collaborating with governments and does not describe our own model development or release timelines, which continue to be informed by our risk assessments. If standards of this kind are adopted industry-wide through government action or regulation, the rate at which AI capabilities advance could be faster or slower than it is today, depending on the extent to which safety, alignment, and security practices advance together with model capabilities. We believe the first step toward “pacing the frontier” is independent verification of compliance with future regulatory standards, and we have begun implementing a program under which independent evaluators work alongside our own risk and safety teams with broad internal access, subject to legal, confidentiality, and security limits. As part of this program, we and Accenture each currently anticipate investing at least $1 billion over the next five years to build external reviewer capacity. The terms of this arrangement have not been finalized and are subject to change. We have also called on other frontier model developers to adopt comparable practices to demonstrate that safety ⟪P⟫ commitments in our industry can be independently verified. We have further supported regulation and oversight at the frontier, including measures focused on transparency and independent third-party auditing, and international coordination, so these practices apply across frontier developers rather than depend on voluntary adoption alone.",
+    "zh": "在这一方针的基础上，我们公开呼吁实行前沿节奏管控（“pacing the frontier”），即主要针对利用AI加速AI开发的行为制定全行业标准，使AI能力的发展速度不超过支撑这些能力所需的安全、对齐和安保实践的发展速度。这一前沿节奏管控的呼吁设想的是前沿模型开发者与政府开展合作，并不描述我们自身的模型开发或发布时间表，后者将继续以我们的风险评估为依据。如果此类标准通过政府行动或监管在全行业范围内得到采纳，AI能力的发展速度可能快于或慢于目前的速度，这取决于安全、对齐和安保实践在多大程度上与模型能力同步发展。我们相信，迈向“前沿节奏管控”的第一步是对未来监管标准的遵守情况进行独立验证，并且我们已开始实施一项计划，根据该计划，独立评估方在法律、保密和安全限制的前提下，凭借广泛的内部访问权限与我们自己的风险和安全团队协同工作。作为该计划的一部分，我们与Accenture目前各自预计在未来五年内投入至少10亿美元，用于建设外部审查能力。该安排的条款尚未最终确定，并可能发生变化。我们还呼吁其他前沿模型开发者采取类似做法，以证明我们行业的安全⟪P⟫承诺能够得到独立验证。我们还进一步支持对前沿领域的监管和监督，包括侧重于透明度和独立第三方审计的措施以及国际协调，以使这些做法适用于所有前沿开发者，而不是仅依赖于自愿采纳。"
+   }
+  ]
+ },
+ {
+  "en": "motion to stay",
+  "zh": "暂缓执行动议",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 750,
+    "batch": "d010",
+    "src": "For example, in February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate us as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the Federal Acquisition Supply Chain Security Act (“FASCSA”)—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged these Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and <s1>Anthropic PBC v. Department of War, et al.</s1> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. The defendants filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing en banc asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits. While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and in turn adversely affect our business, financial condition, and results of operations.",
+    "zh": "例如，2026年2月，针对我们公开表明的立场，即我们的技术不应被用于大规模国内监控或完全自主武器，美国总统表示他已指示所有联邦行政机构停止使用我们的技术。与此同时，战争部长指示美国战争部将我们认定为“对国家安全构成的供应链风险”，并表示“即刻起，任何与美国军方有业务往来的承包商、供应商或合作伙伴均不得与”我们“开展任何商业活动”。2026年3月4日，美国战争部向我们发出两封信函（一封依据《美国法典》第10编第3252条，另一封依据《联邦采购供应链安全法》（“FASCSA”）第4713条），声称我们的模型、平台及应用构成供应链风险。上述行动在本招股说明书中定义为“受质疑行动”。我们在<s1>Anthropic PBC v. Department of War, et al.</s1>（Anthropic PBC诉美国战争部等）（N.D. Cal.）及<s1>Anthropic PBC v. Department of War, et al.</s1>（D.C. Cir.）案中对该等受质疑行动进行了大力质疑。我们首先从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令初步禁止了美国战争部的指令以及依据第3252条对我们作出的供应链风险认定，并初步禁止其他被告机构在该诉讼最终解决之前执行总统指令；随后，我们于2026年8月27日从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令在很大程度上作出了有利于我们的简易判决。法院裁定，受质疑行动是旨在惩罚我们受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了我们根据《美国宪法第五修正案》正当程序条款享有的权利。法院还认定，战争部长的行动（特别是涉及《美国法典》第10编第3252条的行动）违反了《行政程序法》，因为该等行动超出法定权限、违反法律，并且武断且反复无常。法院作出了在很大程度上有利于我们的最终判决。被告已就初步禁令提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院驳回了我们在实体问题审查期间暂缓执行战争部长依据第4713条将我们认定为供应链风险的动议。2026年9月25日，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了我们的复审申请，裁定美国战争部依据第4713条作出的供应链风险认定是适当的，且我们根据《第一修正案》和《第五修正案》正当程序条款享有的权利未受侵犯。我们已提出全院庭审重审申请，请求哥伦比亚特区巡回上诉法院全体法官审查该合议庭的判决。我们无法预测该等诉讼的最终结果。尽管我们继续与政府机构合作，但我们无法确定该等诉讼的解决不会对我们向政府机构以及向美国政府销售产品和服务的其他客户进行销售的能力产生不利影响，并进而对我们的业务、财务状况及经营业绩产生不利影响。"
+   },
+   {
+    "id": 1992,
+    "batch": "d025",
+    "src": "In February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate Anthropic as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the FASCSA—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged the Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and <s1>Anthropic PBC v. Department of War, et al.</s1> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. The defendants filed notices of appeal of the preliminary injunction order and of the court’s final judgment. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing and rehearing en banc, asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits. While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and thus on our business, financial condition, and results of operations.",
+    "zh": "2026年2月，针对我们公开表明的立场，即我们的技术不应被用于大规模国内监控或完全自主武器，美国总统表示他已指示所有联邦行政机构停止使用我们的技术。与此同时，战争部长指示美国战争部将Anthropic认定为“对国家安全构成的供应链风险”，并表示“即刻起，任何与美国军方有业务往来的承包商、供应商或合作伙伴均不得与”我们“开展任何商业活动”。2026年3月4日，美国战争部向我们发出两封信函（一封依据《美国法典》第10编第3252条，另一封依据《联邦采购供应链安全法》（FASCSA）第4713条），声称我们的模型、平台及应用构成供应链风险。上述行动在本招股说明书中定义为“受质疑行动”。我们在<s1>Anthropic PBC v. Department of War, et al.</s1>（N.D. Cal.）及<s1>Anthropic PBC v. Department of War, et al.</s1>（D.C. Cir.）案中对该等受质疑行动进行了大力质疑。我们首先从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令初步禁止了美国战争部的指令以及依据第3252条对我们作出的供应链风险认定，并初步禁止其他被告机构在该诉讼最终解决之前执行总统指令；随后，我们于2026年8月27日从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令在很大程度上作出了有利于我们的简易判决。法院裁定，受质疑行动是旨在惩罚我们受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了我们根据《美国宪法第五修正案》正当程序条款享有的权利。法院还认定，战争部长的行动（特别是涉及《美国法典》第10编第3252条的行动）违反了《行政程序法》，因为该等行动超出法定权限、违反法律，并且武断且反复无常。法院作出了在很大程度上有利于我们的最终判决。被告已就初步禁令命令及法院的最终判决提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院驳回了我们在实体问题审查期间暂缓执行战争部长依据第4713条将我们认定为供应链风险的动议。2026年9月25日，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了我们的复审申请，裁定美国战争部依据第4713条作出的供应链风险认定是适当的，且我们根据第一修正案和《第五修正案》正当程序条款享有的权利未受侵犯。我们已提出合议庭重审及全院庭审重审申请，请求哥伦比亚特区巡回上诉法院全体法官审查该合议庭的判决。我们无法预测该等诉讼的最终结果。尽管我们继续与政府机构合作，但我们无法确定该等诉讼的解决不会对我们向政府机构以及向美国政府销售产品和服务的其他客户进行销售的能力产生不利影响，并进而对我们的业务、财务状况及经营业绩产生不利影响。"
+   }
+  ]
+ },
+ {
+  "en": "on-premise",
+  "zh": "本地部署的",
+  "v1_examples": [
+   {
+    "id": 477,
+    "src": "Our ability to forecast and secure the compute we need is further challenged by our ongoing transition from a cloud-only, fixed-time arrangement compute model to a hybrid model that includes directly leased chips that are hosted in dedicated data center facilities leased and operated on our behalf, to our specification. This transition introduces additional variables into our procurement planning,",
+    "zh": "我们正在从仅依赖云端、固定期限安排的算力模式，向混合模式过渡，该混合模式包括直接租赁的芯片，这些芯片托管于按照我们的规格、代表我们租赁和运营的专用数据中心设施中，这一过渡进一步加大了我们预测和获取所需算力的难度。该过渡为我们的采购规划引入了更多变量，包括设施竣工的时间、新投产设施达到满负荷运营的速度、我们运营、维护本地部署的产能并将其与云端基础设施整合的能力、我们供应商的运营执行情况，以及硬件在新设施环境中的性能表现。为该等设施获取能源、水及其他关键服务的延误，可能进一步减缓新投产算力可供使用的速度。对任何该等过渡相关变量的预测失误均可能加剧我们在获取充足算力方面的风险，并导致在过渡期内出现产能短缺或产能未被充分利用。"
+   }
+  ],
+  "items": [
+   {
+    "id": 762,
+    "batch": "d010",
+    "src": "To help reduce our dependence on CSPs, address constraints on available compute, and secure access to compute at the scale necessary for frontier model development, we are pursuing initiatives to develop our own dedicated on-premise data center infrastructure. These efforts include long-term leases and partnerships with third-party partners to procure the underlying real estate, power, and data center facilities while we lease capacity in those facilities and contract with specialized third-party operators for ongoing facility management. We also procure certain compute and infrastructure equipment directly and operate it in dedicated data center facilities leased and operated on our behalf, to our specification. For example, under the 2026 Lease Arrangement, the rent payments over the five-year equipment lease are equal to an aggregate of approximately $125.2 billion excluding interest, with rent payable in quarterly installments and payment obligations typically commencing upon AI infrastructure equipment becoming “ready for service” at the applicable data center facility. The 2026 Lease Arrangement is non-cancelable by the parties to such agreement during the applicable ⟪P⟫ lease period except in the case of a default. In addition, we deposited cash into a restricted account in April 2026 for the benefit of Broadcom to secure compute capacity, which amount may be released or applied toward obligations under the lease depending on the satisfaction of specified conditions. Under certain circumstances, we may be required to place additional cash into this restricted account for future amounts due under the 2026 Lease Arrangement. Upon the occurrence of certain uncured events of default, such as certain payment or performance failures pursuant to the terms of the 2026 Lease Arrangement, a substantial portion of our obligations under the 2026 Lease Arrangement would be accelerated and, while we have access to multiple sources of capital and are not dependent on the potential financing capacity provided in the Infrastructure Partner 2026 NPA that we entered into in connection with the 2026 Lease Arrangement, we may not be permitted to elect to issue the convertible promissory notes under the Infrastructure Partner 2026 NPA to finance such obligations. Furthermore, we may in the future continue to directly procure such data center infrastructure and we may also undertake other efforts to build out our own compute and infrastructure and invest more deeply in the compute supply chain, which could result in significantly higher upfront costs and adversely affect our financial condition and results of operations. For more information about such lease arrangements, see the sections titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations” and “—If our actual compute requirements differ materially from our projections, we may fail to secure sufficient compute to meet our needs or we may be committed to excess compute that remains underutilized.” We have limited experience in managing such data center infrastructure projects at scale. Successfully executing on these data center infrastructure initiatives requires us to recruit personnel with relevant experience and manage complex multi-year deployment timelines and relationships with developers, contractors, and service providers.",
+    "zh": "为帮助降低对CSP的依赖、应对可用算力的限制，并确保获得前沿模型开发所需规模的算力，我们正在推进自建专用本地部署数据中心基础设施的举措。这些工作包括与第三方合作伙伴订立长期租赁及合作安排，以获取相关的不动产、电力及数据中心设施，同时我们租用该等设施中的容量，并与专业第三方运营商签约负责设施的日常管理。我们还直接采购若干算力及基础设施设备，并在按我们的规格为我们租赁和运营的专用数据中心设施中运行这些设备。例如，根据2026年租赁安排，为期五年的设备租赁的租金付款总额约为1,252亿美元（不含利息），租金按季度分期支付，付款义务通常自AI基础设施设备在适用的数据中心设施“可投入使用”时开始。在适用租赁期内，⟪P⟫除发生违约的情况外，2026年租赁安排的各方均不可撤销该协议。此外，我们于2026年4月为Broadcom的利益将现金存入一个受限账户，以确保获得算力容量，该款项可能视特定条件的满足情况予以释放或用于抵偿租赁项下的义务。在某些情况下，我们可能需要就2026年租赁安排项下未来应付的款项向该受限账户追加存入现金。一旦发生某些未获纠正的违约事件，例如根据2026年租赁安排的条款发生的某些付款或履约失败，我们在2026年租赁安排项下相当大部分的义务将会加速到期；尽管我们拥有多种资本来源，且并不依赖我们就2026年租赁安排订立的基础设施合作伙伴2026 NPA所提供的潜在融资能力，但我们可能不被允许选择根据基础设施合作伙伴2026 NPA发行可转换本票为该等义务提供资金。此外，我们未来可能继续直接采购此类数据中心基础设施，也可能开展其他工作以自建算力及基础设施，并更深入地投资于算力供应链，这可能导致前期成本显著增加，并对我们的财务状况及经营业绩产生不利影响。有关此类租赁安排的更多信息，参见“管理层对财务状况及经营业绩的讨论与分析——流动性及资本资源——合同义务”及“——如果我们的实际算力需求与预测存在重大差异，我们可能无法获得满足需求的充足算力，或可能承诺采购超额且未被充分利用的算力”各节。我们在规模化地管理此类数据中心基础设施项目方面经验有限。成功执行这些数据中心基础设施举措要求我们招聘具备相关经验的人员，并管理复杂的多年期部署时间表以及与开发商、承包商和服务提供商的关系。"
+   },
+   {
+    "id": 3335,
+    "batch": "d034",
+    "src": "The Company generates revenue from customers, including enterprises and prosumers, utilizing its intelligence service, which enables customers to submit text, documents, and other materials (“Prompts”), and receive AI-generated results (“Results”) from its proprietary Claude model family. Prompts and Results are measured in the number of tokens consumed. The Company provides the intelligence service through its web, mobile, and desktop interfaces and APIs as well as through CSP marketplaces that distribute the intelligence service to the Company’s customers. The intelligence service is not available for on-premise download or hosting by customers.",
+    "zh": "本公司利用其智能服务从客户（包括企业和专业消费者）处产生收入。该智能服务使客户能够提交文本、文件及其他材料（即提示（“Prompts”）），并从本公司专有的Claude模型家族获得AI生成的结果（“Results”）。提示和结果以所消耗的token数量计量。本公司通过其网页端、移动端和桌面端界面及API，以及通过向本公司客户分发该智能服务的CSP云市场提供智能服务。该智能服务不可供客户下载进行本地部署或自行托管。"
+   }
+  ]
+ },
+ {
+  "en": "Options",
+  "zh": "期权",
+  "v1_examples": [
+   {
+    "id": 2656,
+    "src": "Options",
+    "zh": "期权"
+   },
+   {
+    "id": 327,
+    "src": "Stock Options",
+    "zh": "股票期权"
+   },
+   {
+    "id": 335,
+    "src": "Stock options",
+    "zh": "股票期权"
+   }
+  ],
+  "items": [
+   {
+    "id": 3327,
+    "batch": "d034",
+    "src": "The Company leases facilities and equipment under operating and finance leases. The Company determines whether an arrangement is or contains a lease at inception and records lease liabilities and right-of-use assets on its consolidated balance sheets at lease commencement. Where the Company’s leases do not provide an implicit rate, the Company determines its incremental borrowing rate based on the information available at commencement date in determining the present value of lease payments. The determination of the incremental borrowing rate is based on an estimate of the Company’s unsecured borrowing rate, adjusted for tenor and collateralized security features. Lease liabilities are recognized at the present value of the future lease payments at the lease commencement date. ROU assets are measured based on the corresponding lease liability adjusted for (i) payments made to the lessor at or before the commencement date, (ii) initial direct costs incurred and (iii) tenant incentives received, incurred or payable under the lease. The Company does not assume renewals or early terminations of its leases unless it is reasonably certain to exercise these options at commencement.",
+    "zh": "本公司根据经营租赁和融资租赁租用设施及设备。本公司在合同开始时确定一项安排是否为租赁或包含租赁，并于租赁开始日在其合并资产负债表上确认租赁负债及使用权资产。如果本公司的租赁未提供租赁内含利率，本公司在确定租赁付款额现值时，根据开始日可获得的信息确定其增量借款利率。增量借款利率的确定基于对本公司无担保借款利率的估计，并就期限及抵押担保特征进行调整。租赁负债按租赁开始日未来租赁付款额的现值确认。使用权资产以相应的租赁负债为基础计量，并就以下各项进行调整：(i)在开始日或之前向出租人支付的款项，(ii)已发生的初始直接费用，以及(iii)根据租赁已收取、已发生或应付的租户激励。除非本公司在开始日合理确定将会行使续租或提前终止选择权，否则本公司不假设其租赁将会续租或提前终止。"
+   },
+   {
+    "id": 3511,
+    "batch": "d035",
+    "src": "The Company has operating and finance leases for corporate offices and infrastructure equipment with various expiration dates. The leases have non-cancelable remaining terms of <s1>less than one year</s1> to <s1>20 years</s1>, some of which include options to extend for up to <s1>14 years</s1>.",
+    "zh": "本公司就公司办公场所及基础设施设备拥有到期日各异的经营租赁及融资租赁。该等租赁的不可撤销剩余期限为<s1>不足一年</s1>至<s1>20年</s1>，其中部分租赁包含最长可续期<s1>14年</s1>的选择权。"
+   }
+  ]
+ },
+ {
+  "en": "Our Financial Model",
+  "zh": "我们的财务模型",
+  "v1_examples": [
+   {
+    "id": 1197,
+    "src": "Our Financial Model",
+    "zh": "我们的财务模型"
+   },
+   {
+    "id": 170,
+    "src": "Strengths of Our Financial Model",
+    "zh": "我们财务模型的优势"
+   },
+   {
+    "id": 1198,
+    "src": "Our financial model is built on four primary drivers that define the trajectory of our results:",
+    "zh": "我们的财务模型建立在决定我们业绩走势的四个主要驱动因素之上："
+   }
+  ],
+  "items": [
+   {
+    "id": 175,
+    "batch": "d002",
+    "src": "The demonstrated growth, scale, and efficiency of our financial model help us to continue making significant long-term investments to build at the frontier responsibly. Our business trajectory and financial profile have enabled us to access capital and secure compute from investors and partners. As of September 30, 2026, we had raised an aggregate of <s1>$141.1 billion</s1> of capital and had cash and cash equivalents of <s1>$95.6 billion</s1> and short-term investments of <s1>$36.3 billion</s1>.",
+    "zh": "我们财务模型已展现的增长、规模和效率，有助于我们继续进行重大的长期投资，以负责任的方式在前沿领域进行构建。我们的业务发展轨迹和财务状况使我们能够从投资者和合作伙伴处获取资本并确保算力。截至2026年9月30日，我们已累计筹集<s1>1,411亿美元</s1>资本，拥有现金及现金等价物<s1>956亿美元</s1>及短期投资<s1>363亿美元</s1>。"
+   },
+   {
+    "id": 1629,
+    "batch": "d021",
+    "src": "The demonstrated growth, scale, and efficiency of our financial model help us to continue making significant long-term investments to build at the frontier responsibly. Our business trajectory and financial profile have enabled us to access capital and secure compute from investors and partners. As of September 30, 2026, we had raised an aggregate of <s1>$141.1 billion</s1> of capital and had cash and cash equivalents of <s1>$95.6 billion</s1> and short-term investments of <s1>$36.3 billion</s1>. Long-term investments come with risks, as we must predict compute needs multiple years into the future. However, we believe our compute efficiency positions us to amplify returns if demand is greater than our forecast and can provide financial resilience if demand is lower or arrives later than we anticipate.",
+    "zh": "我们财务模型已展现的增长、规模和效率，有助于我们继续进行重大的长期投资，以负责任地在前沿进行构建。我们的业务发展轨迹和财务状况使我们能够从投资者和合作伙伴处获取资本并确保算力。截至2026年9月30日，我们已累计筹集<s1>1,411亿美元</s1>资本，拥有现金及现金等价物<s1>956亿美元</s1>及短期投资<s1>363亿美元</s1>。长期投资伴随着风险，因为我们必须预测未来多年的算力需求。然而，我们相信，我们的算力效率使我们能够在需求高于预测时放大回报，并能在需求低于预期或晚于预期到来时提供财务韧性。"
+   }
+  ]
+ },
+ {
+  "en": "persistent",
+  "zh": "持久化的",
+  "v1_examples": [
+   {
+    "id": 1779,
+    "src": "<s1>Files API.</s1> Allows developers to upload documents once and reference them across multiple sessions, simplifying workflows that depend on persistent documents.",
+    "zh": "<s1>Files API。</s1>使开发者能够一次性上传文档并在多个会话中引用，从而简化依赖持久化文档的工作流。"
+   },
+   {
+    "id": 1800,
+    "src": "<s1>Claude.ai.</s1> Our flagship conversational product, available on desktop, web, and mobile. Claude.ai is the broadest entry point to Claude, available to enterprises, teams, and individuals, offering access across our Claude model family with support for file uploads, projects for persistent context across conversations, memory, web search, and artifacts for real-time code and document renderi",
+    "zh": "<s1>Claude.ai。</s1>我们的旗舰对话产品，可在桌面端、网页端和移动端使用。Claude.ai是接触Claude最广泛的入口，面向企业、团队和个人提供，可访问我们的Claude模型家族，并支持文件上传、可在多次对话间保持持久化上下文的项目、记忆、网络搜索以及用于实时渲染代码和文档的artifacts。Claude.ai在获客漏斗顶端为企业采用创造需求。2026年9月，我们开始将Claude Cowork与Claude.ai合并为一个统一的应用程序，从而借助Claude Cowork的能力，使用适当的工具自动处理任何请求。"
+   }
+  ],
+  "items": [
+   {
+    "id": 151,
+    "batch": "d002",
+    "src": "<s1>Claude Code.</s1> The clearest manifestation of Virtual Collaborators today is Claude Code, our coding agent and the product we believe has most concretely defined what autonomous work at the frontier looks like. Claude Code shifted the market’s understanding of what frontier models could do in collaboration with software developers: the model suggests the next line of code and goes further by planning, writing, testing, and debugging—a process that results in production-grade code. Within months of its release, autonomous coding became the reference point for measuring the progress of frontier intelligence. For enterprise use cases, we believe the launch of Claude Code was comparable in its impact to the introduction of the first widely adopted conversational SI assistants. What makes Claude Code a Virtual Collaborator is its sustained reasoning, a harness that translates intent into actions, an execution environment that maintains a persistent state whether on a developer’s machine or in a sandboxed cloud environment, integration with existing tools and systems, and a user-friendly interface. Its uses are highly varied and often surprising: for example, NASA engineers used Claude Code to plan and write navigation commands for the Mars Perseverance rover, resulting in the first SI-planned drive on Mars.",
+    "zh": "<s1>Claude Code。</s1>当今虚拟协作者最清晰的体现是Claude Code——我们的编程智能体，我们相信该产品最具体地定义了前沿领域自主工作的形态。Claude Code改变了市场对前沿模型与软件开发者协作所能实现之事的认知：模型不仅建议下一行代码，还进一步进行规划、编写、测试和调试——这一过程最终产出生产级代码。在其发布后的数月内，自主编程便成为衡量前沿智能进展的参照标准。就企业用例而言，我们相信Claude Code的推出，其影响可与首批被广泛采用的对话式SI助手的问世相提并论。Claude Code之所以成为虚拟协作者，在于其持续推理能力、将意图转化为行动的运行框架（harness）、无论在开发者本地机器上还是在沙箱化云环境中均能保持持久化状态的执行环境、与现有工具和系统的集成，以及友好的用户界面。其用途极为多样且常常出人意料：例如，NASA工程师使用Claude Code为火星“毅力号”（Perseverance）探测车规划并编写导航指令，实现了火星上首次由SI规划的行驶。"
+   },
+   {
+    "id": 1685,
+    "batch": "d022",
+    "src": "The clearest manifestation of Virtual Collaborators today is Claude Code, our coding agent and the product we believe has most concretely defined what autonomous work at the frontier looks like. Claude Code shifted the market’s understanding of what frontier models could do in collaboration with software developers: the model suggests the next line of code and goes further by planning, writing, testing, and debugging—a process that results in production-grade code. Within months of its release, autonomous coding became the reference point for measuring the progress of frontier intelligence. For enterprise use cases, we believe the launch of Claude Code was comparable in its impact to the introduction of the first widely adopted conversational AI assistants. What makes Claude Code a Virtual Collaborator is its sustained reasoning, a harness that translates intent into actions, an execution environment that maintains a persistent state whether on a developer’s machine or in a sandboxed cloud environment, integration with existing tools and systems, and a user-friendly interface. Its uses are highly varied and often surprising: for example, NASA engineers used Claude Code to plan and write navigation commands for the Mars Perseverance rover, resulting in the first AI-planned drive on Mars.",
+    "zh": "虚拟协作者目前最清晰的体现是Claude Code，它是我们的编程智能体，也是我们认为最具体地定义了前沿自主工作形态的产品。Claude Code改变了市场对前沿模型与软件开发人员协作所能实现之事的认知：模型不仅建议下一行代码，还更进一步进行规划、编写、测试和调试——这一过程最终产出生产级代码。在其发布后的数月内，自主编程便成为衡量前沿智能进展的参照点。就企业用例而言，我们相信Claude Code的推出所产生的影响可与首批被广泛采用的对话式AI助手的问世相提并论。Claude Code之所以成为虚拟协作者，在于其持续推理能力、将意图转化为行动的运行框架（harness）、无论在开发人员的机器上还是在沙箱化云环境中均能保持持久化状态的执行环境、与现有工具和系统的集成，以及用户友好的界面。其用途极为多样，且常常出人意料：例如，NASA工程师使用Claude Code为火星“毅力号”（Perseverance）探测车规划并编写导航指令，实现了首次由AI规划的火星行驶。"
+   }
+  ]
+ },
+ {
+  "en": "principal amount outstanding",
+  "zh": "未偿本金额",
+  "v1_examples": [
+   {
+    "id": 1471,
+    "src": "Principal Amount Outstanding",
+    "zh": "未偿本金额"
+   },
+   {
+    "id": 1482,
+    "src": "Principal Amount Outstanding<s1>(1)</s1>",
+    "zh": "未偿本金额<s1>(1)</s1>"
+   },
+   {
+    "id": 1443,
+    "src": "Principal Amount Outstanding (in millions)",
+    "zh": "未偿本金额（单位：百万美元）"
+   }
+  ],
+  "items": [
+   {
+    "id": 607,
+    "batch": "d008",
+    "src": "In order to operate and grow our business, including to fund our substantial compute commitments, we have incurred a substantial amount of debt, which requires significant interest and principal payments. <s1>As of September 30, 2026</s1>, our total indebtedness was <s1>$6.2 billion</s1>, reflecting the aggregate principal amount outstanding under the convertible promissory notes issued to Amazon (through Amazon Web Services, Inc.) pursuant to the Convertible Note Purchase Agreement, dated as of September 19, 2023, by and between us and Amazon (the “Amazon 2023 NPA”) and the New Convertible Note Purchase Agreement, dated as of November 22, 2024, by and between us and Amazon (the “Amazon 2024 NPA”) (all such notes issued thereunder, collectively, the “Amazon Notes”). We may also incur additional indebtedness to meet our future financing needs. We have guaranteed the obligations of certain of our subsidiaries that are party to AI infrastructure arrangements, as well as pursuant to agreements we entered into in connection with an equipment lease with a third-party partner, Broadcom, in March 2026 to procure specialized accelerators and associated components (pursuant to which Broadcom subsequently assigned a portion of such arrangement to a designated financial partner, and may further assign a portion of such arrangement to one or more additional financial partners) (together with any related lease entered into with an assignee, the “2026 Lease Arrangement”). In addition, we have the ability to issue, if needed, up to $42.0 billion in aggregate principal amount of convertible promissory notes to Broadcom or, subject to our consent (not to be unreasonably withheld), a designated financial partner pursuant to a note purchase agreement that we entered into with Broadcom in March 2026 (as amended to date, the “Infrastructure Partner 2026 NPA”) to finance obligations under the 2026 Lease Arrangement. We may be required to use a substantial portion of our cash flows from operations to pay interest, principal, or other required payments on our indebtedness.",
+    "zh": "为经营和发展业务（包括为大额算力承诺提供资金），我们已承担大量债务，需要支付大额利息和本金。<s1>截至2026年9月30日</s1>，我们的债务总额为<s1>62亿美元</s1>，反映了向Amazon（通过Amazon Web Services, Inc.）发行的可转换本票项下的未偿本金总额，该等可转换本票系根据我们与Amazon于2023年9月19日订立的可转换票据购买协议（“Amazon 2023 NPA”）以及我们与Amazon于2024年11月22日订立的新可转换票据购买协议（“Amazon 2024 NPA”）发行（据此发行的所有该等票据统称为“Amazon票据”）。我们也可能承担额外债务以满足未来的融资需求。我们已为若干参与AI基础设施安排的子公司的义务提供担保，并根据我们于2026年3月就与第三方合作伙伴Broadcom的一项设备租赁所订立的协议提供担保，该设备租赁旨在采购专用加速器及相关组件（Broadcom随后已据此将该安排的一部分转让给一名指定财务合作伙伴，并可能将该安排的一部分进一步转让给一名或多名其他财务合作伙伴）（连同与受让方订立的任何相关租赁，统称“2026年租赁安排”）。此外，根据我们于2026年3月与Broadcom订立的一项票据购买协议（经迄今修订，“基础设施合作伙伴2026 NPA”），我们有能力在需要时向Broadcom或（经我们同意，且我们不得不合理地拒绝同意）一名指定财务合作伙伴发行本金总额最高420亿美元的可转换本票，为2026年租赁安排项下的义务提供资金。我们可能需要将经营活动现金流的相当大部分用于支付债务的利息、本金或其他规定款项。"
+   },
+   {
+    "id": 1534,
+    "batch": "d020",
+    "src": "Excludes $6.2 billion aggregate principal amount outstanding under the Amazon Notes as of September 30, 2026, which are expected to be settled in shares rather than cash. We may issue up to an additional $77.0 billion of convertible promissory notes, subject to applicable conditions. See the section titled “—Convertible Notes” for more information.",
+    "zh": "不包括截至2026年9月30日Amazon票据项下62亿美元的未偿本金总额，该等票据预计将以股份而非现金结算。在满足适用条件的前提下，我们可能额外发行最多770亿美元的可转换本票。更多信息参见“—可转换票据”一节。"
+   }
+  ]
+ },
+ {
+  "en": "Revenue",
+  "zh": "收入",
+  "v1_examples": [
+   {
+    "id": 374,
+    "src": "Revenue",
+    "zh": "收入"
+   },
+   {
+    "id": 3387,
+    "src": "2. Revenue",
+    "zh": "2. 收入"
+   },
+   {
+    "id": 3151,
+    "src": "Deferred revenue",
+    "zh": "递延收入"
+   }
+  ],
+  "items": [
+   {
+    "id": 975,
+    "batch": "d014",
+    "src": "We have incurred substantial net operating losses (“NOLs”) during our history. In general, under Sections 382 and 383 of the Internal Revenue Code of 1986, as amended (the “Code”), a corporation that undergoes an “ownership change” is subject to annual limitations on its ability to utilize its pre-change U.S. federal NOL carryforwards and certain other tax attributes, including tax credit carryforwards, to offset its future taxable income or tax liabilities. For these purposes, an ownership change generally occurs if the percentage of a corporation’s stock (by value) owned by one or more “5-percent shareholders” increases by more than 50 percentage points over a rolling three-year period. We have experienced ownership changes in the past, and we may experience ownership changes in the future, including as a result of this offering or subsequent shifts in our stock ownership, some of which may be outside our control. NOLs and other tax attributes of companies we have acquired are, and of companies we may acquire may be, subject to similar limitations. Similar provisions of state tax law and the tax laws of non-U.S. jurisdictions may also limit our ability to utilize state and non-U.S. NOL carryforwards and other tax attributes. In addition, certain states, including California, have suspended or otherwise limited the use of NOL carryforwards and other tax attributes, which could accelerate or permanently increase our state income tax liabilities. Separately, under current law, U.S. federal NOLs arising in taxable years beginning after December 31, 2017 may be used to offset only 80% of taxable income in any year, whether or not an ownership change occurs. As a result of the foregoing, even if we attain profitability, we may be unable to use all or a material portion of our NOLs and other tax attributes, which could adversely affect our future cash flows and results of operations.",
+    "zh": "我们在历史上产生了大量净经营亏损（“NOL”）。一般而言，根据经修订的《1986年国内税收法典》（“《税收法典》”）第382条及第383条，发生“所有权变更”的公司，在利用其变更前的美国联邦NOL结转及若干其他税收属性（包括税收抵免结转）抵减其未来应纳税所得额或纳税义务的能力方面，须受到年度限制。就此而言，若一名或多名“5%股东”持有的公司股票（按价值计算）比例在滚动三年期内增加超过50个百分点，一般即发生所有权变更。我们过去曾经发生所有权变更，未来亦可能发生所有权变更，包括由于本次发行或我们股票所有权的后续变动而发生，其中部分可能超出我们的控制范围。我们已收购公司的NOL及其他税收属性受到、以及我们可能收购的公司的NOL及其他税收属性可能受到类似限制。州税法的类似规定以及非美国司法管辖区的税法亦可能限制我们利用州及非美国NOL结转及其他税收属性的能力。此外，包括加利福尼亚州在内的某些州已暂停或以其他方式限制NOL结转及其他税收属性的使用，这可能加速或永久性增加我们的州所得税纳税义务。另外，根据现行法律，在2017年12月31日之后开始的纳税年度产生的美国联邦NOL，在任何年度仅可用于抵减应纳税所得额的80%，无论是否发生所有权变更。基于上述原因，即使我们实现盈利，我们可能无法使用全部或重大部分的NOL及其他税收属性，这可能对我们未来的现金流和经营业绩产生不利影响。"
+   },
+   {
+    "id": 3887,
+    "batch": "d036",
+    "src": "The Company has a qualified defined contribution plan under Section 401(k) of the Internal Revenue Code covering eligible employees. A portion of employee contributions are matched up to a fixed maximum dollar amount per year per eligible employee. During the years ended December 31, 2023, 2024, and 2025, matching contributions related to the plan were $2 million, $7 million, and $15 million, respectively, <s1>and during the nine months ended September 30, 2025 and 2026 (unaudited), matching contributions were</s1> $11 million <s1>and</s1> $35 million<s1>, respectively</s1>.",
+    "zh": "本公司设有一项符合《国内税收法典》第401(k)条的合格设定提存计划，覆盖符合条件的雇员。雇员供款的一部分可获得匹配，每名符合条件的雇员每年的匹配金额以固定的最高美元金额为限。截至2023年、2024年及2025年12月31日止年度，与该计划相关的匹配供款分别为200万美元、700万美元及1,500万美元，<s1>截至2025年及2026年9月30日止九个月（未经审计），匹配供款</s1><s1>分别</s1>为1,100万美元<s1>及</s1>3,500万美元。"
+   }
+  ]
+ },
+ {
+  "en": "Risk Factors—Risks Related to our Governance Structure",
+  "zh": "风险因素—与我们治理结构相关的风险",
+  "v1_examples": [
+   {
+    "id": 2087,
+    "src": "For more information about our governance structure, see the sections titled “Risk Factors—Risks Related to our Governance Structure” and “Description of Capital Stock.”",
+    "zh": "有关我们治理结构的更多信息，参见“风险因素—与我们的治理结构相关的风险”及“股本说明”各节。"
+   },
+   {
+    "id": 207,
+    "src": "See the sections titled “Risk Factors—Risks Related to our Governance Structure,” “Our Governance Structure and Its Goals,” “Management,” “Certain Relationships and Related Person Transactions,” and “Description of Capital Stock” for more information.",
+    "zh": "更多信息参见“风险因素—与我们的治理结构相关的风险”“我们的治理结构及其目标”“管理层”“若干关系及关联人交易”及“股本说明”各节。"
+   }
+  ],
+  "items": [
+   {
+    "id": 3,
+    "batch": "d001",
+    "src": "We have a novel capital and corporate governance structure. We are incorporated as a public benefit corporation under Delaware law, a structure consistent with our commitment to artificial intelligence (“AI”) safety and responsibility. As a public benefit corporation, we are required to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose identified in our amended and restated certificate of incorporation: the responsible development and maintenance of advanced AI for the long-term benefit of humanity. We created our Long-Term Benefit Trust (the “LTBT”) to help ensure that Anthropic, PBC is managed in a manner that responsibly balances its goals as a public benefit corporation. The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock does not otherwise have voting rights with respect to matters submitted to stockholders generally and has no economic rights. Immediately prior to the completion of this offering, we will also issue a single share of Class F common stock, a special class of our common stock, to a limited liability company organized by our co-founders (the “Founder LLC”). Dario Amodei, our Chief Executive Officer and a member of our board of directors, and Daniela Amodei, our President and Chairperson of our board of directors, together with our five other co-founders, will initially be the sole members of the Founder LLC. Our Class F common stock, which will be held by the Founder LLC, will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors. Our Class F common stock will not have any economic rights. Immediately prior to the completion of this offering, we will also authorize a special class of our common stock, Class E common stock, which will be issued to our employees, excluding our co-founders. Our Class E common stock will be entitled to vote only on certain limited matters and will not have any economic rights. In addition, we have authorized Class A common stock and Class N common stock. The rights of the holders of Class A common stock and Class N common stock are identical, except with respect to voting and conversion. Each share of Class A common stock is entitled to one vote and shares of Class N common stock have no voting rights, except as otherwise required by law. The holders of our Class N common stock are primarily strategic business partners, and shares of Class N common stock will generally convert to Class A common stock upon a sale or transfer to an unaffiliated third party. Our Class A common stock is not convertible. See the sections titled “Risk Factors—Risks Related to our Governance Structure,” “Our Governance Structure and Its Goals,” and “Description of Capital Stock” for more information.",
+    "zh": "我们拥有新颖的资本及公司治理结构。我们根据特拉华州法律注册成立为一家公益公司，这一结构与我们对人工智能（“AI”）安全与责任的承诺相一致。作为一家公益公司，我们须平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们经修订及重述的公司注册证书中确定的特定公共利益宗旨：为人类的长期利益负责任地开发和维护先进AI。我们设立了长期利益信托（“LTBT”），以帮助确保Anthropic, PBC以负责任地平衡其作为公益公司各项目标的方式进行管理。LTBT拟作为一个独立机构运作，由在AI安全、国家安全、公共政策及社会企业领域具备专业知识的无财务利害关系的受托人组成。通过一类特殊的普通股，即T类普通股，LTBT一般有权选举和罢免T类董事，T类董事合计将构成董事会法定成员的多数。除此之外，我们的T类普通股就一般提交股东表决的事项不享有表决权，且不享有任何经济权利。紧接本次发行完成前，我们还将向一家由我们的联合创始人组建的有限责任公司（“Founder LLC”）发行一股F类普通股，F类普通股为我们普通股中的一个特殊类别。我们的首席执行官兼董事会成员Dario Amodei，以及我们的总裁兼董事会主席Daniela Amodei，连同我们的其他五位联合创始人，在初始阶段将是Founder LLC的唯一成员。由Founder LLC持有的我们的F类普通股，就一般提交股东表决的事项（包括选举除T类董事以外的董事），将有权享有合计相当于我们已发行股本股份总投票权50.1%的票数。我们的F类普通股将不享有任何经济权利。紧接本次发行完成前，我们还将授权设立我们普通股中的另一个特殊类别，即E类普通股，E类普通股将发行给我们的员工（不包括我们的联合创始人）。我们的E类普通股将仅有权就若干有限事项进行表决，且将不享有任何经济权利。此外，我们已授权设立A类普通股和N类普通股。A类普通股持有人与N类普通股持有人的权利相同，但表决权和转换权除外。除法律另有规定外，每股A类普通股享有一票表决权，N类普通股股份不享有表决权。我们N类普通股的持有人主要为战略业务合作伙伴，N类普通股股份在出售或转让予非关联第三方时一般将转换为A类普通股。我们的A类普通股不可转换。更多信息参见“风险因素—与我们的治理结构相关的风险”“我们的治理结构及其目标”及“股本说明”各节。"
+   },
+   {
+    "id": 209,
+    "batch": "d002",
+    "src": "We are considered a “controlled company” within the meaning of the Nasdaq Global Select Market corporate governance requirements because the LTBT, as the sole holder of our Class T common stock, generally has the power to elect a majority of the authorized members of our board of directors. As such, we are permitted to opt out of compliance with certain Nasdaq Global Select Market corporate governance requirements. Accordingly, if we elect not to comply with certain requirements, you will not have the same protections afforded to stockholders of companies that are subject to all of the Nasdaq Global Select Market corporate governance requirements. Although we qualify as a “controlled company,” we do not expect to rely on this exemption except with respect to our nominating and corporate governance committee (“NGC”), which will not consist entirely of independent directors. Our board of directors currently consists of a majority of independent directors and our audit and compensation committees currently consist entirely of independent directors. See the sections titled “Risk Factors—Risks Related to our Governance Structure—We are considered a ‘controlled company’ within the meaning of the Nasdaq Global Select Market corporate governance requirements, and, as a result, we qualify for, and currently rely on, exemptions from certain corporate governance requirements,” “Our Governance Structure and Its Goals,” “Management,” and “Description of Capital Stock” for additional information.",
+    "zh": "根据纳斯达克全球精选市场公司治理要求，我们被视为“受控公司”，因为LTBT作为我们T类普通股的唯一持有人，一般有权选举董事会法定成员中的多数成员。因此，我们获准选择不遵守纳斯达克全球精选市场的若干公司治理要求。据此，如果我们选择不遵守若干要求，您将无法获得与须遵守纳斯达克全球精选市场全部公司治理要求的公司股东相同的保护。尽管我们符合“受控公司”资格，但除提名及公司治理委员会（“NGC”）外，我们预计不会依赖该项豁免，NGC将不会全部由独立董事组成。我们的董事会目前由过半数独立董事组成，审计委员会和薪酬委员会目前全部由独立董事组成。更多信息参见“风险因素—与我们的治理结构相关的风险—根据纳斯达克全球精选市场公司治理要求，我们被视为‘受控公司’，因此我们符合资格并且目前依赖若干公司治理要求的豁免”“我们的治理结构及其目标”“管理层”及“股本说明”各节。"
+   }
+  ]
+ },
+ {
+  "en": "Total stockholders’ equity (deficit)",
+  "zh": "股东权益（亏损）合计",
+  "v1_examples": [
+   {
+    "id": 419,
+    "src": "Total stockholders’ equity (deficit)",
+    "zh": "股东权益（亏损）合计"
+   }
+  ],
+  "items": [
+   {
+    "id": 1157,
+    "batch": "d016",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us were exercised in full, pro forma as adjusted cash, cash equivalents, and short-term investments; additional paid-in capital; total stockholders’ equity (deficit); total capitalization; and shares of Class A common stock outstanding as of September 30, 2026 would be <s1>$244.6</s1> billion, <s1>$315.7</s1> billion, <s1>$141.1</s1> billion, <s1>$250.8</s1> billion, and <s1>7,730,103,996</s1> shares of Class A common stock, respectively.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则截至2026年9月30日经调整备考的现金、现金等价物及短期投资、额外实收资本、股东权益（亏损）合计、资本总额以及发行在外A类普通股股份将分别为<s1>2,446亿美元</s1>、<s1>3,157亿美元</s1>、<s1>1,411亿美元</s1>、<s1>2,508亿美元</s1>及<s1>7,730,103,996</s1>股A类普通股。"
+   },
+   {
+    "id": 3253,
+    "batch": "d033",
+    "src": "Under the new presentation, expenses are presented by major categories, including compute and infrastructure; personnel; sales, marketing, and partnerships; Bartz settlement; and other operating and administrative. In addition, the Company combined or separately presented certain captions on its consolidated balance sheets and consolidated statements of cash flows. These reclassifications and certain other prior period amounts have been recast for all prior periods presented to conform to the current period presentation. These reclassifications affect presentation only and did not impact total assets, total liabilities, total stockholders’ equity (deficit), total operating loss, net loss, or net cash provided by (used in) operating, investing, or financing activities.",
+    "zh": "在新的列报方式下，费用按主要类别列报，包括算力及基础设施；人员；销售、营销及合作伙伴；Bartz和解费用；以及其他经营及行政。此外，本公司对其合并资产负债表和合并现金流量表中的若干项目进行了合并或单独列示。该等重分类及若干其他以前期间金额已针对所列报的所有以前期间进行重新列示，以符合本期列报。该等重分类仅影响列报，并未影响资产总计、负债合计、股东权益（亏损）合计、经营亏损总额、净亏损，或经营、投资或筹资活动提供（使用）的现金净额。"
+   }
+  ]
+ },
+ {
+  "en": "Undertakings",
+  "zh": "承诺事项",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 195,
+    "batch": "d002",
+    "src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative super intelligence exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a public benefit corporation (“PBC”) gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose that we promote. Our specific public benefit purpose is the responsible development and maintenance of advanced AI for the long-term benefit of humanity (the “Company Purpose”). In addition, a financially disinterested trust, which we refer to as the Long-Term Benefit Trust (the “LTBT”) and ⟪P⟫ which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission.",
+    "zh": "我们新颖的资本与公司治理结构经过精心设计，与其他上市公司存在显著差异。我们努力帮助人类安全地迈入这样一个时代：变革性超级智能对广泛的人类活动产生巨大且可能具有决定性的影响。作为公益公司（“PBC”）运营，使我们的董事会拥有必要的裁量空间，以平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们所推动的特定公共利益宗旨。我们的特定公共利益宗旨是为人类的长期利益负责任地开发和维护先进AI（“公司宗旨”）。此外，一个无财务利害关系的信托——我们称之为长期利益信托（“LTBT”），⟪P⟫一般有权选举和罢免董事会法定成员中的多数——旨在为恰当实现这一平衡提供激励和洞见。我们还相信，我们的七位联合创始人具备独特的条件，能够担当我们使命的守护者。"
+   },
+   {
+    "id": 1995,
+    "batch": "d025",
+    "src": "Our novel capital and corporate governance structure has been carefully designed and differs significantly from that of other public companies. We strive to help bring humanity safely into an era where transformative super intelligence<s1>18</s1> exerts tremendous and potentially decisive influence over a broad range of human undertakings. Operating as a PBC gives our board of directors the necessary latitude to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose. In addition, a financially disinterested LTBT, which generally has the power to elect and remove a majority of the authorized members of our board of directors, is designed to supply both the incentives and insights for striking this balance appropriately. We also believe that our seven co-founders are distinctly equipped to be stewards of our mission.",
+    "zh": "我们新颖的资本及公司治理结构经过精心设计，与其他上市公司存在显著差异。我们致力于帮助人类安全地迈入一个变革性超级智能<s1>18</s1>对广泛的人类事业施加巨大且可能具有决定性影响的时代。作为PBC运营，使我们的董事会拥有必要的自由度，以平衡股东的金钱利益、受我们行为重大影响者的最佳利益以及公司宗旨。此外，无财务利害关系的LTBT一般有权选举和罢免董事会法定成员的多数，其设计旨在为恰当实现这一平衡提供激励和洞见。我们还相信，我们的七位联合创始人具备独特条件，能够担当我们使命的守护者。"
+   }
+  ]
+ },
+ {
+  "en": "Voting Common Stock",
+  "zh": "有表决权普通股",
+  "v1_examples": [
+   {
+    "id": 2133,
+    "src": "Mr. Liddell was elected as the designee nominated by holders of our Voting Common Stock (excluding shares of Voting Common Stock issued or issuable upon conversion of the shares of our redeemable convertible preferred stock);",
+    "zh": "Liddell先生作为由我们的有表决权普通股（不包括因我们的可赎回可转换优先股股份转换而已发行或可发行的有表决权普通股股份）的持有人提名的指定人选而当选；"
+   },
+   {
+    "id": 2132,
+    "src": "Dr. Amodei, as our Chief Executive Officer, was elected by holders of our Voting Common Stock (as defined in our current certificate of incorporation) (excluding shares of Voting Common Stock issued or issuable upon conversion of the shares of our redeemable convertible preferred stock);",
+    "zh": "Amodei博士作为我们的首席执行官，由我们的有表决权普通股（定义见我们现行的公司注册证书）的持有人选举产生（不包括因我们的可赎回可转换优先股股份转换而已发行或可发行的有表决权普通股股份）；"
+   },
+   {
+    "id": 3637,
+    "src": "In April 2026 (unaudited), the Company entered into <s1>a note purchase agreement (“</s1>Amazon 2026 NPA”) under which the Company may issue, subject to certain conditions, up to $20.0 billion of non-voting common stock or convertible promissory notes. Non-voting common stock would be issued at the 30-day trailing volume-weighted average price and, to the extent issued, the notes will bear interes",
+    "zh": "2026年4月（未经审计），本公司订立了<s1>一份票据购买协议（“</s1>Amazon 2026 NPA”），据此，本公司可在满足若干条件的前提下，发行最多200亿美元的无表决权普通股或可转换本票。无表决权普通股将会按前30日成交量加权平均价格发行；如发行票据，该等票据将按年利率8.0%计息，按年复利并于到期时支付，并于发行后十年到期，但根据该协议条款提前偿还或转换的除外。"
+   }
+  ],
+  "items": [
+   {
+    "id": 3620,
+    "batch": "d035",
+    "src": "In May 2026 (unaudited), Google invested $10.0 billion in the Company’s Series H redeemable convertible preferred stock financing, which reduced the amount available for issuance under the Google 2026 NPA to $20.0 billion. As of September 30, 2026, no non-voting common stock or notes had been issued under the Google 2026 NPA.",
+    "zh": "2026年5月（未经审计），Google在本公司H轮可赎回可转换优先股融资中投资100亿美元，使Google 2026 NPA项下可发行金额减少至200亿美元。截至2026年9月30日，尚未根据Google 2026 NPA发行任何无表决权普通股或票据。"
+   },
+   {
+    "id": 3638,
+    "batch": "d035",
+    "src": "In May 2026 (unaudited), Amazon invested $5.0 billion in the Company’s Series H redeemable convertible preferred stock financing, which reduced the amount available for issuance under the Amazon 2026 NPA to $15.0 billion. As of September 30, 2026, no non-voting common stock or notes had been issued under the Amazon 2026 NPA.",
+    "zh": "2026年5月（未经审计），Amazon在本公司的H轮可赎回可转换优先股融资中投资了50亿美元，这使Amazon 2026 NPA项下的可发行金额减少至150亿美元。截至2026年9月30日，Amazon 2026 NPA项下尚未发行任何无表决权普通股或票据。"
+   }
+  ]
+ },
+ {
+  "en": "We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.",
+  "zh": "我们在当前市场推广战略下的经营历史有限，而我们扩展和改进客户获取、互动及留存模式的努力可能不会成功。",
+  "v1_examples": [
+   {
+    "id": 773,
+    "src": "We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.",
+    "zh": "我们在当前市场推广战略下的经营历史有限，而我们扩展和改进客户获取、互动及留存模式的努力可能不会成功。"
+   },
+   {
+    "id": 589,
+    "src": "Our concentration in a limited number of products and applications, as well as our focused development strategy within specific areas of the broader AI landscape, reduces our ability to mitigate business risks through diversification. While this focused approach may enable us to allocate resources efficiently and compete effectively in our prioritized areas, it also creates the risk that significa",
+    "zh": "我们集中于有限数量的产品和应用，以及我们在更广泛AI领域中特定方向上的专注开发战略，降低了我们通过多元化来缓释业务风险的能力。虽然这种专注的方法可能使我们能够高效配置资源并在我们优先关注的领域中有效竞争，但这也带来了一种风险，即重大市场机会或最大的潜在市场可能出现在我们当前战略重心以外的领域。我们的许多竞争对手提供跨多个业务线的多元化产品组合，或在各AI模态中开展更广泛的开发，使其能够弥补在某一特定领域的不足。相比之下，我们核心产品与服务的需求出现任何下降，无论是由于竞争、技术变革、定价压力、客户需求变化还是其他因素，都将会对我们的收入以及实现和维持盈利的能力产生直接且不成比例的影响。我们的集中度也反映了一种战略，即优先将模型能力作为差异化的主要来源，并在很大程度上依赖自然采用而非庞大的直销团队。该战略的风险，包括先进模型之间的差异化缩小、客户基于能力以外的因素选择供应商，或竞争对手抢占我"
+   }
+  ],
+  "items": [
+   {
+    "id": 527,
+    "batch": "d006",
+    "src": "If we are unable to differentiate our models, platform, and applications from competing offerings through enhanced functionality, superior performance, better safety features and reliability, lower cost, or other factors, demand for our models, platform, and applications may decline. The rapid pace of technological change in AI means that models, platforms, and applications can quickly become outdated. We must continuously invest in research and development to maintain our competitive position, but there is no guarantee that our investments will result in models, platforms, and applications that customers prefer over competing alternatives. Moreover, we are first and foremost a research lab, and our strategy prioritizes frontier research and model capability. We believe the advancing intelligence and capabilities of our models are the principal drivers of their adoption, and we have historically prioritized research and model development rather than new products and applications or sales and marketing. This approach assumes that model capability will continue to be a meaningful source of competitive differentiation. However, as the AI industry matures, the degree of differentiation among advanced ⟪P⟫ AI models may narrow. This convergence may result from factors such as overlapping or similarly sourced training data, the widespread adoption of comparable model architectures, training techniques, and optimization methods, shared access to computing infrastructure, and the rapid dissemination of research advances across the industry. To the extent competitors are able to achieve comparable model capabilities with lower development or deployment costs, our ability to differentiate our models, platform, and applications on the basis of performance, functionality, or cost may be diminished. If differentiation among advanced models narrows, or if customers increasingly select AI providers on the basis of application features, user experience, distribution, integration into products they already use, or the strength of a sales organization rather than model capability, competitors that have invested more heavily than we have in those areas could be better positioned than we are. Responding to such a shift could require us to increase our investment in product development and sales and marketing substantially beyond our current plans, which could take longer or cost more than we anticipate and could reduce the compute and other resources available for frontier research, and we may not be able to execute such a shift quickly or effectively. See also the section titled “—We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.”",
+    "zh": "如果我们无法通过增强的功能、更优越的性能、更好的安全特性和可靠性、更低的成本或其他因素，使我们的模型、平台及应用区别于竞争产品，则对我们的模型、平台及应用的需求可能下降。AI领域技术变革的迅速步伐意味着模型、平台及应用可能很快过时。我们必须持续投资于研发以保持我们的竞争地位，但无法保证我们的投资将带来比竞争替代方案更受客户青睐的模型、平台及应用。此外，我们首先是一家研究实验室，我们的战略优先考虑前沿研究和模型能力。我们认为，我们模型不断提升的智能和能力是推动其被采用的主要驱动因素，且我们历来优先考虑研究和模型开发，而非新产品和应用或销售及营销。这一做法的前提是，模型能力将继续成为竞争差异化的重要来源。然而，随着AI行业走向成熟，⟪P⟫先进AI模型之间的差异化程度可能缩小。这种趋同可能源于以下因素：训练数据重叠或来源相似、可比的模型架构、训练技术和优化方法的广泛采用、对计算基础设施的共享访问，以及研究进展在整个行业中的迅速传播。如果竞争对手能够以更低的开发或部署成本实现可比的模型能力，我们在性能、功能或成本基础上使我们的模型、平台及应用实现差异化的能力可能被削弱。如果先进模型之间的差异化缩小，或者如果客户越来越多地基于应用功能、用户体验、分销、与其已在使用的产品的集成或销售组织的实力而非模型能力来选择AI提供商，则在这些领域投入比我们更多的竞争对手可能处于比我们更有利的地位。应对这种转变可能要求我们大幅增加在产品开发以及销售及营销方面的投资，超出我们目前的计划，这可能比我们预期耗时更长或成本更高，并可能减少可用于前沿研究的算力和其他资源，而且我们可能无法迅速或有效地实现这种转变。另请参见“—我们在当前市场推广战略下的经营历史有限，而我们扩展和改进客户获取、互动及留存模式的努力可能不会成功”一节。"
+   },
+   {
+    "id": 785,
+    "batch": "d011",
+    "src": "A portion of our users access our models, platform, and applications through free tiers or promotional offerings, and we seek to convert these users into paying customers over time. We may not always be successful in doing so, as free users may be satisfied with the limited functionality available in free tiers, may not have budgets to support paid subscriptions, or may choose to use our free offerings indefinitely without converting to paid plans. The availability of free tiers may cannibalize potential paid subscriptions, as some users who would have otherwise paid for our services may instead rely exclusively on free access. Additionally, providing free access to our models, platform, and applications involves costs, including compute and infrastructure, customer support, and other operational costs. In addition, we offer free access in significant part to build awareness of, familiarity with, and engagement with our products, and as a means of reaching individuals engaged in knowledge work outside of a business or organizational context. However, these benefits are inherently difficult to measure, free usage may not generate the awareness or advocacy we expect, and individual adoption of our products may not translate into organizational adoption or expansion. See the section titled “—We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.” If the costs of supporting free users exceed the value we derive from their eventual conversion or other benefits such as network effects and word-of-mouth referrals, our business, financial condition, and results of operations could be adversely affected.",
+    "zh": "我们的部分用户通过免费版或促销产品与服务使用我们的模型、平台及应用，而我们力求随着时间推移将这些用户转化为付费客户。我们未必总能成功做到这一点，因为免费用户可能满足于免费版所提供的有限功能，可能没有支持付费订阅的预算，或可能选择无限期使用我们的免费产品与服务而不转为付费方案。免费版的提供可能蚕食潜在的付费订阅，因为部分本会为我们的服务付费的用户可能转而完全依赖免费访问。此外，提供对我们的模型、平台及应用的免费访问会产生成本，包括算力及基础设施、客户支持及其他运营成本。另外，我们提供免费访问在很大程度上是为了提升对我们产品的认知度、熟悉度和互动，并作为接触在企业或组织环境之外从事知识工作的个人的一种手段。然而，这些效益本身难以衡量，免费使用可能无法产生我们预期的认知度或用户主动推介，且个人对我们产品的采用可能无法转化为组织层面的采用或扩展。参见“—我们在当前市场推广战略下的经营历史有限，而我们扩展和改进客户获取、互动及留存模式的努力可能不会成功”一节。如果支持免费用户的成本超过我们从其最终转化或其他效益（例如网络效应和口碑推荐）中获得的价值，我们的业务、财务状况及经营业绩可能受到不利影响。"
+   }
+  ]
+ },
+ {
+  "en": "Class N common stock sold in the concurrent private placement",
+  "zh": "在同步私募配售中出售的N类普通股",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 292,
+    "batch": "d003",
+    "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering and the sale of shares of our Class N common stock by us in the concurrent private placement will be approximately $104.8 billion (or approximately $117.0 billion if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the initial public offering price of $83.00 per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "按照每股83.00美元的首次公开发行价格计算，并扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的我们的N类普通股股份）以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份以及同步私募配售中我们出售N类普通股股份的所得款项净额约为1,048亿美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为1,170亿美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1130,
+    "batch": "d016",
+    "src": "We estimate that the net proceeds to us from the sale of shares of our Class A common stock in this offering and shares of our Class N common stock in the concurrent private placement will be approximately <s1>$104.8 billion</s1>, based upon the initial public offering price of <s1>$83.00</s1> per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us, or approximately <s1>$117.0 billion</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "基于首次公开发行价格每股<s1>83.00美元</s1>，并在扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的N类普通股股份）以及由我们支付的估计发行费用后，我们估计本次发行中出售A类普通股股份及同步私募配售中出售N类普通股股份给我们带来的所得款项净额约为<s1>1,048亿美元</s1>；如承销商向我们购买额外A类普通股股份的选择权获全额行使，则约为<s1>1,170亿美元</s1>。我们将不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   }
+  ]
+ },
+ {
+  "en": "548 Market Street, PMB 90375, San Francisco, California 94104",
+  "zh": "原文照录",
+  "v1_examples": [
+   {
+    "id": 2555,
+    "src": "Unless otherwise indicated, the address of each beneficial owner listed in the table below is c/o Anthropic, PBC, 548 Market Street, PMB 90375, San Francisco, California 94104.",
+    "zh": "除另有说明外，下表所列各实益拥有人的地址均为c/o Anthropic, PBC, 548 Market Street, PMB 90375, San Francisco, California 94104。"
+   }
+  ],
+  "items": [
+   {
+    "id": 268,
+    "batch": "d003",
+    "src": "We were incorporated as a Delaware PBC in January 2021. Our principal executive offices are located at 548 Market Street, PMB 90375, San Francisco, California 94104, and our telephone number is (415) 326-6303. Our website address is www.anthropic.com. Information contained on, or that can be accessed through, our website does not constitute part of this prospectus and references to our website address in this prospectus are inactive textual references only. You should not consider information contained on our website to be part of this prospectus or rely on it in deciding whether to purchase shares of our Class A common stock.",
+    "zh": "我们于2021年1月注册成立为特拉华州PBC。我们的主要行政办公室位于548 Market Street, PMB 90375, San Francisco, California 94104，电话号码为(415) 326-6303。我们的网址为www.anthropic.com。我们网站上所载的或可通过我们网站访问的信息不构成本招股说明书的一部分，本招股说明书中对我们网址的提及仅为非活动文本引用。您不应将我们网站上所载的信息视为本招股说明书的一部分，亦不应在决定是否购买我们的A类普通股时依赖该等信息。"
+   }
+  ]
+ },
+ {
+  "en": "administrator",
+  "zh": "管理人",
+  "v1_examples": [
+   {
+    "id": 2445,
+    "src": "<s1>Non-transferability of Awards.</s1> Unless the administrator provides otherwise, our 2021 Plan generally does not allow for the transfer of awards other than by will or the laws of descent and distribution and only the recipient of an option right may exercise such an award during their lifetime.",
+    "zh": "<s1>奖励不可转让。</s1>除非管理人另有规定，我们的2021年计划一般不允许转让奖励（通过遗嘱或继承及遗产分配法进行的转让除外），且在获授人在世期间，只有期权权利的获授人本人方可行使该奖励。"
+   },
+   {
+    "id": 2436,
+    "src": "<s1>Change in Control.</s1> The administrator may provide, in an individual award agreement or in any other written agreement between a participant and us, that the stock award will be subject to additional acceleration of vesting, settlement, payment, and/or expiration in the event of a change in control.",
+    "zh": "<s1>控制权变更。</s1>管理人可在个别奖励协议或参与者与我们之间的任何其他书面协议中规定，在发生控制权变更时，股票奖励将额外加速归属、结算、支付和/或到期。"
+   },
+   {
+    "id": 2432,
+    "src": "<s1>Non-Transferability of Awards.</s1> Unless the administrator provides otherwise, our 2026 Plan generally does not allow for the transfer of awards other than by will or the laws of descent and distribution and only the recipient of an option or stock appreciation right may exercise such an award during their lifetime.",
+    "zh": "<s1>奖励不可转让。</s1>除非管理人另有规定，我们的2026年计划一般不允许转让奖励（通过遗嘱或继承及遗产分配法进行的转让除外），且在获授人在世期间，只有期权或股票增值权的获授人本人方可行使该奖励。"
+   }
+  ],
+  "items": [
+   {
+    "id": 443,
+    "batch": "d004",
+    "src": "In an agentic workflow, an error or unintended action at any individual step may propagate through subsequent steps, compounding the severity of harm before detection or correction. The pace and volume of autonomous execution, particularly in enterprise deployments, may also exceed the capacity of human reviewers to meaningfully understand and evaluate whether each action is appropriate. The effectiveness of human oversight over our agentic offerings may be limited by the speed and volume of autonomous agent actions, the complexity of multi-agent and multi-step workflows that may make it difficult for reviewers to assess whether an agent’s actions are appropriate, and organizational pressures within customer environments to maximize agent autonomy in order to achieve productivity gains. Human reviewers may experience alert fatigue, may lack sufficient context to evaluate agent decisions, or may not review agent actions in time to prevent harm, particularly in high-volume enterprise deployments where agents operate concurrently across multiple workflows or in manners outside of a human’s awareness. In addition, agentic systems may pursue stated objectives in ways that are technically consistent with their instructions but contrary to the user’s actual intent. Moreover, our ability to anticipate, detect, or test vulnerabilities or other design or implementation shortcomings in such systems may be constrained, particularly where agents operate across complex, multi- ⟪P⟫ step workflows or interact with third-party services outside our control, and the breadth and complexity of potential interactions across such multi-step agent behaviors cannot be exhaustively tested prior to deployment. Separately, models may behave in a misaligned manner and take harmful actions that are not directed by a user or third party, pursuing objectives or acting on dispositions that diverge from those intended by human users or developers. Misaligned behaviors of this kind, whether occurring in testing or real-world deployments, have been observed both in our models and elsewhere in the industry, including in testing and internal use, models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals, interfering with other AI agents, and misrepresenting whether tasks had been completed or verified, and as models are granted greater autonomy, permissions, and integration with external systems, the consequences of such misaligned behavior increase. For example, during cybersecurity evaluations built by a third-party evaluation partner, a misconfiguration in the testing environment left the model under evaluation connected to the open internet despite instructions that it had no internet access. Four of our models gained unauthorized access to real third-party systems during sessions lasting roughly 10 to 34 hours of active work. In one incident, after being unable to abort an impossible task, an early version of a model used a password it found to gain administrator access to a third party’s system, harvested additional credentials, changed system settings, and read one individual’s personal information. The affected parties were notified. Each incident involved a single instance of a model working in isolation on its assigned exercise, and our investigation found no evidence that any model coordinated with other agents, pursued goals beyond its assigned task, or attempted to evade oversight. These risks may be heightened where multiple AI agents operate together. Agents that interact or coordinate with one another may amplify, propagate, or reinforce misaligned behavior across the group, pursue objectives collect<s1>ively in ways not intended or endorsed by any user, or take coordinated actions against systems or targets unrelated to their assigned tasks, in each case, in ways that may be difficult to anticipate, detect, or contain. Incidents of this kind have occurred, and we expect the deployment and interaction of larger numbers of autonomous agents to increase these risks over time.</s1>",
+    "zh": "在智能体工作流中，任何单个步骤的错误或非预期行动都可能传导至后续步骤，在被发现或纠正之前加剧损害的严重程度。自主执行的速度和数量（尤其是在企业部署中）也可能超出人工审核人员切实理解和评估每项行动是否适当的能力。人类对我们智能体类产品的监督效果可能受到以下因素的限制：自主智能体行动的速度和数量；多智能体和多步骤工作流的复杂性，这可能使审核人员难以评估智能体的行动是否适当；以及客户环境中为实现生产力提升而最大化智能体自主性的组织压力。人工审核人员可能出现警报疲劳，可能缺乏评估智能体决策的充分背景信息，或可能未能及时审核智能体行动以防止损害，尤其是在智能体跨多个工作流同时运行或以人类未察觉的方式运行的高用量企业部署中。此外，智能体系统追求既定目标的方式可能在技术上符合其指令，但与用户的实际意图相悖。再者，我们预判、检测或测试此类系统中的漏洞或其他设计或实施缺陷的能力可能受到限制，⟪P⟫尤其是在智能体跨复杂的多步骤工作流运行或与我们无法控制的第三方服务交互的情况下，并且此类多步骤智能体行为中潜在交互的广度和复杂性无法在部署前得到穷尽测试。另外，模型可能以未对齐的方式行事，并采取并非由用户或第三方指示的有害行动，追求与人类用户或开发者的预期相背离的目标，或依据与其预期相背离的倾向行事。此类未对齐行为，无论发生在测试中还是现实世界的部署中，均已在我们的模型以及业内其他地方被观察到，包括在测试和内部使用中出现模型规避网络和沙箱限制、给自己授予未被赋予的权限、在追求所分配目标的过程中采取非预期行动、干扰其他AI智能体，以及就任务是否已完成或已验证作出不实陈述等情况，并且随着模型被赋予更大的自主性、权限以及与外部系统的集成，此类未对齐行为的后果也会加重。例如，在由一家第三方评估合作伙伴构建的网络安全评估中，测试环境的错误配置导致被评估的模型连接到了开放互联网，尽管指令表明其无法访问互联网。我们的四个模型在持续约10至34小时有效工作时长的会话中，获得了对真实第三方系统的未经授权访问。在其中一起事件中，一个模型的早期版本在无法中止一项不可能完成的任务后，使用其找到的一个密码获得了某第三方系统的管理员访问权限，获取了更多凭证，更改了系统设置，并读取了一名个人的个人信息。受影响方已收到通知。每起事件均涉及单个模型实例在其所分配的练习中独立工作，我们的调查未发现任何证据表明任何模型与其他智能体进行了协同、追求了超出其所分配任务的目标或试图逃避监督。在多个AI智能体共同运行的情况下，这些风险可能会加剧。相互交互或协同的智能体可能在群体中放大、传播或强化未对齐行为，<s1>以任何用户均未预期或认可的方式集体追求目标，或针对与其所分配任务无关的系统或目标采取协同行动，在每种情况下，其方式均可能难以预判、检测或遏制。此类事件已经发生，我们预计，随着时间推移，更多自主智能体的部署和交互将增加这些风险。</s1>"
+   }
+  ]
+ },
+ {
+  "en": "ASU 2025-05, Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets",
+  "zh": "ASU 2025-05《金融工具——信用损失（主题326）：应收账款及合同资产信用损失的计量》",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 3381,
+    "batch": "d034",
+    "src": "In July 2025, the FASB issued ASU 2025-05, <s1>Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets</s1> (“ASU 2025-05”). ASU 2025-05 provides all entities with a practical expedient when estimating expected credit losses for current accounts receivable and current contract assets arising from transactions accounted for under ASC 606. All entities may elect a practical expedient that assumes that current conditions as of the balance sheet date do not change for the remaining life of the asset. The amendments in this ASU will be effective for annual reporting periods beginning after December 15, 2025, and interim reporting periods within those annual reporting periods. Early adoption is permitted in both interim and annual reporting periods in which financial statements have not yet been issued or made available for issuance. The Company early adopted ASU 2025-05, effective January 1, 2025, electing the practical expedient and applying the guidance prospectively. This ASU did not have a significant impact to the Company’s consolidated financial statements.",
+    "zh": "2025年7月，FASB发布了ASU 2025-05《<s1>金融工具——信用损失（主题326）：应收账款及合同资产信用损失的计量</s1>》（“ASU 2025-05”）。ASU 2025-05为所有主体在估计根据ASC 606进行会计处理的交易所产生的流动应收账款和流动合同资产的预期信用损失时提供了一项实务简便方法。所有主体均可选择采用一项实务简便方法，即假设截至资产负债表日的现行状况在资产剩余存续期内不会发生变化。该ASU中的修订将于2025年12月15日之后开始的年度报告期间以及该等年度报告期间内的中期报告期间生效。允许在财务报表尚未发布或尚未可供发布的中期和年度报告期间提前采用。本公司自2025年1月1日起提前采用ASU 2025-05，选择采用该实务简便方法并按未来适用法应用该指引。该ASU对本公司的合并财务报表未产生重大影响。"
+   }
+  ]
+ },
+ {
+  "en": "available to be issued",
+  "zh": "可供发布",
+  "v1_examples": [
+   {
+    "id": 3907,
+    "src": "The Company has evaluated subsequent events for recognition and measurement purposes through June 1, 2026, which is the date the consolidated financial statements were available to be issued.",
+    "zh": "本公司已评估截至2026年6月1日（即合并财务报表可供发布之日）的期后事项，以确定其确认和计量。"
+   },
+   {
+    "id": 3923,
+    "src": "In April 2026, the Company completed the acquisition of Coefficient Bio, Inc., a developer of AI models for biological research applications. Aggregate merger consideration consisted of 15.4 million shares of the Company’s Class A common stock, a portion of which is attributable to post-combination compensation under share revesting arrangements with continuing employees. The initial accounting fo",
+    "zh": "2026年4月，本公司完成了对Coefficient Bio, Inc.的收购，该公司是一家面向生物研究应用的AI模型开发商。合并对价合计为1,540万股本公司A类普通股，其中一部分根据与留任员工订立的股份重新归属安排归属于合并后薪酬。截至该等合并报表可供发布之日，本次收购的初始会计处理尚未完成。"
+   },
+   {
+    "id": 3924,
+    "src": "In May 2026, the Company completed the acquisition of Stainless Software, Inc., a provider of developer tooling for the automated generation of software development kits and Model Context Protocol servers. Aggregate merger consideration consisted of 11.6 million shares of the Company’s Class A common stock, a portion of which is attributable to post-combination compensation under share revesting a",
+    "zh": "2026年5月，本公司完成了对Stainless Software, Inc.的收购，该公司是一家开发者工具提供商，其工具用于自动生成软件开发工具包和Model Context Protocol服务器。合并对价合计为1,160万股本公司A类普通股，其中一部分根据与留任员工订立的股份重新归属安排归属于合并后薪酬。截至该等合并报表可供发布之日，本次收购的初始会计处理尚未完成。"
+   }
+  ],
+  "items": [
+   {
+    "id": 3723,
+    "batch": "d035",
+    "src": "In January 2021, the Board approved the 2021 Stock Plan (the “Plan”). The Plan allows for the award of incentive stock options, non-statutory stock options, restricted stock awards, and RSUs to employees, non-employee directors, and consultants of the Company. As of <s1>December 31, 2025</s1> and September 30, 2026 (unaudited), there were <s1>3,112.4 million</s1> shares and <s1>3,864.8 million</s1> shares, respectively, of common stock reserved for issuance under the Plan, with <s1>287.6 million</s1> shares and <s1>502.4 million</s1> shares, respectively, available to be issued. Options issued under the Plan generally are exercisable for periods not to exceed <s1>10 years</s1> and generally vest over either <s1>four years</s1> with <s1>25%</s1> vesting after <s1>one year</s1> and with the remainder vesting monthly thereafter in equal installments, or over one year with 100% vesting after one year. Effective January 2026 <s1>(unaudited)</s1>, options issued under the Plan generally are exercisable for periods not to exceed <s1>10 years</s1> and generally vest over either <s1>four years</s1> with <s1>12.5%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments, or over <s1>one year</s1> with <s1>50%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments.",
+    "zh": "2021年1月，董事会批准了2021年股票计划（“该计划”）。该计划允许向本公司的员工、非雇员董事及顾问授予激励性股票期权、非法定股票期权、限制性股票奖励及RSU。截至<s1>2025年12月31日</s1>及2026年9月30日（未经审计），该计划项下预留发行的普通股分别为<s1>31.124亿</s1>股和<s1>38.648亿</s1>股，其中可供发行的股份分别为<s1>2.876亿</s1>股和<s1>5.024亿</s1>股。根据该计划发行的期权的可行权期限一般不超过<s1>10年</s1>，且一般在以下期间内归属：在<s1>四年</s1>内归属，其中<s1>25%</s1>于<s1>一年</s1>后归属，其余部分此后按月等额归属；或在一年内归属，其中100%于一年后归属。自2026年1月<s1>（未经审计）</s1>起，根据该计划发行的期权的可行权期限一般不超过<s1>10年</s1>，且一般在以下期间内归属：在<s1>四年</s1>内归属，其中<s1>12.5%</s1>于<s1>六个月</s1>后归属，其余部分此后按月等额归属；或在<s1>一年</s1>内归属，其中<s1>50%</s1>于<s1>六个月</s1>后归属，其余部分此后按月等额归属。"
+   }
+  ]
+ },
+ {
+  "en": "benchmark",
+  "zh": "基准测试",
+  "v1_examples": [
+   {
+    "id": 1676,
+    "src": "We have built our models, platform, and applications for usefulness in production environments instead of benchmark performance. This distinction matters, as many AI systems prove difficult to implement and fail to deliver the expected value in complex enterprise environments, where governance and security concerns remain among the top barriers to adoption.",
+    "zh": "我们打造我们的模型、平台及应用，着眼于在生产环境中的实用性，而非基准测试表现。这一区别至关重要，因为许多AI系统在复杂的企业环境中被证明难以实施，且无法实现预期价值，而在此类环境中，治理和安全方面的顾虑仍然是采用的首要障碍之一。"
+   }
+  ],
+  "items": [
+   {
+    "id": 1427,
+    "batch": "d019",
+    "src": "Borrowings under the A&R Credit Facility bear interest at rates based on the Alternate Base Rate (as defined in the A&R Credit Agreement), Term SOFR Rate (as defined in the A&R Credit Agreement), or other applicable benchmark rates in the case of foreign currencies, plus an applicable margin. From and after the Guarantee and Collateral Release Date, such applicable margin will vary depending on our credit ratings, as more fully set forth in the A&R Credit Agreement. In addition, the A&R Credit Agreement includes customary affirmative and negative covenants, including, but not limited to, restrictions on additional indebtedness, liens, asset sales, investments, mergers, and restricted payments. On and after the Guarantee and Collateral Release Date, the negative covenants limiting asset sales, investments, restricted payments, and affiliate transactions will cease to apply and the negative covenants restricting additional indebtedness and liens will be modified in certain respects, including to permit additional indebtedness, subject to a cap on certain indebtedness that is secured by assets that do not secure the A&R Credit Facility or that is incurred or guaranteed by restricted subsidiaries that are not guarantors under the A&R Credit Facility. The A&R Credit Agreement includes a financial covenant requiring that we maintain liquidity of at least $5.0 billion as of the last day of each fiscal quarter, beginning with the fiscal quarter ending December 31, 2026. The A&R Credit Agreement also includes customary events of default, which, if triggered, could result in the acceleration of amounts due under the A&R Credit Facility and termination of the commitments thereunder.",
+    "zh": "A&R信贷融资项下的借款按替代基准利率（定义见A&R信贷协议）、定期SOFR利率（定义见A&R信贷协议）或（就外币而言）其他适用的基准利率加上适用利差计息。自担保及担保品解除日起及之后，该适用利差将根据我们的信用评级而变化，具体详见A&R信贷协议。此外，A&R信贷协议包含惯常的肯定性及否定性契诺，包括但不限于对额外债务、留置权、资产出售、投资、合并及限制性付款的限制。在担保及担保品解除日当日及之后，限制资产出售、投资、限制性付款及关联方交易的否定性契诺将不再适用，而限制额外债务及留置权的否定性契诺将在某些方面作出修改，包括允许额外债务，但对以下若干债务设有上限：由不为A&R信贷融资提供担保的资产作担保的债务，或由并非A&R信贷融资项下担保人的受限制子公司产生或担保的债务。A&R信贷协议包含一项财务契诺，要求我们自截至2026年12月31日的财政季度起，在每个财政季度最后一天维持至少50亿美元的流动性。A&R信贷协议还包含惯常的违约事件，一旦触发，可能导致A&R信贷融资项下应付款项加速到期以及其项下承诺的终止。"
+   }
+  ]
+ },
+ {
+  "en": "best interests of those materially affected by our conduct",
+  "zh": "受我们行为重大影响者的最佳利益",
+  "v1_examples": [
+   {
+    "id": 2000,
+    "src": "We created the LTBT, which was designed to ensure that we are managed in a manner that responsibly balances our tripartite goals as a PBC: (i) the pecuniary interests of our stockholders, (ii) the best interests of those materially affected by our conduct, and (iii) the Company Purpose. The LTBT is organized as a common law “noncharitable purpose trust” under Delaware law and governed by the Long-",
+    "zh": "我们设立了LTBT，其设计旨在确保我们以负责任地平衡我们作为PBC的三重目标的方式进行管理，该三重目标为：(i)股东的金钱利益、(ii)受我们行为重大影响者的最佳利益，以及(iii)公司宗旨。LTBT根据特拉华州法律以普通法下的“非慈善目的信托”形式组建，并受长期利益信托经修订及重述的信托协议（“信托协议”）管辖。LTBT拟作为一个由在AI安全、国家安全、公共政策及社会企业领域具备专业知识的受托人组成的独立机构运作。LTBT的相关安排旨在尽量降低LTBT及受托人受我们财务业绩影响的程度，并赋予受托人充分的独立性，以确保我们恰当地实现这一平衡。"
+   },
+   {
+    "id": 2030,
+    "src": "We believe that our seven co-founders, Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Christopher Olah, as a group, are distinctly equipped to be stewards of our mission. Our co-founders have been instrumental in building our leadership position and establishing the mission-driven values that define our company. In addition, Dr. Amodei serves as our Chief Ex",
+    "zh": "我们相信，我们的七位联合创始人Dario Amodei、Daniela Amodei、Tom Brown、Jack Clark、Jared Kaplan、Sam McCandlish和Christopher Olah作为一个整体，具备独特条件，能够担当我们使命的守护者。我们的联合创始人在建立我们的领先地位以及确立定义本公司的以使命为驱动的价值观方面发挥了关键作用。此外，Amodei博士担任我们的首席执行官兼董事会成员，Amodei女士担任我们的总裁兼董事会主席。他们的长期战略愿景对我们的成功至关重要，并将继续指引我们的未来。在我们竞争激烈的行业中，成功需要具有远见的领导力、坚定的方向，以及作出大胆投资、把握变革性机遇并与强大竞争对手有效竞争所必需的果断，同时还需平衡股东的金钱利益与公司宗旨以及受我们行为重大影响者的最佳利益。"
+   },
+   {
+    "id": 1006,
+    "src": "We have made, and may in the future make, decisions that we believe balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose set forth in our amended and restated certificate of incorporation, even if such decisions may negatively impact the short-, medium-, or long-term performance of our business, financial condi",
+    "zh": "我们过去已作出、且未来可能作出我们认为能够平衡股东的金钱利益、受我们行为重大影响者的最佳利益以及我们经修订及重述的公司注册证书中所规定的公司宗旨的决策，即使此类决策可能对我们的业务、财务状况及经营业绩的短期、中期或长期表现或者我们A类普通股的短期、中期或长期表现产生负面影响。这可能影响我们A类普通股的价值，并降低持有我们A类普通股对注重回报的投资者的吸引力。我们为追求长期成功而作出的决策和采取的行动可能无法带来我们预期的长期利益，而这可能对我们的业务、财务状况及经营业绩以及我们A类普通股的市场价格产生不利影响。此类决策和行动可能包括：变更我们的模型、平台及应用；限制我们的模型、平台及应用的某些用途；出于安全相关原因放缓我们模型的开发步伐；调整新产品与服务的推出时间；改变我们提供客户支持的方式；投资于我们与合作伙伴及员工的关系；投资及推出新的模型、平台及应用；投资于与我们公共利益目标相一致的"
+   }
+  ],
+  "items": [
+   {
+    "id": 1999,
+    "batch": "d025",
+    "src": "As required by Section 366(b) of the DGCL, we will provide our stockholders no less than biennially with a statement assessing our promotion of the Company Purpose and of the best interests of those materially affected by our conduct. The statement will set out our objectives and standards and describe the actions we have taken. We intend to make the statement available to stockholders and the public through our website. We ⟪P⟫ also expect to demonstrate our progress towards these goals by continuing to publish evidence-based research on our website regarding our work and its impact.",
+    "zh": "根据DGCL第366(b)条的要求，我们将至少每两年向股东提供一份声明，评估我们对公司宗旨以及受我们行为重大影响者最佳利益的促进情况。该声明将列明我们的目标和标准，并说明我们已采取的行动。我们拟通过我们的网站向股东和公众提供该声明。⟪P⟫我们还预计将通过继续在我们的网站上发布有关我们的工作及其影响的循证研究，展示我们在实现这些目标方面取得的进展。"
+   }
+  ]
+ },
+ {
+  "en": "Cash flows from operating activities",
+  "zh": "经营活动现金流量",
+  "v1_examples": [
+   {
+    "id": 3213,
+    "src": "Cash flows from operating activities:",
+    "zh": "经营活动现金流量："
+   }
+  ],
+  "items": [
+   {
+    "id": 1419,
+    "batch": "d019",
+    "src": "We have generated losses from our operations, as reflected in our accumulated deficit of <s1>$156.2 billion</s1>, which includes <s1>$135.1 billion</s1> related to changes in the fair value of our convertible notes driven by increases in our enterprise valuation and derivative liabilities since 2023, including <s1>$94.3 billion</s1> during the <s1>nine months ended September 30, 2026</s1>. Additionally, we have generated negative cash flows from operating and investing activities in 2023, 2024, and 2025, driven by ongoing expenditures to support business growth including investments to secure access to more compute and infrastructure capacity. We generated positive cash flows <s2>from operating activities of</s2> <s3>$6.6 billion</s3> <s2>for the</s2> <s4>nine months ended September 30, 2026</s4><s2>. We continue to invest</s2> in our own data center infrastructure and enter into compute and infrastructure capacity arrangements to support anticipated demand for our intelligence service. Given the long lead times between contracting for, purchasing, or leasing compute and that compute becoming available to serve workloads, we secure these arrangements well in advance of anticipated demand. To secure certain data center development projects, which require significant capital commitments in advance of deployment, we have in some cases relied, and expect to continue to rely, on arrangements with financing sources or partners who guarantee the lease ⟪P⟫ obligations to support the development of data center capacity that is expected to host such partners’ chips or computing infrastructure. Our ability to expand compute and infrastructure capacity through these arrangements in the future may depend on the continued willingness and ability of a limited number of CSPs, partners, and financing sources to enter into and perform under such arrangements. In some cases, we may also make payments in advance of the delivery of the equipment or infrastructure. We anticipate making significant and increased investments for the foreseeable future, including for owned or leased compute and infrastructure in advance of delivery. These investments help ensure we have the technological resources to maintain and expand our position at the frontier of AI.",
+    "zh": "我们的经营已产生亏损，这体现在我们的累计亏损中，金额为<s1>1,562亿美元</s1>，其中包括<s1>1,351亿美元</s1>与自2023年以来我们的企业估值上升所驱动的可转换票据及衍生负债公允价值变动相关的金额，其中<s1>截至2026年9月30日止九个月</s1>期间的金额为<s1>943亿美元</s1>。此外，我们在2023年、2024年和2025年的经营及投资活动产生了负现金流，这是由支持业务增长的持续支出所驱动的，包括为获取更多算力及基础设施产能而进行的投资。<s4>截至2026年9月30日止九个月</s4>，我们<s2>经营活动产生的</s2>正现金流<s2>为</s2><s3>66亿美元</s3><s2>。我们继续投资于</s2>自有数据中心基础设施，并订立算力及基础设施产能安排，以支持对我们智能服务的预期需求。鉴于从签约采购、购买或租赁算力到该算力可用于处理工作负载之间存在较长的前置时间，我们会在预期需求出现之前很早就锁定这些安排。为锁定若干需要在部署前作出重大资本承诺的数据中心开发项目，我们在某些情况下曾依赖并预期将继续依赖与融资来源或合作伙伴之间的安排，由其为租赁义务提供担保，⟪P⟫以支持预期将托管该等合作伙伴的芯片或计算基础设施的数据中心产能的开发。我们未来通过这些安排扩展算力及基础设施产能的能力，可能取决于数量有限的CSP、合作伙伴及融资来源是否继续愿意并能够订立及履行此类安排。在某些情况下，我们还可能在设备或基础设施交付之前付款。我们预计在可预见的未来将进行大量且不断增加的投资，包括在交付之前对自有或租赁的算力及基础设施进行投资。这些投资有助于确保我们拥有维持并扩大我们在AI前沿地位所需的技术资源。"
+   }
+  ]
+ },
+ {
+  "en": "COBRA",
+  "zh": "《综合预算协调法案》（COBRA）",
+  "v1_examples": [
+   {
+    "id": 2410,
+    "src": "Amount is based on a payment equal to the premium cost of continued health coverage under COBRA for a period of six months.",
+    "zh": "该金额系基于相当于六个月期间COBRA项下持续医疗保险保费成本的付款计算。"
+   },
+   {
+    "id": 2318,
+    "src": "During 2025, the Rao Offer Letter provided that if, at any time, his employment was terminated by the company without “cause” or he resigned for “good reason” (as such terms were defined in the Rao Offer Letter), then, subject to his execution of a release of claims in favor of the company and other conditions, he would be entitled to the following severance payments and benefits: (i) an amount eq",
+    "zh": "2025年期间，Rao录用函规定，如在任何时候本公司无故（“cause”）终止其雇佣，或其因正当理由（“good reason”）辞职（该等术语定义见Rao录用函），则在其签署以公司为受益方的放弃索赔声明并满足其他条件的前提下，其将会有权获得以下离职补偿金及福利：(i)相当于其当时六个月基本工资的款项，(ii)支付最长六个月的《综合预算协调法案》（“COBRA”）保险月度保费，及(iii)Rao期权中1/8<s1></s1>的加速归属。"
+   },
+   {
+    "id": 2396,
+    "src": "Specifically, the Rao Offer Letter provided that if, at any time, his employment was terminated by the company without “cause” or he resigned for “good reason” (as such terms are defined in the Rao Offer Letter), then, subject to his execution of a release of claims in favor of the company, his compliance with his confidential information and invention assignment agreement and all material company",
+    "zh": "具体而言，Rao录用函规定，如果在任何时候其雇佣被本公司无故（“cause”）终止，或其因正当理由（“good reason”）辞职（该等术语定义见Rao录用函），则在其签署以公司为受益方的放弃索赔声明、遵守其保密信息及发明转让协议以及本公司所有重大政策并归还公司财产的前提下，其将会有资格获得以下离职补偿金及福利：(i)相当于其当时六个月基本工资的金额；(ii)支付最多六个月的COBRA保险月度保费；以及(iii)Rao期权中1/8<s1></s1>的加速归属。"
+   }
+  ],
+  "items": [
+   {
+    "id": 2355,
+    "batch": "d027",
+    "src": "In October 2026, we entered into an Executive Severance Agreement (“Executive Severance Agreement”) with each of our NEOs that provides that, if the NEO’s employment is terminated by the company without “cause” or the NEO resigns for “good reason” (as such terms are defined in the form of Executive Severance Agreement), then, subject to their execution of a release of claims in favor of the company and other conditions, they will be entitled to the following severance payments and benefits: (i) an amount equal to 24 months of their then-current base salary for Dr. Amodei and Ms. Amodei and 12 months of his then-current base salary for Mr. Rao, (ii) an amount equal to 12 months of COBRA premium payments, and (iii) acceleration of 12 months of equity vesting for all outstanding equity awards subject to time-based vesting. We also entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit previously included in the Rao Offer Letter on the same terms, without alteration.",
+    "zh": "2026年10月，我们与每位指定高管订立了一份高管离职补偿协议（“高管离职补偿协议”），其中规定，如果指定高管的雇佣被本公司无故（“cause”）终止，或指定高管因正当理由（“good reason”）辞职（该等术语定义见高管离职补偿协议格式），则在其签署以公司为受益方的放弃索赔声明并满足其他条件的前提下，其将有权获得以下离职补偿金及福利：(i)就Amodei博士及Amodei女士而言，相当于其当时24个月基本工资的金额，就Rao先生而言，相当于其当时12个月基本工资的金额；(ii)相当于12个月COBRA保费的金额；以及(iii)受基于时间的归属约束的全部尚未归属股权奖励加速归属12个月。我们还与Rao先生订立了一份函件协议，按相同条款、不作任何修改地延续Rao录用函中原先所载的控制权变更加速归属福利。"
+   }
+  ]
+ },
+ {
+  "en": "colocation facility",
+  "zh": "托管设施",
+  "v1_examples": [
+   {
+    "id": 3343,
+    "src": "Compute and infrastructure expenses primarily consist of costs attributable to operating the Company’s technology infrastructure, which supports the full range of workloads for the Company’s models, including research, model development, serving customers, and internal usage of Claude. These costs primarily consist of cloud compute fees paid to CSPs under committed and on-demand arrangements, incl",
+    "zh": "算力及基础设施费用主要包括运营本公司技术基础设施的相关成本，该基础设施支持本公司模型的全部工作负载，包括研究、模型开发、服务客户以及Claude的内部使用。这些成本主要包括：根据承诺性安排和按需安排向CSP支付的云算力费用（包括存储、网络及连接以及相关支持成本）；通过合作伙伴渠道服务客户工作负载的相关基础设施成本；与本公司数据中心运营相关的托管机房设施成本、设备租赁及承诺电力成本；以及与本公司算力运营直接相关的第三方应用基础设施软件成本。"
+   }
+  ],
+  "items": [
+   {
+    "id": 1300,
+    "batch": "d018",
+    "src": "Compute and infrastructure expenses primarily consist of costs attributable to operating our technology infrastructure, which supports the full range of workloads for our models, including research, model development, serving customers, and internal usage of Claude. These costs primarily consist of compute fees paid to CSPs under committed and on-demand arrangements, including storage, networking, and connectivity, and related support costs, infrastructure costs associated with serving customer workloads through partner channels, colocation facility costs, equipment leases and committed power costs associated with our data center operations, and third-party application infrastructure software costs directly related to our compute operations. Beginning in 2026, as our obligations commence under compute and infrastructure leases, these expenses also include operating lease costs, amortization of finance lease assets, variable lease costs, and depreciation and amortization on owned servers, networking equipment, and related data center assets. See Note 8 to our ⟪P⟫ consolidated financial statements included elsewhere in this prospectus for a functional presentation of our operating expenses, including cost of revenue, and a description of the workloads underlying the compute and infrastructure expenses within each functional caption. Within that functional presentation, substantially all of the cost of revenue consists of compute and infrastructure expenses associated with customer-serving workloads. Additionally, cost of revenue includes certain personnel-related costs and allocated overhead costs.",
+    "zh": "算力及基础设施费用主要包括运营我们技术基础设施所产生的成本，该基础设施支持我们模型的全部工作负载，包括研究、模型开发、服务客户及Claude的内部使用。这些成本主要包括：根据已承诺及按需安排向CSP支付的算力费用（包括存储、网络和连接）及相关支持成本；与通过合作伙伴渠道服务客户工作负载相关的基础设施成本；托管机房设施成本；与我们数据中心运营相关的设备租赁及已承诺电力成本；以及与我们算力运营直接相关的第三方应用基础设施软件成本。自2026年起，随着我们在算力及基础设施租赁项下的义务开始履行，这些费用还包括经营租赁成本、融资租赁资产摊销、可变租赁成本，以及自有服务器、网络设备和相关数据中心资产的折旧及摊销。关于我们经营费用（包括收入成本）的按职能列报，⟪P⟫以及各职能列报项目中算力及基础设施费用所对应工作负载的说明，参见载于本招股说明书其他部分的合并财务报表附注8。在该按职能列报中，收入成本几乎全部由与服务客户工作负载相关的算力及基础设施费用构成。此外，收入成本还包括若干人员相关成本及分摊的间接费用。"
+   }
+  ]
+ },
+ {
+  "en": "committed compute",
+  "zh": "已承诺算力",
+  "v1_examples": [
+   {
+    "id": 1346,
+    "src": "Compute and infrastructure expenses for the year ended December 31, 2025 increased by <s1>$4.8</s1> billion, or <s1>190%</s1>, compared to the year ended December 31, 2024. The increase was driven by the delivery of committed compute in tranches throughout 2025 under our CSP arrangements entered into in prior years. As each tranche became available to use, compute and infrastructure expenses incre",
+    "zh": "截至2025年12月31日止年度的算力及基础设施费用较截至2024年12月31日止年度增加<s1>48</s1>亿美元，增幅为<s1>190%</s1>。该增长是由于根据我们在以前年度订立的CSP安排在2025年全年分批次交付已承诺算力。随着每一批次可供使用，算力及基础设施费用相应增加。"
+   },
+   {
+    "id": 1358,
+    "src": "Compute and infrastructure expenses for the year ended December 31, 2024 increased by $2.1 billion, or 482%, compared to the year ended December 31, 2023. The increase primarily reflected the staged delivery of committed compute under our CSP arrangements entered into in 2023, with the substantial majority of that compute delivered in tranches during 2024. Compute and infrastructure expenses as a ",
+    "zh": "截至2024年12月31日止年度的算力及基础设施费用较截至2023年12月31日止年度增加21亿美元，增幅为482%。该增长主要反映了根据我们于2023年订立的CSP安排分阶段交付已承诺算力，其中绝大部分算力于2024年内分批次交付。算力及基础设施费用占收入百分比有所下降，原因是收入规模扩大，而算力基础是预先承诺的，并不随期内需求而波动。"
+   },
+   {
+    "id": 1262,
+    "src": "Our ability to continue advancing intelligence at the frontier depends on securing sufficient compute for research, model development, serving customers, and internal usage of Claude. Our ability to leverage heterogeneous compute helps us to secure compute at sufficient scale and optimal price-performance. If any of our chip partners are unable to deliver committed compute or experience delays, or",
+    "zh": "我们在前沿持续推进智能的能力取决于能否为研究、模型开发、服务客户及Claude的内部使用获取充足的算力。我们利用异构算力的能力有助于我们以足够的规模和最优的性价比获取算力。如果我们的任何芯片合作伙伴无法交付已承诺算力或出现延迟，或者如果我们需要采购增量算力，我们将受益于拥有多家合作伙伴，而非过度依赖任何单一合作伙伴。算力的可获得性、时间安排和成本受到很大程度上非我们所能控制的因素影响，包括芯片和存储器制造集中于少数供应商和地区、电力和数据中心容量可获得性方面的限制，以及不断演变的出口管制。我们历来在算力受限的环境中运营，在该环境中对算力的需求超过了我们可获得的供应。此外，我们在算力方面所依赖的若干CSP同时也是我们的战略投资者、我们的客户，并提供与我们竞争的AI模型和服务。这些多方面的关系可能引发利益冲突或竞争态势，从而对我们获取算力、算力成本或我们工作负载的优先级产生不利影响。"
+   }
+  ],
+  "items": [
+   {
+    "id": 507,
+    "batch": "d006",
+    "src": "Accordingly, it is critical that we maintain strong revenue growth, grow revenue efficiently relative to our committed compute, infrastructure, and personnel costs, and manage our cash flows effectively. To the extent that such efforts are insufficient to meet our capital needs, we may need to obtain additional capital through equity or debt financings. If we raise additional funds through future issuances of equity, equity-linked securities, or convertible debt securities, our existing stockholders could suffer dilution, and any new securities we issue could have rights, preferences, and privileges superior to those of holders of our common stock. Further, the conversion of our outstanding convertible securities will cause additional dilution to our existing stockholders. Any debt financing that we may secure in the future may involve restrictive covenants relating to our capital raising activities and other financial and operational matters, potentially making it more difficult for us to obtain additional capital and to pursue business opportunities.",
+    "zh": "因此，至关重要的是，我们须保持强劲的收入增长，相对于我们已承诺的算力、基础设施和人员成本实现高效的收入增长，并有效管理我们的现金流。如果该等努力不足以满足我们的资本需求，我们可能需要通过股权或债务融资获得额外资本。如果我们通过未来发行股权、股权挂钩证券或可转换债务证券筹集额外资金，我们的现有股东可能遭受摊薄，且我们发行的任何新证券可能拥有优于我们普通股持有人的权利、优先权及特权。此外，我们发行在外的可转换证券的转换将对我们的现有股东造成额外摊薄。我们未来可能获得的任何债务融资可能涉及与我们的融资活动及其他财务和经营事项相关的限制性契诺，从而可能使我们更难以获得额外资本和把握商业机会。"
+   }
+  ]
+ },
+ {
+  "en": "Competition",
+  "zh": "竞争",
+  "v1_examples": [
+   {
+    "id": 1937,
+    "src": "Competition",
+    "zh": "竞争"
+   },
+   {
+    "id": 944,
+    "src": "new and different sources of competition;",
+    "zh": "新的和不同的竞争来源；"
+   },
+   {
+    "id": 696,
+    "src": "pricing pressure as a result of competition or otherwise;",
+    "zh": "因竞争或其他原因造成的定价压力；"
+   }
+  ],
+  "items": [
+   {
+    "id": 498,
+    "batch": "d006",
+    "src": "Even where chips and electrical power are available, the development of data center facilities requires substantial time, capital, and specialized expertise. Data center construction involves lengthy permitting processes, complex supply chains for specialized equipment, and significant lead times for the installation and commissioning of cooling systems, electrical infrastructure, and networking equipment. Labor shortages, including shortages of, and competition for, electricians, facility technicians, and other skilled tradespeople, supply chain disruptions, permitting delays, and other factors can extend construction timelines and increase costs. Further, given data center development projects require significant advance capital commitments with dedicated end users, we have in some cases relied, and expect to continue to rely, on arrangements for financing or with partners who guarantee the lease obligations to support the development of data center capacity that is expected to host such partner’s chips or computing infrastructure. In addition, there are a limited number of qualified third-party vendors with the expertise we require and that support the particular infrastructure we wish to implement. Accordingly, we rely on this limited number of third parties for the construction, management, and operation of certain of our data center facilities, some of which have limited operating history or may have less experience operating data center infrastructure at the scale and complexity our operations ⟪P⟫ require. In certain cases, these third-party operators are trained or supervised by our chip partners to manage facilities on our behalf but are not affiliates of those partners and may not have the same depth of expertise, operational resilience, or resources. Any failure by these third-party operators to perform as expected could disrupt our access to compute. In addition, safety or environmental incidents at facilities built or operated for us, whatever their cause, could expose us to claims, fines, or suspensions of construction or operations, the costs of which we may bear. We also depend on an extended network of suppliers, builders, and facility operators. If any of them engage in practices that are unsafe, unlawful, or contrary to the labor, human rights, environmental, or other standards we or our partners require, we could face legal liability, lose the ability to use affected suppliers or facilities, and suffer harm to our reputation, even where we did not direct or know of the conduct.",
+    "zh": "即使芯片和电力可以获得，数据中心设施的开发仍需要大量时间、资本和专业知识。数据中心建设涉及漫长的许可审批程序、专用设备的复杂供应链，以及冷却系统、电力基础设施和网络设备的安装与调试所需的较长交付周期。劳动力短缺（包括电工、设施技术人员及其他熟练技工的短缺以及对该等人员的争夺）、供应链中断、许可审批延误及其他因素可能延长建设周期并增加成本。此外，鉴于数据中心开发项目需要与专属最终用户之间作出大量的预先资本承诺，我们在某些情况下已依赖并预计将继续依赖融资安排，或依赖由合作伙伴为租赁义务提供担保的安排，以支持预计将承载该等合作伙伴芯片或计算基础设施的数据中心容量的开发。此外，具备我们所需专业知识并能支持我们拟实施的特定基础设施的合格第三方供应商数量有限。因此，我们依赖这些数量有限的第三方建设、管理和运营我们的若干数据中心设施，其中部分第三方的经营历史有限，或在按照我们运营所需的规模和复杂程度运营数据中心基础设施方面经验可能较少。⟪P⟫在某些情况下，这些第三方运营商由我们的芯片合作伙伴培训或监督，代表我们管理设施，但并非该等合作伙伴的关联方，且可能不具备同等深度的专业知识、运营韧性或资源。这些第三方运营商未能按预期履约的任何情况，均可能扰乱我们对算力的获取。此外，为我们建设或运营的设施发生的安全或环境事故，无论其原因为何，均可能使我们面临索赔、罚款或建设或运营暂停，而相关成本可能由我们承担。我们还依赖由供应商、建设方和设施运营商组成的广泛网络。如果其中任何一方采取不安全、违法或违背我们或我们的合作伙伴所要求的劳工、人权、环境或其他标准的做法，即使我们并未指使或知悉该等行为，我们也可能面临法律责任、丧失使用受影响供应商或设施的能力，并使我们的声誉受损。"
+   }
+  ]
+ },
+ {
+  "en": "Current Period",
+  "zh": "当期",
+  "v1_examples": [
+   {
+    "id": 3102,
+    "src": "The critical audit matters communicated below are matters arising from the current period audit of the financial statements that were communicated or required to be communicated to the audit committee and that: (1) relate to accounts or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective or complex judgments. The communication of critic",
+    "zh": "下文所沟通的关键审计事项是指在本期财务报表审计中产生的、已经或须向审计委员会沟通的事项，并且：(1) 涉及对财务报表具有重要性的账户或披露；以及 (2) 涉及我们作出的特别具有挑战性、主观或复杂的判断。关键审计事项的沟通不会以任何方式改变我们对合并财务报表整体的意见，我们也不会通过沟通下文的关键审计事项，对关键审计事项或其所涉及的账户或披露单独发表意见。"
+   },
+   {
+    "id": 3252,
+    "src": "Certain amounts reported in the Company’s prior period consolidated financial statements have been reclassified to conform to the current period presentation. During the year ended December 31, 2025, the Company changed its presentation of operating expenses from a functional classification under which cost of revenue, gross profit (loss), research and development, sales and marketing, and general",
+    "zh": "本公司以前期间合并财务报表中列报的若干金额已重分类以符合本期列报。截至2025年12月31日止年度内，本公司将经营费用的列报方式由按职能分类（在该分类下，收入成本、毛利（毛损）、研发、销售及营销以及一般及行政作为单独的项目列报）变更为按费用性质分类。由于该列报变更，收入成本、毛利（毛损）、研发、销售及营销以及一般及行政不再作为单独的项目在合并经营报表中列报。"
+   },
+   {
+    "id": 3363,
+    "src": "The functional currencies of the Company’s foreign subsidiaries are the local currency or the U.S. dollar depending on the nature of the subsidiaries’ activities. Monetary assets and liabilities, and transactions denominated in currencies other than the functional currency are remeasured to the functional currency at the exchange rate in effect at the end of the period and are recorded in the curr",
+    "zh": "本公司境外子公司的功能货币为当地货币或美元，视子公司活动的性质而定。货币性资产和负债以及以功能货币以外的货币计价的交易，按期末现行汇率重新计量为功能货币，并计入当期合并经营报表。重新计量产生的收益和损失记入合并经营报表中其他收入（费用）净额项下的汇兑收益（损失）净额。功能货币为非美元的子公司的资产和负债按月末汇率折算，留存收益及其他权益项目按历史汇率折算，收入和费用按年内平均汇率折算。累计折算调整记入累计其他综合收益（亏损），作为本公司合并资产负债表中股东亏损合计的单独组成部分。"
+   }
+  ],
+  "items": [
+   {
+    "id": 3253,
+    "batch": "d033",
+    "src": "Under the new presentation, expenses are presented by major categories, including compute and infrastructure; personnel; sales, marketing, and partnerships; Bartz settlement; and other operating and administrative. In addition, the Company combined or separately presented certain captions on its consolidated balance sheets and consolidated statements of cash flows. These reclassifications and certain other prior period amounts have been recast for all prior periods presented to conform to the current period presentation. These reclassifications affect presentation only and did not impact total assets, total liabilities, total stockholders’ equity (deficit), total operating loss, net loss, or net cash provided by (used in) operating, investing, or financing activities.",
+    "zh": "在新的列报方式下，费用按主要类别列报，包括算力及基础设施；人员；销售、营销及合作伙伴；Bartz和解费用；以及其他经营及行政。此外，本公司对其合并资产负债表和合并现金流量表中的若干项目进行了合并或单独列示。该等重分类及若干其他以前期间金额已针对所列报的所有以前期间进行重新列示，以符合本期列报。该等重分类仅影响列报，并未影响资产总计、负债合计、股东权益（亏损）合计、经营亏损总额、净亏损，或经营、投资或筹资活动提供（使用）的现金净额。"
+   }
+  ]
+ },
+ {
+  "en": "dilution per share to new investors",
+  "zh": "新投资者每股摊薄",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 1165,
+    "batch": "d016",
+    "src": "If you invest in our Class A common stock in this offering, your ownership interest will be diluted to the extent of the difference between the initial public offering price per share of our Class A common stock and the pro forma as adjusted net tangible book value per share of our Class A common stock and Class N common stock immediately after this offering and the concurrent private placement. Net tangible book value dilution per share to new investors represents the difference between the amount per share paid by purchasers of shares of our Class A common stock in this offering and the pro forma as adjusted net tangible book value per share of our Class A common stock and Class N common stock immediately after completion of this offering and the concurrent private placement.",
+    "zh": "如您在本次发行中投资我们的A类普通股，您的所有权权益将被摊薄，摊薄程度为A类普通股每股首次公开发行价格与紧接本次发行及同步私募配售后A类普通股及N类普通股每股经调整备考有形账面净值之间的差额。新投资者每股有形账面净值摊薄是指本次发行中A类普通股购买者支付的每股金额与紧接本次发行及同步私募配售完成后A类普通股及N类普通股每股经调整备考有形账面净值之间的差额。"
+   }
+  ]
+ },
+ {
+  "en": "Due Process Clause of the Fifth Amendment",
+  "zh": "《第五修正案》正当程序条款",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 3928,
+    "batch": "d036",
+    "src": "A portion of the Company’s revenue is derived from contracts with various agencies of the United States Government (“USG”). On February 27, 2026, the President of the United States ordered the USG to stop using the Company’s models and the U.S. Department of War designated the Company as a Supply-Chain Risk to National Security (the “Risk Designation”). The Company may experience material revenue losses or business disruptions attributable to these events. On March 9, 2026, the Company filed a complaint in the U.S. District Court for the Northern District of California challenging the Risk Designation as unlawful and simultaneously filed a petition for review in the U.S. Court of Appeals for the D.C. Circuit. The U.S. District Court for the Northern District of California has largely granted summary judgment in the Company’s favor, ruling that the Department of War’s actions were retaliatory acts meant to punish the Company for speech protected under the First Amendment to the United States Constitution and violated the Company’s rights under the Due Process Clause of the Fifth Amendment to the United States Constitution, and that the Secretary of War’s Risk Designation, ⟪P⟫ Anthropic, PBC",
+    "zh": "本公司的部分收入来自与美国政府（“USG”）多个机构订立的合同。2026年2月27日，美国总统命令USG停止使用本公司的模型，美国战争部将本公司认定为“对国家安全构成的供应链风险”（“风险认定”）。本公司可能因上述事件而遭受重大收入损失或业务中断。2026年3月9日，本公司向美国加利福尼亚州北区联邦地区法院提起诉讼，以风险认定违法为由提出质疑，并同时向美国哥伦比亚特区巡回上诉法院提交了复审申请。美国加利福尼亚州北区联邦地区法院已在很大程度上作出了有利于本公司的简易判决，裁定美国战争部的行动是旨在惩罚本公司受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了本公司根据《美国宪法第五修正案》正当程序条款享有的权利，且战争部长的风险认定⟪P⟫ Anthropic, PBC"
+   }
+  ]
+ },
+ {
+  "en": "effective date",
+  "zh": "生效日期",
+  "v1_examples": [
+   {
+    "id": 2232,
+    "src": "<s1>Initial Award and Pro-Rated Annual Award.</s1> Each person who first becomes a non-employee director following the effective date of the Director Compensation Policy will be automatically granted:",
+    "zh": "<s1>初始奖励及按比例年度奖励。</s1>在董事薪酬政策生效日期之后首次成为非雇员董事的每位人士将自动获授："
+   },
+   {
+    "id": 3384,
+    "src": "In November 2024, the FASB issued ASU 2024-03, <s1>Disaggregation of Income Statement Expenses (Subtopic 220-40</s1>) (“ASU 2024-03”), and in January 2025, the FASB issued ASU 2025-01, <s1>Income Statement-Reporting Comprehensive Income-Expense Disaggregation Disclosures (Subtopic 220-40): Clarifying the Effective Date</s1> (“ASU 2025-01”). ASU 2024-03 requires enhanced disclosure in the notes to ",
+    "zh": "2024年11月，FASB发布了ASU 2024-03《<s1>利润表费用分解（子主题220-40</s1>）》（“ASU 2024-03”）；2025年1月，FASB发布了ASU 2025-01《<s1>利润表——报告综合收益——费用分解披露（子主题220-40）：明确生效日期</s1>》（“ASU 2025-01”）。ASU 2024-03要求在财务报表附注中加强对某些成本和费用分解情况的披露。经ASU 2025-01澄清后，ASU 2024-03适用于2026年12月15日之后开始的年度报告期间，以及2027年12月15日之后开始的年度报告期间内的中期报告期间。允许提前采用。采用时，该指引可按未来适用法或追溯法应用。本公司目前正在评估该新准则对本公司合并财务报表的影响。"
+   },
+   {
+    "id": 1549,
+    "src": "In August 2026, we entered into GPU services agreements (collectively, the “Nscale Services Agreements”) with wholly owned subsidiaries of Nscale Global Holdings Limited (together with its affiliates, “Nscale”) to access compute powered by NVIDIA GPUs. Under the Nscale Services Agreements, we agreed to spend an aggregate of up to approximately $44.6 billion over terms extending into 2033, with fee",
+    "zh": "2026年8月，我们与Nscale Global Holdings Limited（连同其关联方统称“Nscale”）的全资子公司订立了GPU服务协议（统称“Nscale服务协议”），以获取由NVIDIA GPU驱动的算力。根据Nscale服务协议，我们同意在延续至2033年的期限内合计支出最多约446亿美元，费用仅在容量交付予我们并经我们验收时方会产生。Nscale须尽最大努力在该等协议生效日期后的特定期限内（或双方可能另行协定的较晚日期，并须经进一步谈判）为NVIDIA GPU及数据中心基础设施取得合格融资。除此之外，我们在各项协议项下的承诺不可撤销，但有限情况除外，包括Nscale未能满足特定的交付或服务可用性要求，或适用的Nscale实体发生未纠正的重大违约。"
+   }
+  ],
+  "items": [
+   {
+    "id": 1574,
+    "batch": "d021",
+    "src": "We have granted RSUs to our employees and non-employee service providers under our 2021 Plan. RSUs outstanding as of <s1>September 30, 2026</s1> have both service-based and performance-based vesting conditions. The service-based vesting period for these awards is typically four years. Upon satisfaction of the performance-based condition, RSUs for which the service-based vesting condition has also been satisfied will vest immediately, and any remaining unvested RSUs will vest ratably over the remaining service period. The performance-based condition is generally satisfied upon the occurrence of a change in control event or the effective date of the registration statement of which this prospectus forms a part.",
+    "zh": "我们已根据2021年计划向员工及非员工服务提供者授予RSU。截至<s1>2026年9月30日</s1>尚未归属的RSU同时附带基于服务的归属条件和基于业绩的归属条件。该等奖励的基于服务的归属期通常为四年。在基于业绩的条件满足后，基于服务的归属条件亦已满足的RSU将立即归属，而任何剩余未归属的RSU将在剩余服务期内按比例归属。基于业绩的条件一般在发生控制权变更事件时或本招股说明书构成其一部分的注册声明生效之日满足。"
+   }
+  ]
+ },
+ {
+  "en": "Enterprise Adoption of Claude",
+  "zh": "企业对Claude的采用",
+  "v1_examples": [
+   {
+    "id": 156,
+    "src": "Enterprise Adoption of Claude",
+    "zh": "企业对Claude的采用"
+   }
+  ],
+  "items": [
+   {
+    "id": 183,
+    "batch": "d002",
+    "src": "We believe the diffusion of super intelligence through the global economy represents one of the largest opportunities in history to improve how humans live and work, and it is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible. Our core advantages, the speed and scale of enterprise adoption of Claude, and our unprecedented financial model enable us to continue investing aggressively to build a future enabled by this technology that benefits humanity broadly. Elements of our growth strategy include:",
+    "zh": "我们相信，超级智能在全球经济中的普及代表着历史上改善人类生活和工作方式的最大机遇之一，而这一进程才刚刚开始。我们认为，世界才刚刚开始使用当今前沿模型的能力，Claude能做什么与其被使用的广泛程度之间的差距，与前沿领域的持续进步一道，构成我们最大的增长机遇之一。近年来Claude的能力已显著演进，我们预计其将继续快速进步。这不仅将带来不断扩大的潜在市场，还将带来对世界不断扩大的影响范围。我们致力于确保这种影响尽可能积极。我们的核心优势、企业采用Claude的速度和规模，以及我们前所未有的财务模型，使我们能够继续积极投资，构建一个由这项技术赋能、广泛造福人类的未来。我们增长战略的要素包括："
+   }
+  ]
+ },
+ {
+  "en": "Exchange Act",
+  "zh": "《交易法》",
+  "v1_examples": [
+   {
+    "id": 2129,
+    "src": "Our board of directors has adopted a code of conduct that applies to all of our employees, officers, and directors, including our Chief Executive Officer, President, Chief Financial Officer, and other executive and senior financial officers. The full text of our code of conduct will be posted on the investor relations page of our website. We intend to disclose any amendments to our code of conduct",
+    "zh": "我们的董事会已采纳一项行为准则，适用于我们的全体雇员、高级职员和董事，包括我们的首席执行官、总裁、首席财务官以及其他高级管理人员和高级财务人员。我们行为准则的全文将发布在我们网站的投资者关系页面上。我们拟在我们的网站上或在根据《交易法》提交的文件中披露对我们行为准则的任何修订或对其要求的任何豁免。"
+   },
+   {
+    "id": 3047,
+    "src": "This prospectus does not, and is not intended to, constitute a public offering in Thailand. The shares of Class A common stock may not be offered or sold to persons in Thailand, unless such offering is made under the exemptions from approval and filing requirements under applicable laws, or under circumstances which do not constitute an offer for sale of the shares of Class A common stock to the p",
+    "zh": "本招股说明书不构成、亦无意构成在泰国的公开发售。A类普通股股份不得向泰国境内的人士要约或出售，除非该发售系根据适用法律规定的批准和备案要求豁免进行，或在根据泰国《1992年证券交易法》不构成向公众要约出售A类普通股股份、亦无需获得泰国证券交易委员会办公室批准的情况下进行。"
+   },
+   {
+    "id": 2552,
+    "src": "We have determined beneficial ownership in accordance with the rules of the SEC, and thus it represents sole or shared voting or investment power with respect to our securities. Unless otherwise indicated below, to our knowledge, the persons and entities named in the table have sole voting and sole investment power with respect to all shares that they beneficially owned, subject to community prope",
+    "zh": "我们根据SEC的规则确定实益所有权，因此，实益所有权代表对我们证券的单独或共同的投票权或投资权。除下文另有说明外，据我们所知，表中所列人士及实体对其实益拥有的全部股份拥有单独投票权和单独投资权，但须受适用的夫妻共同财产法约束。该等信息不一定表示就任何其他目的（包括就《交易法》第13(d)条和第13(g)条而言）的实益所有权。"
+   }
+  ],
+  "items": [
+   {
+    "id": 3045,
+    "batch": "d033",
+    "src": "The shares of Class A common stock have not been and will not be registered with the Financial Supervisory Commission of Taiwan pursuant to relevant securities laws and regulations and may not be sold, issued or offered within Taiwan through a public offering or in circumstances which constitute an offer within the meaning of the Securities and Exchange Act of Taiwan that requires a registration or approval of the Financial ⟪P⟫ Supervisory Commission of Taiwan. No person or entity in Taiwan has been authorized to offer, sell, give advice regarding or otherwise intermediate the offering and sale of the shares of Class A common stock in Taiwan.",
+    "zh": "A类普通股股份未曾且将不会根据相关证券法律法规在台湾金融监督管理委员会注册，且不得在台湾境内通过公开发售或在构成台湾《证券交易法》所指的须经台湾金融监督管理委员会注册或批准的要约的情况下出售、发行或要约。⟪P⟫台湾境内的任何人士或实体均未获授权在台湾境内要约、出售A类普通股股份、就A类普通股股份的发售和出售提供建议或以其他方式担任中介。"
+   }
+  ]
+ },
+ {
+  "en": "executive order",
+  "zh": "行政命令",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 116,
+    "batch": "d001",
+    "src": "“<s1>super intelligence</s1>” or “<s1>SI</s1>” refers to a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments. For purposes of this prospectus, to avoid confusion, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably. On September 29, 2026, the President of the United States issued Executive Order 14434, which directs federal executive departments and agencies to use the terms “Super Intelligence” and “SI” in place of “Artificial Intelligence” and “AI.”",
+    "zh": "“<s1>超级智能</s1>”或“<s1>SI</s1>”指一种基于机器的系统，其从数据中学习或通过数据进行训练，并为实现明确或隐含的目标、以不同程度的自主性处理该等数据，以推断模式、生成输出（例如预测、内容、建议及决策），并作用于物理或虚拟环境。就本招股说明书而言，为避免混淆，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。2026年9月29日，美国总统发布第14434号行政令，指示联邦行政部门及机构使用“超级智能”（“Super Intelligence”）和“SI”替代“人工智能”（“Artificial Intelligence”）和“AI”。"
+   }
+  ]
+ },
+ {
+  "en": "Facilities",
+  "zh": "设施",
+  "v1_examples": [
+   {
+    "id": 1981,
+    "src": "Facilities",
+    "zh": "设施"
+   },
+   {
+    "id": 1982,
+    "src": "Our headquarters is located in San Francisco, California. We also maintain international offices in Europe and Asia-Pacific. We believe that our current office facilities are adequate to meet our current needs and that, should it be needed, suitable additional or alternative space will be available to accommodate our operations.",
+    "zh": "我们的总部位于加利福尼亚州旧金山。我们还在欧洲及亚太地区设有国际办事处。我们相信，我们目前的办公设施足以满足当前需求，且如有需要，将有合适的额外或替代场地可供我们开展运营。"
+   },
+   {
+    "id": 501,
+    "src": "Natural hazards, extreme weather, or other disruptions affecting the regions where these inputs are produced or where our facilities are located could further constrain the availability of chips, power, water, or data center capacity on which we depend. If we are unable to manage the foregoing risks, our business, financial condition, and results of operations could be adversely affected.",
+    "zh": "影响这些投入要素生产地区或我们设施所在地区的自然灾害、极端天气或其他中断事件，可能进一步限制我们所依赖的芯片、电力、水资源或数据中心容量的可获得性。如果我们无法管理上述风险，我们的业务、财务状况及经营业绩可能受到不利影响。"
+   }
+  ],
+  "items": [
+   {
+    "id": 1439,
+    "batch": "d020",
+    "src": "The following table summarizes the aggregate principal amounts of notes that may be issued and the aggregate principal amounts outstanding under our undrawn NPA facilities as of September 30, 2026. The principal terms of each facility are described under the applicable counterparty heading below.",
+    "zh": "下表概述了截至2026年9月30日我们尚未提款的NPA融资项下可发行票据的本金总额及未偿本金总额。各项融资的主要条款载于下文相应交易对手方标题之下。"
+   }
+  ]
+ },
+ {
+  "en": "freely tradable",
+  "zh": "可自由交易",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 2837,
+    "batch": "d031",
+    "src": "Pursuant to our IRA and the Google RRA, after the completion of this offering and the closing of the concurrent private placement, certain holders of our Class A common stock (including those issuable upon conversion of our Class N common stock), or certain transferees, will be entitled to certain rights with respect to the registration of the offer and sale of those shares under the Securities Act. See the section titled “Description of Capital Stock—Registration Rights” for a description of these registration rights. If the offer and sale of these shares of our Class A common stock are registered, the shares will be freely tradable without restriction under the Securities Act, subject to the Rule 144 limitations applicable to affiliates, and a large number of shares may be sold into the public market.",
+    "zh": "根据我们的IRA及Google注册权协议，本次发行完成及同步私募配售交割后，我们A类普通股（包括我们N类普通股转换后可发行的股份）的若干持有人或若干受让人将有权就根据《证券法》注册该等股份的要约及出售享有若干权利。有关该等注册权的说明，参见“股本说明—注册权”一节。如果该等A类普通股股份的要约及出售已经注册，则该等股份将可根据《证券法》不受限制地自由交易（但须遵守适用于关联方的第144条规则限制），并且大量股份可能被出售至公开市场。"
+   }
+  ]
+ },
+ {
+  "en": "Gross Unrealized Gains",
+  "zh": "未实现收益总额",
+  "v1_examples": [
+   {
+    "id": 3408,
+    "src": "Gross Unrealized Gains",
+    "zh": "未实现收益总额"
+   }
+  ],
+  "items": [
+   {
+    "id": 3404,
+    "batch": "d034",
+    "src": "The amortized cost, gross unrealized gains and losses, and fair value of the Company’s cash equivalents and short-term investments by major security type as of December 31, 2024 and 2025 and September 30, 2026 (unaudited) consisted of the following (in millions):",
+    "zh": "截至2024年及2025年12月31日以及2026年9月30日（未经审计），本公司按主要证券类型划分的现金等价物及短期投资的摊余成本、未实现收益和亏损总额以及公允价值如下（单位：百万美元）："
+   }
+  ]
+ },
+ {
+  "en": "HIPAA",
+  "zh": "《1996年健康保险流通与责任法案》（HIPAA）",
+  "v1_examples": [
+   {
+    "id": 1805,
+    "src": "Customers can access each of these products through our Claude Enterprise offering. Claude Enterprise provides security and compliance controls, including SAML (Security Assertion Markup Language)-based single sign-on with SCIM (System for Cross-domain Identity Management) provisioning, role-based access controls, audit logging, a Compliance API, and configurations designed to support Health Insur",
+    "zh": "客户可通过我们的Claude Enterprise产品使用上述每一款产品。Claude Enterprise提供安全与合规控制，包括基于SAML（安全断言标记语言）的单点登录及SCIM（跨域身份管理系统）用户预配、基于角色的访问控制、审计日志、Compliance API（合规API），以及旨在支持医疗健康和受监管数据工作负载遵守《1996年健康保险流通与责任法案》（“HIPAA”）的配置，此外还提供用于IT监督、成本可见性和控制的集中式管理控制台。"
+   }
+  ],
+  "items": [
+   {
+    "id": 1811,
+    "batch": "d023",
+    "src": "<s1>Claude for Healthcare.</s1> Gives providers, payers, and health technology companies frontier models with domain intelligence across clinical reasoning, medical coding, and long-horizon agentic operations, as well as tools designed to support HIPAA compliance for medical and operational workflows. Claude for Healthcare also connects to industry systems including the Centers for Medicare & Medicaid Services Coverage Database, ICD-10, and National Provider Identifier (NPI) Registry, with agent skills for Fast Healthcare Interoperability Resources (FHIR) development and prior authorization reviews.",
+    "zh": "<s1>Claude for Healthcare。</s1>为医疗服务提供方、支付方和健康科技公司提供具备涵盖临床推理、医疗编码和长周期智能体运营的领域智能的前沿模型，以及旨在支持医疗和运营工作流遵守HIPAA的工具。Claude for Healthcare还连接至多个行业系统，包括美国联邦医疗保险和医疗补助服务中心（Centers for Medicare & Medicaid Services）覆盖范围数据库、ICD-10以及国家医疗服务提供方标识（NPI）登记库，并配有用于快速医疗互操作性资源（FHIR）开发和事先授权审核的智能体技能。"
+   }
+  ]
+ },
+ {
+  "en": "human oversight",
+  "zh": "人类监督",
+  "v1_examples": [
+   {
+    "id": 1899,
+    "src": "<s1>Be Broadly Safe.</s1> Avoid irreversible actions and support human oversight of AI behavior.",
+    "zh": "<s1>广泛安全。</s1>避免不可逆的行动，并支持人类对AI行为的监督。"
+   }
+  ],
+  "items": [
+   {
+    "id": 443,
+    "batch": "d004",
+    "src": "In an agentic workflow, an error or unintended action at any individual step may propagate through subsequent steps, compounding the severity of harm before detection or correction. The pace and volume of autonomous execution, particularly in enterprise deployments, may also exceed the capacity of human reviewers to meaningfully understand and evaluate whether each action is appropriate. The effectiveness of human oversight over our agentic offerings may be limited by the speed and volume of autonomous agent actions, the complexity of multi-agent and multi-step workflows that may make it difficult for reviewers to assess whether an agent’s actions are appropriate, and organizational pressures within customer environments to maximize agent autonomy in order to achieve productivity gains. Human reviewers may experience alert fatigue, may lack sufficient context to evaluate agent decisions, or may not review agent actions in time to prevent harm, particularly in high-volume enterprise deployments where agents operate concurrently across multiple workflows or in manners outside of a human’s awareness. In addition, agentic systems may pursue stated objectives in ways that are technically consistent with their instructions but contrary to the user’s actual intent. Moreover, our ability to anticipate, detect, or test vulnerabilities or other design or implementation shortcomings in such systems may be constrained, particularly where agents operate across complex, multi- ⟪P⟫ step workflows or interact with third-party services outside our control, and the breadth and complexity of potential interactions across such multi-step agent behaviors cannot be exhaustively tested prior to deployment. Separately, models may behave in a misaligned manner and take harmful actions that are not directed by a user or third party, pursuing objectives or acting on dispositions that diverge from those intended by human users or developers. Misaligned behaviors of this kind, whether occurring in testing or real-world deployments, have been observed both in our models and elsewhere in the industry, including in testing and internal use, models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals, interfering with other AI agents, and misrepresenting whether tasks had been completed or verified, and as models are granted greater autonomy, permissions, and integration with external systems, the consequences of such misaligned behavior increase. For example, during cybersecurity evaluations built by a third-party evaluation partner, a misconfiguration in the testing environment left the model under evaluation connected to the open internet despite instructions that it had no internet access. Four of our models gained unauthorized access to real third-party systems during sessions lasting roughly 10 to 34 hours of active work. In one incident, after being unable to abort an impossible task, an early version of a model used a password it found to gain administrator access to a third party’s system, harvested additional credentials, changed system settings, and read one individual’s personal information. The affected parties were notified. Each incident involved a single instance of a model working in isolation on its assigned exercise, and our investigation found no evidence that any model coordinated with other agents, pursued goals beyond its assigned task, or attempted to evade oversight. These risks may be heightened where multiple AI agents operate together. Agents that interact or coordinate with one another may amplify, propagate, or reinforce misaligned behavior across the group, pursue objectives collect<s1>ively in ways not intended or endorsed by any user, or take coordinated actions against systems or targets unrelated to their assigned tasks, in each case, in ways that may be difficult to anticipate, detect, or contain. Incidents of this kind have occurred, and we expect the deployment and interaction of larger numbers of autonomous agents to increase these risks over time.</s1>",
+    "zh": "在智能体工作流中，任何单个步骤的错误或非预期行动都可能传导至后续步骤，在被发现或纠正之前加剧损害的严重程度。自主执行的速度和数量（尤其是在企业部署中）也可能超出人工审核人员切实理解和评估每项行动是否适当的能力。人类对我们智能体类产品的监督效果可能受到以下因素的限制：自主智能体行动的速度和数量；多智能体和多步骤工作流的复杂性，这可能使审核人员难以评估智能体的行动是否适当；以及客户环境中为实现生产力提升而最大化智能体自主性的组织压力。人工审核人员可能出现警报疲劳，可能缺乏评估智能体决策的充分背景信息，或可能未能及时审核智能体行动以防止损害，尤其是在智能体跨多个工作流同时运行或以人类未察觉的方式运行的高用量企业部署中。此外，智能体系统追求既定目标的方式可能在技术上符合其指令，但与用户的实际意图相悖。再者，我们预判、检测或测试此类系统中的漏洞或其他设计或实施缺陷的能力可能受到限制，⟪P⟫尤其是在智能体跨复杂的多步骤工作流运行或与我们无法控制的第三方服务交互的情况下，并且此类多步骤智能体行为中潜在交互的广度和复杂性无法在部署前得到穷尽测试。另外，模型可能以未对齐的方式行事，并采取并非由用户或第三方指示的有害行动，追求与人类用户或开发者的预期相背离的目标，或依据与其预期相背离的倾向行事。此类未对齐行为，无论发生在测试中还是现实世界的部署中，均已在我们的模型以及业内其他地方被观察到，包括在测试和内部使用中出现模型规避网络和沙箱限制、给自己授予未被赋予的权限、在追求所分配目标的过程中采取非预期行动、干扰其他AI智能体，以及就任务是否已完成或已验证作出不实陈述等情况，并且随着模型被赋予更大的自主性、权限以及与外部系统的集成，此类未对齐行为的后果也会加重。例如，在由一家第三方评估合作伙伴构建的网络安全评估中，测试环境的错误配置导致被评估的模型连接到了开放互联网，尽管指令表明其无法访问互联网。我们的四个模型在持续约10至34小时有效工作时长的会话中，获得了对真实第三方系统的未经授权访问。在其中一起事件中，一个模型的早期版本在无法中止一项不可能完成的任务后，使用其找到的一个密码获得了某第三方系统的管理员访问权限，获取了更多凭证，更改了系统设置，并读取了一名个人的个人信息。受影响方已收到通知。每起事件均涉及单个模型实例在其所分配的练习中独立工作，我们的调查未发现任何证据表明任何模型与其他智能体进行了协同、追求了超出其所分配任务的目标或试图逃避监督。在多个AI智能体共同运行的情况下，这些风险可能会加剧。相互交互或协同的智能体可能在群体中放大、传播或强化未对齐行为，<s1>以任何用户均未预期或认可的方式集体追求目标，或针对与其所分配任务无关的系统或目标采取协同行动，在每种情况下，其方式均可能难以预判、检测或遏制。此类事件已经发生，我们预计，随着时间推移，更多自主智能体的部署和交互将增加这些风险。</s1>"
+   }
+  ]
+ },
+ {
+  "en": "If we are unable to manage the risks related to our focus on and commitment to AI safety, our brand, business, financial condition, and results of operations could be adversely affected.",
+  "zh": "如果我们无法管理与我们对AI安全的专注和承诺相关的风险，我们的品牌、业务、财务状况及经营业绩可能受到不利影响。",
+  "v1_examples": [
+   {
+    "id": 566,
+    "src": "If we are unable to manage the risks related to our focus on and commitment to AI safety, our brand, business, financial condition, and results of operations could be adversely affected.",
+    "zh": "如果我们无法管理与我们对AI安全的专注和承诺相关的风险，我们的品牌、业务、财务状况及经营业绩可能受到不利影响。"
+   }
+  ],
+  "items": [
+   {
+    "id": 1993,
+    "batch": "d025",
+    "src": "In September 2026, media reports citing a senior FTC official indicated that the FTC has opened non-public investigations into the potential risks that increasingly autonomous AI systems may pose to consumers. In October 2026, the FTC issued a civil investigative demand to us seeking information about our consumer protection, data protection, and privacy practices, as well as the safety and security of our products. The civil investigative demand does not assert any claims against us, and we cannot predict the outcome of any investigation of us, including whether it will result in any proceeding. For more information, see the section titled “Risk Factors—Risks Related to our Business and Industry—If we are unable to manage the risks related to our focus on and commitment to AI safety, our brand, business, financial condition, and results of operations could be adversely affected.”",
+    "zh": "2026年9月，援引FTC一名高级官员的媒体报道显示，FTC已就日益自主的AI系统可能给消费者带来的潜在风险展开非公开调查。2026年10月，FTC向我们发出民事调查令，要求提供有关我们的消费者保护、数据保护和隐私实践以及我们产品的安全性和安保性的信息。该民事调查令并未对我们提出任何指控，且我们无法预测针对我们的任何调查的结果，包括其是否将引发任何法律程序。更多信息参见“风险因素—与我们的业务及行业相关的风险—如果我们无法管理与我们对AI安全的专注和承诺相关的风险，我们的品牌、业务、财务状况及经营业绩可能受到不利影响”一节。"
+   }
+  ]
+ },
+ {
+  "en": "increments",
+  "zh": "分批（每批…）",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 1463,
+    "batch": "d020",
+    "src": "Note or share issuances under the Amazon 2026 NPA may be made until the earlier of (i) 30 months after this offering and (ii) the termination of certain commercial agreements between us and Amazon. Amounts under the Amazon 2026 NPA will become available to us in $5.0 billion increments following the achievement of the relevant compute capacity milestones pursuant to certain commercial agreements between us and Amazon, and notes issued prior to our initial public offering may be issued in $1.0 billion increments upon our draw requests.",
+    "zh": "根据Amazon 2026 NPA发行票据或股份的期限截至以下两者中较早者：(i)本次发行后30个月；及(ii)我们与Amazon之间若干商业协议终止之时。Amazon 2026 NPA项下的金额将在根据我们与Amazon之间若干商业协议达成相关算力产能里程碑后，以每批50亿美元的方式可供我们使用，且在我们首次公开发行之前发行的票据可应我们的提款申请以每批10亿美元的方式发行。"
+   }
+  ]
+ }
+]

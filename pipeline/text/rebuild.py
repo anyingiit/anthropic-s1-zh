@@ -1,6 +1,6 @@
 import lxml.html, lxml.etree as ET, json, re, sys, html as H
-SRCURL='https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm'
-IMGPREFIX=sys.argv[3] if len(sys.argv)>3 else '../source/Anthropic, PBC - S-1 (Q2)_files/'
+SRCURL='https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm'
+IMGPREFIX=sys.argv[3] if len(sys.argv)>3 else '../source/Anthropic, PBC - 424B4_files/'
 tr=json.load(open(sys.argv[1]))          # {src: zh}
 OUT=sys.argv[2]
 doc=lxml.html.parse('tagged2.html').getroot()
@@ -112,7 +112,9 @@ for u,r in zip(units,raw):
         f"line-height:{pitch:.2f}pt;{css_of(u['base'],base=True)};text-indent:{indent:.2f}pt;text-align:{align};"
         f"text-align-last:{'center' if align=='center' else ('right' if align=='right' else 'left')};white-space:normal;word-break:break-word;line-break:strict")
     anchors=''.join(f'<a id="{H.escape(i)}"></a>' for i in ids)
-    frag=lxml.html.fragment_fromstring(f'<div class="zh" style="{st}">{anchors}{render(zh,u)}</div>')
+    # 原文这一段的行数与首末行间距，供 line_spacing.py 放宽行距时用（用完即删，不进最终 HTML）
+    box=f' data-box="{len(Ls)} {tops[-1]-tops[0]:.2f}"' if len(Ls)>1 else ''
+    frag=lxml.html.fragment_fromstring(f'<div class="zh"{box} style="{st}">{anchors}{render(zh,u)}</div>')
     L0.append(frag)
 print('missing',missing,file=sys.stderr)
 # fix links & images

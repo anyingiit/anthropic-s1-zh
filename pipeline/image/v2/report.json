@@ -1,0 +1,1358 @@
+[
+ {
+  "v2": "a2026-07x21xcoverxheader.jpg",
+  "v1": "a2026-10x24coverxheadera.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 0,
+  "orphan": []
+ },
+ {
+  "v2": "coverart1c.jpg",
+  "v1": "a2026-10x25pg1a.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 8,
+  "orphan": []
+ },
+ {
+  "v2": "coverart2c.jpg",
+  "v1": "a2026-10x25pg2a.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    959,
+    253,
+    1585,
+    296
+   ],
+   [
+    948,
+    739,
+    1584,
+    1025
+   ],
+   [
+    1305,
+    781,
+    1568,
+    823
+   ],
+   [
+    907,
+    1031,
+    1582,
+    1234
+   ],
+   [
+    1245,
+    1031,
+    1577,
+    1067
+   ],
+   [
+    948,
+    1239,
+    1587,
+    1449
+   ]
+  ],
+  "hit_blocks": [
+   3,
+   4
+  ],
+  "n_blocks": 6,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "coverart3c.jpg",
+  "v1": "a2026-10x25pg3a.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 6,
+  "orphan": []
+ },
+ {
+  "v2": "coverart4c.jpg",
+  "v1": "a2026-10x25pg4a.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 10,
+  "orphan": []
+ },
+ {
+  "v2": "coverart5c.jpg",
+  "v1": "a2026-10x25pg5a.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 6,
+  "orphan": []
+ },
+ {
+  "v2": "coverart6c.jpg",
+  "v1": "a2026-10x25pg6a.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1109,
+    1435,
+    1489,
+    1478
+   ]
+  ],
+  "hit_blocks": [
+   7
+  ],
+  "n_blocks": 9,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "coverart7c.jpg",
+  "v1": "a2026-10x25pg7a.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    260,
+    627,
+    788,
+    669
+   ]
+  ],
+  "hit_blocks": [
+   0
+  ],
+  "n_blocks": 7,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "coverart8c.jpg",
+  "v1": "a2026-10x25pg8a.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    558,
+    544,
+    820,
+    586
+   ]
+  ],
+  "hit_blocks": [
+   0
+  ],
+  "n_blocks": 4,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "coverart9h.jpg",
+  "v1": null,
+  "kind": "new",
+  "size": [
+   1700,
+   2200
+  ]
+ },
+ {
+  "v2": "coverart10e.jpg",
+  "v1": null,
+  "kind": "new",
+  "size": [
+   1700,
+   2200
+  ]
+ },
+ {
+  "v2": "prospectussummarycover1b.jpg",
+  "v1": "a2026-10x24prospectusa.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "prosummary1ba.jpg",
+  "v1": "business2a.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "riskfactorscover1b.jpg",
+  "v1": "a2026-10x24riska.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "mdacover1b.jpg",
+  "v1": "a2026-10x24mdaa.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "mda1i.jpg",
+  "v1": null,
+  "kind": "new",
+  "size": [
+   1872,
+   1212
+  ]
+ },
+ {
+  "v2": "mda2b.jpg",
+  "v1": "mda2aa.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "a2026-10x29xgraphicsxcompu.jpg",
+  "v1": "mda3aa.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1682,
+    110,
+    1791,
+    149
+   ],
+   [
+    1426,
+    154,
+    1535,
+    193
+   ],
+   [
+    65,
+    156,
+    1857,
+    943
+   ],
+   [
+    82,
+    181,
+    205,
+    217
+   ],
+   [
+    850,
+    217,
+    1252,
+    321
+   ],
+   [
+    612,
+    224,
+    830,
+    310
+   ],
+   [
+    723,
+    542,
+    831,
+    581
+   ],
+   [
+    289,
+    542,
+    1585,
+    943
+   ],
+   [
+    403,
+    618,
+    510,
+    657
+   ],
+   [
+    85,
+    682,
+    196,
+    721
+   ],
+   [
+    17,
+    840,
+    257,
+    943
+   ],
+   [
+    74,
+    948,
+    178,
+    988
+   ],
+   [
+    343,
+    949,
+    505,
+    989
+   ],
+   [
+    615,
+    949,
+    715,
+    989
+   ],
+   [
+    725,
+    949,
+    825,
+    989
+   ],
+   [
+    886,
+    949,
+    988,
+    989
+   ],
+   [
+    1042,
+    949,
+    1144,
+    989
+   ],
+   [
+    1162,
+    949,
+    1257,
+    989
+   ],
+   [
+    1366,
+    948,
+    1532,
+    989
+   ],
+   [
+    1684,
+    948,
+    1803,
+    988
+   ]
+  ],
+  "hit_blocks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "n_blocks": 19,
+  "orphan": [
+   [
+    1426,
+    154,
+    1535,
+    193
+   ],
+   [
+    17,
+    840,
+    257,
+    943
+   ],
+   [
+    886,
+    949,
+    988,
+    989
+   ]
+  ],
+  "render_same": false
+ },
+ {
+  "v2": "mda4c.jpg",
+  "v1": "mda4aa.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1597,
+    275,
+    1853,
+    362
+   ],
+   [
+    1425,
+    276,
+    1520,
+    317
+   ],
+   [
+    1361,
+    323,
+    1585,
+    362
+   ],
+   [
+    1352,
+    388,
+    1475,
+    438
+   ],
+   [
+    1144,
+    391,
+    1267,
+    440
+   ],
+   [
+    1601,
+    423,
+    1866,
+    484
+   ],
+   [
+    932,
+    466,
+    1591,
+    616
+   ],
+   [
+    872,
+    492,
+    1003,
+    542
+   ],
+   [
+    1028,
+    500,
+    1159,
+    550
+   ],
+   [
+    605,
+    504,
+    846,
+    555
+   ],
+   [
+    329,
+    556,
+    534,
+    606
+   ],
+   [
+    237,
+    675,
+    607,
+    758
+   ],
+   [
+    60,
+    688,
+    219,
+    738
+   ],
+   [
+    86,
+    805,
+    193,
+    845
+   ],
+   [
+    351,
+    805,
+    511,
+    845
+   ],
+   [
+    619,
+    805,
+    719,
+    845
+   ],
+   [
+    731,
+    805,
+    831,
+    845
+   ],
+   [
+    886,
+    805,
+    988,
+    845
+   ],
+   [
+    1042,
+    805,
+    1144,
+    845
+   ],
+   [
+    1158,
+    805,
+    1253,
+    845
+   ],
+   [
+    1366,
+    805,
+    1524,
+    845
+   ],
+   [
+    1675,
+    805,
+    1791,
+    845
+   ]
+  ],
+  "hit_blocks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "n_blocks": 9,
+  "orphan": [
+   [
+    1597,
+    275,
+    1853,
+    362
+   ],
+   [
+    1425,
+    276,
+    1520,
+    317
+   ],
+   [
+    1361,
+    323,
+    1585,
+    362
+   ],
+   [
+    1352,
+    388,
+    1475,
+    438
+   ],
+   [
+    1144,
+    391,
+    1267,
+    440
+   ],
+   [
+    872,
+    492,
+    1003,
+    542
+   ],
+   [
+    1028,
+    500,
+    1159,
+    550
+   ],
+   [
+    605,
+    504,
+    846,
+    555
+   ],
+   [
+    329,
+    556,
+    534,
+    606
+   ],
+   [
+    237,
+    675,
+    607,
+    758
+   ],
+   [
+    60,
+    688,
+    219,
+    738
+   ]
+  ],
+  "render_same": false
+ },
+ {
+  "v2": "businesscover1b.jpg",
+  "v1": "a2026-10x24businessa.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "business1b.jpg",
+  "v1": "a2026-09x27xgraphicsxcompe.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "business4b.jpg",
+  "v1": "business4a.jpg",
+  "kind": "same"
+ },
+ {
+  "v2": "business5c.jpg",
+  "v1": "business5b.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    239,
+    817,
+    268,
+    1013
+   ],
+   [
+    681,
+    953,
+    900,
+    992
+   ]
+  ],
+  "hit_blocks": [
+   42
+  ],
+  "n_blocks": 45,
+  "orphan": [
+   [
+    239,
+    817,
+    268,
+    1013
+   ]
+  ],
+  "render_same": false
+ },
+ {
+  "v2": "accenturecasestudy1c.jpg",
+  "v1": "a2026-10x25xcasestudyxaccea.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    865,
+    1530,
+    1582,
+    1600
+   ],
+   [
+    864,
+    1602,
+    1580,
+    1745
+   ]
+  ],
+  "hit_blocks": [
+   15
+  ],
+  "n_blocks": 16,
+  "orphan": [],
+  "render_same": false
+ },
+ {
+  "v2": "aigcasestudy1d.jpg",
+  "v1": "casestudy-aig1da.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 19,
+  "orphan": []
+ },
+ {
+  "v2": "bristolcasestudy1d.jpg",
+  "v1": "casestudiesbristol3da.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1335,
+    1361,
+    1580,
+    1400
+   ]
+  ],
+  "hit_blocks": [
+   15
+  ],
+  "n_blocks": 17,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "doordashcasestudy1d.jpg",
+  "v1": "casestudy-doordash1c.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    115,
+    1436,
+    278,
+    1484
+   ],
+   [
+    984,
+    1575,
+    1497,
+    1614
+   ],
+   [
+    452,
+    1591,
+    772,
+    1628
+   ]
+  ],
+  "hit_blocks": [
+   10,
+   12
+  ],
+  "n_blocks": 13,
+  "orphan": [
+   [
+    115,
+    1436,
+    278,
+    1484
+   ]
+  ],
+  "render_same": true
+ },
+ {
+  "v2": "casestudy-internationalres.jpg",
+  "v1": "casestudy-internationalres.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    156,
+    1722,
+    770,
+    1762
+   ]
+  ],
+  "hit_blocks": [
+   14
+  ],
+  "n_blocks": 19,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "janestreetcasestudy1d.jpg",
+  "v1": "casestudy-janestreet1da.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 17,
+  "orphan": []
+ },
+ {
+  "v2": "legoracasestudy1d.jpg",
+  "v1": "casestudy-legora1ca.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 17,
+  "orphan": []
+ },
+ {
+  "v2": "lillycasestudy1e.jpg",
+  "v1": "casestudy-lilly1ba.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1097,
+    1533,
+    1583,
+    1567
+   ],
+   [
+    173,
+    1558,
+    827,
+    1598
+   ],
+   [
+    864,
+    1569,
+    1585,
+    1925
+   ]
+  ],
+  "hit_blocks": [
+   12,
+   14,
+   15
+  ],
+  "n_blocks": 16,
+  "orphan": [],
+  "render_same": false
+ },
+ {
+  "v2": "mercadolibrecasestudy1d.jpg",
+  "v1": "casestudy-mercadolibrex21da.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    114,
+    1558,
+    837,
+    1742
+   ],
+   [
+    114,
+    1739,
+    526,
+    1778
+   ]
+  ],
+  "hit_blocks": [
+   10
+  ],
+  "n_blocks": 14,
+  "orphan": [],
+  "render_same": false
+ },
+ {
+  "v2": "mozillacasestudy1d.jpg",
+  "v1": "casestudy-mozilla1da.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1173,
+    1400,
+    1518,
+    1440
+   ]
+  ],
+  "hit_blocks": [
+   10
+  ],
+  "n_blocks": 13,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "paypalcasestudy1d.jpg",
+  "v1": "casestudy-paypal1da.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1419,
+    1492,
+    1575,
+    1525
+   ],
+   [
+    672,
+    1686,
+    774,
+    1718
+   ]
+  ],
+  "hit_blocks": [
+   13,
+   14
+  ],
+  "n_blocks": 16,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "rakutencasestudy1e.jpg",
+  "v1": "casestudy-rakuten1ba.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    461,
+    1558,
+    810,
+    1592
+   ]
+  ],
+  "hit_blocks": [
+   14
+  ],
+  "n_blocks": 16,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "salesforcecasestudy1c.jpg",
+  "v1": "casestudy-salesforce1b.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 19,
+  "orphan": []
+ },
+ {
+  "v2": "sapcasestudy1d.jpg",
+  "v1": "casestudy-sap1c.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    505,
+    1030,
+    818,
+    1070
+   ],
+   [
+    1054,
+    1191,
+    1459,
+    1231
+   ],
+   [
+    1443,
+    1237,
+    1490,
+    1253
+   ],
+   [
+    1130,
+    1444,
+    1490,
+    1478
+   ],
+   [
+    351,
+    1564,
+    823,
+    1603
+   ],
+   [
+    380,
+    1844,
+    784,
+    1884
+   ]
+  ],
+  "hit_blocks": [
+   8,
+   10,
+   11,
+   14
+  ],
+  "n_blocks": 17,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "shopifycasestudy1c.jpg",
+  "v1": "casestudy-shopify1ca.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1215,
+    1286,
+    1528,
+    1325
+   ]
+  ],
+  "hit_blocks": [
+   15
+  ],
+  "n_blocks": 17,
+  "orphan": [],
+  "render_same": true
+ },
+ {
+  "v2": "travelerscasestudy1c.jpg",
+  "v1": "casestudy-travelers1ca.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    325,
+    1385,
+    378,
+    1433
+   ],
+   [
+    115,
+    1503,
+    251,
+    1551
+   ],
+   [
+    1395,
+    1819,
+    1543,
+    1853
+   ]
+  ],
+  "hit_blocks": [
+   6,
+   13
+  ],
+  "n_blocks": 14,
+  "orphan": [
+   [
+    115,
+    1503,
+    251,
+    1551
+   ]
+  ],
+  "render_same": false
+ },
+ {
+  "v2": "ustcasestudy1d.jpg",
+  "v1": "casestudy-ust1ca.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    865,
+    1355,
+    1544,
+    1431
+   ]
+  ],
+  "hit_blocks": [
+   14
+  ],
+  "n_blocks": 16,
+  "orphan": [],
+  "render_same": false
+ },
+ {
+  "v2": "verizoncasestudy1d.jpg",
+  "v1": "casestudy-verizon1da.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    427,
+    1311,
+    787,
+    1351
+   ],
+   [
+    114,
+    1417,
+    838,
+    1770
+   ]
+  ],
+  "hit_blocks": [
+   5,
+   6,
+   7
+  ],
+  "n_blocks": 10,
+  "orphan": [],
+  "render_same": false
+ },
+ {
+  "v2": "walmartcasestudy1f.jpg",
+  "v1": "casestudy-walmart1ca.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    229,
+    1184,
+    273,
+    1219
+   ],
+   [
+    120,
+    1301,
+    160,
+    1336
+   ],
+   [
+    174,
+    1418,
+    218,
+    1452
+   ],
+   [
+    1125,
+    1503,
+    1552,
+    1542
+   ],
+   [
+    164,
+    1819,
+    736,
+    1859
+   ]
+  ],
+  "hit_blocks": [
+   9,
+   12,
+   14
+  ],
+  "n_blocks": 15,
+  "orphan": [
+   [
+    229,
+    1184,
+    273,
+    1219
+   ],
+   [
+    120,
+    1301,
+    160,
+    1336
+   ]
+  ],
+  "render_same": false
+ },
+ {
+  "v2": "shybirdcasestudy1f.jpg",
+  "v1": "a2026-09x17xcasestudyxshyb.jpg",
+  "kind": "changed",
+  "boxes": [
+   [
+    1314,
+    232,
+    1585,
+    273
+   ],
+   [
+    1104,
+    747,
+    1552,
+    814
+   ],
+   [
+    435,
+    783,
+    830,
+    823
+   ],
+   [
+    139,
+    819,
+    800,
+    859
+   ],
+   [
+    1206,
+    864,
+    1574,
+    903
+   ],
+   [
+    115,
+    891,
+    827,
+    961
+   ],
+   [
+    115,
+    964,
+    831,
+    1076
+   ],
+   [
+    1333,
+    1332,
+    1580,
+    1373
+   ],
+   [
+    920,
+    1379,
+    1581,
+    1522
+   ],
+   [
+    651,
+    1772,
+    834,
+    1812
+   ],
+   [
+    1113,
+    1792,
+    1532,
+    1831
+   ],
+   [
+    115,
+    1880,
+    834,
+    1992
+   ]
+  ],
+  "hit_blocks": [
+   2,
+   3,
+   7,
+   9,
+   11,
+   12,
+   16
+  ],
+  "n_blocks": 20,
+  "orphan": [],
+  "render_same": false
+ },
+ {
+  "v2": "governancecover.jpg",
+  "v1": "a2026-10x24governancea.jpg",
+  "kind": "pixel-only",
+  "boxes": [
+   [
+    199,
+    523,
+    302,
+    639
+   ],
+   [
+    347,
+    559,
+    484,
+    638
+   ],
+   [
+    608,
+    558,
+    651,
+    593
+   ],
+   [
+    657,
+    559,
+    697,
+    586
+   ],
+   [
+    692,
+    558,
+    970,
+    655
+   ],
+   [
+    1027,
+    558,
+    1062,
+    578
+   ],
+   [
+    939,
+    561,
+    965,
+    577
+   ],
+   [
+    975,
+    575,
+    1026,
+    601
+   ],
+   [
+    1067,
+    584,
+    1118,
+    645
+   ],
+   [
+    527,
+    587,
+    579,
+    618
+   ],
+   [
+    1032,
+    606,
+    1059,
+    627
+   ],
+   [
+    974,
+    613,
+    1026,
+    639
+   ],
+   [
+    406,
+    637,
+    432,
+    653
+   ],
+   [
+    434,
+    639,
+    460,
+    655
+   ],
+   [
+    190,
+    700,
+    244,
+    718
+   ],
+   [
+    354,
+    714,
+    928,
+    833
+   ],
+   [
+    196,
+    722,
+    271,
+    765
+   ],
+   [
+    518,
+    734,
+    556,
+    752
+   ],
+   [
+    317,
+    736,
+    343,
+    771
+   ],
+   [
+    218,
+    775,
+    244,
+    791
+   ],
+   [
+    250,
+    776,
+    276,
+    792
+   ],
+   [
+    320,
+    799,
+    346,
+    833
+   ]
+  ],
+  "hit_blocks": [
+   0
+  ],
+  "n_blocks": 1,
+  "orphan": []
+ },
+ {
+  "v2": "backcover.jpg",
+  "v1": "a2026-10x24backxcovera.jpg",
+  "kind": "pixel-only",
+  "boxes": [],
+  "hit_blocks": [],
+  "n_blocks": 0,
+  "orphan": []
+ }
+]

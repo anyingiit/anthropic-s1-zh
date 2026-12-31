@@ -1,0 +1,354 @@
+[
+ {
+  "id": 2546,
+  "page": 306,
+  "src": "The following table sets forth certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026 and as adjusted to reflect the sale of our Class A common stock offered by us and the selling stockholders in this offering and the sale of our Class N common stock in the concurrent private placement assuming no exercise of the underwriters’ option to purchase additional shares of our Class A common stock, for:",
+  "mode": "update",
+  "old_src": "The following table sets forth certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026 and as adjusted to reflect the sale of our Class A common stock offered by us and the selling stockholders in this offering assuming no exercise of the underwriters’ option to purchase additional shares of our Class A common stock, for:",
+  "old_zh": "下表列示截至2026年9月30日，以及经调整以反映我们和出售股东在本次发行中出售所发售的A类普通股后（假设承销商未行使购买额外A类普通股的选择权），下列人士对我们股本的实益所有权的若干信息：",
+  "ratio": 0.907,
+  "diff": [
+   "[] → [and the sale of our Class N common stock in the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 2553,
+  "page": 306,
+  "src": "We have based our calculation of the percentage of beneficial ownership prior to this offering and the concurrent private placement on <s1>6,626,752,642</s1> shares of our Class A common stock, <s1>5,323,285,271</s1> shares of our Class N common stock, and one share of our Class T common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, the Initial Public Benefit Issuance, and the RSU Settlement).",
+  "mode": "update",
+  "old_src": "We have based our calculation of the percentage of beneficial ownership prior to this offering on <s1>{{BLANK}}</s1> shares of our Class A common stock, <s1>{{BLANK}}</s1> shares of our Class N common stock, and one share of our Class T common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, and the RSU Settlement).",
+  "old_zh": "我们计算本次发行前实益所有权百分比的依据是截至2026年9月30日发行在外的<s1>{{BLANK}}</s1>股A类普通股、<s1>{{BLANK}}</s1>股N类普通股及一股T类普通股（已考虑优先股转换、可转换票据转换及RSU结算的影响）。",
+  "ratio": 0.86,
+  "diff": [
+   "[] → [and the concurrent private placement]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>6,626,752,642</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>5,323,285,271</s1>]",
+   "[] → [the Initial Public Benefit Issuance,]"
+  ]
+ },
+ {
+  "id": 2554,
+  "page": 306,
+  "src": "We have based our calculation of the percentage of beneficial ownership after this offering and the concurrent private placement on <s1>956,351,354</s1> shares of our Class A common stock issued by us in this offering, <s1>313,253,007</s1> shares of our Class N common stock issued by us in the concurrent private placement, and one share of our Class F common stock issued to the Founder LLC in connection with this offering, and <s1>6,626,752,642</s1> shares of our Class A common stock, <s1>5,323,285,271</s1> shares of our Class N common stock, and one share of our Class T common stock, outstanding immediately <s1>after</s1> the completion of this offering and the concurrent private placement, assuming no exercise of the underwriters’ option to purchase up to an additional <s1>147,000,000</s1> shares of our Class A common stock from us. We have deemed shares of our Class A common stock subject to stock options that are currently exercisable or exercisable within 60 days of September 30, 2026 or issuable pursuant to RSUs which are subject to vesting and settlement conditions expected to occur within 60 days of September 30, 2026 (assuming the satisfaction of the performance-based and service-based vesting conditions) to be outstanding and to be beneficially owned by the person holding such stock option or RSU, as applicable, for the purpose of computing the percentage ownership of that person. We did not deem these shares outstanding, however, for the purpose of computing the percentage ownership of any other person.",
+  "mode": "update",
+  "old_src": "We have based our calculation of the percentage of beneficial ownership after this offering on <s1>{{BLANK}}</s1> shares of our Class A common stock issued by us in such offering and one share of our Class F common stock issued to the Founder LLC in connection with this offering, and <s1>{{BLANK}}</s1> shares of our Class A common stock, <s1>{{BLANK}}</s1> shares of our Class N common stock, and one share of our Class T common stock, outstanding immediately after the completion of this offering, assuming no exercise of the underwriters’ option to purchase up to an additional <s1>{{BLANK}}</s1> shares of our Class A common stock from us. We have deemed shares of our Class A common stock subject to stock options that are currently exercisable or exercisable within 60 days of September 30, 2026 or issuable pursuant to RSUs which are subject to vesting and settlement conditions expected to occur within 60 days of September 30, 2026 (assuming the satisfaction of the performance-based and service-based vesting conditions) to be outstanding and to be beneficially owned by the person holding such stock option or RSU, as applicable, for the purpose of computing the percentage ownership of that person. We did not deem these shares outstanding, however, for the purpose of computing the percentage ownership of any other person.",
+  "old_zh": "我们计算本次发行后实益所有权百分比的依据是我们在本次发行中发行的<s1>{{BLANK}}</s1>股A类普通股和就本次发行向Founder LLC发行的一股F类普通股，以及紧接本次发行完成后发行在外的<s1>{{BLANK}}</s1>股A类普通股、<s1>{{BLANK}}</s1>股N类普通股及一股T类普通股，并假设承销商未行使向我们购买最多<s1>{{BLANK}}</s1>股额外A类普通股的选择权。在计算持有股票期权或RSU（如适用）的人士的持股百分比时，我们将受目前可行权或可于2026年9月30日后60天内行权的股票期权约束的A类普通股股份，或根据预计于2026年9月30日后60天内满足归属及结算条件的RSU可发行的A类普通股股份（假设基于业绩的及基于服务的归属条件均已满足），视为发行在外并由该人士实益拥有。但在计算任何其他人士的持股百分比时，我们并未将该等股份视为发行在外。",
+  "ratio": 0.906,
+  "diff": [
+   "[] → [and the concurrent private placement]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>956,351,354</s1>]",
+   "[such offering] → [this offering, <s1>313,253,007</s1> shares of our Class N common stock issued by us in the concurrent private placement,]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>6,626,752,642</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>5,323,285,271</s1>]",
+   "[after] → [<s1>after</s1>]",
+   "[offering,] → [offering and the concurrent private placement,]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>147,000,000</s1>]"
+  ]
+ },
+ {
+  "id": 2563,
+  "page": -1,
+  "src": "% of Total Voting Power Before the Offering †",
+  "mode": "update",
+  "old_src": "% of Total Voting Power Before the Offeri ng†",
+  "old_zh": "本次发行前占总投票权的百分比†",
+  "ratio": 0.978,
+  "diff": [
+   "[Offeri ng†] → [Offering †]"
+  ]
+ },
+ {
+  "id": 2586,
+  "page": -1,
+  "src": "We expect that our seven co-founders, including Dr. Amodei and Ms. Amodei, will enter into the Founder LLC Agreement shortly before the completion of this offering. The Founder LLC Agreement will provide that the share of Class F common stock will be voted, consented, or not consented, in the manner determined by a vote of the Continuing Founders as prescribed by the Founder LLC Agreement, with each Continuing Founder entitled to one vote. With respect to each of our co-founders, the voting power percentage provided does not include the voting power of our Class F common stock held by the Founder LLC. The Founder LLC Agreement will not govern the voting of any shares of our Class A common stock held by the co-founders or their related holders. Each co-founder (or their related holders) will be able to vote shares of our Class A common stock held by them in their discretion, regardless of the manner in which the Founder LLC will vote our Class F common stock. For more information, please see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure,” “—Our Co-Founders,” and “Description of Capital Stock—Common Stock—Voting Rights.”",
+  "mode": "update",
+  "old_src": "We expect that our seven co-founders, including Dr. Amodei and Ms. Amodei, will enter into the Founder LLC Agreement shortly before the effectiveness of the registration statement of which this prospectus forms a part. The Founder LLC Agreement will provide that the share of Class F common stock will be voted, consented or not consented, in the manner determined by a vote of the Continuing Founders as prescribed by the Founder LLC Agreement, with each Continuing Founder entitled to one vote. With respect to each of our co-founders, the voting power percentage provided does not include the voting power of our Class F common stock held by the Founder LLC. The Founder LLC Agreement will not govern the voting of any shares of our Class A common stock held by the co-founders or their related holders. Each co-founder (or their related holders) will be able to vote shares of our Class A common stock held by them in their discretion, regardless of the manner in which the Founder LLC will vote our Class F common stock. For more information, please see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure,” “—Our Co-Founders,” and “Description of Capital Stock—Common Stock—Voting Rights.”",
+  "old_zh": "我们预计，我们的七位联合创始人（包括Amodei博士和Amodei女士）将在本招股说明书构成其一部分的注册声明生效前不久订立Founder LLC协议。Founder LLC协议将规定，F类普通股股份将按照留任创始人依Founder LLC协议规定进行表决所确定的方式进行投票、表示同意或不同意，每位留任创始人享有一票。就我们的每位联合创始人而言，所列投票权百分比不包括Founder LLC所持F类普通股的投票权。Founder LLC协议将不约束联合创始人或其关联持有人所持任何A类普通股股份的投票。每位联合创始人（或其关联持有人）将能够酌情对其所持A类普通股股份进行投票，而不论Founder LLC将以何种方式对F类普通股进行投票。如需了解更多信息，请参见“我们的治理结构及其目标—创始人投票结构”“—我们的联合创始人”及“股本说明—普通股—表决权”各节。",
+  "ratio": 0.968,
+  "diff": [
+   "[effectiveness] → [completion]",
+   "[the registration statement of which] → []",
+   "[prospectus forms a part.] → [offering.]",
+   "[consented] → [consented,]"
+  ]
+ },
+ {
+  "id": 2591,
+  "page": -1,
+  "src": "Consists of 9,410 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. A donor-advised fund established by Mr. Hastings and for which Mr. Hastings provides investment recommendations has indicated an interest in purchasing shares of our Class A common stock in this offering at the initial public offering price with an aggregate purchase price of up to $300.0 million. Because these indications of interest are not binding agreements or commitments to purchase, the underwriters could determine to sell more, fewer, or no shares to this entity and this entity could determine to purchase more, fewer, or no shares in this offering. Based on the initial public offering price of $83.00 per share, if this entity were to purchase the entire $300.0 million of our Class A common stock, it would purchase an aggregate of 3,614,458 shares of our Class A common stock in this offering. However, because Mr. Hastings expressly disclaims beneficial ownership of any such shares that may be purchased by this entity, if any shares are purchased, the number of shares of Class A common stock beneficially owned after this offering and the percentage of common stock beneficially owned after this offering will not differ from that set forth in the table above.",
+  "mode": "new"
+ },
+ {
+  "id": 2592,
+  "page": -1,
+  "src": "Consists of 9,410 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. Mr. Liddell and his spouse have indicated an interest in purchasing shares of our Class A common stock in this offering at the initial public offering price with an aggregate purchase price of up to $5.0 million through a trust. Because these indications of interest are not binding agreements or commitments to purchase, the underwriters could determine to sell more, fewer, or no shares to such individuals or their affiliated entities, and such individuals or their affiliated entities could determine to purchase more, fewer, or no shares in this offering. Based on the initial public offering price of $83.00 per share, if such individuals or affiliated entities were to purchase the entire $5.0 million of our Class A common stock, they would purchase an aggregate of 60,241 shares of our Class A common stock in this offering. Therefore, the number of shares of Class A common stock beneficially owned by Mr. Liddell after this offering and the percentage of Class A common stock beneficially owned by him after this offering will differ from that set forth in the table above. Assuming the purchase of these shares and no exercise by the underwriters of their option to purchase additional shares, the percentage of Class A common stock beneficially owned by Mr. Liddell after this offering will increase by 0.0008% to 0.0009%.",
+  "mode": "new",
+  "similar_old_src": "Shares of Class A common stock sold by the underwriters to the public will initially be offered at the initial public offering price set forth on the cover of this prospectus. Any shares sold by the underwriters to securities dealers may be sold at a discount of up to $<s1>{{BLANK}}</s1> per share from the initial public offering price. After the initial offering of the shares, the representatives may change the offering price and the other selling terms. The offering of the shares by the underwriters is subject to receipt and acceptance and subject to the underwriters’ right to reject any order in whole or in part.",
+  "similar_old_zh": "承销商向公众出售的A类普通股股份最初将按本招股说明书封面所载的首次公开发行价格发售。承销商向证券交易商出售的任何股份，可按较首次公开发行价格最多每股<s1>{{BLANK}}</s1>美元的折扣出售。在股份首次发售后，承销商代表可更改发行价格及其他销售条款。承销商发售股份须以收到并接受为前提，并受限于承销商全部或部分拒绝任何订单的权利。"
+ },
+ {
+  "id": 2594,
+  "page": -1,
+  "src": "Excludes shares of Class A common stock held by any affiliates of Spark Capital (each, a “Spark Capital Entity”). Spark Capital Growth Fund IV, L.P. and Spark Capital Growth Founders’ Fund IV, L.P. are controlled by their general partner, Spark Growth Management Partners IV, LLC, which is governed by five managing members including Yasmin Razavi, who is one of our directors. Spark Capital Growth Fund V, L.P. and Spark Capital Growth Founders’ Fund V, L.P. are controlled by their general partner, Spark Growth Management Partners V, LLC, which is governed by its five managing members, including Ms. Razavi, who is one of our directors. Spark Capital Growth Fund VI, L.P. is controlled by its general partner, Spark Growth Management Partners VI, LLC, which is governed by its six managing members, including Ms. Razavi, who is one of our directors. The members of Spark Capital Growth Fund Holdings 2026, LLC are Spark Capital Growth Fund IV, L.P., Spark Capital Growth Founders’ Fund IV, L.P., Spark Capital Growth Fund V, L.P., Spark Capital Growth Founders’ Fund V, L.P. and Spark Capital Growth Fund VI, L.P. The managing members of each general partner make investment and voting",
+  "mode": "update",
+  "old_src": "Excludes shares of Class A common stock held by any affiliates of Spark Capital (each, a “Spark Capital Entity”). Spark Capital Growth Fund IV, L.P. and Spark Capital Growth Founders’ Fund IV, L.P. are controlled by their general partner, Spark Growth Management Partners IV, LLC, which is governed by five managing members including Yasmin Razavi, who is one of our directors. Spark Capital Growth Fund V, L.P. and Spark Capital Growth Founders’ Fund V, L.P. are controlled by their general partner, Spark Growth Management Partners V, LLC, which is governed by its five managing members, including Ms. Razavi, who is one of our directors. Spark Capital Growth Fund VI, L.P. is controlled by its general partner, Spark Growth Management Partners VI, LLC, which is governed by its six managing members, including Ms. Razavi, who is one of our directors. The members of Spark Capital Growth Fund Holdings 2026, LLC are Spark Capital Growth Fund IV, L.P., Spark Capital Growth Founders’ Fund IV, L.P., Spark Capital Growth Fund V, L.P., Spark Capital Growth Founders’ Fund V, L.P. and Spark Capital Growth Fund VI, L.P. The managing members of each general partner make investment and voting decisions based on a majority vote. To the extent Ms. Razavi may be deemed to have beneficial ownership over the shares beneficially owned by any Spark Capital Entity, she expressly disclaims such beneficial ownership. The business address of each of the foregoing persons is 200 Clarendon Street, Floor 59, Boston, Massachusetts 02116.",
+  "old_zh": "不包括Spark Capital任何关联方（各自称为“Spark Capital实体”）所持的A类普通股股份。Spark Capital Growth Fund IV, L.P.和Spark Capital Growth Founders’ Fund IV, L.P.由其普通合伙人Spark Growth Management Partners IV, LLC控制，该普通合伙人由五名管理成员管理，其中包括我们的董事之一Yasmin Razavi。Spark Capital Growth Fund V, L.P.和Spark Capital Growth Founders’ Fund V, L.P.由其普通合伙人Spark Growth Management Partners V, LLC控制，该普通合伙人由其五名管理成员管理，其中包括我们的董事之一Razavi女士。Spark Capital Growth Fund VI, L.P.由其普通合伙人Spark Growth Management Partners VI, LLC控制，该普通合伙人由其六名管理成员管理，其中包括我们的董事之一Razavi女士。Spark Capital Growth Fund Holdings 2026, LLC的成员为Spark Capital Growth Fund IV, L.P.、Spark Capital Growth Founders’ Fund IV, L.P.、Spark Capital Growth Fund V, L.P.、Spark Capital Growth Founders’ Fund V, L.P.和Spark Capital Growth Fund VI, L.P.。各普通合伙人的管理成员以多数票作出投资和投票决策。如果Razavi女士可能被视为对任何Spark Capital实体实益拥有的股份拥有实益所有权，她明确放弃该等实益所有权。上述各人士的营业地址均为200 Clarendon Street, Floor 59, Boston, Massachusetts 02116。",
+  "ratio": 0.876,
+  "diff": [
+   "[decisions based on a majority vote. To the extent Ms. Razavi may be deemed to have beneficial ownership over the shares beneficially owned by any Spark Capital Entity, she expressly disclaims such beneficial ownership. The business address of each of the foregoing persons is 200 Clarendon Street, Floor 59, Boston, Massachusetts 02116.] → []"
+  ]
+ },
+ {
+  "id": 2595,
+  "page": -1,
+  "src": "decisions based on a majority vote. To the extent Ms. Razavi may be deemed to have beneficial ownership over the shares beneficially owned by any Spark Capital Entity, she expressly disclaims such beneficial ownership. The business address of each of the foregoing persons is 200 Clarendon Street, Floor 59, Boston, Massachusetts 02116.",
+  "mode": "new",
+  "similar_old_src": "Excludes shares of Class A common stock held by any affiliates of Spark Capital (each, a “Spark Capital Entity”). Spark Capital Growth Fund IV, L.P. and Spark Capital Growth Founders’ Fund IV, L.P. are controlled by their general partner, Spark Growth Management Partners IV, LLC, which is governed by five managing members including Yasmin Razavi, who is one of our directors. Spark Capital Growth Fund V, L.P. and Spark Capital Growth Founders’ Fund V, L.P. are controlled by their general partner, Spark Growth Management Partners V, LLC, which is governed by its five managing members, including Ms. Razavi, who is one of our directors. Spark Capital Growth Fund VI, L.P. is controlled by its general partner, Spark Growth Management Partners VI, LLC, which is governed by its six managing members, including Ms. Razavi, who is one of our directors. The members of Spark Capital Growth Fund Holdings 2026, LLC are Spark Capital Growth Fund IV, L.P., Spark Capital Growth Founders’ Fund IV, L.P., Spark Capital Growth Fund V, L.P., Spark Capital Growth Founders’ Fund V, L.P. and Spark Capital Growth Fund VI, L.P. The managing members of each general partner make investment and voting decisions based on a majority vote. To the extent Ms. Razavi may be deemed to have beneficial ownership over the shares beneficially owned by any Spark Capital Entity, she expressly disclaims such beneficial ownership. The business address of each of the foregoing persons is 200 Clarendon Street, Floor 59, Boston, Massachusetts 02116.",
+  "similar_old_zh": "不包括Spark Capital任何关联方（各自称为“Spark Capital实体”）所持的A类普通股股份。Spark Capital Growth Fund IV, L.P.和Spark Capital Growth Founders’ Fund IV, L.P.由其普通合伙人Spark Growth Management Partners IV, LLC控制，该普通合伙人由五名管理成员管理，其中包括我们的董事之一Yasmin Razavi。Spark Capital Growth Fund V, L.P.和Spark Capital Growth Founders’ Fund V, L.P.由其普通合伙人Spark Growth Management Partners V, LLC控制，该普通合伙人由其五名管理成员管理，其中包括我们的董事之一Razavi女士。Spark Capital Growth Fund VI, L.P.由其普通合伙人Spark Growth Management Partners VI, LLC控制，该普通合伙人由其六名管理成员管理，其中包括我们的董事之一Razavi女士。Spark Capital Growth Fund Holdings 2026, LLC的成员为Spark Capital Growth Fund IV, L.P.、Spark Capital Growth Founders’ Fund IV, L.P.、Spark Capital Growth Fund V, L.P.、Spark Capital Growth Founders’ Fund V, L.P.和Spark Capital Growth Fund VI, L.P.。各普通合伙人的管理成员以多数票作出投资和投票决策。如果Razavi女士可能被视为对任何Spark Capital实体实益拥有的股份拥有实益所有权，她明确放弃该等实益所有权。上述各人士的营业地址均为200 Clarendon Street, Floor 59, Boston, Massachusetts 02116。"
+ },
+ {
+  "id": 2599,
+  "page": -1,
+  "src": "Consists of (i) 241,348,140 shares of Class A common stock held of record by Mr. Brown or by trusts over which Mr. Brown exercises investment or voting control, (ii) 2,185,400 shares of Class A common stock subject to stock options exercisable within 60 days of September 30, 2026, and (iii) 639,500 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. Mr. Brown co-founded Anthropic in January 2021 and serves as our Chief Compute Officer. Mr. Brown is also a member of the Founder LLC. For more information, see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure” and “—Our Co-Founders.”",
+  "mode": "update",
+  "old_src": "Consists of (i) 239,526,270 shares of Class A common stock held of record by Dr. Kaplan or by trusts over which Dr. Kaplan exercises shared investment or voting control, (ii) 2,185,400 shares of Class A common stock subject to stock options exercisable within 60 days of September 30, 2026, and (iii) 639,500 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. Dr. Kaplan co-founded Anthropic in January 2021 and serves as our Chief Science Officer. Dr. Kaplan is also a member of the Founder LLC. For more information, see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure” and “—Our Co-Founders.”",
+  "old_zh": "包括(i)由Kaplan博士或由Kaplan博士对其行使共同投资或投票控制权的信托登记持有的239,526,270股A类普通股，(ii)受可于2026年9月30日后60天内行权的股票期权约束的2,185,400股A类普通股，以及(iii)于基于服务的归属条件将于2026年9月30日后60天内满足的RSU结算时可发行的639,500股A类普通股。Kaplan博士于2021年1月与他人共同创立Anthropic，现任我们的首席科学官。Kaplan博士亦为Founder LLC的成员。更多信息，参见“我们的治理结构及其目标—创始人投票结构”及“—我们的联合创始人”各节。",
+  "ratio": 0.948,
+  "diff": [
+   "[239,526,270] → [241,348,140]",
+   "[Dr. Kaplan] → [Mr. Brown]",
+   "[Dr. Kaplan] → [Mr. Brown]",
+   "[shared] → []",
+   "[Dr. Kaplan] → [Mr. Brown]",
+   "[Science] → [Compute]",
+   "[Dr. Kaplan] → [Mr. Brown]"
+  ]
+ },
+ {
+  "id": 2600,
+  "page": -1,
+  "src": "Consists of (i) 239,446,940 shares of Class A common stock held of record by Mr. Clark or by a trust over which Mr. Clark exercises sole voting control, (ii) 2,185,400 shares of Class A common stock subject to stock options exercisable within 60 days of September 30, 2026, and (iii) 639,500 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. Mr. Clark co-founded Anthropic in January 2021 and leads the Anthropic Institute. Mr. Clark is also a member of the Founder LLC and is expected to serve as one of the initial managers of the Anthropic Public Benefit Fund. For more information, see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure,” “—Our Co-Founders,” and “Business—Our Commitment to Public Benefit.”",
+  "mode": "update",
+  "old_src": "Consists of (i) 239,446,940 shares of Class A common stock held of record by Mr. Clark or by trusts over which Mr. Clark exercises shared investment or voting control, (ii) 2,185,400 shares of Class A common stock subject to stock options exercisable within 60 days of September 30, 2026, and (iii) 639,500 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. Mr. Clark co-founded Anthropic in January 2021 and leads the Anthropic Institute. Mr. Clark is also a member of the Founder LLC and is expected to serve as one of the initial managers of the Anthropic Public Benefit Fund. For more information, see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure,” “—Our Co-Founders,” and “Business—Our Commitment to Public Benefit.”",
+  "old_zh": "包括(i)由Clark先生或由Clark先生对其行使共同投资或投票控制权的信托登记持有的239,446,940股A类普通股，(ii)受可于2026年9月30日后60天内行权的股票期权约束的2,185,400股A类普通股，以及(iii)于基于服务的归属条件将于2026年9月30日后60天内满足的RSU结算时可发行的639,500股A类普通股。Clark先生于2021年1月与他人共同创立Anthropic，并领导Anthropic Institute。Clark先生亦为Founder LLC的成员，并预计将担任Anthropic Public Benefit Fund的首批管理人之一。更多信息，参见“我们的治理结构及其目标—创始人投票结构”“—我们的联合创始人”及“业务—我们对公共利益的承诺”各节。",
+  "ratio": 0.987,
+  "diff": [
+   "[trusts] → [a trust]",
+   "[shared investment or] → [sole]"
+  ]
+ },
+ {
+  "id": 2602,
+  "page": -1,
+  "src": "Consists of (i) 240,558,950 shares of Class A common stock held of record by trusts over which Dr. McCandlish exercises shared investment or voting control, (ii) 2,185,400 shares of Class A common stock subject to stock options exercisable within 60 days of September 30, 2026, and (iii) 639,500 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. Dr. McCandlish co-founded Anthropic in January 2021 and serves as our Chief Architect. Dr. McCandlish is also a member of the Founder LLC. For more information, see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure” and “—Our Co-Founders.”",
+  "mode": "update",
+  "old_src": "Consists of (i) 228,984,880 shares of Class A common stock held of record by trusts over which Dr. McCandlish exercises shared investment or voting control, (ii) 2,185,400 shares of Class A common stock subject to stock options exercisable within 60 days of September 30, 2026, and (iii) 639,500 shares of Class A common stock issuable upon settlement of RSUs for which the service-based vesting condition will be satisfied within 60 days of September 30, 2026. Dr. McCandlish co-founded Anthropic in January 2021 and serves as our Chief Architect. Dr. McCandlish is also a member of the Founder LLC. For more information, see the sections titled “Our Governance Structure and Its Goals—Founder Voting Structure” and “—Our Co-Founders.”",
+  "old_zh": "包括(i)由McCandlish博士对其行使共同投资或投票控制权的信托登记持有的228,984,880股A类普通股，(ii)受可于2026年9月30日后60天内行权的股票期权约束的2,185,400股A类普通股，以及(iii)于基于服务的归属条件将于2026年9月30日后60天内满足的RSU结算时可发行的639,500股A类普通股。McCandlish博士于2021年1月与他人共同创立Anthropic，现任我们的首席架构师。McCandlish博士亦为Founder LLC的成员。更多信息，参见“我们的治理结构及其目标—创始人投票结构”及“—我们的联合创始人”各节。",
+  "ratio": 0.992,
+  "diff": [
+   "[228,984,880] → [240,558,950]"
+  ]
+ },
+ {
+  "id": 2606,
+  "page": 307,
+  "src": "The following description summarizes certain important terms of our capital stock, as they will be in effect immediately prior to the completion of this offering. We have adopted an amended and restated certificate of incorporation and amended and restated bylaws that will become effective immediately prior to the completion of this offering, and this description summarizes the provisions included in such documents. Because it is only a summary, it does not contain all the information that may be important to you. For a complete description of the matters set forth in this section titled “Description of Capital Stock,” you should refer to our amended and restated certificate of incorporation, amended and restated bylaws, the Trust Agreement, the Founder LLC Agreement, the IRA, and the Stockholders’ Agreement, which are included as exhibits to the registration statement of which this prospectus forms a part, and to the applicable provisions of Delaware law. Immediately following the completion of this offering, our authorized capital stock will consist of 460,000,000,002 shares of capital stock, $0.00001 par value per share, of which:",
+  "mode": "new",
+  "similar_old_src": "The following description summarizes certain important terms of our capital stock, as they are expected to be in effect immediately prior to the completion of this offering. We expect to adopt an amended and restated certificate of incorporation and amended and restated bylaws that will become effective immediately prior to",
+  "similar_old_zh": "以下说明概述了我们股本的若干重要条款，即预计紧接本次发行完成前生效的条款。我们预计将采纳经修订及重述的公司注册证书和经修订及重述的章程细则，二者将于紧接"
+ },
+ {
+  "id": 2613,
+  "page": 307,
+  "src": "As of September 30, 2026, assuming the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement occurred as of such date, there were <s1>6,626,752,642</s1> shares of our Class A common stock outstanding, held by <s1>4,786</s1> stockholders of record, <s1>5,323,285,271</s1> shares of our Class N common stock outstanding, held by <s1>81</s1> stockholders of record, one share of our Class T common stock outstanding, held by one stockholder of record, one share of our Class F common stock outstanding, held by one stockholder of record, and no shares of our Class E common stock or preferred stock outstanding.",
+  "mode": "update",
+  "old_src": "As of September 30, 2026, assuming the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement occurred as of such date, there were <s1>{{BLANK}}</s1> shares of our Class A common stock outstanding, held by <s1>{{BLANK}}</s1> stockholders of record, <s1>{{BLANK}}</s1> shares of our Class",
+  "old_zh": "截至2026年9月30日，假设优先股转换、可转换票据转换、F类股份发行、首次公益发行及RSU结算均已于该日发生，我们共有<s1>{{BLANK}}</s1>股A类普通股发行在外，由<s1>{{BLANK}}</s1>名登记在册股东持有；<s1>{{BLANK}}</s1>股",
+  "ratio": 0.63,
+  "diff": [
+   "[<s1>{{BLANK}}</s1>] → [<s1>6,626,752,642</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>4,786</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>5,323,285,271</s1>]",
+   "[] → [N common stock outstanding, held by <s1>81</s1> stockholders of record, one share of our Class T common stock outstanding, held by one stockholder of record, one share of our Class F common stock outstanding, held by one stockholder of record, and no shares of our Class E common stock or preferred stock outstanding.]"
+  ]
+ },
+ {
+  "id": 2614,
+  "page": 307,
+  "src": "As more fully described below, the following table summarizes certain key terms of each class or series of our common stock that will be authorized following the completion of this offering:",
+  "mode": "update",
+  "old_src": "<s1>As more fully described below, the</s1> following table summarizes certain key terms of each class or series of our common stock that will be authorized following the completion of this offering:",
+  "old_zh": "<s1>如下文更全面所述，下</s1>表概述了本次发行完成后我们将获授权的各类别或系列普通股的若干主要条款：",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>As] → [As]",
+   "[the</s1>] → [the]"
+  ]
+ },
+ {
+  "id": 2615,
+  "page": 307,
+  "src": "Nomination, change in designation, or removal of the Specified Class T Director (only if our NGC does not concur with the LTBT’s nomination, change in designation, or removal); certain amendments to the terms of the LTBT or the rights of our Class T common stock; redemption of our Class T common stock",
+  "mode": "update",
+  "old_src": "Nomination, change in designation, or removal of the Specified Class T Director (only if the NGC does not concur in the LTBT’s nomination, change in designation, or removal); certain amendments to the terms of the LTBT or the rights of our Class T common stock; redemption of our Class T common stock",
+  "old_zh": "提名、变更指定或罢免指定T类董事（仅限于NGC不同意LTBT的提名、变更指定或罢免的情形）；对LTBT条款或T类普通股权利的若干修订；赎回T类普通股",
+  "ratio": 0.983,
+  "diff": [
+   "[the] → [our]",
+   "[in] → [with]"
+  ]
+ },
+ {
+  "id": 2627,
+  "page": 308,
+  "src": "<s1>Class T common stock</s1>. The holder of our Class T common stock has no voting rights with respect to matters submitted to stockholders, except as set forth within our amended and restated certificate of incorporation with respect to the election of a majority of our board of directors, the redemption of our Class E common stock, certain amendments to the rights of our Class F common stock, or as otherwise required by law, such as certain amendments to our amended and restated certificate of incorporation that would adversely affect the powers, preferences, or special rights of our Class T common stock, on which the DGCL entitles such holder to vote separately as a class.",
+  "mode": "update",
+  "old_src": "<s1>Class T common stock</s1>. The holder of our Class T common stock has no voting rights with respect to matters submitted to stockholders, except as set forth within our amended and restated certificate of incorporation with respect to the election of a majority of our board of directors, the redemption of our Class E common stock, certain amendments to the rights of our Class F common stock, or as otherwise required by law, such as certain amendments to our amended and restated certificate of incorporation that would adversely affect the powers, preferences, or special rights of our Class T common stock, on which the DGCL entitles such holders to vote separately as a class.",
+  "old_zh": "<s1>T类普通股</s1>。T类普通股持有人对提交股东的事项不享有表决权，但我们经修订及重述的公司注册证书中就选举董事会过半数成员、赎回E类普通股、对F类普通股权利的若干修订所作规定除外，或法律另有规定的除外，例如对我们经修订及重述的公司注册证书作出将会对T类普通股的权力、优先权或特别权利产生不利影响的若干修订，DGCL规定该等持有人有权作为一个类别就此单独表决。",
+  "ratio": 0.999,
+  "diff": [
+   "[holders] → [holder]"
+  ]
+ },
+ {
+  "id": 2629,
+  "page": 309,
+  "src": "<s1>Class E common stock.</s1> The holders of our Class E common stock have no voting rights with respect to matters submitted to stockholders, except as set forth within our amended and restated certificate of incorporation with respect to the proposed nomination, removal, or change in designation of the Specified Class T Director (in circumstances where our NGC does not concur with the LTBT’s proposed action), certain changes to the terms of the LTBT or the rights of our Class T common stock, the redemption of our Class T common stock, or as otherwise required by law, such as certain amendments to our amended and restated certificate of incorporation that would adversely affect the powers, preferences, or special rights of our Class E common stock, on which the DGCL entitles such holders to vote separately as a class.",
+  "mode": "update",
+  "old_src": "<s1>Class E common stock.</s1> The holders of our Class E common stock have no voting rights with respect to matters submitted to stockholders, except as set forth within our amended and restated certificate of incorporation with respect to the proposed nomination, removal, or change in designation of the Specified Class T Director (in circumstances where our NGC does not concur with the LTBT’s proposed action), certain changes to the terms of the LTBT, the rights of our Class T common stock, the redemption of our Class T common stock, or as otherwise required by law, such as certain amendments to our amended and restated certificate of incorporation that would adversely affect the powers, preferences, or special rights of our Class E common stock, on which the DGCL entitles such holders to vote separately as a class.",
+  "old_zh": "<s1>E类普通股。</s1>E类普通股持有人对提交股东的事项不享有表决权，但我们经修订及重述的公司注册证书中就拟对指定T类董事进行提名、罢免或变更指定（在NGC不同意LTBT拟采取的行动的情况下）、对LTBT条款或T类普通股权利的若干变更、赎回T类普通股所作规定除外，或法律另有规定的除外，例如对我们经修订及重述的公司注册证书作出将会对E类普通股的权力、优先权或特别权利产生不利影响的若干修订，DGCL规定该等持有人有权作为一个类别就此单独表决。",
+  "ratio": 0.998,
+  "diff": [
+   "[LTBT,] → [LTBT or]"
+  ]
+ },
+ {
+  "id": 2650,
+  "page": 310,
+  "src": "If we become subject to a liquidation, dissolution, or winding up, the assets legally available for distribution to our stockholders would be distributable ratably among the holders of our Class A common stock and Class N common stock and any participating preferred stock outstanding at that time, subject to prior satisfaction of all outstanding debt and liabilities and the preferential rights of and the payment of liquidation preferences, if any, ⟪P⟫ on any outstanding shares of our capital stock. In the event of our liquidation, dissolution, or winding up, holders of our Class T common stock, Class F common stock, and Class E common stock shall be entitled to receive par value ($0.00001) per share but shall not otherwise participate in such distributions.",
+  "mode": "update",
+  "old_src": "If we become subject to a liquidation, dissolution, or winding-up, the assets legally available for distribution to our stockholders would be distributable ratably among the holders of our Class A common stock and Class N common stock and any participating preferred stock outstanding at that time, subject to prior satisfaction of all outstanding debt and liabilities and the preferential rights of and the payment of liquidation preferences, if any, ⟪P⟫ on any outstanding shares of our capital stock. In the event of our liquidation, dissolution, or winding-up, holders of our Class T common stock, Class F common stock, and Class E common stock shall be entitled to receive par value ($0.00001) per share but shall not otherwise participate in such distributions.",
+  "old_zh": "如我们进行清算、解散或清盘，依法可供分配给股东的资产将会在A类普通股和N类普通股持有人以及当时发行在外的任何参与型优先股持有人之间按比例分配，但须先行清偿所有未偿债务及负债，⟪P⟫并先行满足任何发行在外股本股份的优先权利及支付其清算优先权（如有）。如我们进行清算、解散或清盘，T类普通股、F类普通股及E类普通股持有人有权获得每股面值（0.00001美元），但不得以其他方式参与该等分配。",
+  "ratio": 0.997,
+  "diff": [
+   "[winding-up,] → [winding up,]",
+   "[winding-up,] → [winding up,]"
+  ]
+ },
+ {
+  "id": 2653,
+  "page": 312,
+  "src": "if no Class F common stock remains outstanding and the Trustees are not voting in favor of the action, upon approval of 85% of the outstanding Class A common stock.",
+  "mode": "update",
+  "old_src": "if no Class F common stock remains outstanding and the Trustees are not voting in favor of such redemption, upon approval of 85% of the outstanding shares of Class A common stock.",
+  "old_zh": "如已无F类普通股发行在外，且受托人未投票赞成该赎回，经发行在外A类普通股的85%批准。",
+  "ratio": 0.933,
+  "diff": [
+   "[such redemption,] → [the action,]",
+   "[shares of] → []"
+  ]
+ },
+ {
+  "id": 2655,
+  "page": 313,
+  "src": "After the completion of this offering, no shares of our preferred stock will be outstanding. Pursuant to our amended and restated certificate of incorporation that will become effective immediately prior to the completion of this offering, our board of directors (if 80% of the authorized members of our board of directors (rounded up or down to the nearest whole number (any exact 0.5 rounding up)) approve) will have the authority, subject to limitations set forth in such amended and restated certificate of incorporation or prescribed by Delaware law, to issue preferred stock in one or more series, to establish from time to time the number of shares to be included in each series and to fix the designation, powers, preferences, and rights of the shares of each series and any of its qualifications, limitations, or restrictions, in each case without further vote or action by our stockholders; provided that prior to the Class F Sunset Time, our board of directors shall not designate or issue any series of preferred stock without the affirmative vote or consent of the Founder LLC. Our board of directors (if 80% of the authorized members of our board of directors (rounded up or down to the nearest whole number (any exact 0.5 rounding up)) approve) can also increase or decrease the number of shares of any series of preferred stock, but not below the number of shares of that series then outstanding, without any further vote or action by our stockholders. Subject to limitations set forth in our amended and restated certificate of incorporation that will become effective immediately prior to the completion of this offering, or prescribed by Delaware law, we may authorize the issuance of preferred stock with voting or conversion rights that could adversely affect the voting power or other rights of the holders of our common stock, including the likelihood that such holders will receive dividend payments and payments upon liquidation. If we were to issue shares of preferred stock with the right to vote on matters submitted to our stockholders generally, the voting power of our outstanding Class A common stock would be diluted, while the voting power of our Class F common stock would remain fixed at an aggregate of 50.1% of the total voting power of our outstanding shares of capital stock as of the applicable record date with respect to such matters. The issuance of preferred stock, while providing flexibility in connection with possible acquisitions and other corporate purposes, could, among other things, have the effect of delaying, deferring, or preventing a change in control of our company and might adversely affect the market price of our Class A common stock and the voting ⟪P⟫ and other rights of the holders of our Class A common stock. We have no current plan to issue any shares of preferred stock.",
+  "mode": "update",
+  "old_src": "After the completion of this offering, no shares of our preferred stock will be outstanding. Pursuant to our amended and restated certificate of incorporation that will become effective immediately prior to the completion of this offering, our board of directors (if 80% of the authorized members of our board of directors (rounded up or down to the nearest whole number (any exact 0.5 rounding up)) approve) will have the authority, subject to limitations set forth in such amended and restated certificate of incorporation or prescribed by Delaware law, to issue preferred stock in one or more series, to establish from time to time the number of shares to be included in each series and to fix the designation, powers, preferences, and rights of the shares of each series and any of its qualifications, limitations, or restrictions, in each case without further vote or action by our stockholders; provided that prior to the Class F Sunset Time, our board of directors shall not designate or issue any series of preferred stock without the affirmative vote or consent of the Founder LLC. Our board of directors (if 80% of the authorized members of our board of directors (rounded up or down to the nearest whole number (any exact 0.5 rounding up)) approve) can also increase or decrease the number of shares of any series of preferred stock, but not below the number of shares of that series then outstanding, without any further vote or action by our stockholders. Subject to limitations set forth in our amended and restated certificate of incorporation that will become effective immediately prior to the completion of this offering, or prescribed by Delaware law, we may authorize the issuance of preferred stock with voting or conversion rights that could adversely affect the voting power or other rights of the holders of our common stock, including the likelihood that such holders will receive dividend payments and payments upon liquidation. If we were to issue shares of preferred stock with the right to vote on matters submitted to our stockholders generally, the voting power of our outstanding Class A common stock would be diluted, while the voting power of <s1>our</s1> Class F common stock would remain fixed at an aggregate of 50.1% of the total voting power of our outstanding shares of capital stock as of the applicable record date with respect to such matters. The issuance of preferred stock, while providing flexibility in connection with possible acquisitions and other corporate purposes, could, among other things, have the effect of delaying, deferring or preventing a change in control of our company and might adversely affect the market price of our Class A common stock and the voting ⟪P⟫ and other rights of the holders of our Class A common stock. We have no current plan to issue any shares of preferred stock.",
+  "old_zh": "本次发行完成后，我们将无任何优先股发行在外。根据将于紧接本次发行完成前生效的经修订及重述的公司注册证书，董事会（如经董事会法定成员的80%（四舍五入至最接近的整数（恰为0.5时向上取整））批准）将有权在受限于该经修订及重述的公司注册证书所载或特拉华州法律所规定的限制的前提下，发行一个或多个系列的优先股，不时确定每一系列所含股份数量，并确定每一系列股份的名称、权力、优先权及权利及其任何资格、限制或约束，在每种情况下均无需股东进一步投票或采取行动；但在F类日落时点之前，未经Founder LLC的赞成票或同意，董事会不得指定或发行任何系列的优先股。董事会（如经董事会法定成员的80%（四舍五入至最接近的整数（恰为0.5时向上取整））批准）亦可增加或减少任何系列优先股的股份数量（但不得减少至低于该系列当时发行在外的股份数量），而无需股东进一步投票或采取行动。在受限于将于紧接本次发行完成前生效的经修订及重述的公司注册证书所载或特拉华州法律所规定的限制的前提下，我们可能授权发行附带表决权或转换权的优先股，而该等优先股可能对普通股持有人的投票权或其他权利产生不利影响，包括影响该等持有人获得股息及清算付款的可能性。如我们发行有权就一般提交股东的事项进行表决的优先股，我们发行在外A类普通股的投票权将会被摊薄，而<s1>我们的</s1>F类普通股的投票权将会就该等事项保持固定，合计为截至适用股权登记日我们发行在外股本股份总投票权的50.1%。发行优先股虽然可为可能的收购及其他公司用途提供灵活性，但除其他外，可能产生延迟、推迟或阻止本公司控制权变更的效果，并可能对A类普通股的市场价格以及A类普通股持有人的表决权⟪P⟫及其他权利产生不利影响。我们目前并无发行任何优先股的计划。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>our</s1>] → [our]",
+   "[deferring] → [deferring,]"
+  ]
+ },
+ {
+  "id": 2657,
+  "page": 314,
+  "src": "As of September 30, 2026, we had outstanding options to purchase an aggregate of <s1>1,774,342,693</s1> shares of our Class A common stock, with a weighted-average exercise price of <s1>$2.91</s1> per share, under our 2021 Plan.",
+  "mode": "update",
+  "old_src": "As of September 30, 2026, we had outstanding options to purchase an aggregate of{{BLANK}}shares of our Class A common stock, with a weighted-average exercise price of approximately ${{BLANK}}per share, under our 2021 Plan.",
+  "old_zh": "截至2026年9月30日，我们根据2021年计划拥有可购买合计{{BLANK}}股A类普通股的尚未行使期权，加权平均行权价约为每股{{BLANK}}美元。",
+  "ratio": 0.88,
+  "diff": [
+   "[of{{BLANK}}shares] → [of <s1>1,774,342,693</s1> shares]",
+   "[approximately ${{BLANK}}per] → [<s1>$2.91</s1> per]"
+  ]
+ },
+ {
+  "id": 2658,
+  "page": 314,
+  "src": "As of September 30, 2026, we had outstanding <s1>1,127,993,950</s1> shares of our Class A common stock issuable upon the vesting and settlement of RSUs under our 2021 Plan.",
+  "mode": "update",
+  "old_src": "As of September 30, 2026, we had outstanding{{BLANK}}shares of our Class A common stock issuable upon the vesting and settlement of RSUs under our 2021 Plan.",
+  "old_zh": "截至2026年9月30日，我们根据2021年计划拥有尚未归属的RSU，该等RSU归属及结算时可发行{{BLANK}}股A类普通股。",
+  "ratio": 0.925,
+  "diff": [
+   "[outstanding{{BLANK}}shares] → [outstanding <s1>1,127,993,950</s1> shares]"
+  ]
+ },
+ {
+  "id": 2660,
+  "page": 314,
+  "src": "After the completion of this offering, certain holders of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled to rights with respect to the registration of their shares under the Securities Act. These registration rights are contained in our IRA. We and certain holders of our stock are parties to our IRA. In addition, we are party to separate registration rights agreements with each of Google and Broadcom (the “Infrastructure Partner RRA”) that we entered into in connection with NPAs with those parties, which provide Google and Broadcom with registration rights separate from the registration rights under our IRA, as described below under “—Registration Rights of Google” and “—Registration Rights of Broadcom.” The registration rights set forth in our IRA will expire upon the earliest to occur of (i) the second anniversary of the date of completion of this offering, (ii) with respect to any particular holder, when such stockholder is able to sell all of its shares pursuant to Rule 144 under the Securities Act or any similar exemption during any three-month period, or (iii) the termination of our IRA. We will pay the registration expenses (other than underwriting discounts and commissions) of the holders of the shares registered pursuant to the registrations described below. In an underwritten offering, the managing underwriter, if any, has the right, subject to specified conditions, to limit the number of shares such holders may include. The registration rights described in this section do not entitle any holder to notice of, or to include shares in, this offering. The exercise of these registration rights is subject to the lock-up agreements described in the section titled “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements,” to the extent applicable to the shares being registered. The shares of Class N common stock to be sold in the concurrent private placement are not subject to those lock-up agreements.",
+  "mode": "update",
+  "old_src": "After the completion of this offering, certain holders of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled to rights with respect to the registration of their shares under the Securities Act. These registration rights are contained in our IRA. We and certain holders of our stock are parties to our IRA. In addition, we are party to separate registration rights agreements with each of Google (the “Google RRA”) and Broadcom (the “Infrastructure Partner RRA”) that we entered into in connection with note purchase agreements with those parties, which provide Google and Broadcom with registration rights separate from the registration rights under our IRA, as described below under “Registration Rights of Google” and “Registration Rights of Broadcom.” The registration rights set forth in our IRA will expire upon the earliest to occur of (i) the second anniversary of the date of completion of this offering, (ii) with respect to any particular holder, when such stockholder is able to sell all of its shares pursuant to Rule 144 of the Securities Act or any similar exemption during any three-month period, or (iii) the termination of our IRA. We will pay the registration expenses (other than underwriting discounts and commissions) of the holders of the shares registered pursuant to the registrations described below. In an underwritten offering, the managing underwriter, if any, has the right, subject to specified conditions, to limit the number of shares such holders may include. The registration rights described in this section do not entitle any holder to notice of, or to include shares in, this offering. The exercise of these registration rights is subject to the lock-up agreements described in the section titled “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements.”",
+  "old_zh": "本次发行完成后，A类普通股的若干持有人（包括N类普通股转换后可发行的A类普通股的持有人）将有权享有根据《证券法》注册其股份的相关权利。该等注册权载于我们的IRA。我们与我们股票的若干持有人均为IRA的订约方。此外，我们分别与Google（“Google注册权协议”）及Broadcom（“基础设施合作伙伴注册权协议”）订立了单独的注册权协议，该等协议系我们与该等各方订立票据购买协议时一并订立，为Google和Broadcom提供独立于IRA项下注册权的注册权，详见下文“Google的注册权”及“Broadcom的注册权”。IRA所载的注册权将于以下最早发生者届满：(i)本次发行完成之日的第二个周年日，(ii)就任何特定持有人而言，该股东能够根据《证券法》第144条规则或任何类似豁免在任何三个月期间内出售其全部股份之时，或(iii) IRA终止之时。我们将支付根据下文所述注册而注册的股份持有人的注册费用（承销折扣及佣金除外）。在包销发行中，主承销商（如有）有权在符合特定条件的前提下，限制该等持有人可纳入的股份数量。本节所述注册权并不赋予任何持有人获得本次发行通知或将股份纳入本次发行的权利。该等注册权的行使受“未来可供出售的股份—锁定协议及市场限售协议”一节所述锁定协议的约束。",
+  "ratio": 0.938,
+  "diff": [
+   "[(the “Google RRA”)] → []",
+   "[note purchase agreements] → [NPAs]",
+   "[“Registration] → [“—Registration]",
+   "[“Registration] → [“—Registration]",
+   "[of] → [under]",
+   "[Agreements.”] → [Agreements,” to the extent applicable to the shares being registered. The shares of Class N common stock to be sold in the concurrent private placement are not subject to those lock-up agreements.]"
+  ]
+ },
+ {
+  "id": 2662,
+  "page": 314,
+  "src": "After the completion of this offering and the closing of the concurrent private placement, the holders of up to <s1>8,529,100,228</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled to certain demand registration rights, including those set forth in our IRA and Google’s registration rights described below under “—Registration Rights of Google.” Under our IRA, at any time beginning six months after the effective date of this offering, the holders of at least 60% of the shares registrable under our IRA that are entitled to vote can request that we register the offer and sale of their shares. Such a request for registration must cover securities, the anticipated aggregate offering price of which, net of underwriting discounts and commissions, is at least $200,000,000. We are obligated to effect only two such registrations. If we determine that it would be seriously detrimental to us and our stockholders to effect such a demand registration, we have the right to defer such registration, not more than twice in any 12-month period, for a period of up to 120 days. Additionally, we will not be required to effect a demand registration during the period beginning 90 days prior to our good faith estimate of the date of filing of, and ending on a date 90 days following the effective date of, a registration statement relating to an offering by us (or, in the case of this offering, ending on a date 180 days following the effective date of the registration statement of which this prospectus forms a part), provided that we are actively employing in good faith all reasonable efforts to cause such registration statement to become effective. We are also not obligated to effect a demand registration if the initiating holders propose to dispose of shares that may be immediately registered on Form S-3 pursuant to the Form S-3 registration rights described below.",
+  "mode": "update",
+  "old_src": "After the completion of this offering, the holders of up to <s1>{{BLANK}}</s1>shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled to certain demand registration rights. At any time beginning six months after the effective date of this offering, the holders of at least 60% of the shares registrable under our IRA that are entitled to vote can request that we register the offer and sale of their shares. Such a request for registration must cover securities, the anticipated aggregate offering price of which, net of underwriting discounts and commissions, is at least $200,000,000. We are obligated to effect only two such registrations. If we determine that it would be seriously detrimental to us and our stockholders to effect such a demand registration, we have the right to defer such registration, not more than twice in any 12-month period, for a period of up to 120 days. Additionally, we will not be required to effect a demand registration during the period beginning 90 days prior to our good faith estimate of the date of filing of, and ending on a date 90 days following the effective date of, a registration statement relating to an offering by us (or, in the case of this offering, ending on a date 180 days following the effective date of this registration statement), provided that we are actively employing in good faith all reasonable efforts to cause such registration statement to become effective. We are also not obligated to effect a demand registration if the initiating holders propose to dispose of shares that may be immediately registered on Form S-3 pursuant to the Form S-3 registration rights described below.",
+  "old_zh": "本次发行完成后，最多<s1>{{BLANK}}</s1>股A类普通股（包括N类普通股转换后可发行的A类普通股）的持有人将有权享有若干要求注册权。自本次发行生效日期起六个月后的任何时间，持有IRA项下有权投票的可注册股份至少60%的持有人可要求我们为其股份的要约及出售进行注册。该注册请求所涵盖证券的预计总发行价格（扣除承销折扣及佣金后）须至少为2亿美元。我们仅有义务进行两次此类注册。如我们认定进行该要求注册将会对我们及我们的股东造成严重不利，我们有权将该注册推迟最长120天，但在任何12个月期间内不得超过两次。此外，自我们善意估计的、与我们进行的发行相关的注册声明的提交日期前90天起，至该注册声明生效日期后90天止（或就本次发行而言，至本注册声明生效日期后180天止）的期间内，我们将无需进行要求注册，前提是我们正在善意积极地尽一切合理努力促使该注册声明生效。如发起持有人拟处置的股份可根据下文所述表格S-3注册权立即在表格S-3上注册，我们亦无义务进行要求注册。",
+  "ratio": 0.929,
+  "diff": [
+   "[offering,] → [offering and the closing of the concurrent private placement,]",
+   "[<s1>{{BLANK}}</s1>shares] → [<s1>8,529,100,228</s1> shares]",
+   "[rights. At] → [rights, including those set forth in our IRA and Google’s registration rights described below under “—Registration Rights of Google.” Under our IRA, at]",
+   "[] → [the registration statement of which]",
+   "[registration statement),] → [prospectus forms a part),]"
+  ]
+ },
+ {
+  "id": 2664,
+  "page": 315,
+  "src": "After the completion of this offering, if we propose to register the offer and sale of our Class A common stock (including shares issuable upon conversion of our Class N common stock) under the Securities Act, in connection with the public offering of such Class A common stock, the holders of up to <s1>10,082,078,895</s1> shares of our Class A common stock will be entitled to certain “piggyback” registration rights allowing the holders to include their shares in such registration, subject to certain marketing and other limitations and the registration rights under our convertible note agreements, which consist of the Google RRA and the Infrastructure Partner RRA described below. As a result, whenever we propose to file a registration statement under the Securities Act, other than with respect to (i) a registration related to any employee benefit plan or a corporate reorganization or other transaction covered by Rule 145 promulgated under the Securities Act, (ii) a registration on any registration form that does not include substantially the same information as would be required to be included in a registration statement covering the sale of the shares, or (iii) a registration in which the only Class A common stock being registered is Class A common stock issuable upon conversion of debt securities that are also being registered, the holders of these shares are entitled to notice of the registration and have the right, subject to certain limitations and/or cutbacks, to include their shares in the registration. If the underwriters limit the number of shares to be included in an underwritten offering, the number of registrable shares included may not be reduced below 20% of the total securities included in the offering, and shares held by our co-founders may not be included if any registrable shares held by other selling holders are excluded.",
+  "mode": "update",
+  "old_src": "After the completion of this offering, if we propose to register the offer and sale of our Class A common stock (including shares issuable upon conversion of our Class N common stock) under the Securities Act, in connection with the public offering of such Class A common stock the holders of up to <s1>{{BLANK}}</s1> shares of our Class A common stock will be entitled to certain “piggyback” registration rights allowing the holders to include their ⟪P⟫ shares in such registration, subject to certain marketing and other limitations and the registration rights of lenders under our convertible note agreements, which consist of the Google RRA and the Infrastructure Partner RRA described below. As a result, whenever we propose to file a registration statement under the Securities Act, other than with respect to (i) a registration related to any employee benefit plan or a corporate reorganization or other transaction covered by Rule 145 promulgated under the Securities Act, (ii) a registration on any registration form which does not include substantially the same information as would be required to be included in a registration statement covering the sale of the shares, or (iii) a registration in which the only Class A common stock being registered is Class A common stock issuable upon conversion of debt securities that are also being registered, the holders of these shares are entitled to notice of the registration and have the right, subject to certain limitations and/or cutbacks, to include their shares in the registration. If the underwriters limit the number of shares to be included in an underwritten offering, the number of registrable shares included may not be reduced below 20% of the total securities included in the offering, and shares held by our co-founders may not be included if any registrable shares held by other selling holders are excluded.",
+  "old_zh": "本次发行完成后，如我们拟根据《证券法》为A类普通股（包括N类普通股转换后可发行的股份）的要约及出售进行注册，则就该等A类普通股的公开发售而言，最多<s1>{{BLANK}}</s1>股A类普通股的持有人将有权享有若干“附带”注册权，允许该等持有人将其⟪P⟫股份纳入该注册，但须受若干营销及其他限制以及我们可转换票据协议项下贷款人的注册权（由下文所述的Google注册权协议及基础设施合作伙伴注册权协议构成）的约束。因此，每当我们拟根据《证券法》提交注册声明时，除(i)与任何雇员福利计划或公司重组或《证券法》项下颁布的第145条规则所涵盖的其他交易相关的注册，(ii)使用任何未包含与涵盖该等股份出售的注册声明所需载入的信息实质相同的信息的注册表格进行的注册，或(iii)所注册的A类普通股仅为同时被注册的债务证券转换后可发行的A类普通股的注册外，该等股份的持有人均有权获得该注册的通知，并有权在受若干限制及/或削减约束的前提下将其股份纳入该注册。如承销商限制包销发行中可纳入的股份数量，则所纳入的可注册股份数量不得减少至低于该发行所含证券总数的20%；且如其他出售持有人所持的任何可注册股份被排除在外，则我们的联合创始人所持股份不得纳入。",
+  "ratio": 0.989,
+  "diff": [
+   "[stock] → [stock,]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>10,082,078,895</s1>]",
+   "[⟪P⟫] → []",
+   "[of lenders] → []",
+   "[which] → [that]"
+  ]
+ },
+ {
+  "id": 2666,
+  "page": 315,
+  "src": "After the completion of this offering and the closing of the concurrent private placement, the holders of up to <s1>8,529,100,228</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled to certain Form S-3 registration rights, including those set forth in our IRA and Google’s registration rights described below under “—Registration Rights of Google.” Under our IRA, the holders of at least 60% of the shares registrable under our IRA that are entitled to vote may make a written request that we register the offer and sale of their shares on a registration statement on Form S-3 if we are eligible to file a registration statement on Form S-3 so long as the request covers securities the anticipated aggregate public offering price of which is at least $2,000,000, net of any underwriting discounts and commissions. These stockholders may make an unlimited number of requests for registration on Form S-3; however, we will not be required to effect a registration on Form S-3 if we have effected two such registrations within the 12-month period preceding the date of the request. Additionally, if we determine that it would be seriously detrimental to us and our stockholders to effect such a registration, we have the right to defer such registration, not more than once in any 12-month period, for a period of up to 120 days. We are also not required to effect a registration on Form S-3 during the period ending 180 days after the effective date of a registration statement subject to the piggyback registration rights described above.",
+  "mode": "update",
+  "old_src": "After the completion of this offering, the holders of up to <s1>{{BLANK}}</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled to certain Form S-3 registration rights. The holders of at least 60% of the shares registrable under our IRA that are entitled to vote may make a written request that we register the offer and sale of their shares on a registration statement on Form S-3 if we are eligible to file a registration statement on Form S-3 so long as the request covers securities the anticipated aggregate public offering price of which is at least $2,000,000, net of any underwriters’ discounts or commissions. These stockholders may make an unlimited number of requests for registration on Form S-3; however, we will not be required to effect a registration on Form S-3 if we have effected two such registrations within the 12-month period preceding the date of the request. Additionally, if we determine that it would be seriously detrimental to us and our stockholders to effect such a registration, we have the right to defer such registration, not more than once in any 12-month period, for a period of up to 120 days. We are also not required to effect a registration on Form S-3 during the period ending 180 days after the effective date of a registration statement subject to the piggyback registration rights described above.",
+  "old_zh": "本次发行完成后，最多<s1>{{BLANK}}</s1>股A类普通股（包括N类普通股转换后可发行的股份）的持有人将有权享有若干表格S-3注册权。如果我们有资格提交表格S-3注册声明，则根据我们的IRA可注册且有表决权的股份中至少60%股份的持有人可书面要求我们在表格S-3注册声明上就其股份的要约及出售进行注册，前提是该要求所涵盖证券的预计公开发行价格总额（扣除任何承销商折扣或佣金后）至少为2,000,000美元。这些股东可无限次要求进行表格S-3注册；但是，如果我们在提出要求之日前12个月内已完成两次此类注册，则我们无须进行表格S-3注册。此外，如果我们认定进行此类注册将会对我们及我们的股东造成严重不利影响，我们有权推迟该注册，推迟期最长为120天，且在任何12个月期间内不得超过一次。在受上述附带注册权约束的注册声明生效日期后180天届满前的期间内，我们也无须进行表格S-3注册。",
+  "ratio": 0.923,
+  "diff": [
+   "[offering,] → [offering and the closing of the concurrent private placement,]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>8,529,100,228</s1>]",
+   "[rights. The] → [rights, including those set forth in our IRA and Google’s registration rights described below under “—Registration Rights of Google.” Under our IRA, the]",
+   "[underwriters’] → [underwriting]",
+   "[or] → [and]"
+  ]
+ }
+]

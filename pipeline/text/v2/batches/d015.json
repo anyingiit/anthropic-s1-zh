@@ -1,0 +1,348 @@
+[
+ {
+  "id": 1008,
+  "page": 124,
+  "src": "Further, while directors of traditional corporations typically have a fiduciary duty to focus on maximizing stockholder value, directors of a PBC have a duty to consider not only the stockholders’ financial interests but also the company’s specific public benefit purpose and the best interests of those stakeholders materially affected by the company’s actions. Thus, our directors are not merely permitted, but obligated, to consider the Company Purpose and the interests of other stakeholders. Under Delaware law, directors are shielded from liability for breach of these obligations if they make informed and disinterested decisions that serve a rational purpose. In the event of a conflict among the interests of our stockholders, the Company Purpose, or the interests of our other stakeholders, our directors must only make informed and disinterested decisions that serve a rational purpose; thus, we cannot guarantee that such a conflict would be resolved in favor of our stockholders’ monetary interests, which could adversely affect our business, financial condition, and results of operations and cause the market price of our Class A common stock to decline. In addition, there is very limited judicial precedent interpreting the balancing requirement applicable to PBCs under Delaware law, particularly for companies with significant scale or visibility, or with a scope of PBC purpose similar to ours. As a result, the scope of directors’ obligations, the standards by which their decisions may be reviewed, and the nature and availability of stockholder remedies in connection with alleged failures to responsibly balance these interests remain uncertain. Future judicial interpretations of these provisions could be more expansive than we currently anticipate and could result in increased litigation risk, greater scrutiny of board decision-making, or outcomes that differ from our expectations.",
+  "mode": "update",
+  "old_src": "Further, while directors of traditional corporations typically have a fiduciary duty to focus on maximizing stockholder value, directors of a PBC have a duty to consider not only the stockholders’ financial interests but also the company’s specific public benefit purpose and the best interests of those stakeholders materially affected by the company’s actions. Thus, our directors are not merely permitted, but obligated, to consider our Company Purpose and the interests of other stakeholders. Under Delaware law, directors are shielded from liability for breach of these obligations if they make informed and disinterested decisions that serve a rational purpose. In the event of a conflict among the interests of our stockholders, our Company Purpose or the interests of our other stakeholders, our directors must only make informed and disinterested decisions that serve a rational purpose; thus, we cannot guarantee that such a conflict would be resolved in favor of our stockholders’ monetary interests, which could adversely affect our business, financial condition, and results of operations and cause the market price of our Class A common stock to decline. In addition, there is very limited judicial precedent interpreting the balancing requirement applicable to PBCs under Delaware law, particularly for companies with significant scale or visibility, or with a scope of PBC purpose similar to ours. As a result, the scope of directors’ obligations, the standards by which their decisions may be reviewed, and the nature and availability of stockholder remedies in connection with alleged failures to responsibly balance these interests remain uncertain. Future judicial interpretations of these provisions could be more expansive than we currently anticipate and could result in increased litigation risk, greater scrutiny of board decision-making, or outcomes that differ from our expectations.",
+  "old_zh": "此外，传统公司的董事通常负有专注于股东价值最大化的信义义务，而PBC的董事则有义务不仅考虑股东的财务利益，亦须考虑公司的特定公共利益宗旨以及受公司行为重大影响的利益相关者的最佳利益。因此，我们的董事不仅获准、而且有义务考虑我们的公司宗旨及其他利益相关者的利益。根据特拉华州法律，如果董事作出知情且无利害关系、并服务于合理目的的决策，则其可免于承担违反上述义务的责任。如果我们股东的利益、我们的公司宗旨或我们其他利益相关者的利益之间发生冲突，我们的董事仅须作出知情且无利害关系、并服务于合理目的的决策；因此，我们无法保证此类冲突将会以有利于我们股东金钱利益的方式解决，而这可能对我们的业务、财务状况及经营业绩产生不利影响，并导致我们A类普通股的市场价格下跌。此外，解释特拉华州法律下适用于PBC的平衡要求的司法先例非常有限，尤其是针对具有重大规模或知名度、或公益公司宗旨范围与我们类似的公司。因此，董事义务的范围、审查其决策可能适用的标准，以及与所指称未能负责任地平衡上述利益相关的股东救济的性质及可获得性仍不确定。未来对这些条款的司法解释可能比我们目前预期的更为宽泛，并可能导致诉讼风险增加、董事会决策受到更严格的审视，或产生与我们预期不同的结果。",
+  "ratio": 0.997,
+  "diff": [
+   "[our] → [the]",
+   "[our] → [the]",
+   "[Purpose] → [Purpose,]"
+  ]
+ },
+ {
+  "id": 1009,
+  "page": 124,
+  "src": "Additionally, as a PBC, we are less vulnerable to an unsolicited takeover effort than a traditional company would be and, therefore, your ability to realize your investment through an acquisition may be limited. We may also not be an attractive target for activists or hedge fund investors because new directors must consider and give appropriate weight to the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose, and stockholders may be able to enforce this obligation through litigation. Further, by requiring that our board of directors consider additional stakeholders and the Company Purpose, and not just maximizing stockholder value, Delaware law could make it easier for our board of directors to reject a hostile bid, even where the acceptance of such a bid would provide the greatest short-term financial yield to investors.",
+  "mode": "update",
+  "old_src": "Additionally, as a PBC, we are less vulnerable to an unsolicited takeover effort than a traditional company would be and, therefore, your ability to realize your investment through an acquisition may be limited. We may also not be an attractive target for activists or hedge fund investors because new directors must consider and give appropriate weight to the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and our Company Purpose, and stockholders may be able to enforce this obligation through litigation. Further, by requiring that our board of directors consider additional stakeholders and our Company Purpose, and not just maximizing stockholder value, Delaware law could make it easier for our board of directors to reject a hostile bid, even where the acceptance of such a bid would provide the greatest short-term financial yield to investors.",
+  "old_zh": "此外，作为PBC，我们较传统公司更不易受到非应邀收购行动的影响，因此，您通过收购变现投资的能力可能受到限制。我们亦可能不会成为维权投资者或对冲基金投资者有吸引力的目标，原因是新任董事必须考虑股东的金钱利益、受我们行为重大影响者的最佳利益以及我们的公司宗旨，并给予其适当权重，且股东可能能够通过诉讼强制执行该项义务。此外，特拉华州法律要求我们的董事会考虑其他利益相关者及我们的公司宗旨，而不仅仅是股东价值最大化，这可能使我们的董事会更容易拒绝敌意收购要约，即使接受该要约将为投资者带来最大的短期财务收益。",
+  "ratio": 0.993,
+  "diff": [
+   "[our] → [the]",
+   "[our] → [the]"
+  ]
+ },
+ {
+  "id": 1010,
+  "page": 124,
+  "src": "In addition, we intend to direct a meaningful portion of our resources toward our public benefit initiatives, which may include contributions to nonprofit organizations, research institutions, underserved communities, and other third parties that may not otherwise have access to frontier intelligence capabilities. These initiatives, which include the Initial Public Benefit Issuance and the future Public Benefit Issuances, have been, and may continue to be, substantial in scale, and we expect to significantly grow these efforts over time. The benefits of such expenditures may be difficult or impossible to measure in financial terms and may not result in any direct or measurable benefit to our business or our stockholders. The amount of resources directed toward these initiatives may, in any given period, reduce our revenue, increase our expenses, or otherwise affect our results of operations.",
+  "mode": "update",
+  "old_src": "In addition, we intend to direct a meaningful portion of our resources toward our public benefit initiatives, which may include contributions to nonprofit organizations, research institutions, underserved communities, and other third parties that may not otherwise have access to frontier AI capabilities. These initiatives, which include the Initial Public Benefit Issuance and the future Public Benefit Issuances, have been, and may continue to be, substantial in scale, and we expect to significantly grow these efforts over time. The benefits of such expenditures may be difficult or impossible to measure in financial terms and may not result in any direct or measurable benefit to our business or our stockholders. The amount of resources directed toward these initiatives may, in any given period, reduce our revenue, increase our expenses, and could otherwise affect our results of operations.",
+  "old_zh": "此外，我们拟将相当一部分资源投向我们的公益举措，其中可能包括向非营利组织、研究机构、服务不足的社区以及其他原本可能无法获得前沿AI能力的第三方作出捐赠。这些举措（包括首次公益发行及未来的公益发行）过去规模庞大，并且可能继续规模庞大，我们预计将随着时间推移大幅扩大这些工作。此类支出的效益可能难以或无法以财务方式衡量，并可能不会为我们的业务或股东带来任何直接或可衡量的利益。投向这些举措的资源数额在任何特定期间均可能减少我们的收入、增加我们的费用，并可能以其他方式影响我们的经营业绩。",
+  "ratio": 0.987,
+  "diff": [
+   "[AI] → [intelligence]",
+   "[and could] → [or]"
+  ]
+ },
+ {
+  "id": 1011,
+  "page": 125,
+  "src": "As a Delaware public benefit corporation, we may be subject to increased litigation concerning our board of directors’ obligation to balance our stockholders’ pecuniary interests, the best interests of those materially affected by our conduct, and the Company Purpose, the occurrence of which may have an adverse impact on our business, financial condition, and results of operations.",
+  "mode": "update",
+  "old_src": "As a Delaware public benefit corporation, we may be subject to increased litigation concerning our board of directors’ obligation to balance our stockholders’ pecuniary interests, the best interests of those materially affected by our conduct and our Company Purpose, the occurrence of which may have an adverse impact on our business, financial condition, and results of operations.",
+  "old_zh": "作为特拉华州公益公司，我们可能面临更多有关董事会平衡股东的金钱利益、受我们行为重大影响者的最佳利益以及我们的公司宗旨之义务的诉讼，而此类诉讼的发生可能对我们的业务、财务状况及经营业绩产生不利影响。",
+  "ratio": 0.991,
+  "diff": [
+   "[conduct] → [conduct,]",
+   "[our] → [the]"
+  ]
+ },
+ {
+  "id": 1012,
+  "page": 125,
+  "src": "Section 367 of the DGCL provides that stockholders of a Delaware PBC with shares listed on a national securities exchange may only file an action to enforce the statutory balancing requirement imposed on the board of directors by the DGCL if they, individually or collectively, own the lesser of at least two percent of the corporation’s outstanding shares or shares of the corporation with a market value of at least $2,000,000 as of the date the action is instituted and, in the case of a derivative action, such stockholders satisfy any other conditions applicable to filing a derivative action. This potential liability for enforcement of the statutory balancing requirement does not exist for traditional corporations. Therefore, we may be subject to the possibility of increased litigation, which would require the attention of our management, and, as a result, may adversely affect our management’s ability to effectively execute our strategy. There is limited judicial precedent for this type of balancing litigation, which may create uncertainty around the scope of our directors’ obligations or the remedies available to stockholders. Additionally, any such litigation may be costly, which may adversely affect our business, financial condition, and results of operations.",
+  "mode": "update",
+  "old_src": "Section 367 of the DGCL provides that stockholders of a Delaware PBC with shares listed on a national securities exchange may only file an action to enforce the statutory balancing requirement imposed on the board of directors by the DGCL if they, individually or collectively, own the lesser of at least two percent of the corporation’s outstanding shares or shares of the corporation with a market value of at least $2,000,000 as of the date the action is instituted and, in the case of a derivative action, such stockholders satisfy any other conditions applicable to filing a derivative action. This potential liability for enforcement of the statutory balancing requirement does not exist for traditional corporations. Therefore, we may be subject to the possibility of increased litigation, which would require the attention of our management, and, as a result, may adversely affect our management’s ability to effectively execute our strategy. There is limited judicial precedent ⟪P⟫ for this type of balancing litigation, which may create uncertainty around the scope of our directors’ obligations or the remedies available to stockholders. Additionally, any such litigation may be costly, which may adversely affect our business, financial condition, and results of operations.",
+  "old_zh": "DGCL第367条规定，股份在全国性证券交易所上市的特拉华州PBC的股东，仅在其单独或合计持有截至提起诉讼之日至少占该公司已发行股份百分之二的股份或市值至少为2,000,000美元的该公司股份（以两者中较低者为准），且在派生诉讼的情况下，该等股东满足适用于提起派生诉讼的任何其他条件时，方可提起诉讼以强制执行DGCL对董事会施加的法定平衡要求。传统公司并不存在此种因强制执行法定平衡要求而产生的潜在责任。因此，我们可能面临诉讼增加的可能性，这将会需要我们管理层投入精力，因而可能对我们管理层有效执行我们战略的能力产生不利影响。此类平衡诉讼的司法先例有限，⟪P⟫这可能使我们董事义务的范围或股东可获得的救济存在不确定性。此外，任何此类诉讼的成本可能高昂，这可能对我们的业务、财务状况及经营业绩产生不利影响。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 1014,
+  "page": 125,
+  "src": "Our amended and restated bylaws, which will become effective immediately prior to the completion of this offering, will provide that, unless we consent in writing to the selection of an alternative forum, the Court of Chancery of the State of Delaware (or, if the Court of Chancery of the State of Delaware does not have jurisdiction, another State court in Delaware or the federal district court for the District of Delaware) will, to the fullest extent permitted by law, be the sole and exclusive forum for (i) any derivative action or proceeding brought on our behalf, (ii) any action asserting a claim of breach of a fiduciary duty owed by any of our current or former directors, stockholders, or officers or other employees to us or our stockholders, (iii) any action arising pursuant to any provision of the DGCL, or as to which the DGCL confers jurisdiction upon the Court of Chancery of the State of Delaware, (iv) any action arising pursuant to or to interpret, apply, enforce, or determine the validity of our amended and restated certificate of incorporation, or our amended and restated bylaws, or (v) any action asserting a claim governed by the internal affairs doctrine, except for, in all cases, any claim as to which such court determines that there is an indispensable party not subject to the jurisdiction of such court (and the indispensable party does not consent to the personal jurisdiction of such court within 10 days following such determination).",
+  "mode": "update",
+  "old_src": "Our amended and restated bylaws, which will become effective immediately prior to the completion of this offering, will provide that, unless we consent in writing to the selection of an alternative forum, the Court of Chancery of the State of Delaware (or, if the Court of Chancery of the State of Delaware does not have jurisdiction, another State court in Delaware or the federal district court for the District of Delaware) will, to the fullest extent permitted by law, be the sole and exclusive forum for (i) any derivative action or proceeding brought on our behalf, (ii) any action asserting a claim of breach of a fiduciary duty owed by any of our current or former directors, stockholders, or officers or other employees to us or our stockholders, (iii) any action arising pursuant to any provision of the DGCL, or as to which the DGCL confers jurisdiction upon the Court of Chancery of the State of Delaware, (iv) any action arising pursuant to or to interpret, apply, enforce or determine the validity of our amended and restated certificate of incorporation, or our amended and restated bylaws, or (v) any action asserting a claim governed by the internal affairs doctrine, except for, in all cases, any claim as to which such court determines that there is an indispensable party not subject to the jurisdiction of such court (and the indispensable party does not consent to the personal jurisdiction of such court within 10 days following such determination).",
+  "old_zh": "我们经修订及重述的章程细则将于紧接本次发行完成前生效，并将规定，除非我们书面同意选择其他法院，否则在法律允许的最大范围内，特拉华州衡平法院（或者，如果特拉华州衡平法院不具有管辖权，则为特拉华州的其他州法院或特拉华州联邦地区法院）将作为以下诉讼的唯一及专属管辖法院：(i)代表我们提起的任何派生诉讼或程序；(ii)主张我们任何现任或前任董事、股东、高级职员或其他员工违反其对我们或我们股东所负信义义务的任何诉讼；(iii)根据DGCL任何条款产生的、或DGCL赋予特拉华州衡平法院管辖权的任何诉讼；(iv)根据我们经修订及重述的公司注册证书或经修订及重述的章程细则产生的、或为解释、适用、执行该等文件或确定其有效性而提起的任何诉讼；或(v)主张受内部事务原则管辖的索赔的任何诉讼；但在所有情况下，如果该法院认定存在不受该法院管辖的必要当事人（且该必要当事人在作出该认定后10日内不同意接受该法院的属人管辖），则相关索赔除外。",
+  "ratio": 1.0,
+  "diff": [
+   "[enforce] → [enforce,]"
+  ]
+ },
+ {
+  "id": 1015,
+  "page": 125,
+  "src": "Section 22 of the Securities Act establishes concurrent jurisdiction for federal and state courts over Securities Act claims. Accordingly, both state and federal courts have jurisdiction to hear such claims. To prevent having to litigate claims in multiple jurisdictions and the threat of inconsistent or contrary rulings by different courts, among other considerations, our amended and restated bylaws will also provide that, unless we consent in writing to the selection of an alternative forum, the federal district courts of the United States will, to the fullest extent permitted by applicable law, be the sole and exclusive forum for resolving any complaint asserting a cause or causes of action arising under the Securities Act against any person in connection with any offering of our securities, including, without limitation, any auditor, underwriter, expert, control person, or other defendant. Unless we consent in writing to the selection of an alternative forum, the United States District Court for the District of Delaware will, to the fullest extent permitted by applicable law, be the sole and exclusive forum for the resolution of any derivative action or proceeding brought to enforce any duty or liability created by the Exchange Act or the rules or regulations thereunder. All other claims arising under the Exchange Act may be brought in any federal court of competent jurisdiction.",
+  "mode": "update",
+  "old_src": "Section 22 of the Securities Act of 1933, as amended (the “Securities Act”), establishes concurrent jurisdiction for federal and state courts over Securities Act claims. Accordingly, both state and federal courts have jurisdiction to hear such claims. To prevent having to litigate claims in multiple jurisdictions and the threat of inconsistent or contrary rulings by different courts, among other considerations, our amended and restated bylaws will also provide that, unless we consent in writing to the selection of an alternative forum, the federal district courts of the United States will, to the fullest extent permitted by applicable law, be the sole and exclusive forum for resolving any complaint asserting a cause or causes of action arising under the Securities Act against any person in connection with any offering of our securities, including, without limitation, any auditor, underwriter, expert, control person, or other defendant. Unless we consent in writing to the selection of an alternative forum, the United States District Court for the District of Delaware will, to the fullest extent permitted by applicable law, be the sole and exclusive forum for the resolution of any derivative action or proceeding brought to enforce any duty or liability created by the Exchange Act or the rules or regulations thereunder. All other claims arising under the Exchange Act may be brought in any federal court of competent jurisdiction.",
+  "old_zh": "经修订的《1933年证券法》（“《证券法》”）第22条规定联邦法院和州法院对《证券法》项下的索赔拥有共同管辖权。因此，州法院和联邦法院均有权审理此类索赔。为避免须在多个司法管辖区进行诉讼以及不同法院作出不一致或相反裁决的风险，并基于其他考虑，我们经修订及重述的章程细则亦将规定，除非我们书面同意选择其他法院，否则在适用法律允许的最大范围内，美国联邦地区法院将作为解决就我们证券的任何发行而针对任何人士（包括但不限于任何审计师、承销商、专家、控制人或其他被告）提出的、主张根据《证券法》产生的一项或多项诉因的任何起诉的唯一及专属管辖法院。除非我们书面同意选择其他法院，否则在适用法律允许的最大范围内，美国特拉华州联邦地区法院将作为解决为强制执行《交易法》或其项下规则或条例所设定的任何义务或责任而提起的任何派生诉讼或程序的唯一及专属管辖法院。根据《交易法》产生的所有其他索赔可向任何具有管辖权的联邦法院提起。",
+  "ratio": 0.985,
+  "diff": [
+   "[of 1933, as amended (the “Securities Act”),] → []"
+  ]
+ },
+ {
+  "id": 1016,
+  "page": 125,
+  "src": "Any person or entity purchasing, holding, or otherwise acquiring any interest in any of our securities shall be deemed to have notice of and consented to the foregoing bylaw provisions. Although we believe these exclusive forum provisions benefit us by providing increased consistency in the application of Delaware law and federal ⟪P⟫ securities laws in the types of lawsuits to which each applies, the exclusive forum provisions may limit a stockholder’s ability to bring a claim in a judicial forum of its choosing for disputes with us or our current or former directors, officers, stockholders, or other employees, which may discourage lawsuits with respect to such claims against us and our current and former directors, officers, stockholders, or other employees. Our stockholders will not be deemed to have waived our compliance with the federal securities laws and the rules and regulations thereunder as a result of our exclusive forum provisions.",
+  "mode": "update",
+  "old_src": "Any person or entity purchasing, holding, or otherwise acquiring any interest in any of our securities shall be deemed to have notice of and consented to the foregoing bylaw provisions. Although we believe these exclusive forum provisions benefit us by providing increased consistency in the application of Delaware law and federal securities laws in the types of lawsuits to which each applies, the exclusive forum provisions may limit a stockholder’s ability to bring a claim in a judicial forum of its choosing for disputes with us or our current or former directors, officers, stockholders, or other employees, which may discourage lawsuits with respect to such claims against us and our current and former directors, officers, stockholders, or other employees. Our stockholders will not be deemed to have waived our compliance with the federal securities laws and the rules and regulations thereunder as a result of our exclusive forum provisions.",
+  "old_zh": "任何购买、持有或以其他方式取得我们任何证券的任何权益的个人或实体，均应被视为已知悉并同意上述章程细则条款。尽管我们认为，这些专属管辖法院条款可在其各自适用的诉讼类型中提高特拉华州法律及联邦证券法适用的一致性，从而使我们受益，但专属管辖法院条款可能限制股东就与我们或我们现任或前任董事、高级职员、股东或其他员工之间的争议向其选择的司法管辖法院提出索赔的能力，这可能阻碍针对我们及我们现任和前任董事、高级职员、股东或其他员工提起与此类索赔相关的诉讼。我们的股东将不会因我们的专属管辖法院条款而被视为已放弃要求我们遵守联邦证券法及其项下规则和条例。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 1028,
+  "page": 127,
+  "src": "authorizing undesignated preferred stock, the issuance and terms of which may be established by 80% of the authorized members of our board of directors (rounded up or down to the nearest whole number (any exact 0.5 rounding up)) and, prior to the Class F Sunset Time, only with the consent of the Founder LLC as the holder of our Class F common stock.",
+  "mode": "update",
+  "old_src": "authorizing undesignated preferred stock, the issuance and terms of which may be established by 80% of the authorized members of our board of directors (rounded up or down to the nearest whole number ⟪P⟫ (any exact 0.5 rounding up)) and, prior to the Class F Sunset Time, only with the consent of the Founder LLC as the holder of our Class F common stock.",
+  "old_zh": "授权发行未指定优先股，其发行及条款可由董事会法定成员的80%（四舍五入至最接近的整数⟪P⟫（恰为0.5时向上取整））确定，且在F类日落时点之前，须经作为F类普通股持有人的Founder LLC同意方可确定。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 1029,
+  "page": 127,
+  "src": "These provisions, alone or together, could discourage, delay, or prevent a transaction involving a change in control of our company. These provisions could also discourage proxy contests and make it more difficult for stockholders to elect directors of their choosing and to cause us to take other corporate actions they desire, any of which, under certain circumstances, could limit the opportunity for our stockholders to receive a premium for their shares of our Class A common stock, and could also affect the price that some investors are willing to pay for our Class A common stock.",
+  "mode": "update",
+  "old_src": "These provisions, alone or together, could discourage, delay or prevent a transaction involving a change in control of our company. These provisions could also discourage proxy contests and make it more difficult for stockholders to elect directors of their choosing and to cause us to take other corporate actions they desire, any of which, under certain circumstances, could limit the opportunity for our stockholders to receive a premium for their shares of our Class A common stock, and could also affect the price that some investors are willing to pay for our Class A common stock.",
+  "old_zh": "该等条款单独或共同可能阻碍、延迟或阻止涉及本公司控制权变更的交易。该等条款亦可能阻碍代理权争夺，使股东更难以选举其所选择的董事以及促使我们采取其所希望的其他公司行动，在某些情况下，上述任何一项均可能限制股东就其持有的A类普通股股份获得溢价的机会，并可能影响部分投资者愿意为A类普通股支付的价格。",
+  "ratio": 0.999,
+  "diff": [
+   "[delay] → [delay,]"
+  ]
+ },
+ {
+  "id": 1032,
+  "page": 127,
+  "src": "We have been approved to list our Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.” However, prior to this offering, there has been no public trading market for our Class A common stock. We cannot assure you that an active trading market for our Class A common stock will develop on such exchange or elsewhere or, if developed, that any market will be sustained. The initial public offering price of our Class A common stock was determined through negotiations among us, the selling stockholders, and the underwriters. This price will not necessarily reflect the price at which investors in the market will be willing to buy and sell shares of our Class A common stock following this offering.",
+  "mode": "update",
+  "old_src": "We have applied to list our Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.” However, prior to this offering, there has been no public trading market for our Class A common stock. We cannot assure you that an active trading market for our Class A common stock will develop on such exchange or elsewhere or, if developed, that any market will be sustained. The initial public offering price of our Class A common stock will be determined through negotiation among us, the selling stockholders, and the underwriters. This price will not necessarily reflect the price at which investors in the market will be willing to buy and sell shares of our Class A common stock following this offering.",
+  "old_zh": "我们已申请将A类普通股在纳斯达克全球精选市场上市，股票代码为“ANT”。然而，在本次发行之前，我们的A类普通股并无公开交易市场。我们无法向您保证A类普通股将在该交易所或其他地方形成活跃的交易市场，亦无法保证任何已形成的市场将得以维持。我们A类普通股的首次公开发行价格将由我们、出售股东与承销商协商确定。该价格不一定反映本次发行后市场投资者愿意买卖A类普通股股份的价格。",
+  "ratio": 0.987,
+  "diff": [
+   "[applied] → [been approved]",
+   "[will be] → [was]",
+   "[negotiation] → [negotiations]"
+  ]
+ },
+ {
+  "id": 1034,
+  "page": 127,
+  "src": "We cannot predict the prices at which our Class A common stock will trade. The initial public offering price of our Class A common stock was determined through negotiations among us, the selling stockholders, and the underwriters. This price will not necessarily reflect the price at which investors in the market will be willing to buy and sell shares of our Class A common stock following this offering. The market price of our Class A common stock following this offering may fluctuate substantially, depending on a number of factors, many of which are beyond our control and may not be related to our operating performance. These fluctuations may cause you to lose all or part of your investment in our Class A common stock. Factors that may cause fluctuations in the market price of our Class A common stock include the following:",
+  "mode": "update",
+  "old_src": "We cannot predict the prices at which our Class A common stock will trade. The initial public offering price of our Class A common stock will be determined by negotiations among us, the selling stockholders, and the underwriters. This price will not necessarily reflect the price at which investors in the market will be willing to buy and sell shares of our Class A common stock following this offering. The market price of our Class A common stock following this offering may fluctuate substantially, depending on a number of factors, many of which are beyond our control and may not be related to our operating performance. These fluctuations may cause you to lose all or part of your investment in our Class A common stock. Factors that may cause fluctuations in the market price of our Class A common stock include the following:",
+  "old_zh": "我们无法预测A类普通股的交易价格。我们A类普通股的首次公开发行价格将由我们、出售股东与承销商协商确定。该价格不一定反映本次发行后市场投资者愿意买卖A类普通股股份的价格。本次发行后，A类普通股的市场价格可能大幅波动，取决于多种因素，其中许多因素超出我们的控制范围，且可能与我们的经营业绩无关。该等波动可能导致您损失对A类普通股的全部或部分投资。可能导致A类普通股市场价格波动的因素包括：",
+  "ratio": 0.99,
+  "diff": [
+   "[will be] → [was]",
+   "[by] → [through]"
+  ]
+ },
+ {
+  "id": 1037,
+  "page": 127,
+  "src": "supply chain constraints, particularly those impacting compute, and new and evolving trade regulations and tariffs, and countermeasures;",
+  "mode": "update",
+  "old_src": "supply chain constraints, particularly those impacting compute, and new and evolving trade regulations and tariffs, and counter-measures;",
+  "old_zh": "供应链限制（尤其是影响算力的供应链限制），以及新出台及不断演变的贸易法规和关税及反制措施；",
+  "ratio": 0.996,
+  "diff": [
+   "[counter-measures;] → [countermeasures;]"
+  ]
+ },
+ {
+  "id": 1060,
+  "page": 128,
+  "src": "any additions or departures of founders, board members, management, or key personnel;",
+  "mode": "update",
+  "old_src": "any additions or departures of founders, board members, management, or key personnel; and",
+  "old_zh": "创始人、董事会成员、管理层或关键人员的任何加入或离任；及",
+  "ratio": 0.977,
+  "diff": [
+   "[and] → []"
+  ]
+ },
+ {
+  "id": 1061,
+  "page": 128,
+  "src": "general economic conditions and slow or negative growth of our markets;",
+  "mode": "update",
+  "old_src": "general economic conditions and slow or negative growth of our markets.",
+  "old_zh": "整体经济状况，以及我们所处市场的增长放缓或负增长。",
+  "ratio": 0.986,
+  "diff": [
+   "[markets.] → [markets;]"
+  ]
+ },
+ {
+  "id": 1062,
+  "page": 128,
+  "src": "potential allocation to retail investors of a minority of shares of our Class A common stock sold in this offering; and",
+  "mode": "new",
+  "similar_old_src": "the development and maintenance of an active trading market for our Class A common stock and the potential volatility of our stock price following this offering; and",
+  "similar_old_zh": "我们A类普通股活跃交易市场的形成和维持，以及本次发行后我们股价的潜在波动；及"
+ },
+ {
+  "id": 1063,
+  "page": 128,
+  "src": "retail investor interest in our Class A common stock on an ongoing basis following this offering.",
+  "mode": "new",
+  "similar_old_src": "There has been no prior public trading market for our Class A common stock, and an active trading market may not develop or be sustained following this offering.",
+  "similar_old_zh": "我们的A类普通股此前没有公开交易市场，本次发行后可能无法形成或维持活跃的交易市场。"
+ },
+ {
+  "id": 1064,
+  "page": 128,
+  "src": "In addition, if the market for technology stocks or the stock market in general experiences a loss of investor confidence, the market price of our Class A common stock may decline for reasons unrelated to our business, financial condition, and results of operations. The market price of our Class A common stock may also decline ⟪P⟫ in reaction to events that affect other companies in our industry even if these events do not directly affect us. Accordingly, we cannot assure you of the liquidity of any trading market, your ability to sell your shares of our Class A common stock when desired, or the prices that you may obtain for your shares of our Class A common stock.",
+  "mode": "update",
+  "old_src": "In addition, if the market for technology stocks or the stock market in general experiences a loss of investor confidence, the market price of our Class A common stock may decline for reasons unrelated to our business, financial condition, or results of operations. The market price of our Class A common stock may also decline in reaction to events that affect other companies in our industry even if these events do not directly affect us. Accordingly, we cannot assure you of the liquidity of any trading market, your ability to sell your shares of our Class A common stock when desired, or the prices that you may obtain for your shares of our Class A common stock.",
+  "old_zh": "此外，如果科技股市场或整体股票市场出现投资者信心丧失，A类普通股的市场价格可能因与我们的业务、财务状况或经营业绩无关的原因而下跌。即使影响本行业其他公司的事件并未直接影响我们，A类普通股的市场价格也可能因该等事件而下跌。因此，我们无法向您保证任何交易市场的流动性、您在需要时出售A类普通股股份的能力，或您出售A类普通股股份可能获得的价格。",
+  "ratio": 0.996,
+  "diff": [
+   "[or] → [and]",
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 1067,
+  "page": 129,
+  "src": "Our amended and restated certificate of incorporation that will become effective immediately prior to the completion of this offering authorizes us to issue up to an aggregate of 300,000,000,000 shares of Class A common stock, 100,000,000,000 shares of Class N common stock, one share of Class T common stock, one share of Class F common stock, 30,000,000,000 shares of Class E common stock, and 30,000,000,000 shares of preferred stock, with such rights, powers, and preferences as may be determined by our board of directors (subject to limitations in our amended and restated certificate of incorporation, which will become effective immediately prior to the completion of this offering, or prescribed by Delaware law). Subject to compliance with applicable rules and regulations, we may issue shares of our capital stock or securities convertible into shares of our capital stock from time to time in connection with a financing, an acquisition, an investment, our equity incentive plans, the conversion of our outstanding convertible promissory notes, the conversion of our Class N common stock, our public benefit initiatives, which may include issuances of equity to third parties such as nonprofit organizations, research institutions, or other recipients, or otherwise, including the Public Benefit Issuances. Any such issuances may result in substantial dilution to the holders of our Class A common stock and cause the market price of our Class A common stock to decline. For a discussion of the dilutive impact of our Class N common stock on the holders of our Class A common stock, see the section titled “—A substantial number of shares of our Class N common stock will be outstanding upon the completion of this offering and the concurrent private placement, which will dilute the voting power of the holders of our Class A common stock upon conversion.”",
+  "mode": "update",
+  "old_src": "Our amended and restated certificate of incorporation that will become effective immediately prior to the completion of this offering authorizes us to issue up to an aggregate of 300,000,000,000 shares of Class A common stock, 100,000,000,000 shares of Class N common stock, one share of Class T common stock, one share of Class F common stock, 30,000,000,000 shares of Class E common stock, and 30,000,000,000 shares of preferred stock, with such rights, powers, and preferences as may be determined by our board of directors (subject to limitations in our amended and restated certificate of incorporation, which will become effective immediately prior to the completion of this offering, or prescribed by Delaware law). Subject to compliance with applicable rules and regulations, we may issue shares of our capital stock or securities convertible into shares of our capital stock from time to time in connection with a financing, an acquisition, an investment, our equity incentive plans, the conversion of our outstanding convertible promissory notes, the conversion of our Class N common stock, our public benefit initiatives, which may include issuances of equity to third parties such as nonprofit organizations, research institutions, or other recipients, or otherwise, including the Public Benefit Issuances. Any such issuances may result in substantial dilution to the holders of our Class A common stock and cause the market price of our Class A common stock to decline. For a discussion of the dilutive impact of our Class N common stock on the holders of our Class A common stock, see the risk factor titled “A substantial number of shares of our Class N common stock will be outstanding upon the completion of this offering, which will dilute the voting power of the holders of our Class A common stock upon conversion.”",
+  "old_zh": "我们将于紧接本次发行完成前生效的经修订及重述的公司注册证书授权我们发行最多合计300,000,000,000股A类普通股、100,000,000,000股N类普通股、一股T类普通股、一股F类普通股、30,000,000,000股E类普通股及30,000,000,000股优先股，该等优先股的权利、权力及优先权可由董事会确定（受限于我们将于紧接本次发行完成前生效的经修订及重述的公司注册证书中的限制或特拉华州法律规定的限制）。在遵守适用规则及法规的前提下，我们可能不时就融资、收购、投资、股权激励计划、发行在外的可转换本票转换、N类普通股转换、我们的公益举措（可能包括向非营利组织、研究机构或其他接受方等第三方发行股权）或其他原因，而发行股本股份或可转换为股本股份的证券，包括公益发行。任何该等发行均可能导致A类普通股持有人的权益被大幅摊薄，并导致A类普通股的市场价格下跌。有关N类普通股对A类普通股持有人的摊薄影响的讨论，参见题为“本次发行完成后，我们将有大量N类普通股发行在外，该等股份转换后将摊薄A类普通股持有人的投票权。”的风险因素。",
+  "ratio": 0.987,
+  "diff": [
+   "[risk factor] → [section]",
+   "[“A] → [“—A]",
+   "[offering,] → [offering and the concurrent private placement,]"
+  ]
+ },
+ {
+  "id": 1068,
+  "page": 129,
+  "src": "In addition, registration rights agreements entered into with counterparties to certain of our NPAs provide such counterparties with rights to cause us to register for resale after this offering (i) shares of our common stock underlying such notes, (ii) shares of Class A common stock issuable upon conversion of Class N common stock issued upon conversion of the notes, and (iii) shares of our Class A common stock issuable upon conversion of Class N common stock issued to Google in connection with the concurrent private placement. The exercise of such registration rights could facilitate sales of large blocks of our Class A common stock into the public market, which could depress the market price of our Class A common stock or increase its volatility.",
+  "mode": "update",
+  "old_src": "In addition, registration rights agreements entered into with counterparties to certain of our NPAs provide such counterparties with rights to cause us to register for resale after this offering (i) shares of our common stock underlying such notes, (ii) shares of Class A common stock issuable upon conversion of Class N common stock issued upon conversion of the notes, and (iii) shares of our common stock issued in connection with certain contractual rights to private placements concurrent with this offering. The exercise of such registration rights could facilitate sales of large blocks of our Class A common stock into the public market, which could depress the market price of our Class A common stock or increase its volatility.",
+  "old_zh": "此外，我们与若干NPA的交易对手订立的注册权协议赋予该等交易对手权利，可要求我们在本次发行后为以下股份办理转售注册：(i)该等票据所对应的普通股股份；(ii)票据转换所发行的N类普通股转换后可发行的A类普通股股份；及(iii)就与本次发行同时进行的私募配售相关的若干合同权利而发行的普通股股份。行使该等注册权可能便利大宗A类普通股在公开市场出售，从而可能压低A类普通股的市场价格或加剧其波动。",
+  "ratio": 0.918,
+  "diff": [
+   "[] → [Class A common stock issuable upon conversion of Class N]",
+   "[] → [to Google]",
+   "[certain contractual rights to] → [the concurrent]",
+   "[placements concurrent with this offering.] → [placement.]"
+  ]
+ },
+ {
+  "id": 1069,
+  "page": 129,
+  "src": "A substantial number of shares of our Class N common stock will be outstanding upon the completion of this offering and the concurrent private placement, which will dilute the voting power of the holders of our Class A common stock upon conversion.",
+  "mode": "update",
+  "old_src": "A substantial number of shares of our Class N common stock will be outstanding upon the completion of this offering, which will dilute the voting power of the holders of our Class A common stock upon conversion.",
+  "old_zh": "本次发行完成后，我们将有大量N类普通股发行在外，该等股份转换后将摊薄A类普通股持有人的投票权。",
+  "ratio": 0.919,
+  "diff": [
+   "[offering,] → [offering and the concurrent private placement,]"
+  ]
+ },
+ {
+  "id": 1070,
+  "page": 129,
+  "src": "Immediately prior to the completion of this offering and the concurrent private placement, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, and Initial Public Benefit Issuance, we will have <s1>5,323,285,271</s1> shares of Class N common stock outstanding, representing approximately <s1>44.5%</s1> of our outstanding capital stock prior to this offering and the concurrent private placement and approximately <s1>42.6%</s1> of our outstanding capital stock following the completion of this offering and the concurrent private placement (in each case, excluding our Class T common stock, Class F common stock, and Class E common stock). After giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion, Amazon and Google will each hold greater than five percent of our outstanding capital stock. Although our Class N common stock is non-voting, their holdings represent a significant economic interest in our company, and because our Class N common stock converts into Class A common stock upon transfer to an unaffiliated third party, these shares could also become significant to the voting power of our Class A common stock following any such transfer. Amazon and Google will hold <s1>1,936,452,353</s1> and <s1>1,654,477,818</s1> shares of our Class N common stock, ⟪P⟫ respectively, immediately prior to the completion of this offering and the concurrent private placement (after giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion), and will hold <s1>1,936,452,353</s1> and <s1>1,774,959,745</s1> shares of our Class N common stock, respectively, immediately following the offering and the concurrent private placement. An aggregate of an additional <s1>1,547,676,309</s1> shares of Class N common stock will be issuable after this offering upon conversion of remaining outstanding convertible promissory notes, all of which are held by Amazon, that cannot convert immediately prior to the completion of this offering without exceeding the applicable ownership cap. Additional shares of Class N common stock may also be issued following this offering and the concurrent private placement pursuant to the Public Benefit Issuances, future drawdowns and related issuances or conversions under our NPAs, and certain contractual rights. See the sections titled “Shares Eligible for Future Sale—Class N Common Stock,” “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes,” and “Business—Our Commitment to Public Benefit.”",
+  "mode": "update",
+  "old_src": "Immediately prior to the completion of this offering, after giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion, we will have{{BLANK}}shares of Class N common stock outstanding, representing approximately{{BLANK}}% of our outstanding capital stock prior to this offering and approximately{{BLANK}}% of our outstanding capital stock following the completion of this offering (in each case, excluding our Class T common stock, Class F common stock, and Class E common stock). After giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion, Amazon and Google will each hold greater than five percent of our outstanding capital stock. Although our Class N common stock is non-voting, their holdings represent a significant economic interest in our company, and because our Class N common stock converts into Class A common stock upon transfer to an unaffiliated third party, these shares could also become significant to the voting power of our Class A common stock following any such transfer. Immediately prior to the completion of this offering, after giving effect to the Preferred Stock Conversion and the Convertible Notes Conversion, and immediately following the offering, Amazon will hold{{BLANK}}shares of our Class N common stock and Google will hold{{BLANK}}shares of our Class N common stock. An aggregate of an additional{{BLANK}}shares of Class N common stock will be issuable after this offering upon conversion of remaining outstanding convertible promissory notes, all of which are held by Amazon, that could not convert immediately prior to the completion of this offering without exceeding the applicable ownership cap. Additional shares of Class N common stock may also be issued following this offering pursuant to the Public Benefit Issuances, future drawdowns and related issuances or conversions under our note purchase agreements, and certain contractual rights. See the sections titled “Shares Eligible for Future Sale—Class N Common Stock,” “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes,” and “Business—Our Commitment to Public Benefit.”",
+  "old_zh": "紧接本次发行完成前，在实施优先股转换及可转换票据转换后，我们将有{{BLANK}}股N类普通股发行在外，约占本次发行前已发行股本的{{BLANK}}%，约占本次发行完成后已发行股本的{{BLANK}}%（在每种情况下均不包括T类普通股、F类普通股及E类普通股）。在实施优先股转换及可转换票据转换后，Amazon和Google将各自持有我们已发行股本的5%以上。尽管N类普通股无表决权，但其持股代表对本公司的重大经济利益，且由于N类普通股在转让予非关联第三方时将转换为A类普通股，因此在任何该等转让后，该等股份对A类普通股的投票权亦可能具有重要影响。紧接本次发行完成前，在实施优先股转换及可转换票据转换后，以及紧接本次发行后，Amazon将持有{{BLANK}}股N类普通股，Google将持有{{BLANK}}股N类普通股。本次发行后，剩余发行在外的可转换本票（全部由Amazon持有）转换后，将可额外发行合计{{BLANK}}股N类普通股，该等可转换本票因转换将超过适用的持股上限而无法于紧接本次发行完成前转换。本次发行后，亦可能根据公益发行、票据购买协议项下的未来提款及相关发行或转换，以及若干合同权利而额外发行N类普通股股份。参见“未来可供出售的股份—N类普通股”“管理层对财务状况及经营业绩的讨论与分析—流动性及资本资源—可转换票据”及“业务—我们对公共利益的承诺”各节。",
+  "ratio": 0.855,
+  "diff": [
+   "[offering,] → [offering and the concurrent private placement,]",
+   "[Conversion and the] → [Conversion,]",
+   "[] → [and Initial Public Benefit Issuance,]",
+   "[have{{BLANK}}shares] → [have <s1>5,323,285,271</s1> shares]",
+   "[approximately{{BLANK}}%] → [approximately <s1>44.5%</s1>]",
+   "[approximately{{BLANK}}%] → [the concurrent private placement and approximately <s1>42.6%</s1>]",
+   "[] → [and the concurrent private placement]",
+   "[Immediately] → [Amazon and Google will hold <s1>1,936,452,353</s1> and <s1>1,654,477,818</s1> shares of our Class N common stock, ⟪P⟫ respectively, immediately]",
+   "[offering, after] → [offering and the concurrent private placement (after]",
+   "[Conversion,] → [Conversion),]",
+   "[immediately following the offering, Amazon] → []",
+   "[hold{{BLANK}}shares] → [hold <s1>1,936,452,353</s1> and <s1>1,774,959,745</s1> shares]",
+   "[stock] → [stock, respectively, immediately following the offering]",
+   "[Google will hold{{BLANK}}shares of our Class N common stock.] → [the concurrent private placement.]",
+   "[additional{{BLANK}}shares] → [additional <s1>1,547,676,309</s1> shares]",
+   "[could not] → [cannot]",
+   "[] → [and the concurrent private placement]",
+   "[note purchase agreements,] → [NPAs,]"
+  ]
+ },
+ {
+  "id": 1071,
+  "page": 130,
+  "src": "Although our Class N common stock is not entitled to vote, it is entitled to economic rights equivalent to those of our Class A common stock, including the right to participate ratably with our Class A common stock in any dividends we may declare and in distributions upon a liquidation, dissolution, or winding up. As a result, the shares of Class N common stock issued in connection with the completion of this offering as a result of the Preferred Stock Conversion, Convertible Notes Conversion, and the concurrent private placement will dilute the economic interests, including any dividends and any proceeds available for distribution to stockholders, of the holders of our Class A common stock, and such shares are included together with our Class A common stock in determining net tangible book value per share. See the section titled “Dilution.”",
+  "mode": "update",
+  "old_src": "Although our Class N common stock is not entitled to vote, it is entitled to economic rights equivalent to those of our Class A common stock, including the right to participate ratably with our Class A common stock in any dividends we may declare and in distributions upon a liquidation, dissolution, or winding-up. As a result, the shares of Class N common stock issued in connection with the completion of this offering as a result of the Preferred Stock Conversion and Convertible Notes Conversion will dilute the economic interests, including any dividends and any proceeds available for distribution to stockholders, of the holders of our Class A common stock, and such shares are included together with our Class A common stock in determining net tangible book value per share. See the section titled “Dilution.”",
+  "old_zh": "尽管N类普通股无权表决，但其享有与A类普通股同等的经济权利，包括与A类普通股按比例参与我们可能宣派的任何股息以及清算、解散或清盘时的分配的权利。因此，因优先股转换及可转换票据转换而于本次发行完成时发行的N类普通股股份，将摊薄A类普通股持有人的经济利益（包括任何股息及任何可供分配予股东的收益），且在计算每股有形账面净值时，该等股份与A类普通股一并计入。参见“摊薄”一节。",
+  "ratio": 0.973,
+  "diff": [
+   "[winding-up.] → [winding up.]",
+   "[Conversion and] → [Conversion,]",
+   "[Conversion] → [Conversion, and the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 1076,
+  "page": 130,
+  "src": "The market price of our Class A common stock may decline due to sales of a large number of shares of our Class A common stock in the market after this offering. The potential for such sales to occur may also depress the market price of our Class A common stock. Following the completion of this offering and the concurrent private placement, based on <s1>6,626,752,642</s1> shares of our Class A common stock outstanding and <s1>5,323,285,271</s1> shares of Class N common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement), we will have a total of <s1>7,583,103,996</s1> shares of Class A common stock outstanding and <s1>5,636,538,278</s1> shares of Class N ⟪P⟫ common stock outstanding. Our directors, executive officers, and the holders of substantially all of our capital stock and securities convertible into or exchangeable for our capital stock have entered into market standoff agreements with us or have entered into lock-up agreements with Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC, on behalf of the underwriters, under which they have agreed, subject to specific exceptions including specified early expiration provisions, to certain restrictions on their ability to transfer any shares of our Class A common stock or Class N common stock or securities directly or indirectly convertible into or exchangeable or exercisable for our Class A common stock or Class N common stock during the period ending (i) in the case of our co-founders and certain of our stockholders holding more than 0.5% of our fully diluted shares prior to this offering, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending September 30, 2027 and (B) immediately after the close of the trading day on the 365th day after the date of this prospectus, and (ii) in the case of all other such holders, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending March 31, 2027 and (B) immediately after the close of the trading day on the 180th day after the date of this prospectus. In addition, up to 315 million shares of our Class A common stock may become eligible for sale beginning on the first trading day following the date of this prospectus, and up to 3.4 billion additional shares may become eligible for sale prior to the expiration of the period described in clause (ii) above. Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC may release stockholders from the lock-up agreements, and we may, generally only with their consent, release stockholders from the market standoff agreements, in each case prior to the end of the applicable period. See the sections titled “Underwriting” and “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements” for further information about these agreements, including the specified early expiration provisions. The shares of our Class N common stock to be sold in the concurrent private placement will not be subject to any market standoff agreement or lock-up agreement. These shares will be “restricted securities” under the Securities Act and may be resold only pursuant to an effective registration statement or an available exemption from registration, including Rule 144, and certain of the purchasers may have registration rights as described under “Description of Capital Stock—Registration Rights.” Because shares of our Class N common stock convert into shares of our Class A common stock upon a qualifying transfer, sales of these shares, or the perception that such sales may occur, could cause the market price of our Class A common stock to decline.",
+  "mode": "update",
+  "old_src": "The market price of our Class A common stock may decline due to sales of a large number of shares of our Class A common stock in the market after this offering. The potential for such sales to occur may also depress the market price of our Class A common stock. Following the completion of this offering, based on <s1>{{BLANK}}</s1> shares of our Class A common stock outstanding and <s1>{{BLANK}}</s1> shares of Class N common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement), we will have a total of <s1>{{BLANK}}</s1> shares of Class A common stock outstanding and <s1>{{BLANK}}</s1> shares of Class N common stock outstanding. Our directors, executive officers, and the holders of substantially all of our capital stock and securities convertible into or exchangeable for our capital stock have entered into market standoff agreements with us or have entered or will enter into lock-up agreements with Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC, on behalf of the underwriters, under which they have agreed, subject to specific exceptions including specified early expiration provisions, to certain restrictions on their ability to transfer any shares of our Class A common stock or Class N common stock or securities directly or indirectly convertible into or exchangeable or exercisable for our Class A common stock or Class N common stock during the period ending (i) in the case of our co-founders and certain of our stockholders holding more than 0.5% of our fully diluted shares prior to this offering, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending September 30, 2027 and (B) immediately after the close of the trading day on the 365th day after the date of this prospectus, and (ii) in the case of all other such holders, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending March 31, 2027 and (B) immediately after the ⟪P⟫ close of the trading day on the 180th day after the date of this prospectus. Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC may release stockholders from the lock-up agreements, and we may, generally only with their consent, release stockholders from the market standoff agreements, in each case prior to the end of the applicable period. See the sections titled “Underwriting” and “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements” for further information about these agreements, including the specified early expiration provisions.",
+  "old_zh": "本次发行后，在市场上大量出售A类普通股股份可能导致A类普通股的市场价格下跌。该等出售发生的可能性亦可能压低A类普通股的市场价格。本次发行完成后，基于截至2026年9月30日发行在外的<s1>{{BLANK}}</s1>股A类普通股及<s1>{{BLANK}}</s1>股N类普通股（在实施优先股转换、可转换票据转换、首次公益发行及RSU结算后），我们将共有<s1>{{BLANK}}</s1>股A类普通股及<s1>{{BLANK}}</s1>股N类普通股发行在外。我们的董事、高级管理人员以及几乎全部股本及可转换为或可交换为股本的证券的持有人已与我们订立市场限售协议，或已与或将与代表承销商的Goldman Sachs & Co. LLC和Morgan Stanley & Co. LLC订立锁定协议，据此，该等人士同意在以下期间内，就其转让任何A类普通股或N类普通股股份，或可直接或间接转换为、交换为或行权认购A类普通股或N类普通股的证券的能力接受若干限制（受特定例外情况（包括特定提前解除条款）的约束），该期间截至：(i)就我们的联合创始人及本次发行前持有我们完全摊薄股份0.5%以上的若干股东而言，以下两者中较早者：(A)紧随我们公开发布截至2027年9月30日止财政季度的季度财务业绩后第二个完整交易日的美国东部时间上午6:00，及(B)本招股说明书日期后第365日当日交易收盘后即时；及(ii)就所有其他该等持有人而言，以下两者中较早者：(A)紧随我们公开发布截至2027年3月31日止财政季度的季度财务业绩后第二个完整交易日的美国东部时间上午6:00，及(B)本招股说明书日期后第180日⟪P⟫当日交易收盘后即时。Goldman Sachs & Co. LLC和Morgan Stanley & Co. LLC可以在适用期间结束前解除股东的锁定协议，而我们一般仅在取得其同意后方可在适用期间结束前解除股东的市场限售协议。有关该等协议的进一步信息（包括特定提前解除条款），参见“承销”及“未来可供出售的股份—锁定协议及市场限售协议”各节。",
+  "ratio": 0.819,
+  "diff": [
+   "[offering,] → [offering and the concurrent private placement,]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>6,626,752,642</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>5,323,285,271</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>7,583,103,996</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>5,636,538,278</s1>]",
+   "[] → [⟪P⟫]",
+   "[or will enter] → []",
+   "[⟪P⟫] → []",
+   "[] → [In addition, up to 315 million shares of our Class A common stock may become eligible for sale beginning on the first trading day following the date of this prospectus, and up to 3.4 billion additional shares may become eligible for sale prior to the expiration of the period described in clause (ii) above.]",
+   "[] → [The shares of our Class N common stock to be sold in the concurrent private placement will not be subject to any market standoff agreement or lock-up agreement. These shares will be “restricted securities” under the Securities Act and may be resold only pursuant to an effective registration statement or an available exemption from registration, including Rule 144, and certain of the purchasers may have registration rights as described under “Description of Capital Stock—Registration Rights.” Because shares of our Class N common stock convert into shares of our Class A common stock upon a qualifying transfer, sales of these shares, or the perception that such sales may occur, could cause the market price of our Class A common stock to decline.]"
+  ]
+ },
+ {
+  "id": 1077,
+  "page": 131,
+  "src": "As a result of these agreements and the provisions of our amended and restated investors’ rights agreement, dated as of May 28, 2026 (our “IRA”), as described further in the section titled “Description of Capital Stock—Registration Rights,” and subject to the provisions of Rule 144 or Rule 701 under the Securities Act, additional shares of our Class A common stock (including shares issuable upon conversion of our Class N common stock) will become available for sale in the public market at various times after the date of this offering, beginning on the first trading day following the date of this prospectus. Because shares released from these restrictions will become freely tradable simultaneously with the shares sold in this offering, purchasers of our Class A common stock in the public market following this offering may be unable to determine whether their shares were issued pursuant to the registration statement of which this prospectus forms a part. The ability to bring a claim under Section 11 or Section 12(a)(2) of the Securities Act requires that the security purchased be traceable to the allegedly defective registration statement, and tracing shares to the registration statement of which this prospectus forms a part may be more difficult because registered and unregistered shares begin trading at approximately the same time. As a result, such purchasers may be unable to assert claims under Section 11 or Section 12(a)(2) of the Securities Act for any material misstatements or omissions in the registration statement or this prospectus. See the section titled “Shares Eligible for Future Sale” for additional information.",
+  "mode": "new",
+  "similar_old_src": "As a result of these agreements and the provisions of our amended and restated investors’ rights agreement, dated as of May 28, 2026 (our “IRA”), as described further in the section titled “Description of Capital Stock—Registration Rights,” and subject to the provisions of Rule 144 or Rule 701 of the Securities Act, additional shares of our Class A common stock (including shares issuable upon conversion of our Class N common stock) will become available for sale in the public market at various times after the date of this offering, beginning on the first trading day following the date of this prospectus. See the section titled “Shares Eligible for Future Sale” for additional information.",
+  "similar_old_zh": "由于该等协议以及我们日期为2026年5月28日的经修订及重述的投资者权利协议（“IRA”）的规定（详见“股本说明—注册权”一节），并在遵守《证券法》第144条规则或第701条规则规定的前提下，额外的A类普通股股份（包括N类普通股转换后可发行的股份）将于本次发行日期后的不同时间可在公开市场出售，最早自本招股说明书日期后的首个交易日起。更多信息参见“未来可供出售的股份”一节。"
+ },
+ {
+  "id": 1078,
+  "page": 131,
+  "src": "Upon completion of this offering, stockholders owning an aggregate of up to <s1>8,408,618,301</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled, under our IRA, to demand registration rights. In addition, Google will be entitled to demand and Form S-3 registration rights under the registration rights agreement with Google (the “Google RRA”), including with respect to the Class A common stock underlying the shares it purchases in the concurrent private placement. See the section titled “Description of Capital Stock—Registration Rights.” In addition, we intend to file a registration statement to register shares reserved for future issuance under our equity compensation plans. Upon effectiveness of that registration statement, subject to the satisfaction of applicable vesting periods and the expiration or waiver of the lock-up and market standoff agreements referred to above, the shares issued upon exercise of outstanding stock options or settlement of RSUs will be available for immediate resale in the United States in the open market.",
+  "mode": "update",
+  "old_src": "Upon completion of this offering, stockholders owning an aggregate of up to <s1>{{BLANK}}</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled, under our IRA, to demand registration rights. In addition, we intend to file a registration statement to register shares reserved for future issuance under our equity compensation plans. Upon effectiveness of that registration statement, subject to the satisfaction of applicable exercise periods and the expiration or waiver of the market standoff agreements and lock-up agreements referred to above, the shares issued upon exercise of outstanding stock options or settlement of RSUs will be available for immediate resale in the United States in the open market.",
+  "old_zh": "本次发行完成后，合计持有最多<s1>{{BLANK}}</s1>股A类普通股（包括N类普通股转换后可发行的股份）的股东将有权根据IRA享有要求注册权。此外，我们拟提交一份注册声明，以注册根据我们的股权激励计划预留供未来发行的股份。该注册声明生效后，在满足适用行权期要求以及上述市场限售协议及锁定协议届满或获豁免的前提下，因行使尚未行使的股票期权或结算RSU而发行的股份将可立即在美国公开市场转售。",
+  "ratio": 0.779,
+  "diff": [
+   "[<s1>{{BLANK}}</s1>] → [<s1>8,408,618,301</s1>]",
+   "[] → [In addition, Google will be entitled to demand and Form S-3 registration rights under the registration rights agreement with Google (the “Google RRA”), including with respect to the Class A common stock underlying the shares it purchases in the concurrent private placement. See the section titled “Description of Capital Stock—Registration Rights.”]",
+   "[exercise] → [vesting]",
+   "[] → [lock-up and]",
+   "[agreements and lock-up] → []"
+  ]
+ }
+]
