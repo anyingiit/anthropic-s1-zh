@@ -2,7 +2,7 @@
 
 `build.sh` 用仓库内的原文与译文数据重建 `translation/`。2026-10-27 验证：重建出的 HTML、MD 与 v1.0.0 发布版逐字节一致（图片路径调整后）；2026-12-30 验证 v2.0.0、2026-12-31 验证 v2.0.1 同样逐字节一致。
 
-依赖：Python 3、`lxml`、`Pillow`；重新测量版面时另需 Node.js + Playwright。
+依赖：Python 3、`lxml`、`Pillow`；重新测量版面和重叠检查另需 Node.js，Playwright 版本锁定在仓库根目录的 `package.json`（`npm ci`）。
 
 ## v2.0.0 的目录变化
 
@@ -25,7 +25,7 @@ v2.0.0 的原文换成 424B4 最终版。下面各表描述的是 v1 的做法�
 | `image/v1/` | v1 的 OCR、队列与提示词 |
 | `image/v2/` | 新旧图片对应表 `map.json`、差异报告 `report.json`、OCR 结果与脚本、提示词 `V2_IMG_*`；`image/spec fit out src log` 已换成 v2 的 45 张图 |
 
-重叠检查没有 Georgia 时，可直接用 `text/measure.js` 第 7–14 行的 `@font-face`（指向 `text/fonts/`）写一份 `fonts.css`，把 `url(fonts/` 改成绝对路径。
+重叠检查用 `text/check-fonts/` 里的固定字体，不需要本机装 Georgia。
 
 ## 文本（`text/`）
 
@@ -44,7 +44,7 @@ v2.0.0 的原文换成 424B4 最终版。下面各表描述的是 v1 的做法�
 | 定点修正 | `postfix.py` | v1.1.0 起：处理不属于翻译单元的原文残留（Item 13–17 标题、表头“($)”“$15.0”）及 MD 缺失标题，每条校验命中次数 |
 | 放宽行距 | `line_spacing.py` | v2.0.1 起：HTML 的最后一步。按 `data/char_widths.json` 的字宽估算每段译文的行数，把比英文少出的高度分给行距（正文最多 1.6 倍、表格 1.45 倍），段落位置不变；规则见脚本开头，逐段日志写入 `line_spacing.tsv` |
 | 校验 | `check.py batches/bNNN.json tr/bNNN.json` | 检查标记、`{{BLANK}}`、`⟪P⟫` 是否完整 |
-| 重叠检查 | `check_overlap.js 译文.html --spacing 0.02em --fonts fonts.css` | v1.1.1 起：浏览器渲染后找文字块互相压住的地方；`--spacing` 模拟比测量时略宽的字体（Mac 字体），发版前应为 0 处。本机没有 Georgia 时用 `--fonts` 注入（微软核心字体 `georgi32.exe` 用 cabextract 解出 TTF，写成 `@font-face{font-family:'Georgia'…}`） |
+| 重叠检查 | `npm ci` 后 `node pipeline/text/check_overlap.js 译文.html` | v1.1.1 起：在 Chromium（≈Chrome）和 WebKit（≈Safari）里渲染译文，找文字块互相压住的地方；默认同时查原字距和加宽 0.02em（模拟比测量时略宽的字体，如 Mac 的 Georgia），发版前应为 0 处。字体固定用 `text/check-fonts/`（见那里的 README），结果不随机器变；`--system-fonts` 改用本机字体。CI（`.github/workflows/check.yml`）在每次改动译文时运行 `npm test`，并反向验证在 v1.1.0 上查得出已知的 3 处 |
 
 `glossary/` 下 `GLOSSARY.md` 为定稿术语表（与 `translation/术语表.md` 相同），其余为三方草稿与冲突裁决记录。
 `next.py`、`sync.py`、`queue.json` 是当初调度并行代理用的队列工具。

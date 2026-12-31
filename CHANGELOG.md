@@ -6,6 +6,7 @@
 
 ### 新增
 - README 顶部的版型对照图：原版与译版 429 页逐页并排，附生成脚本 `pipeline/compare/`。
+- 重叠检查 `check_overlap.js` 默认在 Chromium 和 WebKit（≈Safari）里都查，字体固定用仓库里的 `pipeline/text/check-fonts`，Playwright 版本由 `package.json` 锁定；新增 CI（`.github/workflows/check.yml`）在每次改动译文时运行，并反向验证在 v1.1.0 上查得出已知的 3 处。
 - 原文 PDF 压缩版（13.7MB）作为 v1.0.0 Release 附件，`metadata.json` 与 README 记录下载地址和校验和。
 
 ## [2.0.1] - 2026-12-31
