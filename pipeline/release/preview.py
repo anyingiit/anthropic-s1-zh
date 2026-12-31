@@ -7,7 +7,7 @@
 
 Markdown 由 GitHub 的接口转成网页，和在 GitHub 上打开看到的一样。仓库里的 Markdown 有 1.3MB，直接在 GitHub 上打开不一定显示得全。
 """
-import html, json, os, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from download import PAGE_MARK, ROOT, data_uri, read  # noqa: E402
@@ -37,8 +37,11 @@ def render(text):
     req = urllib.request.Request(
         "https://api.github.com/markdown", json.dumps({"text": text, "mode": "markdown"}).encode(),
         {"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode()
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.read().decode()
+    except urllib.error.HTTPError as e:
+        sys.exit(f"GitHub 的 Markdown 接口返回 {e.code}：{e.read(500).decode(errors='replace')}")
 
 
 def embed(page, base):
