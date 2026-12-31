@@ -15,7 +15,6 @@ FEATURES 里的页占 4×4 或 5×5 格，好让缩小后也看得出版型。�
   Debian/Ubuntu：apt-get install poppler-utils fonts-noto-cjk fonts-liberation
 """
 import argparse, math, random, shutil, subprocess, sys, tempfile
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -139,9 +138,8 @@ def main():
     header = round(args.width * .036)
     canvas = Image.new("RGB", (args.width, header + math.ceil(rows * cell_h + cell_w * .02)), BACK)
     draw_header(canvas, total, header)
-    with ThreadPoolExecutor() as pool:
-        list(pool.map(lambda item: draw_pair(canvas, work, item[0], item[1][0] * cell_w, header + item[1][1] * cell_h,
-                                             item[1][2] * cell_w, item[1][2] * cell_h, item[1][2] > 1), spots.items()))
+    for page, (col, row, size) in spots.items():
+        draw_pair(canvas, work, page, col * cell_w, header + row * cell_h, size * cell_w, size * cell_h, size > 1)
 
     args.out.mkdir(parents=True, exist_ok=True)
     canvas.save(args.out / "版型对照-高清.jpg", quality=80, optimize=True)
