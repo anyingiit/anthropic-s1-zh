@@ -1,7 +1,7 @@
 # 自动发 Release：metadata.json 里的版本号还没发过时，合并进 main 就打 tag、发布 Release。
-#   说明 = CHANGELOG.md 里这个版本的一节；附件 = 单文件 HTML、PDF 和 SHA256SUMS。
+#   说明 = CHANGELOG.md 里这个版本的一节；附件 = 单文件 HTML、PDF、Markdown（zip，含配图）和 SHA256SUMS。
 #   版本已经发过时什么都不做；CHANGELOG 缺这一节、日期或校验和对不上时报错，不发布。
-# PR 上只做检查和试生成（下载文件在运行页面的 Artifacts 里），不打 tag、不发布。
+# PR 上只做检查和试生成，不打 tag、不发布；改了译文或生成工具时，在 PR 页面发一条评论，点开就能看到生成的 HTML、PDF 和 Markdown。
 name: Release
 
 on:
@@ -54,7 +54,7 @@ jobs:
             exit 1
           fi
 
-      # 新版本要生成附件；改了生成工具的 PR 也试生成一次
+      # 新版本要生成附件；改了译文或生成工具的 PR 也试生成一次，给 PR 页面的预览用
       - name: Decide whether to build downloads
         id: build
         env:
@@ -64,7 +64,7 @@ jobs:
         run: |
           needed=false
           if [ "$STATE" = new ] && [ "$DOWNLOADS" = true ]; then needed=true; fi
-          if [ "$EVENT" = pull_request ] && ! git diff --quiet HEAD^1 HEAD -- pipeline/release .github/workflows/release.yml; then needed=true; fi
+          if [ "$EVENT" = pull_request ] && ! git diff --quiet HEAD^1 HEAD -- translation pipeline/release .github/workflows/release.yml; then needed=true; fi
           echo "needed=$needed" | tee -a "$GITHUB_OUTPUT"
 
   downloads:
@@ -73,6 +73,10 @@ jobs:
     if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-24.04 # 固定系统版本，字体包的版本才不会跟着变
     timeout-minutes: 20
+    outputs:
+      html: ${{ steps.html.outputs.artifact-url }}
+      pdf: ${{ steps.pdf.outputs.artifact-url }}
+      markdown: ${{ steps.markdown.outputs.artifact-url }}
     env:
       # 版本要和 pipeline/release/package.json 里的 playwright 一致
       IMAGE: mcr.microsoft.com/playwright:v1.63.0-noble@sha256:eff16c30e6f3f4af0a03fa4b706120d5e9b0891c344a27d64559aff5900a4a27
@@ -92,7 +96,7 @@ jobs:
           npm --prefix pipeline/release ci --ignore-scripts
           docker pull -q "$IMAGE"
 
-      - name: HTML
+      - name: HTML and Markdown
         run: /tmp/venv/bin/python pipeline/release/download.py html dist
 
       - name: PDF
@@ -103,11 +107,80 @@ jobs:
           /tmp/venv/bin/python pipeline/release/download.py pdf dist
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.event_name == 'push'
         with:
           name: downloads
           path: dist/
           retention-days: 7
           if-no-files-found: error
+
+      # 以下只在 PR 上运行：给 PR 页面的预览做准备。archive: false 是不打成 zip，这样点链接就在浏览器里打开；overwrite 是为了能重新运行
+      - name: Preview pages and pictures
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          /tmp/venv/bin/python pipeline/release/preview.py markdown dist preview
+          docker run --rm --ipc=host --network none -v "$PWD:$PWD" -w "$PWD" -v /usr/share/fonts:/usr/share/fonts:ro "$IMAGE" \
+            node pipeline/release/preview.cjs dist preview
+          sudo chown -R "$USER" preview
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq poppler-utils
+          pdftoppm -f 1 -l 1 -singlefile -scale-to-x 860 -scale-to-y -1 -jpeg "dist/$NAME.pdf" preview/images/pdf
+      - id: html
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { path: "dist/${{ env.NAME }}.html", archive: false, overwrite: true, retention-days: 7, if-no-files-found: error }
+      - id: pdf
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { path: "dist/${{ env.NAME }}.pdf", archive: false, overwrite: true, retention-days: 7, if-no-files-found: error }
+      - id: markdown
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { path: "preview/${{ env.NAME }}-markdown.html", archive: false, overwrite: true, retention-days: 7, if-no-files-found: error }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.event_name == 'pull_request'
+        with:
+          name: preview
+          path: |
+            preview/images
+            preview/sizes.json
+          overwrite: true
+          retention-days: 1
+          if-no-files-found: error
+
+  # 在 PR 页面发一条预览评论，之后的推送更新同一条。从别人 fork 来的 PR 只有只读权限，发不了，跳过。
+  # 写权限只给这个任务；它不安装任何第三方依赖
+  preview:
+    name: Preview comment
+    needs: [check, downloads]
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # 存预览图（refs/previews/）
+      pull-requests: write # 发评论
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            pipeline/release
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: preview
+          path: preview
+      - name: Comment on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ needs.check.outputs.version }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          DAYS: 7
+          HTML_URL: ${{ needs.downloads.outputs.html }}
+          PDF_URL: ${{ needs.downloads.outputs.pdf }}
+          MARKDOWN_URL: ${{ needs.downloads.outputs.markdown }}
+        run: bash pipeline/release/preview.sh "${{ github.event.pull_request.number }}" preview
 
   # 写权限只给这个任务；它不安装任何第三方依赖
   publish:

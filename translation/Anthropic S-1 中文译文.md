@@ -1,5 +1,17 @@
 # Anthropic, PBC — 招股说明书（中文译本）
 
+<!-- 译者声明 -->
+
+> **译者声明**
+>
+> 本文是 Anthropic, PBC 招股说明书（Form 424B4，2026-11-19 提交）的**非官方中文译本**，版本 v2.0.2（2026-12-31），与 Anthropic 没有关联。译文由 AI 翻译，**未经人工逐句校对**，一切以 [SEC 网站上的英文原文](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)为准。
+>
+> 仅供参考，不构成投资建议。原文及其中文字、图表、商标的权利归 Anthropic, PBC 及相应权利人所有。
+>
+> 最新版：[在线阅读](https://douseful.eu.org/translations/anthropic-s1/) · [下载 PDF、HTML 或 Markdown](https://github.com/anyingiit/anthropic-s1-zh/releases/latest)
+
+<!-- 译者声明结束 -->
+
 ![](<../source/Anthropic, PBC - 424B4_files/a2026-07x21xcoverxheader.jpg>)
 
 **根据第424(b)(4)条规则提交 注册编号：333-299633及333-300148**

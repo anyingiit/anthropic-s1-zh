@@ -1,8 +1,9 @@
 """发版脚本的测试：python3 -m unittest discover -s pipeline/release"""
-import json, os, re, sys, tempfile, unittest
+import json, os, re, sys, tempfile, unittest, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import blog, check, download  # noqa: E402
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "text"))
+import blog, check, download, notice, preview  # noqa: E402
 
 LOG = """# 更新日志
 
@@ -113,6 +114,29 @@ class Blog(unittest.TestCase):
         self.assertEqual(self.compare({"v2.0.0": "c1"}), ["error", "notice"], "来源 tag 不存在")
 
 
+class Notice(unittest.TestCase):
+    """译文文件开头的译者声明：一定有，而且不碰到任何一页"""
+
+    def setUp(self):
+        self.meta = json.loads(check.read(check.ROOT, "metadata.json"))
+        files = self.meta["translation"]["files"]
+        self.html, self.md = (check.read(check.ROOT, files[k]["path"]) for k in ("html", "markdown"))
+
+    def test_present_once_and_before_first_page(self):
+        for text, block, first in ((self.html, notice.html_block(self.meta), download.PAGE_START), (self.md, notice.md_block(self.meta), "![](")):
+            self.assertEqual(text.count(block), 1, "声明和 metadata.json 对不上：先改版本号，再运行 pipeline/build.sh")
+            self.assertLess(text.index(block) + len(block), text.index(first) + 1)
+            for word in ("非官方中文译本", "AI 翻译", "未经人工逐句校对", "v" + self.meta["translation"]["version"], self.meta["source"]["url"],
+                         self.meta["translation"]["online_url"], self.meta["translation"]["download_url"]):
+                self.assertIn(word, block)
+
+    def test_pages_and_chapters_unchanged(self):
+        titles = self.meta["translation"]["chapter_titles"]
+        self.assertNotIn(notice.BEGIN, notice.strip(self.html) + notice.strip(self.md))
+        self.assertEqual(download.split_pages(self.html), download.split_pages(notice.strip(self.html)))
+        self.assertEqual(download.chapters(self.md, titles), download.chapters(notice.strip(self.md), titles))
+
+
 class Download(unittest.TestCase):
     def test_radicals(self):
         # Chrome 的 PDF 文字层里出现过的部首字符改回汉字；⺀ 没有对应汉字，保持原样
@@ -127,10 +151,70 @@ class Download(unittest.TestCase):
         self.assertIn('<meta name="robots" content="noindex">', doc)
         self.assertNotRegex(doc, r'<(img|script|iframe)[^>]+src="(?!data:)', "图片都要内嵌")
         self.assertNotRegex(doc, r"@@[A-Z]+@@")
+        # 下载指向 Release，在线阅读指向博客，都不带版本号：带版本号的博客网址在博客同步前打不开
+        tr = meta["translation"]
+        for url in (tr["online_url"], tr["download_url"]):
+            self.assertIn(f'<a href="{url}">', doc)
+        self.assertNotIn(tr["online_url"] + "v", doc)
         # 目录和页内链接都有落点
         ids = set(re.findall(r'\bid="([^"]+)"', doc))
         lost = {x for x in re.findall(r'href="#([^"]+)"', doc) if x not in ids}
         self.assertEqual(lost, set())
+
+    def test_markdown(self):
+        meta = json.loads(check.read(check.ROOT, "metadata.json"))["translation"]
+        with tempfile.TemporaryDirectory() as d:
+            paths = [os.path.join(d, n) for n in ("a.zip", "b.zip")]
+            for p in paths:
+                download.build_markdown(p)
+            a, b = (open(p, "rb").read() for p in paths)
+            self.assertEqual(a, b, "同一版本每次生成的内容应当相同")
+            with zipfile.ZipFile(paths[0]) as z:
+                stem = f"anthropic-s1-zh-unofficial-v{meta['version']}"
+                md = z.read(f"{stem}/{stem}.md").decode()
+                source = check.read(check.ROOT, meta["files"]["markdown"]["path"])
+                self.assertEqual(download.IMAGE.sub("", md), download.IMAGE.sub("", source), "除了图片链接，和仓库里的 MD 相同")
+                links = download.MD_IMAGE.findall(md)
+                self.assertEqual(len(links), len(download.IMAGE.findall(source)))
+                self.assertNotIn("../", "".join(links))
+                self.assertEqual(set(z.namelist()), {f"{stem}/{n}" for n in [stem + ".md", *links]}, "配图齐全，不多不少")
+
+
+class Preview(unittest.TestCase):
+    """PR 页面的预览：preview.py"""
+    MD = "# 甲\n\n一\n\n<!-- 原文第 1 页 -->\n\n二\n\n<!-- 原文第 2 页 -->\n\n三\n"
+
+    def test_split_at_pages(self):
+        parts = preview.split(self.MD, 30)
+        self.assertEqual("".join(parts), self.MD)
+        self.assertEqual(len(parts), 3)
+        self.assertTrue(all(p.rstrip().endswith("-->") for p in parts[:-1]))
+        self.assertEqual(preview.split(self.MD), [self.MD])
+        with open(os.path.join(download.ROOT, "translation/Anthropic S-1 中文译文.md"), encoding="utf-8") as f:
+            md = f.read()
+        parts = preview.split(md)
+        self.assertEqual("".join(parts), md)
+        self.assertLess(max(len(json.dumps(p)) for p in parts), 400_000)
+
+    def test_embeds_local_images(self):
+        with tempfile.TemporaryDirectory() as d:
+            from PIL import Image
+            Image.new("RGB", (4, 4), "red").save(os.path.join(d, "图 1.png"))
+            page = preview.embed('<p><a href="x"><img src="%E5%9B%BE%201.png" alt="a"></a><img src="https://e.com/b.png"></p>', d)
+            self.assertRegex(page, r'^<p><img src="data:image/jpeg;base64,[^"]+" alt="a"><img src="https://e.com/b.png"></p>$')
+            with self.assertRaises(FileNotFoundError):
+                preview.embed('<img src="缺.png">', d)
+
+    def test_comment(self):
+        env = {"VERSION": "v2.0.2", "SHA": "a" * 40, "DAYS": "7", "IMAGES": "https://e.com/raw/b",
+               "HTML_URL": "https://e.com/1", "PDF_URL": "https://e.com/2", "MARKDOWN_URL": "https://e.com/3"}
+        body = preview.comment({"html": 1048576, "pdf": 2097152, "markdown": 524288}, env)
+        self.assertTrue(body.startswith(preview.MARK + "\n"))
+        for text in ("[**打开 HTML**](https://e.com/1)<br>1.0 MB", "[**打开 PDF**](https://e.com/2)<br>2.0 MB",
+                     '<a href="https://e.com/3"><img src="https://e.com/raw/b/markdown.jpg"'):
+            self.assertIn(text, body)
+        with open(os.path.join(os.path.dirname(preview.__file__), "preview.sh"), encoding="utf-8") as f:
+            self.assertIn(preview.MARK, f.read())  # 两处的标记要一致，否则每次都会新发一条
 
 
 if __name__ == "__main__":
