@@ -185,7 +185,7 @@ class Preview(unittest.TestCase):
     MD = "# 甲\n\n一\n\n<!-- 原文第 1 页 -->\n\n二\n\n<!-- 原文第 2 页 -->\n\n三\n"
 
     def test_split_at_pages(self):
-        parts = preview.split(self.MD, 50)
+        parts = preview.split(self.MD, 30)
         self.assertEqual("".join(parts), self.MD)
         self.assertEqual(len(parts), 3)
         self.assertTrue(all(p.rstrip().endswith("-->") for p in parts[:-1]))
