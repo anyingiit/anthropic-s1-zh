@@ -1,5 +1,5 @@
 # 自动发 Release：metadata.json 里的版本号还没发过时，合并进 main 就打 tag、发布 Release。
-#   说明 = CHANGELOG.md 里这个版本的一节；附件 = 单文件 HTML、PDF 和 SHA256SUMS。
+#   说明 = CHANGELOG.md 里这个版本的一节；附件 = 单文件 HTML、PDF、Markdown（zip，含配图）和 SHA256SUMS。
 #   版本已经发过时什么都不做；CHANGELOG 缺这一节、日期或校验和对不上时报错，不发布。
 # PR 上只做检查和试生成（下载文件在运行页面的 Artifacts 里），不打 tag、不发布。
 name: Release
@@ -92,7 +92,7 @@ jobs:
           npm --prefix pipeline/release ci --ignore-scripts
           docker pull -q "$IMAGE"
 
-      - name: HTML
+      - name: HTML and Markdown
         run: /tmp/venv/bin/python pipeline/release/download.py html dist
 
       - name: PDF

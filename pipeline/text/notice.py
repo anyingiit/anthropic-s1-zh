@@ -5,11 +5,12 @@ notice.py -- 给译文 HTML 和 MD 的开头加译者声明（v2.0.2 起，build
 用法:
   python3 notice.py METADATA.json IN.html OUT.html IN.md OUT.md
 
-文件单独传出去时，读者也能看到这是非官方的 AI 译文。版本号、日期、原文网址取自 metadata.json。
+文件单独传出去时，读者也能看到这是非官方的 AI 译文，并找得到最新版：在线阅读指向博客的阅读器，下载指向本仓库的 Release，
+两个网址都不带版本号，发新版后也不会失效。版本号、日期和网址取自 metadata.json。
 
 不影响版式：HTML 的声明放在全部原文页之前，不在任何一页里面；MD 的声明放在标题下面。去掉两行标记之间的内容，
-就和没加声明的文件逐字节相同（test_release.py 核对）。取用译文的程序按原文页切分 HTML（download.py、博客的 import.py），
-自然不会带上这段；博客每页已有自己的声明，它的 import.py 按标记去掉 MD 里的这段，所以不会显示两遍。
+就和没加声明的文件逐字节相同（test_release.py 核对）。download.py 按原文页切分 HTML，不会带上这段，它有自己的完整声明。
+别处怎么用这些文件、要不要另加声明，由使用的一方决定，这里不为它们做特殊处理。
 """
 import html, json, re, sys
 
@@ -18,13 +19,14 @@ BLOCK = re.compile(re.escape(BEGIN) + ".*?" + re.escape(END) + r"\n*", re.S)
 
 
 def sentences(meta, strong, link):
-    """声明的两段文字；strong、link 是给文字加粗、加链接的函数"""
+    """声明的三段文字；strong、link 是给文字加粗、加链接的函数"""
     src, tr = meta["source"], meta["translation"]
     return [
         f"本文是 Anthropic, PBC 招股说明书（Form {src['form_type']}，{src['filed_date']} 提交）的{strong('非官方中文译本')}，"
         f"版本 v{tr['version']}（{tr['released']}），与 Anthropic 没有关联。"
         f"译文由 AI 翻译，{strong('未经人工逐句校对')}，一切以 {link('SEC 网站上的英文原文', src['url'])}为准。",
         "仅供参考，不构成投资建议。原文及其中文字、图表、商标的权利归 Anthropic, PBC 及相应权利人所有。",
+        f"最新版：{link('在线阅读', tr['online_url'])} · {link('下载 PDF、HTML 或 Markdown', tr['download_url'])}",
     ]
 
 

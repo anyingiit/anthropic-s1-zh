@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""生成一个译文版本的全文下载文件：单文件 HTML 和 PDF，作为 GitHub Release 的附件，博客原样复制过去。
+"""生成一个译文版本的全文下载文件，作为 GitHub Release 的附件：单文件 HTML、PDF 和 Markdown（连同配图打成 zip）。
 
-    python3 pipeline/release/download.py html OUT     # 生成 OUT/anthropic-s1-zh-unofficial-vX.Y.Z.html
+    python3 pipeline/release/download.py html OUT     # 生成 OUT/anthropic-s1-zh-unofficial-vX.Y.Z.html 和 …-markdown.zip
     node pipeline/release/pdf.cjs OUT/….html OUT/….pdf # 打印成 PDF（需要 Playwright）
     python3 pipeline/release/download.py pdf OUT      # 修 PDF 的文字层和元数据、逐页检查，写 OUT/SHA256SUMS
 
 HTML 是译文 HTML 加上封面页、译者声明、目录和「非官方」横幅（模板 download.html），图片缩到 1224px 宽后内嵌，离线也能打开。
 版本号、日期、原文信息、联系方式都取自 metadata.json。依赖见 requirements.txt。
 """
-import base64, datetime, hashlib, html, io, json, os, re, sys, unicodedata, urllib.parse
+import base64, datetime, hashlib, html, io, json, os, re, sys, unicodedata, urllib.parse, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -163,12 +163,41 @@ def build_html(root=ROOT):
     values = {
         "BOOK": BOOK, "VERSION": v, "DATE": tr["released"], "FORM": e(src["form_type"]), "FILED": src["filed_date"],
         "DESCRIPTION": f"Anthropic, PBC {e(src['form_type'])}（{src['filed_date']} 提交）的非官方中文译本 {v}，AI 翻译，译文一致性未经人工核对",
-        "CAPTURED": f"{cap:%Y-%m-%d %H:%M}", "SOURCE": e(src["url"]), "URL": e(f"{tr['online_url']}{v}/"),
+        "CAPTURED": f"{cap:%Y-%m-%d %H:%M}", "SOURCE": e(src["url"]), "URL": e(tr["online_url"]), "DOWNLOAD": e(tr["download_url"]),
         "NOTICE": notice(m), "TOC": "\n".join(items), "SECTIONS": "\n".join(sections),
         "RIGHTS": f'<p class="s1-rights">原文及其中文字、图表、商标的全部权利归 Anthropic, PBC 及相应权利人所有，本站仅提供非官方 AI 译本，仅供参考，不构成投资建议，后果自负。下架请求：<a href="mailto:{contact}">{contact}</a>。</p>',
     }
     template = read(HERE, "download.html")
     return re.sub(r"@@([A-Z]+)@@", lambda x: values[x.group(1)], template)
+
+
+# ---- Markdown ----
+
+MD_IMAGE = re.compile(r"!\[[^\]]*\]\(<?([^)>]+)>?\)")
+
+
+def build_markdown(path, root=ROOT):
+    """译文 MD 加上它引用的配图，打成 zip，解压后离线也能看。文字不变；没有中文版的几张原图在 source/ 里，
+    改放到 原图/ 下、改写链接。文件时间固定为定稿日期，同一版本每次生成的内容相同"""
+    tr = json.loads(read(root, "metadata.json"))["translation"]
+    path_md = tr["files"]["markdown"]["path"]
+    md, images = read(root, path_md), {}
+    for link in sorted(set(MD_IMAGE.findall(md))):
+        name = f"原图/{os.path.basename(link)}" if link.startswith("../") else link
+        md = md.replace(f"(<{link}>)", f"(<{name}>)")
+        images[name] = os.path.normpath(os.path.join(root, os.path.dirname(path_md), link))
+    stem = f"anthropic-s1-zh-unofficial-v{tr['version']}"
+    date = (*map(int, tr["released"].split("-")), 0, 0, 0)
+    with zipfile.ZipFile(path, "w") as z:
+        def add(name, data, compress):
+            info = zipfile.ZipInfo(f"{stem}/{name}", date)
+            info.external_attr = 0o644 << 16
+            z.writestr(info, data, compress)
+
+        add(stem + ".md", md, zipfile.ZIP_DEFLATED)
+        for name, src in images.items():
+            with open(src, "rb") as f:  # 缺图时在这里报错
+                add(name, f.read(), zipfile.ZIP_STORED)
 
 
 # ---- PDF ----
@@ -274,7 +303,8 @@ def main():
         doc = build_html()
         with open(base + ".html", "w", encoding="utf-8") as f:
             f.write(doc)
-        done = [base + ".html"]
+        build_markdown(base + "-markdown.zip")
+        done = [base + ".html", base + "-markdown.zip"]
     else:
         doc = read(base + ".html")
         titles = [html.unescape(t) for t in re.findall(r'<h2 class="dl-ch">([^<]+)</h2>', doc)]
@@ -283,7 +313,7 @@ def main():
             check_pdf(base + ".pdf", doc.count('<div class="s1-sheet"') + 2, titles)
         except ValueError as e:
             sys.exit(f"::error::{e}")  # 在 Actions 页面顶部直接显示原因
-        done = [base + ".html", base + ".pdf"]
+        done = [base + ".html", base + ".pdf", base + "-markdown.zip"]
         with open(os.path.join(out, "SHA256SUMS"), "w") as f:
             for p in done:
                 with open(p, "rb") as b:
