@@ -35,24 +35,24 @@ docs/v1.1.0/    v1.1.0 外部审校问题清单及逐条处理结果
 pipeline/      重建译文所需的全部脚本、提示词与中间数据（v1 数据在各 v1/ 子目录，见 pipeline/README.md）
 ```
 
-## 在线阅读与下载（v2.0.0）
+## 在线阅读与下载（v2.0.1）
 
 不想克隆仓库的话，直接用下面的链接：
 
 | 形式 | 链接 | 说明 |
 |---|---|---|
 | 在线阅读 | <https://douseful.eu.org/translations/anthropic-s1/> | 分章阅读，可在重排版和原版版式之间切换；页面顶部的版本条可切换到历史版本 |
-| 完整 HTML（19.0 MB） | [anthropic-s1-zh-unofficial-v2.0.0.html](https://douseful.eu.org/translations/anthropic-s1/v2.0.0/files/anthropic-s1-zh-unofficial-v2.0.0.html) | 原版版式，单个文件，图片内嵌，下载后可离线打开 |
-| PDF（15.1 MB，431 页） | [anthropic-s1-zh-unofficial-v2.0.0.pdf](https://douseful.eu.org/translations/anthropic-s1/v2.0.0/files/anthropic-s1-zh-unofficial-v2.0.0.pdf) | 与原文 429 页逐页对应，首尾各加 1 页标题页和译者声明，带章节书签 |
+| 完整 HTML（19.0 MB） | [anthropic-s1-zh-unofficial-v2.0.1.html](https://douseful.eu.org/translations/anthropic-s1/v2.0.1/files/anthropic-s1-zh-unofficial-v2.0.1.html) | 原版版式，单个文件，图片内嵌，下载后可离线打开 |
+| PDF（15.1 MB，431 页） | [anthropic-s1-zh-unofficial-v2.0.1.pdf](https://douseful.eu.org/translations/anthropic-s1/v2.0.1/files/anthropic-s1-zh-unofficial-v2.0.1.pdf) | 与原文 429 页逐页对应，首尾各加 1 页标题页和译者声明，带章节书签 |
 
-SHA-256：HTML `dc2ede4d91d673282a476aa9bec84fa239a21b5a230a08052e83df4ad49715e0`，PDF `894026229b9ea59eb89f4d8177e76c0ecf60c3048f5e41f181ad56b3409cf33f`。
+SHA-256：HTML `35ccbb107ec11dee4fab2e870874c76b4caecc60d4f236c7b0400a88679d78ad`，PDF `50603b1196a6fe995bc801375a4d9302fbd3bae58f244f38d3d87bd1fa7f9b44`。
 
 ## 在仓库里阅读
 
 - 版式版：克隆仓库后用浏览器打开 `translation/Anthropic S-1 中文译文.html`。它引用 `../source/` 下的原图，请保持仓库目录结构不变（在 GitHub 网页上点开只会看到源代码）。
 - 纯文本版：`translation/Anthropic S-1 中文译文.md`，可在 GitHub 网页上直接阅读。
 
-> 文件名里的“S-1”是 v1 留下的，为了不让已有链接失效没有改名；文件内容是 **v2.0.0，依据 424B4 最终版**（封面写明 Form 424B4、每股发行价 83.00 美元，共 429 页）。
+> 文件名里的“S-1”是 v1 留下的，为了不让已有链接失效没有改名；文件内容是 **v2.0.1，依据 424B4 最终版**（封面写明 Form 424B4、每股发行价 83.00 美元，共 429 页）。
 
 ## 获取
 
