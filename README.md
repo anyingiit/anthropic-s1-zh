@@ -35,20 +35,29 @@ docs/v1.1.0/    v1.1.0 外部审校问题清单及逐条处理结果
 pipeline/      重建译文所需的全部脚本、提示词与中间数据（v1 数据在各 v1/ 子目录，见 pipeline/README.md）
 ```
 
-## 阅读
+## 在线阅读与下载
 
-- 版式版：用浏览器打开 `translation/Anthropic S-1 中文译文.html`。它引用 `../source/` 下的原图，请保持仓库目录结构不变。
-- 纯文本版：`translation/Anthropic S-1 中文译文.md`。
+不想克隆仓库的话，直接用下面的链接：
+
+| 形式 | 链接 | 说明 |
+|---|---|---|
+| 在线阅读 | <https://douseful.eu.org/translations/anthropic-s1/> | 分章阅读，可在重排版和原版版式之间切换；页面顶部的版本条可切换到历史版本 |
+| 完整 HTML、PDF | 在线阅读页里各版本的下载链接；v2.0.2 起也附在[最新 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/latest) | 原版版式。HTML 是单个文件，可离线打开；PDF 与原文逐页对应，带章节书签。校验和见 Release 附件 `SHA256SUMS` |
+
+## 在仓库里阅读
+
+- 版式版：克隆仓库后用浏览器打开 `translation/Anthropic S-1 中文译文.html`。它引用 `../source/` 下的原图，请保持仓库目录结构不变（在 GitHub 网页上点开只会看到源代码）。
+- 纯文本版：`translation/Anthropic S-1 中文译文.md`，可在 GitHub 网页上直接阅读。
+
+> 文件名里的“S-1”是 v1 留下的，为了不让已有链接失效没有改名；文件内容**依据 424B4 最终版**（封面写明 Form 424B4、每股发行价 83.00 美元，共 429 页）。
 
 ## 获取
-
-单文件 HTML 和 PDF 见[在线阅读页](https://douseful.eu.org/translations/anthropic-s1/)；v2.0.1 之后的版本也附在[最新 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/latest) 里，附件中的 `SHA256SUMS` 是校验和。
-
-424B4 原文没有另存 PDF。v1 所据 S-1 初稿的版面参考 PDF 压缩版（13.7MB，289 页）作为 [v1.0.0 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/tag/v1.0.0) 附件提供：[下载](https://github.com/anyingiit/anthropic-s1-zh/releases/download/v1.0.0/anthropic-s1-source-0001628280-26-067168.pdf)。169MB 原件超过 GitHub 上限，留在维护者本机，校验和见 `metadata.json`。
 
 ```bash
 git clone https://github.com/anyingiit/anthropic-s1-zh.git
 ```
+
+424B4 原文没有另存 PDF。[v1.0.0 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/tag/v1.0.0) 的附件 `anthropic-s1-source-0001628280-26-067168.pdf` 是 **v1 所据 S-1 初稿的英文原文**版面参考（压缩版 13.7MB，289 页），不是译文，也不是最新原文；169MB 原件超过 GitHub 上限，留在维护者本机，校验和见 `metadata.json`。
 
 仓库约 300MB，全部为普通 Git 文件，没有使用 Git LFS（本项目的云端环境访问不到 LFS 的存储地址，用 LFS 会导致后续维护时取不到文件）。
 
