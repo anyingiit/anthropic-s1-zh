@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "pdf.cjs 的依赖；版本要和 release.yml 里的 Playwright 镜像一致",
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

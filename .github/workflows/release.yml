@@ -1,0 +1,157 @@
+# 自动发 Release：metadata.json 里的版本号还没发过时，合并进 main 就打 tag、发布 Release。
+#   说明 = CHANGELOG.md 里这个版本的一节；附件 = 单文件 HTML、PDF 和 SHA256SUMS。
+#   版本已经发过时什么都不做；CHANGELOG 缺这一节、日期或校验和对不上时报错，不发布。
+# PR 上只做检查和试生成（下载文件在运行页面的 Artifacts 里），不打 tag、不发布。
+name: Release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# main 上一次只跑一个，不中断正在发布的；PR 有新推送时取消旧的
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      version: ${{ steps.check.outputs.version }}
+      state: ${{ steps.check.outputs.state }}
+      build: ${{ steps.build.outputs.needed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2 # PR 的合并提交要和它的第一个父提交（main）比较
+
+      - name: Version, changelog and checksums
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 pipeline/release/check.py
+
+      - name: Unit tests
+        run: |
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install --quiet -r pipeline/release/requirements.txt
+          /tmp/venv/bin/python -m unittest discover -s pipeline/release
+
+      - name: Translation matches its sources
+        run: |
+          PATH="/tmp/venv/bin:$PATH" bash pipeline/build.sh > /tmp/build.log || { cat /tmp/build.log; exit 1; }
+          if ! git diff --quiet -- translation; then
+            echo "::error::translation/ 和 pipeline/build.sh 重建的结果不一致：请改 pipeline/ 里的译文数据后重建，不要直接改 translation/"
+            git -c core.quotepath=false diff --stat -- translation
+            exit 1
+          fi
+
+      # 新版本要生成附件；改了生成工具的 PR 也试生成一次
+      - name: Decide whether to build downloads
+        id: build
+        env:
+          STATE: ${{ steps.check.outputs.state }}
+          DOWNLOADS: ${{ steps.check.outputs.downloads }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          needed=false
+          if [ "$STATE" = new ] && [ "$DOWNLOADS" = true ]; then needed=true; fi
+          if [ "$EVENT" = pull_request ] && ! git diff --quiet HEAD^1 HEAD -- pipeline/release .github/workflows/release.yml; then needed=true; fi
+          echo "needed=$needed" | tee -a "$GITHUB_OUTPUT"
+
+  downloads:
+    name: Build downloads
+    needs: check
+    if: needs.check.outputs.build == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # 版本要和 pipeline/release/package.json 里的 playwright 一致
+      IMAGE: mcr.microsoft.com/playwright:v1.63.0-noble@sha256:eff16c30e6f3f4af0a03fa4b706120d5e9b0891c344a27d64559aff5900a4a27
+      NAME: anthropic-s1-zh-unofficial-${{ needs.check.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra fonts-liberation fonts-inter
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install --quiet -r pipeline/release/requirements.txt
+          npm --prefix pipeline/release ci --ignore-scripts
+          docker pull -q "$IMAGE"
+
+      - name: HTML
+        run: /tmp/venv/bin/python pipeline/release/download.py html dist
+
+      - name: PDF
+        run: |
+          docker run --rm --ipc=host --network none -v "$PWD:$PWD" -w "$PWD" -v /usr/share/fonts:/usr/share/fonts:ro "$IMAGE" \
+            node pipeline/release/pdf.cjs "dist/$NAME.html" "dist/$NAME.pdf"
+          sudo chown -R "$USER" dist
+          /tmp/venv/bin/python pipeline/release/download.py pdf dist
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: downloads
+          path: dist/
+          retention-days: 7
+          if-no-files-found: error
+
+  # 写权限只给这个任务；它不安装任何第三方依赖
+  publish:
+    name: Publish release
+    needs: [check, downloads]
+    if: >-
+      !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+      && needs.check.result == 'success' && needs.check.outputs.state == 'new'
+      && (needs.downloads.result == 'success' || (needs.downloads.result == 'skipped' && needs.check.outputs.build == 'false'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.downloads.result == 'success'
+        with:
+          name: downloads
+          path: dist
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ needs.check.outputs.version }}
+        run: |
+          python3 pipeline/release/check.py --notes "$RUNNER_TEMP/notes.md"
+          bash pipeline/release/publish.sh "$TAG" "$GITHUB_SHA" "$RUNNER_TEMP/notes.md" dist
+
+  # 博客的译文是不是和本仓库的 tag 一致；不影响发布
+  blog:
+    name: Blog in sync
+    needs: publish
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: pipeline/release
+      - run: python3 pipeline/release/blog.py

@@ -64,3 +64,15 @@ for p in serif sans; do npm pack @fontsource/noto-$p-sc@5.3.1 && tar xzf fontsou
   cp package/files/*-{400,500,700}-normal.woff2 w/ && rm -rf package fontsource-noto-$p-sc-5.3.1.tgz; done
 ```
 `build.sh --images` 会重编码全部 JPG（字节变化），只需提交实际改动的图片。
+
+## 发版（`release/`）
+
+由 `.github/workflows/release.yml` 调用，步骤见根目录 README「维护与发版」。
+
+| 文件 | 作用 |
+|---|---|
+| `check.py` | 版本号、CHANGELOG、日期、sha256 是否一致，这个版本发过没有，取出 Release 说明 |
+| `download.py`、`download.html`、`pdf.cjs` | 用 `translation/` 的 HTML 生成单文件 HTML 和 PDF（PDF 用 Playwright 的 Chromium 打印，再修正文字层和元数据） |
+| `publish.sh` | 建草稿、传附件、公开，自动打 tag |
+| `blog.py` | 核对博客记录的来源和本仓库的 tag 是否一致、有没有落后 |
+| `test_release.py` | 上面脚本的测试 |

@@ -1,0 +1,137 @@
+"""发版脚本的测试：python3 -m unittest discover -s pipeline/release"""
+import json, os, re, sys, tempfile, unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import blog, check, download  # noqa: E402
+
+LOG = """# 更新日志
+
+## [未发布]
+
+### 新增
+- 还没发的
+
+## [2.0.1] - 2026-12-31
+
+只改版式。
+
+### 变更
+- 放宽行距
+
+## [2.0.0] - 2026-12-30
+
+### 变更
+
+## [1.0.0]
+
+旧版
+
+[1.0.0]: https://example.com
+"""
+
+
+class Changelog(unittest.TestCase):
+    def bad(self, text, version, message):
+        with self.assertRaisesRegex(check.Problem, message):
+            check.changelog_section(text, version)
+
+    def test_section_only(self):
+        date, body = check.changelog_section(LOG, "2.0.1")
+        self.assertEqual(date, "2026-12-31")
+        self.assertEqual(body, "只改版式。\n\n### 变更\n- 放宽行距\n")
+
+    def test_missing_empty_or_malformed(self):
+        self.bad(LOG, "2.0.2", "现在有 0 节")
+        self.bad(LOG + "\n## [2.0.1] - 2026-12-31\n\n重复\n", "2.0.1", "现在有 2 节")
+        self.bad(LOG.replace("## [2.0.1] - 2026-12-31\n\n只改版式。\n\n### 变更\n- 放宽行距\n\n", ""), "2.0.0", "是空的")
+        self.bad(LOG.replace("## [2.0.1] - 2026-12-31", "## [2.0.1]"), "2.0.1", "YYYY-MM-DD")
+
+    def test_newer_section_above(self):
+        self.bad(LOG, "2.0.0", "2.0.1 排在 2.0.0 前面")
+
+
+class State(unittest.TestCase):
+    TAGS = {"v2.0.0": "a" * 40}
+
+    def test_released_is_noop(self):
+        # 同一版本再次运行（例如合并了不升版本号的改动）
+        self.assertEqual(check.release_state("2.0.0", "b" * 40, self.TAGS, {"v2.0.0"}), "released")
+
+    def test_new(self):
+        self.assertEqual(check.release_state("2.0.1", "b" * 40, self.TAGS, {"v2.0.0"}), "new")
+        # 上次只打了 tag 就中断：同一个提交可以接着发
+        self.assertEqual(check.release_state("2.0.1", "b" * 40, {"v2.0.1": "b" * 40}, {"v2.0.0"}), "new")
+
+    def test_refuses(self):
+        with self.assertRaisesRegex(check.Problem, "指向别的提交"):
+            check.release_state("2.0.1", "b" * 40, {"v2.0.1": "c" * 40}, {"v2.0.0"})
+        with self.assertRaisesRegex(check.Problem, "比已发布的 v2.0.10 旧"):
+            check.release_state("2.0.9", "b" * 40, {}, {"v2.0.10", "v2.0.2"})
+        with self.assertRaises(check.Problem):
+            check.semver("2.0")
+
+
+class Files(unittest.TestCase):
+    def test_repo(self):
+        version, _, notes = check.check_files(check.ROOT)
+        self.assertTrue(version and notes)
+
+    def test_wrong_checksum_and_date(self):
+        with tempfile.TemporaryDirectory() as d:
+            def write(name, text):
+                with open(os.path.join(d, name), "w", encoding="utf-8") as f:
+                    f.write(text)
+            write("t.html", "x")
+            write("t.md", "x")
+            sha = "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+            tr = {"version": "2.0.1", "released": "2026-12-31", "summary": "说明",
+                  "files": {"html": {"path": "t.html", "sha256": sha}, "markdown": {"path": "t.md", "sha256": sha}}}
+            write("README.md", "| 译文版本 | **v2.0.1** |")
+            write("CHANGELOG.md", LOG)
+
+            def run(**change):
+                write("metadata.json", json.dumps({"translation": {**tr, **change}}))
+                return check.check_files(d)
+            self.assertEqual(run()[0], "2.0.1")
+            for change, message in (({"released": "2027-01-01"}, "日期不一致"), ({"summary": ""}, "summary"),
+                                    ({"files": {**tr["files"], "html": {"path": "t.html", "sha256": "0"}}}, "sha256 应为")):
+                with self.assertRaisesRegex(check.Problem, message):
+                    run(**change)
+
+
+class Blog(unittest.TestCase):
+    def compare(self, commits, **change):
+        files = {"html": {"sha256": "h"}, "markdown": {"sha256": "m"}}
+        entry = {"tag": "v2.0.1", "commit": "c1", "sha256": {"html": "h", "markdown": "m"}, **change}
+        return [level for level, _ in blog.compare({"versions": {"v2.0.1": entry}}, commits, lambda tag: {"translation": {"files": files}})]
+
+    def test_compare(self):
+        self.assertEqual(self.compare({"v2.0.1": "c1"}), ["notice"])
+        self.assertEqual(self.compare({"v2.0.1": "c1", "v2.0.10": "c2"}), ["notice"], "博客落后只提示")
+        self.assertEqual(self.compare({"v2.0.1": "c9"}), ["error"], "tag 被挪动")
+        self.assertEqual(self.compare({"v2.0.1": "c1"}, sha256={"html": "x", "markdown": "m"}), ["error"], "译文不同")
+        self.assertEqual(self.compare({"v2.0.0": "c1"}), ["error", "notice"], "来源 tag 不存在")
+
+
+class Download(unittest.TestCase):
+    def test_radicals(self):
+        # Chrome 的 PDF 文字层里出现过的部首字符改回汉字；⺀ 没有对应汉字，保持原样
+        self.assertEqual(download.fix_tounicode(b"<0001> <2EDA>\n<0002> <2F00>\n<0004> <2E80>\n"),
+                         b"<0001> <9875>\n<0002> <4E00>\n<0004> <2E80>\n")
+
+    def test_html(self):
+        doc = download.build_html()
+        meta = json.loads(check.read(check.ROOT, "metadata.json"))
+        self.assertEqual(doc.count('<div class="s1-sheet"'), meta["source"]["files"]["pages"])
+        self.assertEqual(doc.count("人工没有检查、也没有能力检查译文与原文的一致性"), 2, "首末各一份完整声明")
+        self.assertIn('<meta name="robots" content="noindex">', doc)
+        self.assertNotRegex(doc, r'<(img|script|iframe)[^>]+src="(?!data:)', "图片都要内嵌")
+        self.assertNotRegex(doc, r"@@[A-Z]+@@")
+        # 目录和页内链接都有落点
+        ids = set(re.findall(r'\bid="([^"]+)"', doc))
+        lost = {x for x in re.findall(r'href="#([^"]+)"', doc) if x not in ids}
+        self.assertEqual(lost, set())
+
+
+if __name__ == "__main__":
+    unittest.main()

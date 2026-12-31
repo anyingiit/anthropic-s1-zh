@@ -35,9 +35,16 @@
   "translation": {
     "version": "2.0.1",
     "released": "2026-12-31",
+    "summary": "放宽原版版式的行距，正文不再拥挤（只改版式）",
     "language": "zh-Hans",
     "based_on_source_accession": "0001628280-26-074944",
     "official": false,
+    "online_url": "https://douseful.eu.org/translations/anthropic-s1/",
+    "contact": "leoycwan@gmail.com",
+    "chapter_titles": {
+      "financial-statements": "独立注册会计师事务所报告（2025 年度）",
+      "financial-statements-2": "独立注册会计师事务所报告（2023–2024 年度）及合并财务报表"
+    },
     "files": {
       "html": {
         "path": "translation/Anthropic S-1 中文译文.html",

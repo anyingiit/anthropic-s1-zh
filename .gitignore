@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 pipeline/fonts/
+pipeline/release/node_modules/
+/dist/
