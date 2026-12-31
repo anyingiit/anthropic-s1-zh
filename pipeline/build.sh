@@ -28,7 +28,9 @@ python3 integrate_img.py text.html img.html text.md "final/Anthropic S-1 中文�
 # 版式修正（L1–L10 等，见 text/fix_layout.py）与定点修正（见 text/postfix.py）
 mv "final/Anthropic S-1 中文译文.md" img.md
 python3 fix_layout.py img.html layout.html --src "$SRC" --no-g2-text --md img.md layout.md --log layout_changes.tsv
-python3 postfix.py layout.html "final/Anthropic S-1 中文译文.html" layout.md "final/Anthropic S-1 中文译文.md"
+python3 postfix.py layout.html postfix.html layout.md "final/Anthropic S-1 中文译文.md"
+# 放宽行距（见 text/line_spacing.py）：放在最后，因为要按定稿的文字算行数
+python3 line_spacing.py postfix.html "final/Anthropic S-1 中文译文.html" --log line_spacing.tsv
 cp "final/Anthropic S-1 中文译文.html" "final/Anthropic S-1 中文译文.md" "$OUT"/
 if [[ "${1:-}" == "--images" ]]; then
   mkdir -p "$OUT/图片中文版"; cp final/图片中文版/*.jpg "$OUT/图片中文版/"

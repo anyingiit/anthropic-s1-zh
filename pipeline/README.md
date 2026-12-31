@@ -1,6 +1,6 @@
 # 流水线
 
-`build.sh` 用仓库内的原文与译文数据重建 `translation/`。2026-10-27 验证：重建出的 HTML、MD 与 v1.0.0 发布版逐字节一致（图片路径调整后）；2026-12-30 验证 v2.0.0 同样逐字节一致。
+`build.sh` 用仓库内的原文与译文数据重建 `translation/`。2026-10-27 验证：重建出的 HTML、MD 与 v1.0.0 发布版逐字节一致（图片路径调整后）；2026-12-30 验证 v2.0.0、2026-12-31 验证 v2.0.1 同样逐字节一致。
 
 依赖：Python 3、`lxml`、`Pillow`；重新测量版面时另需 Node.js + Playwright。
 
@@ -42,6 +42,7 @@ v2.0.0 的原文换成 424B4 最终版。下面各表描述的是 v1 的做法�
 | 排版 | `rebuild.py`、`build_md.py` | → 译文 HTML / MD |
 | 版式修正 | `fix_layout.py` | v1.1.0 起：修复正文误上移、段落拆块、对齐、宽度、页眉居中等（审校清单 L1–L10 及同类），MD 去除伪上标；逐项日志写入 `layout_changes.tsv` |
 | 定点修正 | `postfix.py` | v1.1.0 起：处理不属于翻译单元的原文残留（Item 13–17 标题、表头“($)”“$15.0”）及 MD 缺失标题，每条校验命中次数 |
+| 放宽行距 | `line_spacing.py` | v2.0.1 起：HTML 的最后一步。按 `data/char_widths.json` 的字宽估算每段译文的行数，把比英文少出的高度分给行距（正文最多 1.6 倍、表格 1.45 倍），段落位置不变；规则见脚本开头，逐段日志写入 `line_spacing.tsv` |
 | 校验 | `check.py batches/bNNN.json tr/bNNN.json` | 检查标记、`{{BLANK}}`、`⟪P⟫` 是否完整 |
 | 重叠检查 | `check_overlap.js 译文.html --spacing 0.02em --fonts fonts.css` | v1.1.1 起：浏览器渲染后找文字块互相压住的地方；`--spacing` 模拟比测量时略宽的字体（Mac 字体），发版前应为 0 处。本机没有 Georgia 时用 `--fonts` 注入（微软核心字体 `georgi32.exe` 用 cabextract 解出 TTF，写成 `@font-face{font-family:'Georgia'…}`） |
 
