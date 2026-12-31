@@ -78,7 +78,7 @@
         "S2": 292,
         "S3": 5
       },
-      "overlap_check": "v2.0.0：check_overlap.js 字距 +0em 与 +0.02em 均为 0 处；v2.0.1 放宽行距后待复查"
+      "overlap_check": "v2.0.0：check_overlap.js 字距 +0em 与 +0.02em 均为 0 处；v2.0.1（放宽行距后，博客仓库的 s1-overlap 测试，Chromium，固定字体）：+0em 与 +0.02em 均为 0 处"
     },
     "process": "文本：与 v1 原文逐条比对，未变的 2,738 条沿用 v1 译文；新增或改动的 1,205 条分 36 批，每批初译 → 一审（rev1）→ 二审（rev2，对抗式复核）→ 全文术语一致性检查（consist）；图片：有改动的 26 张初译 → 一审 → 终审。均由多个 AI 代理完成，未经人工逐句校对。",
     "review_records": "docs/审校记录/（v2.0.0 在 docs/审校记录/v2.0.0/）；v1.1.0 外部审校处理结果见 docs/v1.1.0/",
