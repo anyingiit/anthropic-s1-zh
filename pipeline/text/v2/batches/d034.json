@@ -1,0 +1,583 @@
+[
+ {
+  "id": 3257,
+  "page": 366,
+  "src": "<s1>On September 17, 2026, the Company effected a 10-for-1 stock split of its authorized, issued, and outstanding shares of Class A common stock and Class N common stock. The conversion rate of the Company’s</s1> redeemable convertible preferred stock was proportionately adjusted to factor in the stock split. On the same date, the Company also effected a 1-for-1,000 reverse stock split of its authorized and issued shares of Class T common ⟪P⟫ Anthropic, PBC",
+  "mode": "update",
+  "old_src": "On September <s1>17</s1>, 2026, the Company effected a 10-for-1 stock split of its authorized, issued, and outstanding shares of <s1>Class A</s1> common stock and Class N common stock. The conversion rate of the Company’s <s1>redeemable convertible preferred stock was proportionately adjusted to factor in the stock split. On the same date, the Company also effected a 1-for-1,000 reverse stock split of its authorized and issued shares of Class T common stock.</s1> All share and per share information has been retroactively adjusted to reflect the stock split and reverse stock split for all periods presented.",
+  "old_zh": "2026年9月<s1>17</s1>日，本公司对其法定、已发行及发行在外的<s1>A类</s1>普通股及N类普通股实施了1拆10的股票拆分。本公司<s1>可赎回可转换优先股的转换率已按比例调整，以反映该股票拆分。同日，本公司还对其法定及已发行的T类普通股实施了1,000股合1股的反向股票拆分。</s1>所有股份及每股信息均已针对所列报的所有期间进行追溯调整，以反映该股票拆分及反向股票拆分。",
+  "ratio": 0.845,
+  "diff": [
+   "[On] → [<s1>On]",
+   "[<s1>17</s1>,] → [17,]",
+   "[<s1>Class A</s1>] → [Class A]",
+   "[Company’s <s1>redeemable] → [Company’s</s1> redeemable]",
+   "[stock.</s1> All share and per share information has been retroactively adjusted to reflect the stock split and reverse stock split for all periods presented.] → [⟪P⟫ Anthropic, PBC]"
+  ]
+ },
+ {
+  "id": 3260,
+  "page": 367,
+  "src": "<s1>stock.</s1> All share and per share information has been retroactively adjusted to reflect the stock split and reverse stock split for all periods presented.",
+  "mode": "new",
+  "similar_old_src": "On September <s1>17</s1>, 2026, the Company effected a 10-for-1 stock split of its authorized, issued, and outstanding shares of <s1>Class A</s1> common stock and Class N common stock. The conversion rate of the Company’s <s1>redeemable convertible preferred stock was proportionately adjusted to factor in the stock split. On the same date, the Company also effected a 1-for-1,000 reverse stock split of its authorized and issued shares of Class T common stock.</s1> All share and per share information has been retroactively adjusted to reflect the stock split and reverse stock split for all periods presented.",
+  "similar_old_zh": "2026年9月<s1>17</s1>日，本公司对其法定、已发行及发行在外的<s1>A类</s1>普通股及N类普通股实施了1拆10的股票拆分。本公司<s1>可赎回可转换优先股的转换率已按比例调整，以反映该股票拆分。同日，本公司还对其法定及已发行的T类普通股实施了1,000股合1股的反向股票拆分。</s1>所有股份及每股信息均已针对所列报的所有期间进行追溯调整，以反映该股票拆分及反向股票拆分。"
+ },
+ {
+  "id": 3265,
+  "page": 367,
+  "src": "Financial instruments that potentially subject the Company to concentrations of credit risk consist principally of cash and cash equivalents, restricted cash, accounts receivable, and short-term investments. The Company maintains cash with financial institutions of high credit quality and does not believe it is exposed to any unusual credit risk beyond the normal credit risk associated with commercial banking relationships. Deposits held with these financial institutions are in excess of the amount of Federal Deposit Insurance Corporation insured limits provided on such deposits. The Company has not experienced any losses related to these concentrations during the periods presented. The Company’s short-term investments are primarily intended to facilitate liquidity and capital preservation and consist predominantly of highly liquid investment-grade fixed-income securities, diversified among industries and individual issuers. The Company’s investment policy is designed to limit exposure from any particular issuer or institution.",
+  "mode": "update",
+  "old_src": "Financial instruments that potentially subject the Company to concentrations of credit risk consist principally of cash and cash equivalents, restricted cash, accounts receivable, and short-term investments. The Company maintains cash with financial institutions of high credit quality and has not experienced any losses on such accounts and does not believe it is exposed to any unusual credit risk beyond the normal credit risk associated with commercial banking relationships. Deposits held with these financial institutions are in excess of the amount of Federal Deposit Insurance Corporation insured limits provided on such deposits. The Company has not experienced any losses related to these concentrations during the periods presented. The Company’s short-term investments are primarily intended to facilitate liquidity and capital preservation and consist predominantly of highly liquid investment-grade fixed-income securities, diversified among industries and individual issuers. The Company’s investment policy is designed to limit exposure from any particular issuer or institution.",
+  "old_zh": "可能使本公司面临信用风险集中的金融工具主要包括现金及现金等价物、受限制现金、应收账款及短期投资。本公司将现金存放于信用质量较高的金融机构，此类账户未曾发生任何损失，且本公司认为，除与商业银行关系相关的正常信用风险外，其并未面临任何异常信用风险。存放于该等金融机构的存款超过了美国联邦存款保险公司对该等存款提供的保险限额。在所列报期间内，本公司未发生与该等集中度相关的任何损失。本公司的短期投资主要旨在促进流动性和资本保全，且绝大部分由高流动性的投资级固定收益证券构成，分散于不同行业及个别发行人。本公司的投资政策旨在限制对任何特定发行人或机构的风险敞口。",
+  "ratio": 0.976,
+  "diff": [
+   "[and has not experienced any losses on such accounts] → []"
+  ]
+ },
+ {
+  "id": 3267,
+  "page": 367,
+  "src": "The table below sets forth concentrations of credit risk with respect to accounts receivable from major customers that accounted for <s1>10%</s1> or more of the Company’s total accounts receivable:",
+  "mode": "update",
+  "old_src": "The table below sets forth concentrations of credit risk with respect to accounts receivable from major customers that accounted for 10% or more of the Company’s total accounts receivable:",
+  "old_zh": "下表列示了来自占本公司应收账款总额10%或以上的主要客户的应收账款的信用风险集中度：",
+  "ratio": 1.0,
+  "diff": [
+   "[10%] → [<s1>10%</s1>]"
+  ]
+ },
+ {
+  "id": 3271,
+  "page": 367,
+  "src": "Customer E",
+  "mode": "new"
+ },
+ {
+  "id": 3277,
+  "page": 368,
+  "src": "Prior to 2026, the Company obtained substantially all of its compute infrastructure from three cloud service providers (“CSPs”). During the nine months ended September 30, 2026 (unaudited), the Company obtained a substantial majority of its compute infrastructure from a limited number of CSPs and other suppliers under long-term hosting and lease agreements. This created dependencies and potential vulnerabilities, in that a disruption affecting these counterparties could have adversely affected the Company’s operations. While the Company is expanding its relationships with its existing CSPs, it is also expanding its compute capacity through commitments with additional CSPs and through compute procured from other sources, including leased infrastructure operated on its behalf.",
+  "mode": "update",
+  "old_src": "Prior to 2026, the Company obtained substantially all of its compute infrastructure from three cloud service providers (“CSPs”). During the six months ended June 30, 2026 (unaudited), the Company obtained a substantial majority of its compute infrastructure from a limited number of CSPs and other suppliers under long-term hosting and lease agreements. This created dependencies and potential vulnerabilities, in that a disruption affecting these counterparties could have adversely affected the Company’s operations. While the Company is expanding its relationships with its existing CSPs, it is also expanding its compute capacity through commitments with additional CSPs and through compute procured from other sources, including leased infrastructure operated on its behalf.",
+  "old_zh": "2026年以前，本公司几乎全部算力基础设施均来自三家云服务提供商（“CSP”）。截至2026年6月30日止六个月内（未经审计），本公司根据长期托管及租赁协议，从数量有限的CSP及其他供应商处获得了其绝大部分算力基础设施。这造成了依赖性及潜在脆弱性，即影响该等交易对手方的中断可能已对本公司的运营造成不利影响。在本公司扩大与现有CSP关系的同时，本公司还通过与更多CSP订立承诺以及通过从其他来源采购算力（包括由他方代本公司运营的租赁基础设施）来扩大其算力容量。",
+  "ratio": 0.99,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3278,
+  "page": 368,
+  "src": "The Company also provides access to its intelligence service through CSP marketplaces, with CSPs acting as collection agents for the Company in these transactions. During the years ended December 31, 2023, 2024, and 2025, revenue generated from sales through CSP marketplaces to customers represented approximately <s1>11%</s1>, <s1>32%</s1>, and <s1>47%</s1> of total revenue, respectively. During the <s1>nine months ended</s1> <s1>September 30,</s1> 2025 and 2026 (unaudited), revenue generated from sales through CSP marketplaces to customers represented approximately <s1>48%</s1> and <s1>44%</s1> of total revenue, respectively. As of December 31, 2024 and 2025 and <s1>September 30, 2026</s1> (unaudited), net accounts receivable from sales through CSP marketplaces to customers represented <s1>42%</s1>, <s1>60%</s1>, and <s1>52%</s1> of the Company’s net accounts receivable, respectively.",
+  "mode": "update",
+  "old_src": "The Company also provides access to its intelligence service through CSP marketplaces, with CSPs acting as collection agents for the Company in these transactions. During the years ended December 31, 2023, 2024, and 2025, revenue generated from sales through CSP marketplaces to customers represented approximately 11%, 32%, and 47% of total revenue, respectively. During the six months ended June 30, 2025 and 2026 (unaudited), revenue generated from sales through CSP marketplaces to customers represented approximately 44% and 48% of total revenue, respectively. As of December 31, 2024 and 2025 and June 30, 2026 (unaudited), net accounts receivable from sales through CSP marketplaces to customers represented 42%, 60%, and 58% of the Company’s net accounts receivable, respectively.",
+  "old_zh": "本公司还通过CSP云市场提供其智能服务的访问权限，在该等交易中，CSP担任本公司的代收代理。截至2023年、2024年及2025年12月31日止年度，通过CSP云市场向客户销售所产生的收入分别约占总收入的11%、32%及47%。截至2025年及2026年6月30日止六个月（未经审计），通过CSP云市场向客户销售所产生的收入分别约占总收入的44%及48%。截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），通过CSP云市场向客户销售所产生的应收账款净额分别占本公司应收账款净额的42%、60%及58%。",
+  "ratio": 0.979,
+  "diff": [
+   "[11%, 32%,] → [<s1>11%</s1>, <s1>32%</s1>,]",
+   "[47%] → [<s1>47%</s1>]",
+   "[six] → [<s1>nine]",
+   "[ended June 30,] → [ended</s1> <s1>September 30,</s1>]",
+   "[44%] → [<s1>48%</s1>]",
+   "[48%] → [<s1>44%</s1>]",
+   "[June] → [<s1>September]",
+   "[2026] → [2026</s1>]",
+   "[42%, 60%,] → [<s1>42%</s1>, <s1>60%</s1>,]",
+   "[58%] → [<s1>52%</s1>]"
+  ]
+ },
+ {
+  "id": 3279,
+  "page": 368,
+  "src": "Certain of the CSPs also hold the Company’s non-voting redeemable convertible preferred stock and convertible notes. See Notes <s1>9</s1> and <s1>10</s1> for further information.",
+  "mode": "update",
+  "old_src": "Certain of the CSPs also hold the Company’s non-voting redeemable convertible preferred stock and convertible notes. See Notes 9 and 10 for further information.",
+  "old_zh": "若干CSP还持有本公司的无表决权可赎回可转换优先股及可转换票据。更多信息参见附注9及附注10。",
+  "ratio": 1.0,
+  "diff": [
+   "[9] → [<s1>9</s1>]",
+   "[10] → [<s1>10</s1>]"
+  ]
+ },
+ {
+  "id": 3281,
+  "page": 368,
+  "src": "Cash and cash equivalents consist of cash held in checking and interest-bearing accounts as well as investments in money market funds and highly liquid investments with original maturities of <s1>three months</s1> or less from the date of purchase.",
+  "mode": "update",
+  "old_src": "Cash and cash equivalents consist of cash held in checking and interest-bearing accounts as well as investments in money market funds and <s1>highly liquid</s1> investments with original maturities of <s1>three months</s1> or less from the date of purchase.",
+  "old_zh": "现金及现金等价物包括存放于支票账户及计息账户中的现金，以及对货币市场基金的投资和自购买之日起原始期限为<s1>三个月</s1>或以下的<s1>高流动性</s1>投资。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>highly liquid</s1>] → [highly liquid]"
+  ]
+ },
+ {
+  "id": 3283,
+  "page": 368,
+  "src": "The Company’s restricted cash is classified as current or noncurrent based on the contractual or estimated term of the remaining restriction and consists of amounts pledged as collateral for the Company’s lease and other contractual obligations. These amounts are restricted from general corporate use and will be released or applied against the related obligations as the underlying conditions are satisfied.",
+  "mode": "update",
+  "old_src": "The Company’s restricted cash is classified as noncurrent based on the contractual or estimated term of the remaining restriction and consists of amounts pledged as collateral for the Company’s lease and other contractual obligations. These amounts are restricted from general corporate use and will be released or applied against the related obligations as the underlying conditions are satisfied.",
+  "old_zh": "本公司的受限制现金根据剩余限制的合同期限或估计期限分类为非流动，由作为本公司租赁及其他合同义务担保品而质押的款项构成。该等款项不得用于一般公司用途，并将在相关条件满足时解除限制或用于抵偿相关义务。",
+  "ratio": 0.986,
+  "diff": [
+   "[] → [current or]"
+  ]
+ },
+ {
+  "id": 3286,
+  "page": 368,
+  "src": "Available-for-sale securities are recorded at fair value each reporting period and are periodically evaluated for impairment at the individual security level. For unrealized losses in securities that the Company intends to hold and will not-more-likely-than-not be required to sell before recovery, the Company further evaluates whether declines in fair value below amortized cost are due to credit or non-credit related factors.",
+  "mode": "update",
+  "old_src": "Available-for-sale securities are recorded at fair value each reporting period and are periodically evaluated for impairment at the individual security level. For unrealized losses in securities that the Company intends to hold and will <s1>not-more-likely-than-not</s1> be required to sell before recovery, the Company further evaluates whether declines in fair value below amortized cost are due to credit or non-credit related factors.",
+  "old_zh": "可供出售证券于每个报告期按公允价值入账，并定期在单项证券层面进行减值评估。对于本公司拟持有且<s1>并非很可能（可能性大于50%）</s1>须在价值回升前出售的证券的未实现损失，本公司进一步评估公允价值低于摊余成本的下降是由信用相关因素还是非信用相关因素所致。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>not-more-likely-than-not</s1>] → [not-more-likely-than-not]"
+  ]
+ },
+ {
+  "id": 3290,
+  "page": 369,
+  "src": "The Company evaluates its ownership, contractual, and other interests in entities to determine if it has a variable interest in an entity. These evaluations are complex, involve judgment, and use estimates and assumptions based on available historical and prospective information, among other factors. If the Company determines that an entity for which it holds a contractual or ownership interest is a VIE and that the Company is the primary beneficiary, the Company consolidates such entity in its consolidated financial statements. An enterprise having a controlling financial interest in a VIE must consolidate the VIE if it is considered the primary beneficiary, which is described as having both (1) the power to direct the activities of a VIE that most significantly impact the VIE’s economic performance and (2) the right to receive benefits or the obligation to absorb losses of the VIE that potentially could be significant to the VIE. The Company consolidates certain VIEs formed to finance and deploy compute and infrastructure capacity. Refer to <s1>Note 7</s1> for further information.",
+  "mode": "update",
+  "old_src": "The Company evaluates its ownership, contractual, and other interests in entities to determine if it has a variable interest in an entity. <s1>These evaluations are complex, involve judgment, and use estimates and assumptions based on available historical and prospective information, among other factors.</s1> If the Company determines that an entity for which it holds a contractual or ownership interest is a VIE and that the Company is the primary beneficiary, the Company consolidates such entity in its consolidated financial statements. An enterprise having a controlling financial interest in a VIE must consolidate the VIE if it is considered the primary beneficiary, which is described as having both (1) the power to direct the activities of a VIE that most significantly impact the VIE’s economic performance and (2) the right to receive benefits or the obligation to absorb losses of the VIE that potentially could be significant to the VIE. The Company consolidates certain VIEs formed to finance and deploy compute and infrastructure capacity. Refer to <s1>Note 7</s1> for further information.",
+  "old_zh": "本公司评估其在实体中的所有权权益、合同权益及其他权益，以确定其是否在某一实体中拥有可变利益。<s1>该等评估具有复杂性，涉及判断，并使用基于可获得的历史及前瞻性信息以及其他因素的估计和假设。</s1>如果本公司确定其持有合同权益或所有权权益的实体为VIE且本公司为主要受益人，本公司将在其合并财务报表中合并该实体。在VIE中拥有控制性财务权益的企业如被视为主要受益人，则必须合并该VIE；主要受益人是指同时拥有以下两项的企业：(1) 主导对VIE经济绩效影响最为重大的VIE活动的权力；以及(2) 获取VIE利益的权利或承担VIE损失的义务，且该等利益或损失可能对VIE具有重大意义。本公司合并了为融资和部署算力及基础设施产能而设立的若干VIE。更多信息参见<s1>附注7</s1>。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>These] → [These]",
+   "[factors.</s1>] → [factors.]"
+  ]
+ },
+ {
+  "id": 3291,
+  "page": 369,
+  "src": "In 2023, the Company established the Long-Term Benefit Trust (“LTBT”). The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. In connection with establishing the LTBT, the Company created a class of common stock (the “Class T common stock”) that is held exclusively by the LTBT and gives the LTBT authority to elect and remove certain of the Company’s directors.",
+  "mode": "update",
+  "old_src": "In 2023, the Company established the Long-Term Benefit Trust (“L<s1>TBT</s1>”). The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. In connection with establishing the LTBT, the Company created a class of common stock (the <s1>“Class T common stock”</s1>) that is held exclusively by the LTBT and gives the LTBT authority to elect and remove certain of the Company’s directors.",
+  "old_zh": "2023年，本公司设立了长期利益信托（“L<s1>TBT</s1>”）。LTBT旨在作为一个由无财务利害关系的受托人组成的独立机构运作，该等受托人具备AI安全、国家安全、公共政策及社会企业方面的专业知识。在设立LTBT的同时，本公司创设了一类普通股（<s1>“T类普通股”</s1>），该类普通股仅由LTBT持有，并赋予LTBT选举和罢免本公司若干董事的权力。",
+  "ratio": 1.0,
+  "diff": [
+   "[(“L<s1>TBT</s1>”).] → [(“LTBT”).]",
+   "[<s1>“Class] → [“Class]",
+   "[stock”</s1>)] → [stock”)]"
+  ]
+ },
+ {
+  "id": 3292,
+  "page": 369,
+  "src": "The LTBT is considered a consolidated VIE as it relies on the Company for financial support. The Company is the primary beneficiary of the VIE as it has the power to direct the activities that most significantly impact the LTBT’s economic performance, provides financial support to the LTBT, and would receive the LTBT’s financial assets (other than the Class T common stock) in the event that the LTBT terminates. The Company consolidated the VIE at inception and will perform on-going reassessments of the VIE based on any reconsideration events to reevaluate whether a change to the consolidation conclusion is required each reporting period. <s1>The consolidated balance sheets as of</s1> December 31, 2024 <s1>and</s1> 2025 <s1>and</s1> September 30, 2026 <s1>(unaudited) include assets of the LTBT, which can only be used to settle obligations and liabilities of the LTBT. As of</s1> December 31, 2024 <s1>and</s1> 2025 <s1>and</s1> September 30, 2026 <s1>(unaudited), total assets and liabilities of the LTBT were</s1> not material<s1>.</s1>",
+  "mode": "update",
+  "old_src": "The LTBT is considered a consolidated VIE as it relies on the Company for financial support. The Company is the primary beneficiary of the VIE as it has the power to direct the activities that most significantly impact the LTBT’s economic performance, provides financial support to the LTBT, and would receive the LTBT’s financial assets (other than the Class T common stock) in the event that the LTBT terminates. The Company consolidated the VIE at inception and will perform on-going reassessments of the VIE based on any reconsideration events to reevaluate whether a change to the consolidation conclusion is required each reporting period. <s1>The consolidated balance sheets as of</s1> December 31, 2024 <s1>and</s1> 2025 <s1>and June 30, 2026 (unaudited) include assets of the LTBT, which can only be used to settle obligations and liabilities of the LTBT. As of</s1> December 31, 2024 <s1>and</s1> 2025 <s1>and June 30, 2026 (unaudited), total assets and liabilities of the LTBT were</s1> not material<s1>.</s1>",
+  "old_zh": "由于LTBT依赖本公司提供财务支持，LTBT被视为一家纳入合并范围的VIE。本公司是该VIE的主要受益人，因为本公司拥有主导对LTBT经济绩效影响最为重大的活动的权力，向LTBT提供财务支持，并且在LTBT终止时将会获得LTBT的金融资产（T类普通股除外）。本公司自该VIE设立之初即将其纳入合并，并将根据任何重新考虑事件对该VIE进行持续重新评估，以在每个报告期重新评估是否需要变更合并结论。<s1>截至</s1>2024年12月31日<s1>及</s1>2025年<s1>12月31日以及2026年6月30日（未经审计）的合并资产负债表包括LTBT的资产，该等资产仅可用于清偿LTBT的义务及负债。截至</s1>2024年12月31日<s1>及</s1>2025年<s1>12月31日以及2026年6月30日（未经审计），LTBT的资产总计及负债合计</s1>并不重大<s1>。</s1>",
+  "ratio": 0.989,
+  "diff": [
+   "[<s1>and June] → [<s1>and</s1> September]",
+   "[(unaudited)] → [<s1>(unaudited)]",
+   "[<s1>and June] → [<s1>and</s1> September]",
+   "[(unaudited),] → [<s1>(unaudited),]"
+  ]
+ },
+ {
+  "id": 3301,
+  "page": 370,
+  "src": "Accounts receivable represent uncollected payments from customers and payments collected by channel partners from customers on the Company’s behalf which have not yet been remitted to the Company. Accounts receivable are recorded at the invoiced amount net of the allowance for credit losses and do not bear interest. The Company’s accounts receivable balances as of <s1>December 31, 2023, 2024, and 2025</s1> and <s1>September 30, 2026</s1> (unaudited) <s1>were $10 million, $95 million</s1>, <s1>$909 million</s1>, and <s1>$7.9 billion, respectively.</s1>",
+  "mode": "update",
+  "old_src": "Accounts receivable represent uncollected payments from customers and payments collected by channel partners from customers on the Company’s behalf which have not yet been remitted to the Company. Accounts receivable are recorded at the invoiced amount net of the allowance for credit losses and do not bear interest. The Company’s accounts receivable balances as of <s1>December 31, 2023, 2024, and 2025</s1> and June 30, 2026 (unaudited) <s1>were $10 million, $95 million</s1>, <s1>$909 million</s1>, and <s1>$5.8 billion, respectively.</s1>",
+  "old_zh": "应收账款是指尚未从客户处收取的款项，以及渠道合作伙伴代表本公司向客户收取但尚未汇付给本公司的款项。应收账款按发票金额扣除信用损失备抵后入账，且不计息。截至<s1>2023年、2024年及2025年12月31日</s1>以及2026年6月30日（未经审计），本公司的应收账款余额<s1>分别为1,000万美元、9,500万美元</s1>、<s1>9.09亿美元</s1>及<s1>58亿美元。</s1>",
+  "ratio": 0.985,
+  "diff": [
+   "[June] → [<s1>September]",
+   "[2026] → [2026</s1>]",
+   "[<s1>$5.8] → [<s1>$7.9]"
+  ]
+ },
+ {
+  "id": 3305,
+  "page": 370,
+  "src": "Property and equipment is stated at cost less accumulated depreciation. Depreciation is recorded using the straight-line method over the estimated useful lives of the related asset, ranging from <s1>three to five years</s1>. Leasehold improvements are amortized over the <s1>shorter of estimated useful life or the remaining lease term.</s1>",
+  "mode": "update",
+  "old_src": "Property and equipment is stated at cost less accumulated depreciation. Depreciation is recorded using the straight-line method over the estimated useful lives of the related asset, ranging from <s1>three to five years</s1>. Leasehold improvements are amortized over the <s1>shorter of estimated useful life or the remaining lease term</s1>.",
+  "old_zh": "物业及设备按成本减累计折旧列示。折旧采用直线法在相关资产的估计使用年限（<s1>三至五年</s1>）内计提。租赁物改良按<s1>估计使用年限与剩余租赁期两者中较短者</s1>进行摊销。",
+  "ratio": 1.0,
+  "diff": [
+   "[term</s1>.] → [term.</s1>]"
+  ]
+ },
+ {
+  "id": 3311,
+  "page": 370,
+  "src": "The Company capitalizes qualifying software development costs when (i) management, with relevant authority, has authorized and committed to fund the software project and (ii) it is probable that the project will be completed and the software will be used to perform its intended function. Capitalization ceases when the software is substantially complete and ready for its intended use, including the completion of all significant testing. Software development costs capitalized <s1>were not significant</s1> for the periods presented.",
+  "mode": "update",
+  "old_src": "The Company capitalizes qualifying software development costs when (i) management, with relevant authority, has authorized and committed to fund the software project and (ii) it is probable that the project will be completed and the software will be used to perform its intended function. Capitalization ceases when the software is substantially complete and ready for its intended use, including the completion of all significant testing. Software development costs capitalized were not significant for the years presented.",
+  "old_zh": "本公司在以下情况下将符合条件的软件开发成本资本化：(i) 具有相关权限的管理层已批准并承诺为该软件项目提供资金；以及(ii) 该项目很可能完成且该软件将被用于实现其预定功能。当软件已基本完成并可供预定用途使用（包括完成所有重要测试）时，资本化即停止。所列报年度内资本化的软件开发成本并不重大。",
+  "ratio": 0.994,
+  "diff": [
+   "[were] → [<s1>were]",
+   "[significant] → [significant</s1>]",
+   "[years] → [periods]"
+  ]
+ },
+ {
+  "id": 3322,
+  "page": 371,
+  "src": "Goodwill is tested for impairment at the reporting unit level by first assessing the qualitative factors to determine whether it is more likely than not that the fair value of the Company’s single reporting unit is less than its carrying amount. Qualitative indicators assessed include consideration of macroeconomic, industry, and market conditions, the Company’s overall financial performance, and personnel or strategy changes. Based on the qualitative assessment, if the Company determines that it is more likely than not that the Company’s single reporting unit’s fair value is less than its carrying amount, a quantitative analysis is performed by comparing the fair value of the Company’s single reporting unit to its carrying value. If the carrying amount of the reporting unit exceeds its fair value, an impairment loss is recognized in an amount equal to that excess, limited to the total amount of goodwill allocated to the reporting unit. The Company did not recognize any goodwill during the years ended <s1>December 31, 2023</s1> and <s1>2024</s1>. <s1>No impairment losses</s1> related to goodwill were recognized during the year ended <s1>December 31, 2025</s1> or the <s1>nine months ended</s1> <s1>September 30,</s1> 2026 (unaudited).",
+  "mode": "update",
+  "old_src": "Goodwill is tested for impairment at the reporting unit level by first assessing the qualitative factors to determine whether it is more likely than not that the fair value of the Company’s single reporting unit is less than its carrying amount. Qualitative indicators assessed include consideration of macroeconomic, industry, and market conditions, the Company’s overall financial performance, and personnel or strategy changes. Based on the qualitative assessment, if the Company determines that it is more likely than not that the Company’s single reporting unit’s fair value is less than its carrying amount, a quantitative analysis is performed by comparing the fair value of the Company’s single reporting unit to its carrying value. If the carrying amount of the reporting unit exceeds its fair value, an impairment loss is recognized in an amount equal to that excess, limited to the total amount of goodwill allocated to the reporting unit. The Company did not recognize any goodwill during the years ended <s1>December 31, 2023</s1> and <s1>2024</s1>. No impairment losses related to goodwill were recognized during the year ended <s1>December 31, 2025</s1> or the six months ended June 30, 2026 (unaudited).",
+  "old_zh": "商誉在报告单元层面进行减值测试，首先评估定性因素，以确定本公司单一报告单元的公允价值是否很可能（可能性大于50%）低于其账面价值。所评估的定性指标包括对宏观经济、行业和市场状况、本公司整体财务业绩以及人员或战略变化的考虑。基于定性评估，如果本公司确定本公司单一报告单元的公允价值很可能低于其账面价值，则通过将本公司单一报告单元的公允价值与其账面价值进行比较来执行定量分析。如果报告单元的账面价值超过其公允价值，则按与该超出部分相等的金额确认减值损失，但以分配至该报告单元的商誉总额为限。本公司在截至<s1>2023年12月31日</s1>及<s1>2024年</s1>12月31日止年度内未确认任何商誉。在截至<s1>2025年12月31日</s1>止年度或截至2026年6月30日止六个月内（未经审计），未确认任何与商誉相关的减值损失。",
+  "ratio": 0.993,
+  "diff": [
+   "[No] → [<s1>No]",
+   "[losses] → [losses</s1>]",
+   "[six] → [<s1>nine]",
+   "[ended June 30,] → [ended</s1> <s1>September 30,</s1>]"
+  ]
+ },
+ {
+  "id": 3327,
+  "page": 372,
+  "src": "The Company leases facilities and equipment under operating and finance leases. The Company determines whether an arrangement is or contains a lease at inception and records lease liabilities and right-of-use assets on its consolidated balance sheets at lease commencement. Where the Company’s leases do not provide an implicit rate, the Company determines its incremental borrowing rate based on the information available at commencement date in determining the present value of lease payments. The determination of the incremental borrowing rate is based on an estimate of the Company’s unsecured borrowing rate, adjusted for tenor and collateralized security features. Lease liabilities are recognized at the present value of the future lease payments at the lease commencement date. ROU assets are measured based on the corresponding lease liability adjusted for (i) payments made to the lessor at or before the commencement date, (ii) initial direct costs incurred and (iii) tenant incentives received, incurred or payable under the lease. The Company does not assume renewals or early terminations of its leases unless it is reasonably certain to exercise these options at commencement.",
+  "mode": "update",
+  "old_src": "on its consolidated balance sheets at lease commencement. Where the Company’s leases do not provide an implicit rate, the Company determines its incremental borrowing rate based on the information available at commencement date in determining the present value of lease payments. The determination of the incremental borrowing rate is based on an estimate of the Company’s unsecured borrowing rate, adjusted for tenor and collateralized security features. Lease liabilities are recognized at the present value of the future lease payments at the lease commencement date. ROU assets are measured based on the corresponding lease liability adjusted for (i) payments made to the lessor at or before the commencement date, (ii) initial direct costs incurred and (iii) tenant incentives received, incurred or payable under the lease. The Company does not assume renewals or early terminations of its leases unless it is reasonably certain to exercise these options at commencement.",
+  "old_zh": "确认租赁负债及使用权资产。如果本公司的租赁未提供租赁内含利率，本公司在确定租赁付款额现值时，根据开始日可获得的信息确定其增量借款利率。增量借款利率的确定基于对本公司无担保借款利率的估计，并就期限及抵押担保特征进行调整。租赁负债按租赁开始日未来租赁付款额的现值确认。使用权资产以相应的租赁负债为基础计量，并就以下各项进行调整：(i)在开始日或之前向出租人支付的款项，(ii)已发生的初始直接费用，以及(iii)根据租赁已收取、已发生或应付的租户激励。除非本公司在开始日合理确定将会行使续租或提前终止选择权，否则本公司不假设其租赁将会续租或提前终止。",
+  "ratio": 0.9,
+  "diff": [
+   "[] → [The Company leases facilities and equipment under operating and finance leases. The Company determines whether an arrangement is or contains a lease at inception and records lease liabilities and right-of-use assets]"
+  ]
+ },
+ {
+  "id": 3335,
+  "page": 372,
+  "src": "The Company generates revenue from customers, including enterprises and prosumers, utilizing its intelligence service, which enables customers to submit text, documents, and other materials (“Prompts”), and receive AI-generated results (“Results”) from its proprietary Claude model family. Prompts and Results are measured in the number of tokens consumed. The Company provides the intelligence service through its web, mobile, and desktop interfaces and APIs as well as through CSP marketplaces that distribute the intelligence service to the Company’s customers. The intelligence service is not available for on-premise download or hosting by customers.",
+  "mode": "update",
+  "old_src": "The Company generates revenue from customers, including enterprises and <s1>prosumers</s1>, utilizing its intelligence service, which enables customers to submit text, documents, and other materials (“Prompts”), and receive AI-generated results (“Results”) from its proprietary Claude model family. Prompts and Results are measured in the number of tokens consumed. The Company provides the intelligence service through its web, mobile, and desktop interfaces and APIs as well as through <s1>CSP marketplaces</s1> that distribute the intelligence service to the Company’s customers. The intelligence service is not available for on-premise download or hosting by customers.",
+  "old_zh": "本公司利用其智能服务从客户（包括企业和<s1>专业消费者</s1>）处产生收入。该智能服务使客户能够提交文本、文件及其他材料（即提示（“Prompts”）），并从本公司专有的Claude模型家族获得AI生成的结果（“Results”）。提示和结果以所消耗的token数量计量。本公司通过其网页端、移动端和桌面端界面及API，以及通过向本公司客户分发该智能服务的<s1>CSP云市场</s1>提供智能服务。该智能服务不可供客户下载进行本地部署或自行托管。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>prosumers</s1>,] → [prosumers,]",
+   "[<s1>CSP marketplaces</s1>] → [CSP marketplaces]"
+  ]
+ },
+ {
+  "id": 3337,
+  "page": 372,
+  "src": "The Company’s intelligence service is provided on a consumption or subscription basis. Revenue is recognized when customers use the Company’s intelligence service, based on the quantity of tokens consumed. Intelligence service provided on a subscription basis is subject to usage limits that reset over short periods, which results in revenue being recognized ratably over the subscription period, which is generally 12 months or less. Payment ⟪P⟫ Anthropic, PBC",
+  "mode": "update",
+  "old_src": "The Company’s intelligence service is provided on a consumption or subscription basis. Revenue is recognized when customers use the Company’s intelligence service, based on the quantity of tokens consumed. Intelligence service provided on a subscription basis is subject <s1>to usage</s1> limits that reset over short periods, which results in revenue being recognized ratably over the subscription period, which is generally 12 months or less. Payment terms vary by customer and sales channel but are generally less than 60 days. Subscription fees are generally prepaid. Certain enterprise contracts may include minimum spend commitments.",
+  "old_zh": "本公司的智能服务按用量计费或按订阅方式提供。收入在客户使用本公司智能服务时，根据所消耗的token数量确认。按订阅方式提供的智能服务受<s1>使用</s1>限额约束，该等限额在短期内重置，因此收入在订阅期内按比例确认，订阅期通常为12个月或以下。付款条件因客户和销售渠道而异，但通常少于60天。订阅费通常为预付。某些企业合同可能包含最低消费承诺。",
+  "ratio": 0.827,
+  "diff": [
+   "[<s1>to usage</s1>] → [to usage]",
+   "[terms vary by customer and sales channel but are generally less than 60 days. Subscription fees are generally prepaid. Certain enterprise contracts may include minimum spend commitments.] → [⟪P⟫ Anthropic, PBC]"
+  ]
+ },
+ {
+  "id": 3339,
+  "page": 373,
+  "src": "terms vary by customer and sales channel but are generally less than 60 days. Subscription fees are generally prepaid. Certain enterprise contracts may include minimum spend commitments.",
+  "mode": "new",
+  "similar_old_src": "The Company’s intelligence service is provided on a consumption or subscription basis. Revenue is recognized when customers use the Company’s intelligence service, based on the quantity of tokens consumed. Intelligence service provided on a subscription basis is subject <s1>to usage</s1> limits that reset over short periods, which results in revenue being recognized ratably over the subscription period, which is generally 12 months or less. Payment terms vary by customer and sales channel but are generally less than 60 days. Subscription fees are generally prepaid. Certain enterprise contracts may include minimum spend commitments.",
+  "similar_old_zh": "本公司的智能服务按用量计费或按订阅方式提供。收入在客户使用本公司智能服务时，根据所消耗的token数量确认。按订阅方式提供的智能服务受<s1>使用</s1>限额约束，该等限额在短期内重置，因此收入在订阅期内按比例确认，订阅期通常为12个月或以下。付款条件因客户和销售渠道而异，但通常少于60天。订阅费通常为预付。某些企业合同可能包含最低消费承诺。"
+ },
+ {
+  "id": 3350,
+  "page": 374,
+  "src": "The Company’s equity incentive plan provides for the granting of stock options, RSUs, and restricted stock awards to employees, consultants, officers, and directors. The Company measures compensation cost for stock-based awards at grant-date fair value and recognizes it over the requisite service period. The Company accounts for forfeitures when they occur. The fair value of stock-based awards, granted or modified, is determined on the grant date (or modification or acquisition dates, if applicable) using appropriate valuation techniques. Stock-based compensation is included within personnel expenses in the consolidated statements of operations. The Company incurred stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively. The Company incurred stock-based compensation expense of $591 million and $3.3 billion for the nine months ended September 30, 2025 and 2026 (unaudited), respectively. The tax benefits recognized in the consolidated statements of operations for stock-based compensation arrangements were not material during the years ended December 31, 2023, 2024, and 2025. During the nine months ended September 30, 2025 and 2026 (unaudited), tax benefits were $2 million <s1>and</s1> $276 million, respectively.",
+  "mode": "update",
+  "old_src": "for forfeitures when they occur. The fair value of stock-based awards, granted or modified, is determined on the grant date (or modification or acquisition dates, if applicable) using appropriate valuation techniques. Stock-based compensation is included within personnel expenses in the consolidated statements of operations. The Company incurred stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively. The Company incurred stock-based compensation expense of $286 million and $2.2 billion for the six months ended June 30, 2025 and 2026 (unaudited), respectively. The tax benefits recognized in the consolidated statements of operations for stock-based compensation arrangements were not material during the years ended December 31, 2023, 2024, and 2025 and during the six months ended June 30, 2025 and 2026 (unaudited).",
+  "old_zh": "于没收发生时进行会计处理。已授予或经修改的股权奖励的公允价值于授予日（或修改日或收购日，如适用）采用适当的估值技术确定。股权激励计入合并经营报表中的人员费用。截至2023年、2024年及2025年12月31日止年度，本公司发生的股权激励费用分别为2,900万美元、1.92亿美元和12亿美元。截至2025年及2026年6月30日止六个月（未经审计），本公司发生的股权激励费用分别为2.86亿美元和22亿美元。截至2023年、2024年及2025年12月31日止年度以及截至2025年及2026年6月30日止六个月（未经审计），合并经营报表中就股权激励安排确认的税收优惠并不重大。",
+  "ratio": 0.804,
+  "diff": [
+   "[] → [The Company’s equity incentive plan provides for the granting of stock options, RSUs, and restricted stock awards to employees, consultants, officers, and directors. The Company measures compensation cost for stock-based awards at grant-date fair value and recognizes it over the requisite service period. The Company accounts]",
+   "[$286] → [$591]",
+   "[$2.2] → [$3.3]",
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[2025 and during] → [2025. During]",
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[(unaudited).] → [(unaudited), tax benefits were $2 million <s1>and</s1> $276 million, respectively.]"
+  ]
+ },
+ {
+  "id": 3358,
+  "page": 374,
+  "src": "The Company measures and recognizes stock-based compensation expense for RSUs based on the estimated fair value of the underlying common stock on the date of grant. The Company’s RSUs vest upon the satisfaction of both service and performance conditions. The service condition for these awards is generally satisfied over a ⟪P⟫ Anthropic, PBC",
+  "mode": "new",
+  "similar_old_src": "The Company measures and recognizes stock-based compensation expense for RSUs based on the estimated fair value of the underlying common stock on the date of grant. The Company’s RSUs vest upon the satisfaction of both service and performance conditions. The service condition for these awards is generally satisfied over a four-year vesting period. The performance condition is satisfied upon the occurrence of either (i) a qualifying change in control of the Company or (ii) a listing of the Company’s equity securities on an established securities market (including through a traditional public offering, direct listing, or business combination with a special purpose acquisition company), in each case, on or before the seventh anniversary of the grant date, as further defined in such RSU agreements. If the performance condition is not satisfied within seven years of the grant date, all unvested RSUs are forfeited. Compensation cost related to these RSUs must be recognized over the ⟪P⟫ Anthropic, PBC",
+  "similar_old_zh": "本公司根据授予日标的普通股的估计公允价值计量并确认RSU的股权激励费用。本公司的RSU在同时满足服务条件和业绩条件时归属。这些奖励的服务条件通常在四年归属期内满足。业绩条件在以下任一事件发生时满足：(i)本公司发生符合条件的控制权变更，或(ii)本公司的股权证券在已设立的证券市场上市（包括通过传统公开发售、直接上市或与特殊目的收购公司进行企业合并），且在每种情况下均须于授予日七周年当日或之前发生，具体定义见相关RSU协议。如果业绩条件未在授予日起七年内满足，则所有未归属的RSU将被没收。如果基于业绩的归属条件很可能得到满足，则与这些RSU相关的薪酬成本必须⟪P⟫ Anthropic, PBC"
+ },
+ {
+  "id": 3360,
+  "page": 375,
+  "src": "four-year vesting period. The performance condition is satisfied upon the occurrence of either (i) a qualifying change in control of the Company or (ii) a listing of the Company’s equity securities on an established securities market (including through a traditional public offering, direct listing, or business combination with a special purpose acquisition company), in each case, on or before the seventh anniversary of the grant date, as further defined in such RSU agreements. If the performance condition is not satisfied within seven years of the grant date, all unvested RSUs are forfeited. Compensation cost related to these RSUs must be recognized over the requisite service period using the accelerated attribution method, if it is probable that the performance-based vesting condition will be satisfied. The performance-based vesting condition will be deemed probable of being satisfied upon either the consummation of an acquisition or change in control or the Company’s initial public <s1>offering. As of</s1> <s2>December 31, 2025</s2> <s1>and</s1> <s2>September 30, 2026</s2> <s1>(unaudited),</s1> <s3>no</s3> <s1>stock-based compensation expense</s1> had been recognized for the RSUs because management determined that it is not probable that the performance condition will be achieved.",
+  "mode": "update",
+  "old_src": "requisite service period using the accelerated attribution method, if it is probable that the performance-based vesting condition will be satisfied. The performance-based vesting condition will be deemed probable of being satisfied upon either the consummation of an acquisition or change in control or the Company’s initial public <s1>offering. As of</s1> <s2>December 31, 2025</s2> <s1>and June 30, 2026 (unaudited),</s1> <s3>no</s3> <s1>stock-based compensation expense had</s1> been recognized for the RSUs because management determined that it is not probable that the performance condition will be achieved.",
+  "old_zh": "在必要服务期内采用加速归属法确认。基于业绩的归属条件在以下情况下将被视为很可能得到满足：完成收购或控制权变更，或本公司首次公开<s1>发行。截至</s1><s2>2025年12月31日</s2><s1>及2026年6月30日（未经审计），</s1>由于管理层确定业绩条件的达成并非很可能，<s3>未</s3>就RSU<s1>确认任何股权激励费用</s1>。",
+  "ratio": 0.625,
+  "diff": [
+   "[] → [four-year vesting period. The performance condition is satisfied upon the occurrence of either (i) a qualifying change in control of the Company or (ii) a listing of the Company’s equity securities on an established securities market (including through a traditional public offering, direct listing, or business combination with a special purpose acquisition company), in each case, on or before the seventh anniversary of the grant date, as further defined in such RSU agreements. If the performance condition is not satisfied within seven years of the grant date, all unvested RSUs are forfeited. Compensation cost related to these RSUs must be recognized over the]",
+   "[<s1>and June] → [<s1>and</s1> <s2>September]",
+   "[2026 (unaudited),</s1>] → [2026</s2> <s1>(unaudited),</s1>]",
+   "[expense had</s1>] → [expense</s1> had]"
+  ]
+ },
+ {
+  "id": 3365,
+  "page": 375,
+  "src": "Because of inherent uncertainties related to these legal matters, significant judgment is required to determine both the probability and the estimated amount of loss. These estimates have been based on the Company’s assessment of the facts and circumstances at each balance sheet date and are subject to change based on new information and future events. As additional information becomes available, the Company reassesses its potential liability and may revise its estimates. If one or more matters were resolved against the Company for amounts in excess of management’s expectations, the Company’s results of operations and financial condition, including in a particular reporting period in which any such outcome becomes probable and estimable, could be materially adversely affected.",
+  "mode": "update",
+  "old_src": "Because of inherent uncertainties related to these legal matters, significant judgment is required to determine both the probability and the estimated amount of loss. These estimates have been based on the Company’s assessment of the facts and circumstances at each balance sheet date and are subject to change based on new information and future events. As additional information becomes available, the Company reassesses its potential liability and may <s1>revise</s1> its estimates. If one or more matters were resolved against the Company for amounts in excess of management’s expectations, the Company’s results of operations and financial condition, including in a particular reporting period in which any such outcome becomes probable and estimable, could be materially adversely affected.",
+  "old_zh": "由于与这些法律事项相关的固有不确定性，确定损失的可能性和估计金额均需要作出重大判断。这些估计基于本公司对每个资产负债表日的事实和情况的评估，并可能根据新信息和未来事件而发生变化。随着更多信息的获得，本公司会重新评估其潜在负债，并可能<s1>修订</s1>其估计。如果一项或多项事项以不利于本公司的方式解决，且涉及金额超出管理层的预期，本公司的经营业绩和财务状况（包括在任何此类结果变得很可能且能够估计的特定报告期内的经营业绩和财务状况）可能受到重大不利影响。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>revise</s1>] → [revise]"
+  ]
+ },
+ {
+  "id": 3375,
+  "page": 376,
+  "src": "Basic net loss per share is computed by dividing the net loss attributable to common stockholders by the weighted-average number of shares of common stock outstanding during the period, less shares subject to repurchase. The diluted net loss per share is computed by giving effect to all potentially dilutive securities outstanding for the period using the treasury stock method or the if-converted method if the effect is dilutive.",
+  "mode": "update",
+  "old_src": "Basic net loss per share is computed by dividing the net loss attributable to common stockholders by the weighted-average number of shares of common stock outstanding during the period, less shares subject to repurchase. The diluted net loss per share is computed by giving effect to all potentially dilutive securities outstanding for the period using the treasury stock method or the if-converted method if the effect is dilutive. For periods in which the Company reports net losses, diluted net loss per share is the same as basic net loss per share, because all potentially dilutive securities are anti-dilutive.",
+  "old_zh": "基本每股净亏损的计算方法为：归属于普通股股东的净亏损除以当期发行在外普通股的加权平均股数（减去可被回购的股份）。摊薄每股净亏损的计算方法为：如果具有摊薄效应，则采用库存股法或如同转换法，考虑当期发行在外的所有潜在摊薄证券的影响。在本公司报告净亏损的期间，由于所有潜在摊薄证券均具有反摊薄效应，摊薄每股净亏损与基本每股净亏损相同。",
+  "ratio": 0.824,
+  "diff": [
+   "[For periods in which the Company reports net losses, diluted net loss per share is the same as basic net loss per share, because all potentially dilutive securities are anti-dilutive.] → []"
+  ]
+ },
+ {
+  "id": 3377,
+  "page": 377,
+  "src": "For periods in which the Company reports net losses, diluted net loss per share is the same as basic net loss per share, because all potentially dilutive securities are anti-dilutive.",
+  "mode": "new",
+  "similar_old_src": "For the years ended December 31, 2023, 2024, and 2025 and the six months ended June 30, 2025 and 2026 (unaudited), basic net loss per share is the same as diluted net loss per share as the inclusion of all potential shares of common stock outstanding would have been anti-dilutive.",
+  "similar_old_zh": "截至2023年、2024年及2025年12月31日止年度以及截至2025年及2026年6月30日止六个月（未经审计），由于纳入所有发行在外的潜在普通股股份将会产生反摊薄效应，基本每股净亏损与摊薄每股净亏损相同。"
+ },
+ {
+  "id": 3379,
+  "page": 377,
+  "src": "In November 2023, the Financial Accounting Standards Board (“FASB”) issued Accounting Standards Update (“ASU”) 2023-07, <s1>Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures</s1> (“ASU 2023-07”), which requires disclosure of incremental segment information on an annual and interim basis, primarily through enhanced disclosures of segment expenses. This guidance is effective for the annual periods beginning after December 15, 2023, and for interim periods beginning after December 15, 2024 with early adoption permitted. The Company adopted ASU 2023-07, effective on January 1, 2024, applying the guidance on a retrospective basis. Refer to <s2>Note 14</s2> for further information.",
+  "mode": "update",
+  "old_src": "2023-07”), which requires disclosure of incremental segment information on an annual and interim basis, primarily through enhanced disclosures of segment expenses. This guidance is effective for the annual periods beginning after December 15, 2023, and for interim periods beginning after December 15, 2024 with early adoption permitted. The Company adopted ASU 2023-07, effective on January 1, 2024, applying the guidance on a retrospective basis. Refer to <s1>Note 14</s1> for further information.",
+  "old_zh": "2023-07”），该准则要求按年度和中期披露更多的分部信息，主要通过加强对分部费用的披露实现。该指引适用于2023年12月15日之后开始的年度期间以及2024年12月15日之后开始的中期期间，允许提前采用。本公司自2024年1月1日起采用ASU 2023-07，并按追溯法应用该指引。更多信息请参阅<s1>附注14</s1>。",
+  "ratio": 0.828,
+  "diff": [
+   "[] → [In November 2023, the Financial Accounting Standards Board (“FASB”) issued Accounting Standards Update (“ASU”) 2023-07, <s1>Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures</s1> (“ASU]",
+   "[<s1>Note 14</s1>] → [<s2>Note 14</s2>]"
+  ]
+ },
+ {
+  "id": 3381,
+  "page": 377,
+  "src": "In July 2025, the FASB issued ASU 2025-05, <s1>Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets</s1> (“ASU 2025-05”). ASU 2025-05 provides all entities with a practical expedient when estimating expected credit losses for current accounts receivable and current contract assets arising from transactions accounted for under ASC 606. All entities may elect a practical expedient that assumes that current conditions as of the balance sheet date do not change for the remaining life of the asset. The amendments in this ASU will be effective for annual reporting periods beginning after December 15, 2025, and interim reporting periods within those annual reporting periods. Early adoption is permitted in both interim and annual reporting periods in which financial statements have not yet been issued or made available for issuance. The Company early adopted ASU 2025-05, effective January 1, 2025, electing the practical expedient and applying the guidance prospectively. This ASU did not have a significant impact to the Company’s consolidated financial statements.",
+  "mode": "update",
+  "old_src": "In July 2025, the FASB issued ASU 2025-05, <s1>Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets</s1> (“ASU 2025-05”). ASU 2025-05 provides all entities with a practical expedient when estimating expected credit losses for current accounts receivable and current contract assets arising from transactions accounted for under <s2>ASC 606</s2>. All entities may elect a practical expedient that assumes that current conditions as of the balance sheet date do not change for the remaining life of the asset. The amendments in this ASU will be effective for annual reporting periods beginning after December 15, 2025, and interim reporting periods within those annual reporting periods. Early adoption is permitted in both interim and annual reporting periods in which financial statements have not yet been issued or made available for issuance. The Company early adopted ASU 2025-05, effective January 1, 2025, electing the practical expedient and applying the guidance prospectively. This ASU did not have a significant impact to the Company’s consolidated financial statements.",
+  "old_zh": "2025年7月，FASB发布了ASU 2025-05《<s1>金融工具——信用损失（主题326）：应收账款及合同资产信用损失的计量</s1>》（“ASU 2025-05”）。ASU 2025-05为所有主体在估计根据<s2>ASC 606</s2>进行会计处理的交易所产生的流动应收账款和流动合同资产的预期信用损失时提供了一项实务简便方法。所有主体均可选择采用一项实务简便方法，即假设截至资产负债表日的现行状况在资产剩余存续期内不会发生变化。该ASU中的修订将于2025年12月15日之后开始的年度报告期间以及该等年度报告期间内的中期报告期间生效。允许在财务报表尚未发布或尚未可供发布的中期和年度报告期间提前采用。本公司自2025年1月1日起提前采用ASU 2025-05，选择采用该实务简便方法并按未来适用法应用该指引。该ASU对本公司的合并财务报表未产生重大影响。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s2>ASC 606</s2>.] → [ASC 606.]"
+  ]
+ },
+ {
+  "id": 3390,
+  "page": 378,
+  "src": "Significant changes in the deferred revenue balance are as follows (in millions):",
+  "mode": "update",
+  "old_src": "Significant changes in the deferred revenue balance are as follows <s1>(in millions):</s1>",
+  "old_zh": "递延收入余额的重大变动如下<s1>（单位：百万美元）：</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>(in millions):</s1>] → [(in millions):]"
+  ]
+ },
+ {
+  "id": 3392,
+  "page": 378,
+  "src": "Remaining performance obligations represent deferred revenue and amounts that will be recognized as revenue in future periods for arrangements with non-cancelable commitments. As of <s1>September 30, 2026</s1> (unaudited), remaining performance obligations amounted to <s1>$13.8 billion</s1>. The Company expects to recognize approximately <s1>75%</s1> (unaudited) of this amount as revenue over the next 12 months and the remainder thereafter. The amount and timing of revenue recognition is driven by customer usage and the Company’s performance in accordance with contractual terms.",
+  "mode": "update",
+  "old_src": "Remaining performance obligations represent deferred revenue and amounts that will be recognized as revenue in future periods for arrangements with non-cancelable commitments. As of <s1>June 30, 2026</s1> (unaudited), remaining performance obligations amounted to <s1>$10.8 billion</s1>. The Company expects to recognize <s1>approximately 75%</s1> (unaudited) of this amount as revenue over the next 12 months and the remainder thereafter. The amount and timing of revenue recognition is driven by customer usage and the Company’s performance in accordance with contractual terms.",
+  "old_zh": "剩余履约义务指递延收入以及就具有不可撤销承诺的安排将在未来期间确认为收入的金额。截至<s1>2026年6月30日</s1>（未经审计），剩余履约义务为<s1>108亿美元</s1>。本公司预计将在未来12个月内将该金额的<s1>约75%</s1>（未经审计）确认为收入，其余部分在此后确认。收入确认的金额和时间取决于客户的使用情况以及本公司根据合同条款的履约情况。",
+  "ratio": 0.988,
+  "diff": [
+   "[<s1>June] → [<s1>September]",
+   "[<s1>$10.8] → [<s1>$13.8]",
+   "[<s1>approximately 75%</s1>] → [approximately <s1>75%</s1>]"
+  ]
+ },
+ {
+  "id": 3404,
+  "page": 379,
+  "src": "The amortized cost, gross unrealized gains and losses, and fair value of the Company’s cash equivalents and short-term investments by major security type as of December 31, 2024 and 2025 and September 30, 2026 (unaudited) consisted of the following (in millions):",
+  "mode": "update",
+  "old_src": "The amortized cost, gross unrealized gains and losses, and fair value of the Company’s cash equivalents and short-term investments by major security type as of December 31, 2024 and 2025 and June 30, 2026 (unaudited) consisted of the following (in millions):",
+  "old_zh": "截至2024年及2025年12月31日以及2026年6月30日（未经审计），本公司按主要证券类型划分的现金等价物及短期投资的摊余成本、未实现收益和亏损总额以及公允价值如下（单位：百万美元）：",
+  "ratio": 0.979,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3405,
+  "page": 379,
+  "src": "Amortized cost and fair value balances exclude accrued interest receivable of $16 million and $222 million as of December 31, 2025 and September 30, 2026 (unaudited), respectively, which was included in prepaid expenses and other current assets on the consolidated balance sheets. The Company did not have an accrued interest receivable as of December 31, 2024. The Company does not measure an allowance for credit losses on accrued interest receivable, as any uncollectible accrued interest is written off in a timely manner.",
+  "mode": "update",
+  "old_src": "Amortized cost and fair value balances exclude accrued interest receivable of $16 million and $123 million as of December 31, 2025 and June 30, 2026 (unaudited), respectively, which was included in prepaid expenses and other current assets on the consolidated balance sheets. The Company did not have an accrued interest ⟪P⟫ Anthropic, PBC",
+  "old_zh": "摊余成本和公允价值余额不包括截至2025年12月31日及2026年6月30日（未经审计）分别为1,600万美元和1.23亿美元的应收应计利息，该等利息计入合并资产负债表中的预付费用及其他流动资产。本公司⟪P⟫ Anthropic, PBC",
+  "ratio": 0.746,
+  "diff": [
+   "[$123] → [$222]",
+   "[June] → [September]",
+   "[⟪P⟫ Anthropic, PBC] → [receivable as of December 31, 2024. The Company does not measure an allowance for credit losses on accrued interest receivable, as any uncollectible accrued interest is written off in a timely manner.]"
+  ]
+ },
+ {
+  "id": 3423,
+  "page": 380,
+  "src": "As of December 31, 2025 and September 30, 2026 (unaudited), the Company did not recognize any allowance for credit losses or impairment charges on its investments.",
+  "mode": "update",
+  "old_src": "As of December 31, 2025 and June 30, 2026 (unaudited), the Company did not recognize any allowance for credit losses or impairment charges on its investments.",
+  "old_zh": "截至2025年12月31日及2026年6月30日（未经审计），本公司未就其投资确认任何信用损失备抵或减值费用。",
+  "ratio": 0.966,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3424,
+  "page": 380,
+  "src": "The following table summarizes the fair value and gross unrealized losses of cash equivalents and <s1>short-term investments</s1> that are in an unrealized loss position aggregated by major security type (in millions):",
+  "mode": "update",
+  "old_src": "The following table summarizes the fair value and gross unrealized losses of <s1>short-term investments</s1> that are in an unrealized loss position aggregated by major security type (in millions):",
+  "old_zh": "下表按主要证券类型汇总列示处于未实现亏损状态的<s1>短期投资</s1>的公允价值及未实现亏损总额（单位：百万美元）：",
+  "ratio": 0.947,
+  "diff": [
+   "[] → [cash equivalents and]"
+  ]
+ },
+ {
+  "id": 3425,
+  "page": 380,
+  "src": "All cash equivalents and short-term investments in an unrealized loss position have been in a continuous unrealized loss position for less than 12 months.",
+  "mode": "update",
+  "old_src": "All of the Company’s short-term investments have been in a continuous unrealized loss position for less than 12 months.",
+  "old_zh": "本公司全部短期投资处于持续未实现亏损状态的时间均少于12个月。",
+  "ratio": 0.784,
+  "diff": [
+   "[of the Company’s] → [cash equivalents and]",
+   "[] → [in an unrealized loss position]"
+  ]
+ },
+ {
+  "id": 3426,
+  "page": 380,
+  "src": "The Company does not intend to sell, nor is it more-likely-than-not that the Company will be required to sell, cash equivalents and <s1>short-term investments</s1> with unrealized losses prior to the recovery of its amortized cost bases, which may be at maturity.",
+  "mode": "update",
+  "old_src": "The Company does not intend to sell, nor is it more-likely-than-not that the Company will be required to sell, <s1>short-term investments</s1> with unrealized losses prior to the recovery of its amortized cost bases, which may be at maturity.",
+  "old_zh": "本公司无意在收回其摊余成本基础（可能在到期时收回）之前出售存在未实现亏损的<s1>短期投资</s1>，且本公司在此之前被要求出售该等投资的可能性亦未达到很可能（可能性大于50%）的程度。",
+  "ratio": 0.957,
+  "diff": [
+   "[] → [cash equivalents and]"
+  ]
+ },
+ {
+  "id": 3427,
+  "page": 380,
+  "src": "As of December 31, 2025, the Company did not have cash equivalents and <s1>short-term investments</s1> in an unrealized loss position.",
+  "mode": "update",
+  "old_src": "As of December 31, 2025, the Company did not have <s1>short-term investments</s1> in an unrealized loss position.",
+  "old_zh": "截至2025年12月31日，本公司并无处于未实现亏损状态的<s1>短期投资</s1>。",
+  "ratio": 0.908,
+  "diff": [
+   "[] → [cash equivalents and]"
+  ]
+ },
+ {
+  "id": 3428,
+  "page": 380,
+  "src": "For the year ended December 31, 2025 and the nine months ended September 30, 2025 and 2026 (unaudited), there were no material realized gains or losses from cash equivalents and short-term investments that were reclassified out of accumulated other comprehensive income (loss).",
+  "mode": "update",
+  "old_src": "For the year ended December 31, 2025 and the six months ended June 30, 2025 and 2026 (unaudited), there were no material realized gains or losses from cash equivalents and short-term investments that were reclassified out of accumulated other comprehensive income (loss).",
+  "old_zh": "截至2025年12月31日止年度以及截至2025年及2026年6月30日止六个月（未经审计），并无从累计其他综合收益（亏损）中重分类转出的来自现金等价物及短期投资的重大已实现收益或损失。",
+  "ratio": 0.971,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3430,
+  "page": 380,
+  "src": "The Company holds investments accounted for under the equity method of accounting where the Company can exercise significant influence, but not control, over an investee. Equity method investments are included within other assets, noncurrent, on the Company’s consolidated balance sheets, and the Company’s share of the income or losses of the equity method investees are recognized in other income (expense), net, in the Company’s consolidated statements of operations. As of <s1>September 30, 2026</s1> (unaudited), the Company’s carrying value of such investments was <s1>not material</s1>. The Company has made additional funding commitments of up to <s1>$325 million</s1>, of which <s1>$265 million</s1> remained unfunded as of <s1>September 30, 2026</s1> (unaudited).",
+  "mode": "update",
+  "old_src": "The Company holds investments accounted for under the equity method of accounting where the Company can exercise significant influence, but not control, over an investee. Equity method investments are included within other assets, noncurrent, on the Company’s consolidated balance sheets, and the Company’s share of the income or losses of the equity method investees are recognized in other income (expense), net, in the Company’s consolidated statements of operations. As of <s1>June 30, 2026</s1> (unaudited), the Company’s carrying value of such investments was <s1>not material</s1>. The Company has made funding commitments of up to <s1>$325 million</s1>, of which <s1>$265 million</s1> remained unfund<s1>ed as of June 30, 2026 (unaudited).</s1>",
+  "old_zh": "本公司持有按权益法核算的投资，本公司可对该等被投资方施加重大影响，但不能控制。权益法投资计入本公司合并资产负债表的其他非流动资产，本公司应享有的权益法被投资方收益或亏损份额计入本公司合并经营报表的其他收入（费用）净额。截至<s1>2026年6月30日</s1>（未经审计），本公司该等投资的账面价值<s1>并不重大</s1>。本公司已作出最多<s1>3.25亿美元</s1>的出资承诺，其中<s1>2.65亿美元</s1><s1>截至2026年6月30日（未经审计）</s1>尚未出资。",
+  "ratio": 0.977,
+  "diff": [
+   "[<s1>June] → [<s1>September]",
+   "[] → [additional]",
+   "[unfund<s1>ed] → [unfunded]",
+   "[June] → [<s1>September]",
+   "[2026 (unaudited).</s1>] → [2026</s1> (unaudited).]"
+  ]
+ },
+ {
+  "id": 3453,
+  "page": 382,
+  "src": "Partner financing arrangements",
+  "mode": "new"
+ },
+ {
+  "id": 3457,
+  "page": 382,
+  "src": "During the years ended December 31, 2024 and 2025 and the nine months ended September 30, 2025 and 2026 (unaudited), the Company had no transfers between levels of the fair value hierarchy of its assets measured at fair value.",
+  "mode": "update",
+  "old_src": "During the years ended December 31, 2024 and 2025 and the six months ended June 30, 2025 and 2026 (unaudited), the Company had no transfers between levels of the fair value hierarchy of its assets measured at fair value.",
+  "old_zh": "截至2024年及2025年12月31日止年度以及截至2025年及2026年6月30日止六个月（未经审计），本公司按公允价值计量的资产未发生公允价值层级之间的转移。",
+  "ratio": 0.964,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3459,
+  "page": 382,
+  "src": "Level 3 Assets",
+  "mode": "new"
+ },
+ {
+  "id": 3460,
+  "page": 382,
+  "src": "During the year ended <s1>December 31, 2025</s1>, the Company entered into a contract to receive warrant rights to acquire common shares of a privately-held company as consideration under an agreement entered into but not yet commenced. The warrant rights are freestanding financial instruments that meet the definition of a derivative as they contain a net settlement feature. The warrants have not been designated as hedging instruments and will be granted and recognized as lease incentives upon commencement of the related arrangements and recognized as a reduction of the related ROU assets. The Company estimated the fair value of the warrant rights using a probability-weighted expected return method. In applying this method, the Company utilized Level 3 valuation inputs based on information available, including terms and features of the warrant rights and other outstanding classes of the issuer’s equity securities, observable transactions in the issuer’s securities such as its most recent financing round, estimates of equity volatility, and expected time to a liquidity event. The initial fair value of the warrant rights was recognized as a derivative asset classified within other assets on the consolidated balance sheets, with a corresponding deferred liability classified within other noncurrent liabilities.",
+  "mode": "update",
+  "old_src": "During the year ended <s1>December 31, 2025</s1>, the Company entered into a contract to receive warrant rights to acquire common shares of a <s1>privately-held</s1> company as consideration under an agreement entered into but not yet commenced. The warrant rights are freestanding financial instruments that meet the definition of a derivative as they contain a net settlement feature. The warrants have not been designated as hedging instruments and will be granted and recognized as lease incentives upon commencement of the related arrangements and recognized as a reduction of the related ROU assets. The Company estimated the fair value of the warrant rights using a probability-weighted expected return method. In applying this method, the Company utilized <s1>Level 3</s1> valuation inputs based on information available, including terms and features of the warrant rights and other outstanding classes of the issuer’s equity securities, observable transactions in the issuer’s securities such as its most recent financing round, estimates of equity volatility, and expected time to a liquidity event. The initial fair value of the warrant rights was recognized as a derivative asset classified within other assets on the consolidated balance sheets, with a corresponding deferred liability classified within other noncurrent liabilities.",
+  "old_zh": "截至<s1>2025年12月31日</s1>止年度，本公司订立一项合同，作为一项已订立但尚未开始的协议项下的对价，获得认购一家<s1>私营</s1>公司普通股的认股权证权利。该认股权证权利为独立金融工具，因其包含净额结算特征而符合衍生工具的定义。该认股权证未被指定为套期工具，将于相关安排开始时授予并确认为租赁激励，并确认为相关使用权资产的减少。本公司采用概率加权预期回报法估计认股权证权利的公允价值。在应用该方法时，本公司根据可获得的信息使用了<s1>第三层级</s1>估值输入值，包括认股权证权利及发行人其他已发行类别权益证券的条款和特征、发行人证券的可观察交易（例如其最近一轮融资）、权益波动率的估计以及距流动性事件的预期时间。认股权证权利的初始公允价值确认为衍生资产，在合并资产负债表中列入其他资产，同时确认相应的递延负债，列入其他非流动负债。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>privately-held</s1>] → [privately-held]",
+   "[<s1>Level 3</s1>] → [Level 3]"
+  ]
+ },
+ {
+  "id": 3462,
+  "page": 383,
+  "src": "In March 2026 (unaudited), the Company entered into a note purchase agreement (the “Google 2026 NPA”) with Google LLC (“Google”), which included a commitment to sell <s1>38.6 million</s1> shares of the Company’s Series G-2 redeemable convertible preferred stock at <s1>$259.1364</s1> per share. In April 2026 (unaudited), the Company entered into a note purchase agreement (the “Amazon 2026 NPA”) with Amazon Web Services, Inc. (“Amazon”), which included a commitment to sell <s1>19.3 million</s1> shares of the Company’s Series G-2 redeemable convertible preferred stock at <s1>$259.1364</s1> per share. Refer to Note 9 and Note 16 for further information. These agreements are marked-to-market each period. Changes in fair value are recognized in other income (expense), net on the consolidated statements of operations. Assets under these note purchase agreements are recorded at fair value within other assets, noncurrent on the consolidated balance sheet.",
+  "mode": "update",
+  "old_src": "In March 2026 <s1>(unaudited)</s1>, the Company entered into a note purchase agreement (the “Google 2026 NPA”) with Google LLC (“Google”), which included a commitment to sell <s1>38.6 million</s1> shares of the Company’s Series <s2>G-2 redeemable convertible preferred stock at</s2> <s3>$259.1364</s3> <s2>per share. In April 2026</s2> <s4>(unaudited)</s4><s2>, the Company</s2> entered into a note purchase agreement (the “Amazon 2026 NPA”) with Amazon Web Services, Inc. (“Amazon”), which included a commitment to sell <s1>19.3 million</s1> shares of the <s1>Company’s</s1> Series G-2 redeemable <s2>convertible preferred stock at</s2> <s3>$259.1364</s3> <s2>per share. Refer to Note</s2> <s4>9</s4> <s2>and Note</s2> <s4>16</s4> <s2>for further information. These</s2> agreements are marked-to-market each period. Changes in fair value are recognized in other income (expense), net on the consolidated statements of operations. Assets under these note purchase agreements are recorded at fair value within other assets, noncurrent on the consolidated balance sheet.",
+  "old_zh": "2026年3月<s1>（未经审计）</s1>，本公司与Google LLC（“Google”）订立一项票据购买协议（“Google 2026 NPA”），其中包括以<s3>每股259.1364美元</s3><s2>的价格</s2>出售<s1>3,860万</s1>股本公司<s2>G-2轮可赎回可转换优先股的承诺。2026年4月</s2><s4>（未经审计）</s4><s2>，本公司</s2>与Amazon Web Services, Inc.（“Amazon”）订立一项票据购买协议（“Amazon 2026 NPA”），其中包括以<s3>每股259.1364美元</s3><s2>的价格出售</s2><s1>1,930万</s1>股<s1>本公司</s1>G-2轮可赎回<s2>可转换优先股的承诺。详见附注</s2><s4>9</s4><s2>及附注</s2><s4>16</s4><s2>。该等</s2>协议于每个期间按市值计价。公允价值变动在合并经营报表中确认为其他收入（费用）净额。该等票据购买协议项下的资产按公允价值入账，在合并资产负债表中列入其他非流动资产。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>(unaudited)</s1>,] → [(unaudited),]",
+   "[<s2>G-2] → [G-2]",
+   "[at</s2> <s3>$259.1364</s3> <s2>per] → [at <s1>$259.1364</s1> per]",
+   "[2026</s2> <s4>(unaudited)</s4><s2>,] → [2026 (unaudited),]",
+   "[Company</s2>] → [Company]",
+   "[<s1>Company’s</s1>] → [Company’s]",
+   "[<s2>convertible] → [convertible]",
+   "[at</s2> <s3>$259.1364</s3> <s2>per] → [at <s1>$259.1364</s1> per]",
+   "[Note</s2> <s4>9</s4> <s2>and Note</s2> <s4>16</s4> <s2>for] → [Note 9 and Note 16 for]",
+   "[These</s2>] → [These]"
+  ]
+ }
+]

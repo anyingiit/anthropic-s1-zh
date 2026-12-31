@@ -1,0 +1,514 @@
+[
+ {
+  "id": 1561,
+  "page": 190,
+  "src": "Our discussion and analysis of our financial condition and results of operations are based upon our financial statements, which have been prepared in accordance with GAAP. GAAP requires us to make certain estimates and judgments that affect the amounts reported in our financial statements. We base our estimates on historical experience, anticipated future trends, and other assumptions we believe to be reasonable under the circumstances. Because these accounting estimates require significant judgment, our actual results may differ materially from our estimates.",
+  "mode": "update",
+  "old_src": "Our discussion and analysis of our financial condition and results of operations are based upon our financial statements, which have been prepared in accordance with GAAP. GAAP requires us to make certain estimates and judgments that affect the amounts reported in our financial statements. We base our estimates on historical experience, anticipated future trends, and other assumptions we believe to be reasonable under the circumstances. Because these accounting policies require significant judgment, our actual results may differ materially from our estimates.",
+  "old_zh": "我们对财务状况及经营业绩的讨论与分析以我们按照GAAP编制的财务报表为基础。GAAP要求我们作出若干影响财务报表中所报告金额的估计和判断。我们的估计基于历史经验、预期未来趋势以及我们认为在当时情况下合理的其他假设。由于该等会计政策需要作出重大判断，我们的实际结果可能与我们的估计存在重大差异。",
+  "ratio": 0.99,
+  "diff": [
+   "[policies] → [estimates]"
+  ]
+ },
+ {
+  "id": 1564,
+  "page": 190,
+  "src": "We measure compensation expense for all stock-based payment awards, including stock options and RSUs, granted to employees, directors, and other service providers, based on the estimated fair value of the awards on the date of grant. The most significant input in determining the fair value of a stock option is the estimated fair value of our common stock. The estimated fair value of our common stock is also used to measure the grant-date fair value of RSUs and RSAs, including those subject to performance-based vesting conditions.",
+  "mode": "update",
+  "old_src": "We measure compensation expense for all stock-based payment awards, including stock options and RSUs, granted to employees, directors, and other service providers, based on the estimated fair value of the awards on the date of grant. The most significant input in determining the fair value of a stock option is the estimated fair ⟪P⟫ value of our common stock. The estimated fair value of our common stock is also used to measure the grant date fair value of RSUs and RSAs, including those subject to performance-based vesting conditions.",
+  "old_zh": "我们根据授予日奖励的估计公允价值，计量授予员工、董事及其他服务提供者的所有股权激励奖励（包括股票期权和RSU）的薪酬费用。确定股票期权公允价值时最重要的输入值是我们普通股的估计公允⟪P⟫价值。我们普通股的估计公允价值亦用于计量RSU和RSA（包括附带基于业绩的归属条件的RSU和RSA）的授予日公允价值。",
+  "ratio": 0.998,
+  "diff": [
+   "[⟪P⟫] → []",
+   "[grant date] → [grant-date]"
+  ]
+ },
+ {
+  "id": 1570,
+  "page": 190,
+  "src": "Risk-Free Rate. The expected risk-free rate assumption is based on the U.S. Treasury instruments whose term is consistent with the expected term of the stock options.",
+  "mode": "update",
+  "old_src": "Risk-free Rate. The expected risk-free rate assumption is based on the U.S. Treasury instruments whose term is consistent with the expected term of the stock options.",
+  "old_zh": "无风险利率。预期无风险利率假设以期限与股票期权预期期限一致的美国国债工具为基础。",
+  "ratio": 0.994,
+  "diff": [
+   "[Risk-free] → [Risk-Free]"
+  ]
+ },
+ {
+  "id": 1572,
+  "page": 190,
+  "src": "As of <s1>September 30, 2026</s1>, there was approximately <s1>$1.8 billion</s1> of total unrecognized compensation cost related to unvested stock options, which is expected to be recognized over a weighted-average period of <s1>1.2 years</s1>.",
+  "mode": "update",
+  "old_src": "As of June 30, 2026, there was approximately $2.8 billion of total unrecognized compensation cost related to unvested stock options, which is expected to be recognized over a weighted-average period of 1.2 years.",
+  "old_zh": "截至2026年6月30日，与未归属股票期权相关的未确认的薪酬成本总额约为28亿美元，预计将在1.2年的加权平均期间内确认。",
+  "ratio": 0.97,
+  "diff": [
+   "[June] → [<s1>September]",
+   "[2026,] → [2026</s1>,]",
+   "[$2.8 billion] → [<s1>$1.8 billion</s1>]",
+   "[1.2 years.] → [<s1>1.2 years</s1>.]"
+  ]
+ },
+ {
+  "id": 1574,
+  "page": 191,
+  "src": "We have granted RSUs to our employees and non-employee service providers under our 2021 Plan. RSUs outstanding as of <s1>September 30, 2026</s1> have both service-based and performance-based vesting conditions. The service-based vesting period for these awards is typically four years. Upon satisfaction of the performance-based condition, RSUs for which the service-based vesting condition has also been satisfied will vest immediately, and any remaining unvested RSUs will vest ratably over the remaining service period. The performance-based condition is generally satisfied upon the occurrence of a change in control event or the effective date of the registration statement of which this prospectus forms a part.",
+  "mode": "update",
+  "old_src": "We have granted RSUs to our employees and non-employee service providers under our 2021 Plan. RSUs outstanding as of <s1>June 30, 2026</s1> have both service-based and performance-based vesting conditions. The service-based vesting period for these awards is typically four years. Upon satisfaction of the performance condition, RSUs for which the service-based vesting condition has also been satisfied will vest immediately, and any remaining unvested RSUs will vest ratably over the remaining service period. The performance condition is generally satisfied upon the occurrence of a change in control event or the effective date of the registration statement of which this prospectus forms a part.",
+  "old_zh": "我们已根据2021年计划向员工及非员工服务提供者授予RSU。截至<s1>2026年6月30日</s1>尚未归属的RSU同时附带基于服务的归属条件和基于业绩的归属条件。该等奖励的基于服务的归属期通常为四年。在业绩条件满足后，基于服务的归属条件亦已满足的RSU将立即归属，而任何剩余未归属的RSU将在剩余服务期内按比例归属。业绩条件一般在发生控制权变更事件时或本招股说明书构成其一部分的注册声明生效之日满足。",
+  "ratio": 0.984,
+  "diff": [
+   "[<s1>June] → [<s1>September]",
+   "[performance] → [performance-based]",
+   "[performance] → [performance-based]"
+  ]
+ },
+ {
+  "id": 1575,
+  "page": 191,
+  "src": "As of <s1>September 30, 2026</s1>, no stock-based compensation expense had been recognized for such RSUs because the performance-based condition was not satisfied. In connection with this offering, we will begin recording stock-based compensation expense based on the grant-date fair value of the RSUs (or, for RSUs modified as part of the RSU Modification, their modification-date fair value) using the accelerated attribution method. As of <s1>September 30, 2026</s1>, there was approximately <s1>$32.3 billion</s1> of total unrecognized stock-based compensation expense related to RSUs. Of that amount, <s1>$8.2 billion</s1> relates to RSUs for which the service-based vesting condition had been satisfied or partially satisfied. Following the completion of this offering, stock-based compensation expense related to our RSUs will result in increases in our expenses in future periods, in particular in the quarter in which this offering is completed, as the performance-based vesting condition applicable to a significant portion of our outstanding RSUs was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part. Upon the completion of this offering, we will record cumulative stock-based compensation expense of approximately <s1>$14.7 billion</s1> related to RSUs outstanding as of September 30, 2026, reflecting modifications of such RSUs subsequent to September 30, 2026 at modification-date fair values <s1>based on the initial public offering price of $83.00 per share,</s1> for which (i) the service-based vesting condition will be fully or partially satisfied as of November 19, 2026 and (ii) the performance-based vesting condition was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "mode": "update",
+  "old_src": "As of <s1>June 30, 2026</s1>, no stock-based compensation expense had been recognized for such RSUs because the performance condition was not satisfied. In connection with this offering, we will begin recording stock-based compensation expense based on the grant-date fair value of the RSUs using the accelerated attribution method. <s1>As of June 30, 2026, there was approximately $26.6 billion of total unrecognized stock-based compensation expense related to RSUs. Of that amount, $2.9 billion</s1> relates to RSUs for which the service-based vesting condition had been satisfied or partially satisfied. Following the completion of this offering, stock-based compensation expense related to our RSUs will result in increases in our expenses in future periods, in particular the quarter in which this offering is completed, as the performance-based vesting condition applicable to a significant portion of our outstanding RSUs will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part. Upon the completion of this offering, we will record cumulative stock-based compensation expense of appr<s1>oximately ${{BLANK}}re</s1>lated to RSUs outstanding as of the date of this prospectus, for which (i) the service-based vesting condition is fully or partially satisfied as of ⟪P⟫ such date and (ii) the performance-based vesting condition is satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "old_zh": "截至<s1>2026年6月30日</s1>，由于业绩条件尚未满足，我们尚未就该等RSU确认任何股权激励费用。随着本次发行，我们将开始采用加速归属法，根据RSU的授予日公允价值记录股权激励费用。<s1>截至2026年6月30日，与RSU相关的未确认的股权激励费用总额约为266亿美元。其中29亿美元</s1>与基于服务的归属条件已全部或部分满足的RSU相关。本次发行完成后，与我们的RSU相关的股权激励费用将导致我们未来期间（尤其是本次发行完成当季）的费用增加，因为适用于我们很大一部分尚未归属RSU的基于业绩的归属条件将在本招股说明书构成其一部分的注册声明生效时满足。本次发行完成时，对于截至本招股说明书日期尚未归属、且(i)基于服务的归属条件截至该日期已全部或部分满足，⟪P⟫及(ii)基于业绩的归属条件在本招股说明书构成其一部分的注册声明生效时满足的RSU，我们将记录与之相关的<s1>约{{BLANK}}美元</s1>累计股权激励费用。",
+  "ratio": 0.884,
+  "diff": [
+   "[<s1>June] → [<s1>September]",
+   "[performance] → [performance-based]",
+   "[] → [(or, for RSUs modified as part of the RSU Modification, their modification-date fair value)]",
+   "[<s1>As] → [As]",
+   "[June] → [<s1>September]",
+   "[2026,] → [2026</s1>,]",
+   "[$26.6 billion] → [<s1>$32.3 billion</s1>]",
+   "[$2.9] → [<s1>$8.2]",
+   "[] → [in]",
+   "[will be] → [was]",
+   "[appr<s1>oximately ${{BLANK}}re</s1>lated] → [approximately <s1>$14.7 billion</s1> related]",
+   "[] → [September 30, 2026, reflecting modifications of such RSUs subsequent to September 30, 2026 at modification-date fair values <s1>based on]",
+   "[date] → [initial public offering price]",
+   "[this prospectus,] → [$83.00 per share,</s1>]",
+   "[is] → [will be]",
+   "[⟪P⟫ such date] → [November 19, 2026]",
+   "[is] → [was]"
+  ]
+ },
+ {
+  "id": 1576,
+  "page": 191,
+  "src": "We have granted RSAs to founders, early employees, advisors, and in connection with acquisitions. The RSAs consist of awards with a service-based vesting condition. RSAs are measured at fair value of the underlying common stock on the date of grant. We record compensation cost for these awards using the straight-line method over the requisite service period.",
+  "mode": "update",
+  "old_src": "We have granted RSAs to founders, early employees, advisors, and <s1>in connection with acquisitions</s1>. The RSAs consist of awards with a service-based vesting condition. RSAs are measured at fair value of the underlying common stock on the date of grant. We record compensation cost for these awards using the straight-line method over the requisite service period.",
+  "old_zh": "我们已向创始人、早期员工、顾问授予RSA，并<s1>就收购事项</s1>授予RSA。RSA包括附带基于服务的归属条件的奖励。RSA按授予日标的普通股的公允价值计量。我们在必要服务期内采用直线法记录该等奖励的薪酬成本。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>in] → [in]",
+   "[acquisitions</s1>.] → [acquisitions.]"
+  ]
+ },
+ {
+  "id": 1578,
+  "page": 191,
+  "src": "Prior to our initial public offering, given the absence of a public trading market of our Class A common stock, and in accordance with the American Institute of Certified Public Accountants Accounting and Valuation Guide, <s1>Valuation of Privately-Held-Company Equity Securities Issued as Compensation</s1>, our board of directors exercised reasonable judgment and considered numerous objective and subjective factors to determine the best estimate of the fair value of our common stock, including:",
+  "mode": "update",
+  "old_src": "Prior to our initial public offering, given the absence of a public trading market of our Class A common stock, and in accordance with the American Institute of Certified Public Accountants Accounting and Valuation Guide, <s1>Valuation of Privately-Held Company Equity Securities Issued as Compensation</s1>, our board of directors exercised reasonable judgment and considered numerous objective and subjective factors to determine the best estimate of the fair value of our common stock, including:",
+  "old_zh": "在我们首次公开发行之前，鉴于我们的A类普通股不存在公开交易市场，并根据美国注册会计师协会（AICPA）会计与估值指南《<s1>作为薪酬发行的私营公司权益证券的估值</s1>》，我们的董事会运用合理判断并考虑众多客观和主观因素，以确定我们普通股公允价值的最佳估计，该等因素包括：",
+  "ratio": 0.998,
+  "diff": [
+   "[Privately-Held Company] → [Privately-Held-Company]"
+  ]
+ },
+ {
+  "id": 1591,
+  "page": 192,
+  "src": "After the allocation of enterprise value to the various classes of stock, a discount for lack of marketability (“DLOM”) is applied to arrive at a fair value of the common stock. A DLOM is meant to account for the lack of opportunity to sell private company stock that is not traded on public exchanges. In making the final determination of common stock value, consideration is also given to the recent sales and/or expected sales of common stock.",
+  "mode": "update",
+  "old_src": "After the allocation of enterprise value to the various classes of stock, a discount for lack of marketability (“DLOM”) is applied to arrive at a fair value of the common stock. A DLOM is meant to account for the lack of opportunity to sell a private company stock that is not traded on public exchanges. In making the final determination of common stock value, consideration is also given to the recent sales and/or expected sales of common stock.",
+  "old_zh": "在将企业价值分配至各类股票后，应用缺乏市场流通性折扣（“DLOM”）以得出普通股的公允价值。DLOM旨在反映未在公开交易所交易的私营公司股票缺乏出售机会这一情况。在最终确定普通股价值时，亦会考虑近期普通股出售和/或预期普通股出售情况。",
+  "ratio": 0.998,
+  "diff": [
+   "[a] → []"
+  ]
+ },
+ {
+  "id": 1592,
+  "page": 192,
+  "src": "Application of these approaches involves the use of estimates, judgment, and assumptions that are complex and subjective, such as those regarding our expected future revenue, expenses, and future cash flows, discount rates, market multiples, the selection of comparable companies, and the probability of possible future events. Changes in any or all of these estimates and assumptions or the relationships between those assumptions impact our valuations as of each valuation date and may have a material impact on the valuation of our common stock.",
+  "mode": "update",
+  "old_src": "Application of these approaches involves the use of estimates, judgment, and assumptions that are complex and subjective, such as those regarding our expected future revenue, expenses, and future cash flows, discount ⟪P⟫ rates, market multiples, the selection of comparable companies, and the probability of possible future events. Changes in any or all of these estimates and assumptions or the relationships between those assumptions impact our valuations as of each valuation date and may have a material impact on the valuation of our common stock.",
+  "old_zh": "应用该等方法涉及使用复杂且主观的估计、判断和假设，例如有关我们预期未来收入、费用及未来现金流量、折现⟪P⟫率、市场乘数、可比公司的选择以及未来可能发生事件的概率的估计、判断和假设。任何或全部该等估计和假设或该等假设之间关系的变化，均会影响我们截至各估值日期的估值，并可能对我们普通股的估值产生重大影响。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 1595,
+  "page": 192,
+  "src": "We elected to account for our convertible notes at fair value pursuant to Accounting Standards Codification (“ASC”) Topic 825, Financial Instruments. The convertible notes are recognized at their estimated fair value on our consolidated balance sheet, and changes in fair value are recorded in change in fair value of convertible notes, derivative liabilities, and SAFEs in our consolidated statement of operations. We elected the fair value option to eliminate the accounting complexity that would otherwise result from separately accounting for the liability and equity components of the convertible notes under the traditional bifurcation model.",
+  "mode": "update",
+  "old_src": "We elected to account for our convertible notes at fair value pursuant to Accounting Standards Codification (“ASC”) Topic <s1>825, Financial Instruments</s1>. The convertible notes are recognized at their estimated fair value on our consolidated balance sheet, and changes in fair value are recorded in change in fair value of convertible notes, derivative liabilities, and SAFEs in our consolidated statement of operations. We elected the fair value option to eliminate the accounting complexity that would otherwise result from separately accounting for the liability and equity components of the convertible notes under the traditional bifurcation model.",
+  "old_zh": "我们选择根据《会计准则汇编》（“ASC”）主题<s1>825“金融工具”</s1>，以公允价值对我们的可转换票据进行会计处理。可转换票据以其估计公允价值在我们的合并资产负债表中确认，公允价值变动计入我们合并经营报表中的“可转换票据、衍生负债及SAFE的公允价值变动”。我们选择公允价值选择权，是为了消除若根据传统分拆模型对可转换票据的负债和权益成分分别进行会计处理而将会产生的会计复杂性。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>825,] → [825,]",
+   "[Instruments</s1>.] → [Instruments.]"
+  ]
+ },
+ {
+  "id": 1597,
+  "page": 192,
+  "src": "The estimated fair value of the convertible promissory notes is determined using a hybrid approach comprising a CCA and a CSE method. The analysis estimates the fair value of the convertible promissory notes using a scenario-based analysis that considers the probability-weighted present value of the instruments across the range of possible outcomes available to the note holders, including conversion into redeemable convertible preferred stock or Class N common stock, cash repayment at maturity, and cash settlement at a premium upon a change of control. The scenarios included consider the probability-weighted value of the instruments in the CCA and CSE framework.",
+  "mode": "update",
+  "old_src": "The estimated fair value of the convertible promissory notes is determined using a hybrid approach comprising a CCA and a CSE method. The analysis estimates the fair value of the convertible promissory notes using a scenario-based analysis that considers the probability-weighted present value of the instruments across the range of possible outcomes available to the note holders, including conversion into redeemable convertible preferred stock, Class N common stock, cash repayment at maturity, and cash settlement at a premium upon a change of control. The scenarios included consider the probability-weighted value of the instruments in the CCA and CSE framework.",
+  "old_zh": "可转换本票的估计公允价值采用由CCA和CSE法构成的混合法确定。该分析采用情景分析法估计可转换本票的公允价值，即考虑该等工具在票据持有人可获得的各种可能结果下的概率加权现值，包括转换为可赎回可转换优先股、转换为N类普通股、到期时以现金偿还，以及在控制权变更时以溢价进行现金结算。所纳入的情景考虑了该等工具在CCA和CSE框架下的概率加权价值。",
+  "ratio": 0.997,
+  "diff": [
+   "[stock,] → [stock or]"
+  ]
+ },
+ {
+  "id": 1598,
+  "page": 192,
+  "src": "The application of this methodology involves the use of complex and subjective estimates, judgments, and assumptions, including the probability and timing of each settlement scenario such as a qualified equity financing, initial public offering, direct listing, or change of control; the estimated fair value of our equity ⟪P⟫ securities into which the notes may convert; the applicable conversion prices, which vary by note series and are contingent on factors such as elapsed time since issuance and contractual caps and percentage discounts; and the ownership thresholds and rollover provisions that determine the extent to which principal balances convert into equity versus being reissued as rollover notes. In particular, the ownership cap and rollover mechanism—whereby conversion is capped at specified ownership thresholds and any unconverted principal balance is re-issued as a non-interest bearing rollover note that remains subject to fair value measurement—requires significant judgment in estimating what proportion of each note financing will convert versus roll over, because this determination depends on the size and structure of future equity financings that are inherently uncertain. Changes in any or all of these estimates and assumptions, or the relationships between those assumptions, impact our valuations as of each measurement date and may have a material impact on the amounts recognized in our consolidated statement of operations.",
+  "mode": "update",
+  "old_src": "The application of this methodology involves the use of complex and subjective estimates, judgments, and assumptions, including the probability and timing of each settlement scenario such as a qualified equity financing, initial public offering, direct listing, or change of control; the estimated fair value of our equity securities into which the notes may convert; the applicable conversion prices, which vary by note series and are contingent on factors such as elapsed time since issuance and contractual caps and percentage discounts; and the ownership thresholds and rollover provisions that determine the extent to which principal balances convert into equity versus being reissued as rollover notes. In particular, the ownership cap and rollover mechanism—whereby conversion is capped at specified ownership thresholds and any unconverted principal balance is re-issued as a non-interest bearing rollover note that remains subject to fair value measurement—requires significant judgment in estimating what proportion of each note financing will convert versus roll over, because this determination depends on the size and structure of future equity financings that are inherently uncertain. Changes in any or all of these estimates and assumptions, or the relationships between those assumptions, impact our valuations as of each measurement date and may have a material impact on the amounts recognized in our consolidated statement of operations.",
+  "old_zh": "该方法的应用涉及使用复杂且主观的估计、判断和假设，包括：每种结算情景（例如合格股权融资、首次公开发行、直接上市或控制权变更）发生的概率和时间；票据可能转换成的我们股权证券的估计公允价值；适用的转换价格，其因票据系列而异，并取决于自发行以来经过的时间、合同上限及百分比折扣等因素；以及决定本金余额在多大程度上转换为股权、而非重新发行为展期票据的持股门槛和展期条款。尤其是，持股上限和展期机制——据此，转换以特定持股门槛为上限，任何未转换的本金余额将重新发行为不计息的展期票据，该展期票据仍须按公允价值计量——在估计每笔票据融资中将有多大比例转换、多大比例展期时需要作出重大判断，因为这一判断取决于未来股权融资的规模和结构，而这本身具有不确定性。任何或全部该等估计和假设的变化，或该等假设之间关系的变化，均会影响我们在每个计量日的估值，并可能对我们合并经营报表中确认的金额产生重大影响。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 1599,
+  "page": 193,
+  "src": "The fair value option election described above also applied to the SAFEs that we issued during the year ended December 31, 2023. The SAFEs were measured at estimated fair value using the same scenario-based framework, with the monetary settlement amount fixed at inception and the number of equity shares received upon conversion being variable; consistent with the convertible notes, changes in fair value were recorded in change in fair value of convertible notes, derivative liabilities, and SAFEs in the consolidated statement of operations. All SAFEs were converted into redeemable convertible preferred stock during the years ended December 31, 2023 and 2024, and no SAFEs remained outstanding as of December 31, 2024 or 2025. No SAFEs were outstanding at any point during the <s1>nine months ended September 30, 2026</s1>. Accordingly, the primary ongoing estimation exposure under the fair value option relates to the convertible notes and rollover notes described above.",
+  "mode": "update",
+  "old_src": "The fair value option election described above also applied to the SAFEs that we issued during the year ended December 31, 2023. The SAFEs were measured at estimated fair value using the same scenario-based framework, with the monetary settlement amount fixed at inception and the number of equity shares received upon conversion being variable; consistent with the convertible notes, changes in fair value were recorded in change in fair value of convertible notes, derivative liabilities, and SAFEs in the consolidated statement of operations. All SAFEs were converted into redeemable convertible preferred stock during the years ended December 31, 2023 and 2024, and no SAFEs remained outstanding as of December 31, 2024 or 2025. No SAFEs were outstanding at any point during the six months ended June 30, 2026. Accordingly, the primary ongoing estimation exposure under the fair value option relates to the convertible notes and rollover notes described above.",
+  "old_zh": "上述公允价值选择权的选择同样适用于我们在截至2023年12月31日止年度发行的SAFE。SAFE采用相同的情景分析框架按估计公允价值计量，其货币结算金额在初始时即已固定，而转换时获得的股权股份数量是可变的；与可转换票据一致，公允价值变动计入合并经营报表中的可转换票据、衍生负债及SAFE的公允价值变动。所有SAFE均已在截至2023年及2024年12月31日止年度内转换为可赎回可转换优先股，截至2024年或2025年12月31日均无发行在外的SAFE。在截至2026年6月30日止六个月内的任何时点均无发行在外的SAFE。因此，公允价值选择权下主要的持续性估计风险敞口与上述可转换票据及展期票据相关。",
+  "ratio": 0.992,
+  "diff": [
+   "[six] → [<s1>nine]",
+   "[June] → [September]",
+   "[2026.] → [2026</s1>.]"
+  ]
+ },
+ {
+  "id": 1607,
+  "page": 194,
+  "src": "We account for uncertain tax positions in accordance with ASC Topic 740, Income Taxes. Tax benefits from uncertain positions are recognized when it is more likely than not that the position will be sustained on examination based on its technical merits, measured at the amount that is more likely than not to be realized upon settlement. These assessments require judgment, particularly with respect to the qualification and documentation of research and development tax credits, where supporting evidence may be subject to differing interpretations. The actual outcome of these matters may differ materially from our current estimates. We recognize interest and penalties related to unrecognized tax benefits within our provision for income taxes.",
+  "mode": "update",
+  "old_src": "We account for uncertain tax positions in accordance with <s1>ASC Topic 740, Income Taxes</s1>. Tax benefits from uncertain positions are recognized when it is more likely than not that the position will be sustained on examination based on its technical merits, measured at the amount that is more likely than not to be realized upon settlement. These assessments require judgment, particularly with respect to the qualification and documentation of research and development tax credits, where supporting evidence may be subject to differing interpretations. The actual outcome of these matters may differ materially from our current estimates. We recognize interest and penalties related to unrecognized tax benefits within our provision for income taxes.",
+  "old_zh": "我们根据<s1>ASC主题740“所得税”</s1>核算不确定税务状况。当某一税务状况基于其技术依据很可能（可能性大于50%）在税务审查中得到支持时，我们确认来自不确定税务状况的税收优惠，并按结算时很可能实现的金额计量。这些评估需要作出判断，尤其是在研发税收抵免的认定和文件记录方面，相关支持性证据可能存在不同解释。这些事项的实际结果可能与我们当前的估计存在重大差异。我们将与未确认税收优惠相关的利息和罚款计入所得税费用。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>ASC] → [ASC]",
+   "[Taxes</s1>.] → [Taxes.]"
+  ]
+ },
+ {
+  "id": 1613,
+  "page": 196,
+  "src": "<s1>10</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+  "mode": "new",
+  "similar_old_src": "<s1>5</s1> For purposes of this measure, we include only Fortune 500 customers that are publicly traded and calculate the measure using total expenses as reported in their publicly available financial statements.",
+  "similar_old_zh": "<s1>5</s1> 就该指标而言，我们仅纳入公开上市的《财富》500强客户，并使用其公开财务报表中所报告的总支出计算该指标。"
+ },
+ {
+  "id": 1615,
+  "page": 196,
+  "src": "For the first time in history, intelligence is something humans can build. The cognitive capability to reason, analyze, synthesize, decide, and create is producible at scale and accessible on demand. We believe this abundance of super intelligence<s1>10</s1> will rapidly transform every sector of the global economy in ways greater than the impact of industrialization, electricity, semiconductors, and the internet. If this technology truly delivers on its potential—with the risks well managed—it could significantly accelerate global growth and dramatically improve quality of life for people around the world.",
+  "mode": "update",
+  "old_src": "For the first time in history, intelligence is something humans can build. The cognitive capability to reason, analyze, synthesize, decide, and create is producible at scale and accessible on demand. We believe this abundance of AI will rapidly transform every sector of the global economy in ways greater than the impact of industrialization, electricity, semiconductors, and the internet. AI that truly delivers on its potential—with the risks well managed—could significantly accelerate global growth and dramatically improve quality of life for people around the world.",
+  "old_zh": "有史以来第一次，智能成为人类可以构建之物。推理、分析、综合、决策和创造的认知能力可以规模化地生产，并可按需获取。我们相信，这种AI的充裕将迅速变革全球经济的每一个行业，其影响将超过工业化、电力、半导体和互联网。真正发挥其潜力（同时风险得到妥善管理）的AI，可能会显著加速全球增长，并大幅改善世界各地人们的生活质量。",
+  "ratio": 0.966,
+  "diff": [
+   "[AI] → [super intelligence<s1>10</s1>]",
+   "[AI that] → [If this technology]",
+   "[managed—could] → [managed—it could]"
+  ]
+ },
+ {
+  "id": 1616,
+  "page": 196,
+  "src": "Anthropic was founded in 2021 by a team of researchers responsible for many of the breakthroughs that define AI. We are first and foremost a research lab—our mission is <s1>the responsible development and maintenance of advanced AI for the long-term benefit of humanity</s1>. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier intelligence and shape the standards for its safe and responsible development. Our frontier intelligence, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest enterprise adoption of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to <s1>$17.0 billion</s1> for the <s1>three months ended September 30, 2026</s1>. This rapid and growing adoption generates two self-reinforcing dynamics—an improvement loop that advances Claude and an investment loop that helps fund our continued research at the frontier.",
+  "mode": "update",
+  "old_src": "Anthropic was founded in 2021 by a team of researchers responsible for many of the breakthroughs that define AI. We are first and foremost a research lab—our mission is <s1>the responsible development and maintenance of advanced AI for the long-term benefit of humanity</s1>. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier AI and shape the standards for its safe and responsible development. Our frontier AI, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest enterprise adoption of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to <s1>${{BLANK}}for the three months ended September 30, 2026.</s1> This rapid and growing adoption generates two self-reinforcing dynamics—an improvement loop that advances Claude and an investment loop that helps fund our continued research in <s1>frontier</s1> AI.",
+  "old_zh": "Anthropic由一支研究团队于2021年创立，该团队缔造了定义AI的诸多突破。我们首先是一家研究实验室——我们的使命是<s1>为人类的长期利益负责任地开发和维护先进AI</s1>。这一使命指引着我们的专注——与我们的人才与文化、我们的前沿与安全研究、我们的算力策略以及我们的企业战略一道，它是使我们脱颖而出的核心优势之一。这些优势使我们能够持续推进前沿AI，并为其安全和负责任的开发塑造标准。我们的前沿AI，即Claude，通过我们的模型、平台及应用向客户提供。Claude经历了历史上所有技术中最快的企业采用，收入从2023年第一季度商业发布时的0美元增长至<s1>截至2026年9月30日止三个月的{{BLANK}}美元</s1>即为明证。这一快速且不断增长的采用产生了两种自我强化的动态——推动Claude进步的改进循环，以及帮助为我们在<s1>前沿</s1>AI领域的持续研究提供资金的投资循环。",
+  "ratio": 0.973,
+  "diff": [
+   "[AI] → [intelligence]",
+   "[AI,] → [intelligence,]",
+   "[<s1>${{BLANK}}for] → [<s1>$17.0 billion</s1> for]",
+   "[three] → [<s1>three]",
+   "[2026.</s1>] → [2026</s1>.]",
+   "[in <s1>frontier</s1> AI.] → [at the frontier.]"
+  ]
+ },
+ {
+  "id": 1617,
+  "page": 196,
+  "src": "We believe the diffusion of AI through the global economy represents one of the largest opportunities in history to improve how humans live and work, and it is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible.",
+  "mode": "update",
+  "old_src": "We believe the diffusion of AI through the global economy represents one of the largest opportunities in history to improve how humans live and work, and this process is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible.",
+  "old_zh": "我们相信，AI在全球经济中的普及代表着历史上改善人类生活和工作方式的最大机遇之一，而这一进程才刚刚开始。我们认为，世界才刚刚开始使用当今前沿模型的能力，Claude能做什么与其被使用的广泛程度之间的差距，与前沿领域的持续进步一道，构成我们最大的增长机遇之一。近年来Claude的能力已显著演进，我们预计其将继续快速进步。这不仅将带来不断扩大的潜在市场，还将带来对世界不断扩大的影响范围。我们致力于确保这种影响尽可能积极。",
+  "ratio": 0.992,
+  "diff": [
+   "[this process] → [it]"
+  ]
+ },
+ {
+  "id": 1618,
+  "page": 197,
+  "src": "<s1>Mission & Focus.</s1> All of our efforts are guided by a singular focus on our mission. This focus enables us to concentrate talent, research, and compute investment on the highest-value work for humanity and to avoid conflicting priorities. Achieving our mission means the world gains the enormous benefits of frontier intelligence while mitigating the most significant risks, and we believe this requires safety and capability to advance together.",
+  "mode": "update",
+  "old_src": "<s1>Mission & Focus.</s1> All of our efforts are guided by a singular focus on our mission. This focus enables us to concentrate talent, research, and compute investment on the highest-value work for humanity and to avoid conflicting priorities. Achieving our mission means the world gains the enormous benefits of frontier AI while mitigating the most significant risks, and we believe this requires safety and capability to advance together.",
+  "old_zh": "<s1>使命与专注。</s1>我们的所有努力均以专注于使命这一唯一焦点为指引。这种专注使我们能够将人才、研究和算力投资集中于对人类最具价值的工作，并避免相互冲突的优先事项。实现我们的使命意味着世界在获得前沿AI巨大益处的同时，减轻最重大的风险，而我们相信，这需要安全与能力共同推进。",
+  "ratio": 0.984,
+  "diff": [
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 1619,
+  "page": 197,
+  "src": "<s1>Frontier & Safety Research.</s1> We believe that sustained, focused research at the frontier of intelligence is required to build the most capable and safest AI systems. Our frontier capabilities and safety research are deeply integrated and directly shape model design, training, and deployment, helping us produce systems that are more reliable, steerable, and well suited for real-world deployment, particularly in demanding enterprise environments. We translate our research leadership into innovation velocity and have consistently released better models, platform capabilities, and applications. Each version of a Claude model assists in building the next, helping to compress development timelines and produce compounding improvements in the speed at which we innovate. We refer to this recursive dynamic as “closing the loop,” and we believe it is one of the most significant structural advantages in frontier intelligence and can greatly accelerate the rate at which capabilities advance. We believe that model capabilities must be advanced together with safety, alignment, and security practices, particularly as the speed of AI development accelerates. We assess the risks of each model during development and before and after release, and take the steps we believe are appropriate to balance model capabilities with safety, alignment, and security, even where doing so may moderate the rate at which we release new capabilities. We view decisions of this kind as deliberate tradeoffs that we make because they serve the Company Purpose, the long-term interests of our mission, and our customers’ demand for safe and aligned models.",
+  "mode": "update",
+  "old_src": "<s1>Frontier & Safety Research.</s1> We believe that sustained, focused research at the frontier of intelligence is required to build the most capable and safest AI systems. Our frontier capabilities and safety research are deeply integrated and directly shape model design, training, and deployment, helping us produce systems that are more reliable, steerable, and well-suited for real-world deployment, particularly in demanding enterprise environments. We translate our research leadership into innovation velocity, and have consistently released better models, platform capabilities, and applications. Each version of a Claude model assists in building the next, helping to compress development timelines and produce compounding improvements in the speed at which we innovate. We refer to this recursive dynamic as “closing the loop,” and we believe it is one of the most significant structural advantages in frontier A<s3>I and can greatly accelerate the rate at which capabilities advance. We believe that model capabilities must be advanced together with safety, alignment, and security practices, particularly as the speed of AI development accelerates. We assess the risks of each model during development and before and after release, and take the steps we believe are appropriate to balance model capabilities with safety, alignment, and security, even where doing so may moderate the rate at which we release new capabilities. We view decisions of this kind as deliberate tradeoffs that we make because they serve the Company Purpose, the long-term interests of our mission, and our customers’ demand for safe and aligned models.</s3>",
+  "old_zh": "<s1>前沿与安全研究。</s1>我们相信，要构建能力最强、最安全的AI系统，必须在智能的前沿开展持续而专注的研究。我们的前沿能力研究与安全研究深度融合，直接影响模型的设计、训练和部署，帮助我们打造更可靠、更可控、更适合现实世界部署的系统，尤其是在要求严苛的企业环境中。我们将研究领先优势转化为创新速度，持续推出更优秀的模型、平台能力和应用。每一版Claude模型都协助构建下一版，有助于缩短开发周期，并使我们的创新速度获得复利式提升。我们将这一递归动态称为“闭环”，并认为这是前沿AI领域最重要的结构性优势之一，<s3>并且能够大大加快能力进步的速度。我们相信，模型能力必须与安全、对齐和安保实践共同推进，尤其是在AI发展速度不断加快的情况下。我们在每个模型的开发期间以及发布前后评估其风险，并采取我们认为适当的措施，在模型能力与安全、对齐和安保之间取得平衡，即使这样做可能会放缓我们发布新能力的速度。我们将此类决策视为有意作出的权衡，我们之所以作出这些权衡，是因为它们服务于公司宗旨、我们使命的长期利益以及客户对安全且对齐的模型的需求。</s3>",
+  "ratio": 0.995,
+  "diff": [
+   "[well-suited] → [well suited]",
+   "[velocity,] → [velocity]",
+   "[A<s3>I] → [intelligence]",
+   "[models.</s3>] → [models.]"
+  ]
+ },
+ {
+  "id": 1621,
+  "page": 198,
+  "src": "Unlike a static product that serves a single use case, Claude is frontier intelligence with rapidly advancing capabilities. We build at three layers of the stack: the models themselves, the platform for building on those models, and the applications that place Claude directly in the hands of our users. An advance at any layer compounds across all three layers, accelerating the pace at which we can deliver more capable intelligence. We believe the value of this integrated approach is reflected in the increasing number of customers that use both Claude Platform and our first-party applications. For the three months ended September 30, 2026, over 50% of our customers with $100,000 or more of revenue on a TTM basis used Claude Platform and at least one of our first-party applications, up from approximately 30% for the three months ended December 31, 2025.",
+  "mode": "update",
+  "old_src": "Unlike a static product that serves a single use case, Claude is frontier AI with rapidly advancing capabilities. We build at three layers of the stack: the models themselves, the platform for building on those models, and the applications that place Claude directly in the hands of our users. An advance at any layer compounds across all three layers, accelerating the pace at which we can deliver more capable intelligence. We believe the value of this integrated approach is reflected in the increasing number of customers that use both Claude Platform and our first-party applications. For the three months ended September 30, 2026, over 50% of our customers with $100,000 or more of revenue on a TTM basis used Claude Platform and at least one of our first-party applications, up from approximately 30% for the three months ended December 31, 2025.",
+  "old_zh": "与服务于单一用例的静态产品不同，Claude是能力快速进步的前沿AI。我们在技术栈的三个层面进行构建：模型本身、在这些模型之上进行构建的平台，以及将Claude直接交到用户手中的应用。任一层面的进步都会在全部三个层面产生复合效应，加快我们交付能力更强的智能的步伐。我们相信，这种一体化方式的价值体现在同时使用Claude Platform和我们第一方应用的客户数量不断增加。截至2026年9月30日止三个月，在按过去十二个月计算贡献收入10万美元或以上的客户中，超过50%使用了Claude Platform以及至少一款我们的第一方应用，而截至2025年12月31日止三个月这一比例约为30%。",
+  "ratio": 0.992,
+  "diff": [
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 1622,
+  "page": 198,
+  "src": "Today, enterprises rely on Claude to reason, plan, and execute across complex workflows with a level of trustworthiness and judgment that we believe was not available from earlier generations of these technologies. Customers realize value from Claude in three primary ways: more productive employees, faster processes, and embedded intelligence in their products. As Claude’s capabilities grow, our customers benefit and often broaden their adoption of Claude in new workflows. This expanding role reflects a broader shift in how Claude is used inside the enterprise, from a tool that responds to discrete prompts to what we call a Virtual Collaborator: an AI system that works alongside humans to perform complex, multi-step work at professional levels.",
+  "mode": "update",
+  "old_src": "Today, enterprises rely on Claude to reason, plan, and execute across complex workflows with a level of trustworthiness and judgment that we believe was not previously available from earlier generations of AI. Customers realize value from Claude in three primary ways: more productive employees, faster processes, and embedded intelligence in their products. As Claude’s capabilities grow, our customers benefit and often broaden their adoption of Claude in new workflows. This expanding role reflects a broader shift in how Claude is used inside the enterprise, from a tool that responds to discrete prompts to what we call a Virtual Collaborator: an AI system that works alongside humans to perform complex, multi-step work at professional levels.",
+  "old_zh": "如今，企业依靠Claude在复杂的工作流中进行推理、规划和执行，其可信度和判断力水平是我们相信前几代AI所无法提供的。客户主要通过三种方式从Claude中实现价值：员工生产率更高、流程更快，以及在其产品中嵌入智能。随着Claude能力的增长，我们的客户从中受益，并经常在新的工作流中扩大对Claude的采用。这一不断扩大的角色反映了Claude在企业内部使用方式的更广泛转变，即从响应离散提示词的工具转变为我们所称的虚拟协作者：一种与人类并肩工作、以专业水准完成复杂的多步骤工作的AI系统。",
+  "ratio": 0.979,
+  "diff": [
+   "[previously] → []",
+   "[AI.] → [these technologies.]"
+  ]
+ },
+ {
+  "id": 1623,
+  "page": 198,
+  "src": "Much of the diffusion of Claude has been organic. We amplify this with our go-to-market and Applied AI teams, which extend our reach by meeting customers where they are through distribution partnerships that place Claude inside customers’ existing technology stacks. For example, Claude is accessible on all three major cloud platforms—AWS, GCP, and Azure. We have a joint go-to-market approach with these CSPs through which we establish direct contractual relationships with our customers while paying a fee to each CSP. This structure allows us to foster stronger commercial alignment with these CSPs, avoid channel conflict, set pricing, and realize the financial benefits of ongoing compute efficiency improvements. Ecosystem partnerships also expand our reach, allowing customers to adopt Claude through systems integrators, such as Accenture, Deloitte, KPMG, and PwC; consultants; and data platforms, such as Salesforce and Snowflake. We recently launched Ode with Anthropic, an AI services company, in partnership with leading private equity firms to bring Claude’s capabilities to mid-sized companies across sectors, building solutions on the Claude Platform and supporting customers over the long term.",
+  "mode": "update",
+  "old_src": "Much of the diffusion of Claude has been organic. We amplify this with our go-to-market and Applied AI teams, which extend our reach by meeting customers where they are through distribution partnerships that place Claude inside customers’ existing technology stacks. For example, Claude is accessible on all three major cloud platforms—AWS, GCP, and Azure. We have a joint go-to-market approach with these CSPs through which we establish direct contractual relationships with our customers while paying a fee to each CSP. This structure allows us to foster stronger commercial alignment with these CSPs, avoid channel conflict, set pricing, and realize the financial benefits of ongoing compute efficiency improvements. Ecosystem partnerships also expand our reach, allowing customers to adopt Claude through SIs, such as Accenture, Deloitte, KPMG, and PwC, consultants, and data platforms, such as Salesforce and Snowflake. We recently launched Ode with Anthropic, an AI services company, in partnership with leading private equity firms to bring Claude’s capabilities to mid-sized companies across sectors, building solutions on the Claude Platform and supporting customers over the long term.",
+  "old_zh": "Claude的普及在很大程度上是自然发生的。我们通过市场推广团队和应用AI团队来放大这一效应，这些团队通过分销合作伙伴关系将Claude置于客户现有的技术栈之中，在客户所在之处与其对接，从而扩大我们的覆盖范围。例如，Claude可在全部三大云平台——AWS、GCP和Azure上使用。我们与这些CSP采取联合市场推广方式，据此我们与客户建立直接的合同关系，同时向每家CSP支付费用。这一结构使我们能够与这些CSP建立更紧密的商业协同、避免渠道冲突、自主定价，并实现算力效率持续提升所带来的财务收益。生态系统合作伙伴关系也扩大了我们的覆盖范围，使客户能够通过系统集成商（SI）（如Accenture、Deloitte、KPMG和PwC）、咨询顾问以及数据平台（如Salesforce和Snowflake）采用Claude。我们近期与领先的私募股权公司合作推出了一家AI服务公司Ode with Anthropic，旨在将Claude的能力带给各行业的中型企业，在Claude Platform上构建解决方案，并为客户提供长期支持。",
+  "ratio": 0.99,
+  "diff": [
+   "[SIs,] → [systems integrators,]",
+   "[PwC, consultants,] → [PwC; consultants;]"
+  ]
+ },
+ {
+  "id": 1625,
+  "page": 199,
+  "src": "Our financial results reflect continued growth alongside ongoing investment in frontier intelligence, as demonstrated below:",
+  "mode": "update",
+  "old_src": "Our financial results reflect continued growth alongside ongoing investment in frontier AI as demonstrated below:",
+  "old_zh": "我们的财务业绩体现了在持续投资前沿AI的同时实现的持续增长，具体如下：",
+  "ratio": 0.937,
+  "diff": [
+   "[AI] → [intelligence,]"
+  ]
+ },
+ {
+  "id": 1626,
+  "page": 199,
+  "src": "Our revenue was $17.0 billion for the three months ended September 30, 2026, up from $1.4 billion for the three months ended September 30, 2025.",
+  "mode": "update",
+  "old_src": "Our revenue was $11.6 billion for the three months ended June 30, 2026, up from $787 million for the three months ended June 30, 2025.",
+  "old_zh": "截至2026年6月30日止三个月，我们的收入为116亿美元，而截至2025年6月30日止三个月为7.87亿美元。",
+  "ratio": 0.878,
+  "diff": [
+   "[$11.6] → [$17.0]",
+   "[June] → [September]",
+   "[$787 million] → [$1.4 billion]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 1627,
+  "page": 199,
+  "src": "Our operating margin was (3)% and operating loss was $567 million for the three months ended September 30, 2026, compared to an operating margin of (224)% and operating loss of $3.1 billion for the three months ended September 30, 2025.",
+  "mode": "update",
+  "old_src": "Our operating margin was 8% and operating income was $1.0 billion for the three months ended June 30, 2026, compared to an operating margin of (152)% and operating loss of $1.2 billion for the three months ended June 30, 2025.",
+  "old_zh": "截至2026年6月30日止三个月，我们的经营利润率为8%，经营利润为10亿美元；而截至2025年6月30日止三个月，经营利润率为(152)%，经营亏损为12亿美元。",
+  "ratio": 0.892,
+  "diff": [
+   "[8%] → [(3)%]",
+   "[income] → [loss]",
+   "[$1.0 billion] → [$567 million]",
+   "[June] → [September]",
+   "[(152)%] → [(224)%]",
+   "[$1.2] → [$3.1]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 1628,
+  "page": 199,
+  "src": "The combination of our revenue growth, compute efficiency, and operating efficiency has resulted in an Adjusted Operating Margin of 15% and Adjusted Operating Income of $2.5 billion for the three months ended September 30, 2026, compared to an Adjusted Operating Margin of (93)% and Adjusted Operating Loss of $1.3 billion for the three months ended September 30, 2025.",
+  "mode": "update",
+  "old_src": "The combination of our revenue growth, compute efficiency, and operating efficiency has resulted in an Adjusted Operating Margin of 19% and Adjusted Operating Income of $2.2 billion for the three months ended June 30, 2026 compared to an Adjusted Operating Margin of (129)% and Adjusted Operating Loss of $1.0 billion for the three months ended June 30, 2025.",
+  "old_zh": "收入增长、算力效率和运营效率相结合，使我们截至2026年6月30日止三个月的经调整经营利润率达到19%，经调整经营利润达到22亿美元；而截至2025年6月30日止三个月，经调整经营利润率为(129)%，经调整经营亏损为10亿美元。",
+  "ratio": 0.956,
+  "diff": [
+   "[19%] → [15%]",
+   "[$2.2] → [$2.5]",
+   "[June] → [September]",
+   "[2026] → [2026,]",
+   "[(129)%] → [(93)%]",
+   "[$1.0] → [$1.3]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 1629,
+  "page": 199,
+  "src": "The demonstrated growth, scale, and efficiency of our financial model help us to continue making significant long-term investments to build at the frontier responsibly. Our business trajectory and financial profile have enabled us to access capital and secure compute from investors and partners. As of September 30, 2026, we had raised an aggregate of <s1>$141.1 billion</s1> of capital and had cash and cash equivalents of <s1>$95.6 billion</s1> and short-term investments of <s1>$36.3 billion</s1>. Long-term investments come with risks, as we must predict compute needs multiple years into the future. However, we believe our compute efficiency positions us to amplify returns if demand is greater than our forecast and can provide financial resilience if demand is lower or arrives later than we anticipate.",
+  "mode": "update",
+  "old_src": "The demonstrated growth, scale, and efficiency of our financial model help us to continue making significant long-term investments to build frontier AI responsibly. Our business trajectory and financial profile have enabled us to access capital and secure compute from investors and partners. <s1>As of June 30, 2026, we had raised an aggregate of $141.1 billion of capital and had cash and cash equivalents of $112.4 billion and short-term investments of $19.3 billion.</s1> Long-term investments come with risks, as we must predict compute needs multiple years into the future. However, we believe our compute efficiency positions us to amplify returns if demand is greater than our forecast and can provide financial resilience if demand is lower or arrives later than we anticipate.",
+  "old_zh": "我们财务模型已展现的增长、规模和效率，有助于我们继续进行重大的长期投资，以负责任地构建前沿AI。我们的业务发展轨迹和财务状况使我们能够从投资者和合作伙伴处获取资本并确保算力。<s1>截至2026年6月30日，我们已累计筹集1,411亿美元资本，拥有现金及现金等价物1,124亿美元及短期投资193亿美元。</s1>长期投资伴随着风险，因为我们必须预测未来多年的算力需求。然而，我们相信，我们的算力效率使我们能够在需求高于预测时放大回报，并能在需求低于预期或晚于预期到来时提供财务韧性。",
+  "ratio": 0.98,
+  "diff": [
+   "[] → [at the]",
+   "[AI] → []",
+   "[<s1>As] → [As]",
+   "[June] → [September]",
+   "[$141.1 billion] → [<s1>$141.1 billion</s1>]",
+   "[$112.4 billion] → [<s1>$95.6 billion</s1>]",
+   "[$19.3 billion.</s1>] → [<s1>$36.3 billion</s1>.]"
+  ]
+ },
+ {
+  "id": 1630,
+  "page": 200,
+  "src": "A clear example of our ability to close the loop is the deployment of Claude Code, our agentic coding product, across our engineering organization. As our models have advanced, we have seen significant improvement in Claude’s capability on more challenging, open-ended engineering problems that lack a clear specification and have historically depended on experienced human judgment. Claude’s success rate on these problems reached approximately 90% in September 2026, up approximately 50 percentage points in nine months, based on our internal benchmarks. Claude Code has progressed from suggesting code to writing and running it directly and working autonomously over long time horizons on complex, multi-step engineering tasks. This has enabled our engineers to increasingly direct and review its work rather than write code line by line. As a result, <s1>the average daily volume of code contributed to our codebase per engineer in the</s1> three <s1>months ended</s1> September 30, 2026 <s1>was over 45 times the average daily volume in the year ended December 31, 2024. Over 90% of the contributions to our codebase in September 2026 were written by Claude</s1>.",
+  "mode": "update",
+  "old_src": "<s1>A clear example of our ability to close the loop is the deployment of Claude Code, our agentic coding product, across our engineering organization. As our models have advanced, we have seen significant improvement in Claude’s capability on more challenging, open-ended engineering problems that lack a clear specification and have historically depended on experienced human judgment.</s1> Claude’s success rate on these problems reached approximately 90% in September 2026, up approximately 50 percentage points in nine months, based on our internal benchmarks. Claude Code has progressed from suggesting code to writing and running it directly and working autonomously over long time horizons on complex, multi-step engineering tasks. This has enabled our engineers to increasingly direct and review its work rather than write code line by line. As a result, the average daily volume of code contributed to our codebase per engineer in the three months ended September 30, 2026 was over 45 times the average daily volume in the year ended December 31, 2024. Over 90% of the contributions to our codebase in September 2026 were written by Claude.",
+  "old_zh": "<s1>我们实现闭环能力的一个清晰例证，是在我们整个工程组织中部署我们的智能体编程产品Claude Code。随着我们模型的进步，我们看到Claude在更具挑战性、开放式的工程问题上的能力显著提升，这些问题缺乏明确的规格说明，历来依赖经验丰富的人类判断。</s1>根据我们的内部基准测试，Claude在这些问题上的成功率在2026年9月达到约90%，在九个月内提升了约50个百分点。Claude Code已从建议代码发展到直接编写和运行代码，并能在较长时间跨度内自主处理复杂的多步骤工程任务。这使我们的工程师能够越来越多地指导和审查其工作，而非逐行编写代码。因此，截至2026年9月30日止三个月，我们每名工程师平均每日向代码库贡献的代码量是截至2024年12月31日止年度平均每日代码量的45倍以上。2026年9月，我们代码库中超过90%的贡献是由Claude编写的。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>A] → [A]",
+   "[judgment.</s1>] → [judgment.]",
+   "[the] → [<s1>the]",
+   "[the] → [the</s1>]",
+   "[months ended] → [<s1>months ended</s1>]",
+   "[was] → [<s1>was]",
+   "[Claude.] → [Claude</s1>.]"
+  ]
+ },
+ {
+  "id": 1633,
+  "page": 201,
+  "src": "The expansion of our own use of Claude reflects this leverage directly. The value of our own internal Claude usage at list prices has grown by over 250 times from January 2026 to September 2026, and in April 2026, this monthly value first exceeded our monthly personnel expense, excluding stock-based compensation. Because each version of Claude is used to help build the next and because Claude makes our teams more productive across the company, we believe the compute we devote to internal usage compounds these gains, continuously accelerating our pace of development and further strengthening our leadership position.",
+  "mode": "update",
+  "old_src": "The expansion of our own use of Claude reflects this leverage directly. The value of our own internal Claude usage at list prices has grown by over 250 times from January 2026 to September 2026, and in April 2026, this monthly value first exceeded our monthly personnel expense, excluding stock-based compensation. <s1>Because each version of Claude is used to help build the next and because Claude makes our teams more productive across the company, we believe the compute we devote to internal usage compounds these gains, continuously accelerating our pace of development and further strengthening our leadership position.</s1>",
+  "old_zh": "我们自身对Claude使用的扩大直接体现了这种杠杆效应。按标价计算，我们内部Claude使用的价值从2026年1月至2026年9月增至原来的250倍以上，并且在2026年4月，这一月度价值首次超过了我们的月度人员费用（不包括股权激励）。<s1>由于每一版Claude都被用于帮助构建下一版，且Claude提升了我们全公司各团队的生产率，我们相信，我们投入内部使用的算力会使这些收益产生复利效应，持续加快我们的开发步伐，并进一步巩固我们的领先地位。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>Because] → [Because]",
+   "[position.</s1>] → [position.]"
+  ]
+ },
+ {
+  "id": 1634,
+  "page": 201,
+  "src": "Using AI to help build more capable AI could also pose a considerable safety risk, particularly if it sharply accelerates the pace of progress. This is one of the areas covered by our Responsible Scaling Policy, which sets out our plans to monitor and mitigate the risks as we approach what has been termed “recursive self-improvement.” We believe our investments in safety techniques will enable us to manage these risks and responsibly realize substantially more leverage from Claude than we do today in developing AI models. However, we do not anticipate being able to safely use Claude to fully autonomously design and build successive generations of frontier models without meaningful human supervision or understanding, if and when that becomes technically possible. Accordingly, we are considering updates to our Responsible Scaling Policy to keep humans in control of frontier model development at Anthropic.",
+  "mode": "new",
+  "similar_old_src": "Using AI to help build more capable AI could also pose a considerable safety risk, particularly if it sharply accelerates the pace of progress. This is one of the areas covered by our Responsible Scaling Policy, which sets out our plans to monitor and mitigate the risks as we approach what has been termed “recursive self-improvement.”",
+  "similar_old_zh": "利用AI帮助构建能力更强的AI也可能带来相当大的安全风险，尤其是如果这会急剧加快进步速度的话。这是我们的负责任扩展政策所涵盖的领域之一，该政策阐明了我们在接近所谓“递归式自我改进”时监测和减轻相关风险的计划。"
+ },
+ {
+  "id": 1638,
+  "page": 202,
+  "src": "<s1>11</s1> See the section titled “Industry, Market, and Other Data” for a description of how we calculate annual economic value attributable to knowledge workers globally.",
+  "mode": "update",
+  "old_src": "<s1>1</s1> See the section titled “Industry, Market, and Other Data” for a description of how we calculate annual economic value attributable to knowledge workers globally.",
+  "old_zh": "<s1>1</s1> 有关我们如何计算全球知识工作者所创造年度经济价值的说明，参见“行业、市场及其他数据”一节。",
+  "ratio": 0.997,
+  "diff": [
+   "[<s1>1</s1>] → [<s1>11</s1>]"
+  ]
+ },
+ {
+  "id": 1639,
+  "page": 202,
+  "src": "<s1>12</s1> IDC, The Economic Impact of AI: 2026 Edition, doc # US54452226, April 2026. Reflects cumulative economic impact as the sum of the annual impact estimated for each year from 2025 through 2031. Includes the annual value created across AI solutions and services, investments in the AI infrastructure supply chain, and enhancements in enterprise productivity and efficiency unlocked by AI.",
+  "mode": "update",
+  "old_src": "<s1>2</s1> IDC, The Economic Impact of AI: 2026 Edition, doc # US54452226, April 2026. Reflects the annual value created across AI solutions and services, investments in the AI infrastructure supply chain, and enhancements in enterprise productivity and efficiency unlocked by AI.",
+  "old_zh": "<s1>2</s1> IDC，The Economic Impact of AI: 2026 Edition，文件编号US54452226，2026年4月。反映AI解决方案和服务、AI基础设施供应链投资以及由AI释放的企业生产率和效率提升所创造的年度价值。",
+  "ratio": 0.822,
+  "diff": [
+   "[<s1>2</s1>] → [<s1>12</s1>]",
+   "[] → [cumulative economic impact as the sum of the annual impact estimated for each year from 2025 through 2031. Includes]"
+  ]
+ },
+ {
+  "id": 1640,
+  "page": 202,
+  "src": "<s1>13</s1> IDC, Worldwide Black Book: Live Edition V2 2026 Forecast, July 2026.",
+  "mode": "update",
+  "old_src": "<s1>8</s1> IDC, Worldwide Black Book: Live Edition V2 2026 Forecast, July 2026.",
+  "old_zh": "<s1>8</s1> IDC，Worldwide Black Book: Live Edition V2 2026 Forecast，2026年7月。",
+  "ratio": 0.979,
+  "diff": [
+   "[<s1>8</s1>] → [<s1>13</s1>]"
+  ]
+ },
+ {
+  "id": 1641,
+  "page": 202,
+  "src": "We expect AI capabilities—across language, reasoning, mathematics, coding, scientific analysis, and an expanding range of agentic tasks and knowledge work—to continue advancing for many years. We believe this will drive demand for AI that outstrips supply for the foreseeable future, limited principally by the availability of compute. We believe that the majority of this demand will be concentrated at the frontier: our experience has been that enterprises gravitate to our most capable models across a wide variety of workloads, including their highest-value work. In addition, we believe that each successive expansion of the frontier will unlock new categories of work that, in turn, will generate the majority of incremental industry demand. We expect the industry to continue increasing investment in compute, research talent, and engineering resources to advance the frontier of AI. Within this framework, research labs with proprietary training methods, strong data quality, and differentiated research talent are well-positioned to outpace what scale alone would predict.",
+  "mode": "update",
+  "old_src": "including their highest-value work. In addition, we believe that each successive expansion of the frontier will unlock new categories of work that, in turn, will generate the majority of incremental industry demand. We expect the industry to continue increasing investment in compute, research talent, and engineering resources to advance the frontier of AI. Within this framework, research labs with proprietary training methods, strong data quality, and differentiated research talent are well-positioned to outpace what scale alone would predict.",
+  "old_zh": "包括其最高价值的工作。此外，我们相信，前沿的每一次扩展都将解锁新的工作类别，而这些新的工作类别反过来将产生行业增量需求的大部分。我们预计，行业将继续增加对算力、研究人才和工程资源的投资，以推进AI的前沿。在这一框架下，拥有专有训练方法、高质量数据和差异化研究人才的研究实验室处于有利地位，能够超越仅凭规模所能预测的表现。",
+  "ratio": 0.674,
+  "diff": [
+   "[] → [We expect AI capabilities—across language, reasoning, mathematics, coding, scientific analysis, and an expanding range of agentic tasks and knowledge work—to continue advancing for many years. We believe this will drive demand for AI that outstrips supply for the foreseeable future, limited principally by the availability of compute. We believe that the majority of this demand will be concentrated at the frontier: our experience has been that enterprises gravitate to our most capable models across a wide variety of workloads,]"
+  ]
+ },
+ {
+  "id": 1642,
+  "page": 202,
+  "src": "Frontier intelligence is transforming cognitive work—the application of knowledge, reasoning, and judgment to produce economic value. We believe it will make humans far more capable and expand the world’s overall capacity for that work, including accelerating scientific discovery and helping businesses grow. Knowledge workers are the leading edge of this opportunity. As the frontier advances, more capable models can unlock entirely new use cases while also efficiently serving a wide range of cognitive work at scale across the capability-cost-speed curve. We believe the work that knowledge workers perform represented more than $40 trillion in economic value globally in 2025,<s1>11</s1> and with the potential for frontier intelligence to make them meaningfully more productive, our near-term opportunity is to expand this value and accelerate economic growth. While it is still early to forecast the full impact of frontier intelligence across the economy, IDC estimates that investment in AI solutions and services will yield a cumulative global economic impact of $22.5 trillion by 2031.<s1>12</s1> We believe the impact could be even greater.",
+  "mode": "update",
+  "old_src": "Frontier AI is transforming cognitive work—the application of knowledge, reasoning, and judgment to produce economic value. We believe it will make humans far more capable and expand the world’s overall capacity for that work, including accelerating scientific discovery and helping businesses grow. Knowledge workers are the leading edge of this opportunity. As frontier AI advances, more capable models can unlock entirely new use cases while also efficiently serving a wide range of cognitive work at scale across the capability-cost-speed curve. We believe the work that knowledge workers perform represented more than $40 trillion in economic value globally in 2025,<s1>6</s1> and with frontier AI’s potential to make them meaningfully more productive, our near-term opportunity is to expand this value and accelerate economic growth. While it is still early to forecast frontier AI’s full impact across the economy, IDC estimates that investment in AI solutions and services will yield a cumulative global economic impact of $22.5 trillion by 2031.<s1>7</s1> We believe the impact could be even greater.",
+  "old_zh": "前沿AI正在变革认知工作——即运用知识、推理和判断来创造经济价值。我们相信，它将使人类的能力大幅提升，并扩大全球从事此类工作的整体能力，包括加速科学发现和帮助企业成长。知识工作者处于这一机遇的最前沿。随着前沿AI的进步，能力更强的模型可以解锁全新的用例，同时还能在能力-成本-速度曲线上高效地规模化服务于广泛的认知工作。我们相信，2025年全球知识工作者所从事的工作代表了超过40万亿美元的经济价值，<s1>6</s1>而凭借前沿AI显著提升其生产率的潜力，我们的近期机遇在于扩大这一价值并加速经济增长。尽管现在预测前沿AI对整体经济的全面影响仍为时尚早，但IDC估计，到2031年，对AI解决方案和服务的投资将产生22.5万亿美元的累计全球经济影响。<s1>7</s1>我们相信，其影响可能会更大。",
+  "ratio": 0.954,
+  "diff": [
+   "[AI] → [intelligence]",
+   "[] → [the]",
+   "[AI] → []",
+   "[2025,<s1>6</s1>] → [2025,<s1>11</s1>]",
+   "[] → [the potential for]",
+   "[AI’s potential] → [intelligence]",
+   "[frontier AI’s] → [the]",
+   "[] → [of frontier intelligence]",
+   "[2031.<s1>7</s1>] → [2031.<s1>12</s1>]"
+  ]
+ }
+]

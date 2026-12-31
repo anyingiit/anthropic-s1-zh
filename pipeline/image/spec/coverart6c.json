@@ -1,0 +1,185 @@
+{
+ "blocks": [
+  {
+   "bbox": [
+    118,
+    126,
+    825,
+    538
+   ],
+   "en": "The LTBT elects four of our seven directors, with one of those seats subject to safeguards on nomination and removal (including an employee vote if the company and the LTBT disagree). We, the co-founders, have the power to elect the other three directors. Our increased voting power is not permanent and voting power passes to our common stockholders once fewer than three of us remain in the voting entity. This prospectus describes the structure in greater detail.",
+   "zh": "LTBT选举我们七名董事中的四名，其中一个席位的提名和罢免受保障措施约束（包括在公司与LTBT意见分歧时由员工投票）。我们这些联合创始人有权选举其余三名董事。我们增强的投票权并非永久，一旦我们当中留在投票实体内的人少于三名，投票权即转移至我们的普通股股东。本招股说明书对该结构有更详细的描述。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    118,
+    570,
+    825,
+    1232
+   ],
+   "en": "In addition to individual philanthropy, we are earmarking a measurable fraction of our resources for advancing AI's non-market benefits and reducing its risks, beyond what is incentivized by the logic of the market. Prior to our initial public offering, we are setting aside 5% of the company's equity for a fund devoted to the public good. We will set aside an additional 2% for every sustained 50% increase in share price from the prior contribution (starting with our initial public offering price), at our board's discretion. This 5% (or larger) commitment could be devoted to a wide range of initiatives, from science and medicine, to biosecurity, to global health, to economic research programs, to distributing the economic value from Anthropic's equity widely within the United States or throughout the world.3",
+   "zh": "除个人慈善捐赠外，我们还将可衡量的一部分资源专门用于推进AI的非市场效益并降低其风险，超出市场逻辑本身所激励的范围。在首次公开发行之前，我们将公司5%的股权划拨给一只致力于公共利益的基金。股价较上一次出资时（以首次公开发行价格为起点）每持续上涨50%，我们将由董事会酌情决定另行划拨2%。这5%（或更高比例）的承诺可能用于广泛的举措，涵盖科学与医学、生物安全、全球健康、经济研究项目，以及在美国境内或全球范围内广泛分配Anthropic股权所产生的经济价值。³",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    118,
+    1267,
+    825,
+    1594
+   ],
+   "en": "For investors concerned about dilution, we note that the size and structure of this plan are not outside the range of what has been offered as executive compensation packages at some public companies in the past. We expect Anthropic's leadership team and employees to be as motivated by this structure as leaders of other companies are motivated by executive compensation.",
+   "zh": "对于关注股权稀释的投资者，我们指出，该计划的规模和结构并未超出过去部分上市公司所提供的高管薪酬方案的范围。我们期望Anthropic的领导团队和员工受到该结构激励的程度，与其他公司领导者受到高管薪酬激励的程度相当。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    118,
+    1627,
+    825,
+    2042
+   ],
+   "en": "With all of that said, Anthropic's employees and leaders understand that our public benefit goals are fueled by commercial success, and by the success of our customers. Achieving both business growth and public impact has been the balance that we have navigated since the founding of the company, and we have a strong track record of showing that it is possible to do both. Our ability to have a positive impact on the world scales in relation to our reach and stature as a successful company.",
+   "zh": "尽管如此，Anthropic的员工和领导者都明白，我们的公共利益目标依靠商业成功以及客户的成功来推动。兼顾业务增长与公共影响，是我们自公司创立以来一直在把握的平衡，我们拥有良好的过往记录，证明两者可以兼得。我们对世界产生积极影响的能力，随我们作为一家成功公司的影响范围和地位而相应扩大。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    868,
+    127,
+    1580,
+    456
+   ],
+   "en": "Our theory of change has always been what we call a race to the top: by showing that it is possible to succeed commercially while acting in the public interest, we hope to persuade other companies to do the same. We will make mistakes, and we expect to learn from others as much as they learn from us. If our competitors adopt our practices and improve on them, we consider that a success.",
+   "zh": "我们的变革理论一直是我们所称的“向上竞争”：通过证明在以符合公共利益的方式行事的同时也能够在商业上取得成功，我们希望说服其他公司效仿。我们将会犯错，我们期望向他人学到的，与他人向我们学到的一样多。如果我们的竞争对手采纳并改进我们的做法，我们会将其视为一种成功。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    872,
+    502,
+    1300,
+    542
+   ],
+   "en": "On investor expectations",
+   "zh": "关于投资者预期",
+   "font": "sans",
+   "size": 32,
+   "weight": 700,
+   "color": "#141413",
+   "align": "left",
+   "valign": "middle",
+   "lh": 1.2,
+   "bg": "auto",
+   "pad": 5,
+   "italic": false
+  },
+  {
+   "bbox": [
+    868,
+    574,
+    1580,
+    1236
+   ],
+   "en": "Before starting the IPO process, we spoke to many business leaders who had gone through a similar process in the past. One piece of advice, which we heard in slightly different forms from multiple people, stuck with us: never let your company be worth a dollar more than it is actually worth. What they meant is that it is very dangerous when people buy your company's stock based on expectations you cannot fulfill or on incorrect predictions about how you will behave. This is in fact very similar to one of Anthropic's guiding principles: underpromise and overdeliver. It is also similar to something we do when recruiting: we give candidates an anti-sell, a pitch deliberately designed to be unappealing to those who are a poor fit for Anthropic while being appealing to the type of person we want to hire.",
+   "zh": "在启动首次公开发行流程之前，我们与许多曾经历类似流程的企业领导者进行了交流。其中一条建议我们从多人口中以略有不同的形式听到，并一直铭记于心：“永远不要让您公司的估值比其实际价值高出哪怕一美元。”他们的意思是，如果人们基于您无法实现的预期，或基于对您将如何行事的错误预测而购买您公司的股票，将是非常危险的。这实际上与Anthropic的指导原则之一非常相似：“少承诺，多兑现”。这也类似于我们在招聘时的做法：我们向候选人进行“反向推销”，即一种刻意设计的说辞，使其对不适合Anthropic的人缺乏吸引力，同时对我们希望招聘的那类人具有吸引力。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    868,
+    1267,
+    1580,
+    1682
+   ],
+   "en": "In this spirit, although we believe that AI as a field (and Anthropic in particular) represents one of the greatest economic opportunities in history, we also believe that it is important to state clearly the ways in which our decision-making may run counter to investors' expectations. These fall into two categories: business bets that derive from AI's wild exponential trajectory but seem strange or unorthodox in isolation, and decisions that depart from profit maximization in order to appropriately balance the public good.",
+   "zh": "本着这一精神，尽管我们相信AI作为一个领域（尤其是Anthropic）代表着历史上最重大的经济机遇之一，我们也认为，清楚说明我们的决策可能在哪些方面与投资者预期相悖十分重要。这些方面分为两类：源于AI迅猛的指数级发展轨迹、但孤立来看似乎奇怪或不合常规的商业押注，以及为恰当平衡公共利益而偏离利润最大化的决策。",
+   "font": "serif",
+   "size": 29,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.5,
+   "bg": "auto",
+   "pad": 6,
+   "italic": false
+  },
+  {
+   "bbox": [
+    868,
+    1892,
+    1572,
+    2040
+   ],
+   "en": "3 This pledge is in addition to the aforementioned pledges of all of Anthropic's co-founders to give away 80% of our personal equity and the pledges of employees who took up our offer of donation matching, which amount to 9% and 8% of fully diluted shares as of June 30, 2026, respectively.",
+   "zh": "³ 该承诺是在前述两项承诺之外的额外承诺：Anthropic全体联合创始人承诺捐出我们个人股权的80%，以及接受我们捐赠匹配提议的员工所作的承诺；截至2026年6月30日，上述承诺分别相当于完全摊薄股份的9%和8%。",
+   "font": "serif",
+   "size": 21,
+   "weight": 400,
+   "color": "#141413",
+   "align": "left",
+   "valign": "top",
+   "lh": 1.4,
+   "bg": "auto",
+   "pad": 4,
+   "italic": false
+  }
+ ],
+ "notes": "原文斜体强调（race to the top、never let your company...、underpromise and overdeliver、anti-sell）因渲染器不支持行内斜体，改用中文引号标示。保留英文：Anthropic、LTBT、AI。"
+}

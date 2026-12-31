@@ -1,0 +1,522 @@
+[
+ {
+  "id": 2171,
+  "page": 276,
+  "src": "Our compensation committee consists of Dr. Narasimhan and Ms. Razavi, with Dr. Narasimhan serving as Chairperson. Each member of the compensation committee <s1>meets</s1> the requirements for independence under the listing standards of the Nasdaq Global Select Market and is a non-employee director, as defined pursuant to Rule 16b-3 promulgated under the Exchange Act. Our board of directors has determined that each of Dr. Narasimhan and Ms. Razavi meets the requirements for independence under the listing standards of the Nasdaq Global Select Market and is a non-employee director, as defined pursuant to Rule 16b-3 promulgated under the Exchange Act. We believe that the composition and functioning of our compensation committee complies with all applicable requirements of the Sarbanes-Oxley Act and all applicable SEC rules and regulations. Following the completion of this offering, our compensation committee will, among other things:",
+  "mode": "update",
+  "old_src": "Our compensation committee consists of Dr. Narasimhan and Ms. Razavi, with Dr. Narasimhan serving as Chairperson. Each member of the compensation committee will meet the requirements for independence under the listing standards of the Nasdaq Global Select Market and will be a non-employee director, as defined pursuant to Rule 16b-3 promulgated under the Exchange Act. Our board of directors has determined that each of Dr. Narasimhan and Ms. Razavi meets the requirements for independence under the listing standards of the Nasdaq Global Select Market and is a non-employee director, as defined pursuant to Rule 16b-3 promulgated under the Exchange Act. We believe that the composition and functioning of our compensation committee complies with all applicable requirements of the Sarbanes-Oxley Act and all applicable SEC rules and regulations. Following the completion of this offering, our compensation committee will, among other things:",
+  "old_zh": "我们的薪酬委员会由Narasimhan博士和Razavi女士组成，由Narasimhan博士担任主席。薪酬委员会的每位成员将符合纳斯达克全球精选市场上市标准下的独立性要求，并将为根据《交易法》颁布的第16b-3条规则所定义的非雇员董事。我们的董事会已确定，Narasimhan博士和Razavi女士均符合纳斯达克全球精选市场上市标准下的独立性要求，且均为根据《交易法》颁布的第16b-3条规则所定义的非雇员董事。我们认为，我们薪酬委员会的组成和运作符合《萨班斯-奥克斯利法案》的所有适用要求以及SEC所有适用的规则和法规。本次发行完成后，除其他外，我们的薪酬委员会将：",
+  "ratio": 0.993,
+  "diff": [
+   "[will meet] → [<s1>meets</s1>]",
+   "[will be] → [is]"
+  ]
+ },
+ {
+  "id": 2179,
+  "page": 277,
+  "src": "take any action that our compensation committee determines is necessary or appropriate with respect to our broad-based employee benefit plans, policies, and programs.",
+  "mode": "update",
+  "old_src": "take any action that our compensation committee determines is necessary or appropriate with respect to our broad-based employee benefit plans, policies, and programs<s1>.</s1>",
+  "old_zh": "就我们覆盖面广泛的雇员福利计划、政策和项目采取薪酬委员会认为必要或适当的任何行动<s1>。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[programs<s1>.</s1>] → [programs.]"
+  ]
+ },
+ {
+  "id": 2182,
+  "page": 277,
+  "src": "Our NGC consists of Ms. Amodei, Mr. Hastings, and Ms. Razavi, with Ms. Amodei serving as Chairperson. Our board of directors has determined that each of Mr. Hastings and Ms. Razavi meets the requirements for independence under the listing standards of the Nasdaq Global Select Market. We will utilize the “controlled company” exemption from having an NGC composed entirely of independent directors, and our NGC will be composed of one Class T director and two directors who are not Class T directors. We believe that the composition and functioning of our NGC complies with all applicable requirements of the Sarbanes-Oxley Act and all applicable SEC rules and regulations. Following the completion of this offering, our NGC will, among other things:",
+  "mode": "update",
+  "old_src": "Our NGC consists of Ms. Amodei, Mr. Hastings, and Ms. Razavi<s1>,</s1> with Ms. Amodei serving as Chairperson. Our board of directors has determined that each of Mr. Hastings and Ms. Razavi meets the requirements for independence under the listing standards of the Nasdaq Global Select Market. We will utilize the “controlled company” exemption from having an NGC composed entirely of independent directors, and our NGC will be composed of one Class T director and two directors who are not Class T directors. We believe that the composition and functioning of our NGC complies with all applicable requirements of the Sarbanes-Oxley Act and all applicable SEC rules and regulations. Following the completion of this offering, our NGC will, among other things:",
+  "old_zh": "我们的NGC由Amodei女士、Hastings先生和Razavi女士组成<s1>，</s1>由Amodei女士担任主席。我们的董事会已确定，Hastings先生和Razavi女士均符合纳斯达克全球精选市场上市标准下的独立性要求。我们将利用“受控公司”豁免，无需使NGC完全由独立董事组成，我们的NGC将由一名T类董事和两名非T类董事组成。我们认为，我们NGC的组成和运作符合《萨班斯-奥克斯利法案》的所有适用要求以及SEC所有适用的规则和法规。本次发行完成后，除其他外，我们的NGC将：",
+  "ratio": 1.0,
+  "diff": [
+   "[Razavi<s1>,</s1>] → [Razavi,]"
+  ]
+ },
+ {
+  "id": 2183,
+  "page": 277,
+  "src": "assist our board of directors in evaluating individuals to become members of our board of directors, including through the exercise of governance rights conferred upon our NGC pursuant to our governing documents;",
+  "mode": "update",
+  "old_src": "assist the board of directors in evaluating individuals to become members of our board of directors, including through the exercise of governance rights conferred upon the NGC pursuant to our governing documents;",
+  "old_zh": "协助董事会评估拟成为我们董事会成员的人选，包括通过行使根据我们的治理文件赋予NGC的治理权利；",
+  "ratio": 0.972,
+  "diff": [
+   "[the] → [our]",
+   "[the] → [our]"
+  ]
+ },
+ {
+  "id": 2188,
+  "page": 277,
+  "src": "In connection with our novel corporate governance structure, our NGC will also have the right to receive 30 days’ prior written notice of any nomination of persons to serve as a director by the LTBT or the Founder LLC or the proposed removal of such directors, as well as appointments and removals of the Trustees. Our NGC may waive such notice periods in its discretion. With respect to the Specified Class T Director, the LTBT’s ability to nominate or remove that director or change the director designated as the Specified Class T Director is subject to the concurrence of our NGC. These procedural requirements are intended to promote collaboration between the Trustees and our leadership in identifying and sourcing candidates to serve as Trustees or members of our board of directors, and do not give our board of directors the substantive ability to limit the LTBT’s freedom to elect directors of its choosing. However, with respect to the Specified Class T Director, if our NGC does not concur with such nomination, removal, or change within 15 days of receiving notice, the matter may be submitted to a vote of the holders of our Class E common stock. When voting upon a proposal to nominate, remove, or change the Specified Class T Director, the requisite approval of our Class E common stock will require a majority of votes cast by our Class E common stock and quorum will require the presence, in person or by proxy, of a majority of the outstanding shares of Class E common stock. The LTBT may withdraw any notice of nomination or removal at any time before the taking of such a vote.",
+  "mode": "update",
+  "old_src": "In connection with our novel corporate governance structure, our NGC will also have the right to receive 30 days’ prior written notice of any nomination of persons to serve as a director by the LTBT or the Founder LLC or the proposed removal of such directors, as well as appointments and removals of the Trustees of the LTBT. Our NGC may waive such notice periods in its discretion. With respect to the Specified Class T Director, the LTBT’s ability to nominate or remove that director or change the director designated as the Specified Class T Director is subject to the concurrence of our NGC. These procedural requirements are intended to promote collaboration between the LTBT Trustees and our leadership in identifying and sourcing candidates to serve as LTBT Trustees or members of our board of directors, and do not give our board of directors the substantive ability to limit the LTBT’s freedom to elect directors of its choosing. However, with respect to the Specified Class T Director, if our NGC does not concur with such nomination, removal, or change within 15 days of receiving notice, the matter may be submitted to a vote of the holders of our Class E common stock. When voting upon a proposal to nominate, remove, or change the Specified Class T Director, the requisite approval of our Class E common stock will require a majority of votes cast by our Class E common stock and quorum will require the presence, in person or by proxy, of a majority of the outstanding shares of Class E common stock. The LTBT may withdraw any notice of nomination or removal at any time before the taking of such a vote.",
+  "old_zh": "结合我们新颖的公司治理结构，对于LTBT或Founder LLC提名任何人士担任董事或拟罢免该等董事，以及LTBT受托人的任命和罢免，我们的NGC亦将有权提前30天收到书面通知。我们的NGC可酌情豁免该等通知期。就指定T类董事而言，LTBT提名或罢免该董事或变更被指定为指定T类董事的人选的权力，须经我们的NGC同意。这些程序性要求旨在促进LTBT受托人与我们的领导层在物色和寻找LTBT受托人或董事会成员候选人方面的协作，并不赋予我们的董事会限制LTBT自主选举其所选董事的实质性能力。然而，就指定T类董事而言，如果我们的NGC在收到通知后15天内不同意该等提名、罢免或变更，该事项可提交我们的E类普通股持有人表决。在就提名、罢免或变更指定T类董事的提案进行表决时，所需的E类普通股批准将须获得E类普通股所投票数的多数，而法定人数将须有过半数发行在外的E类普通股股份亲自或委派代理人出席。LTBT可在进行该等表决前的任何时候撤回任何提名或罢免通知。",
+  "ratio": 0.993,
+  "diff": [
+   "[Trustees of the LTBT.] → [Trustees.]",
+   "[LTBT] → []",
+   "[LTBT] → []"
+  ]
+ },
+ {
+  "id": 2191,
+  "page": 278,
+  "src": "Our safety and risk committee consists of two independent directors, currently Mr. Liddell and Dr. Narasimhan, with Dr. Narasimhan serving as Chairperson. Our safety and risk committee assists our board of directors in overseeing, among other things:",
+  "mode": "update",
+  "old_src": "Our safety and risk committee consists of two independent directors, currently Mr. Liddell and Dr. Narasimhan, with Dr. Narasimhan serving as Chairperson. Our safety and risk committee assists our board in overseeing, among other things:",
+  "old_zh": "我们的安全及风险委员会由两名独立董事组成，目前为Liddell先生和Narasimhan博士，由Narasimhan博士担任主席。除其他外，我们的安全及风险委员会协助董事会监督以下事项：",
+  "ratio": 0.973,
+  "diff": [
+   "[] → [of directors]"
+  ]
+ },
+ {
+  "id": 2206,
+  "page": 278,
+  "src": "In September 2026, our board of directors adopted, and in October 2026, our stockholders approved, a formal compensation policy for our non-employee directors (the “Director Compensation Policy”), which became effective the day immediately prior to the date of effectiveness of the registration statement of which this prospectus forms a part. In November 2026, our compensation committee recommended, and our board of directors approved, an amendment and restatement of the Director Compensation Policy to include cash ⟪P⟫ compensation for our safety and risk committee. The summary set forth below describes our Director Compensation Policy, as amended and restated.",
+  "mode": "update",
+  "old_src": "In September 2026, our board of directors adopted, and our stockholders approved, a formal compensation policy for our non-employee directors (the “Director Compensation Policy”), which will become effective the day immediately prior to the date of effectiveness of the registration statement of which this prospectus forms a part.",
+  "old_zh": "2026年9月，我们的董事会采纳且我们的股东批准了一项针对非雇员董事的正式薪酬政策（“董事薪酬政策”），该政策将于本招股说明书构成其一部分的注册声明生效日期的前一日生效。",
+  "ratio": 0.653,
+  "diff": [
+   "[] → [in October 2026,]",
+   "[will become] → [became]",
+   "[] → [In November 2026, our compensation committee recommended, and our board of directors approved, an amendment and restatement of the Director Compensation Policy to include cash ⟪P⟫ compensation for our safety and risk committee. The summary set forth below describes our Director Compensation Policy, as amended and restated.]"
+  ]
+ },
+ {
+  "id": 2225,
+  "page": 279,
+  "src": "$30,000 per year for service as chair of the NGC;",
+  "mode": "update",
+  "old_src": "$30,000 per year for service as chair of the NGC; and",
+  "old_zh": "担任NGC主席，每年30,000美元；以及",
+  "ratio": 0.961,
+  "diff": [
+   "[and] → []"
+  ]
+ },
+ {
+  "id": 2226,
+  "page": 279,
+  "src": "$15,000 per year for service as a member of the NGC;",
+  "mode": "update",
+  "old_src": "$15,000 per year for service as a member of the NGC<s1>.</s1>",
+  "old_zh": "担任NGC成员，每年15,000美元<s1>。</s1>",
+  "ratio": 0.981,
+  "diff": [
+   "[NGC<s1>.</s1>] → [NGC;]"
+  ]
+ },
+ {
+  "id": 2227,
+  "page": 279,
+  "src": "$40,000 per year for service as chair of the safety and risk committee; and",
+  "mode": "update",
+  "old_src": "$40,000 per year for service as chair of the audit committee;",
+  "old_zh": "担任审计委员会主席，每年40,000美元；",
+  "ratio": 0.853,
+  "diff": [
+   "[audit] → [safety and risk]",
+   "[] → [and]"
+  ]
+ },
+ {
+  "id": 2228,
+  "page": 279,
+  "src": "$20,000 per year for service as a member of the safety and risk committee.",
+  "mode": "update",
+  "old_src": "$20,000 per year for service as a member of the audit committee;",
+  "old_zh": "担任审计委员会成员，每年20,000美元；",
+  "ratio": 0.87,
+  "diff": [
+   "[audit committee;] → [safety and risk committee.]"
+  ]
+ },
+ {
+  "id": 2231,
+  "page": 279,
+  "src": "<s1>Annual Award.</s1> Each non-employee director automatically will be granted, on the date of each annual meeting of stockholders beginning in 2027, an award of RSUs (the “Annual Award”) with a value of $325,000 (the “Annual Award Grant Value”), which value will be converted to a number of shares of our Class A common stock in accordance with then-current standard company practices using the same methodology applied to employee equity awards pursuant to the company’s equity grant policy, as most recently approved by our board of directors or a board committee that has been designated appropriate authority (the “Conversion Methodology”). An Annual Award will vest in four equal quarterly installments on each Quarterly Vesting Date (as defined below) that occurs following the grant date of the Annual Award, provided that, in any event, the Annual Award will vest in full on the day immediately before the date of our next annual meeting of stockholders that follows the grant date of the Annual Award, subject to the non-employee director continuing to be a service provider to us through the applicable vesting date. “Quarterly Vesting Date” means February 20, May 20, August 20, and November 20 of a given year.",
+  "mode": "update",
+  "old_src": "<s1>Annual Award.</s1> Each non-employee director automatically will be granted, on the date of each annual meeting of stockholders beginning in 2027, an award of RSUs (the “Annual Award”) with a value of $325,000 (the “Annual Award Grant Value”), which value will be converted to a number of shares of our Class A common stock in accordance with then-current standard company practices using the same methodology applied to employee equity awards pursuant to the company’s equity grant policy, as most recently approved by our board of directors or a board committee that has been designated appropriate authority (the “Conversion Methodology”). An Annual Award will vest in four equal quarterly installments on each Quarterly Vesting Date (as defined below) that occurs following the grant date of the Annual Award provided that, in any event, the Annual Award will vest in full on the day immediately before the date of our next annual meeting of stockholders that follows the grant date of the Annual Award, subject to the non-employee director continuing to be a service provider to us through the applicable vesting date. “Quarterly Vesting Date” means February 20, May 20, August 20, and November 20 of a given year.",
+  "old_zh": "<s1>年度奖励。</s1>自2027年起，每位非雇员董事将于每届股东年度大会召开之日自动获授一项价值325,000美元（“年度奖励授予价值”）的RSU奖励（“年度奖励”），该价值将依照当时有效的公司标准做法，采用与根据公司股权授予政策（以董事会或已获授予适当权限的董事会委员会最近批准的版本为准）适用于雇员股权奖励相同的方法，转换为若干股A类普通股（“转换方法”）。年度奖励将在其授予日之后的每个季度归属日（定义见下文）分四期等额按季度归属，但无论如何，年度奖励将在其授予日之后的下一届股东年度大会召开日期的前一日全部归属，前提是该非雇员董事直至适用的归属日持续为我们提供服务。“季度归属日”是指某一年度的2月20日、5月20日、8月20日和11月20日。",
+  "ratio": 1.0,
+  "diff": [
+   "[Award] → [Award,]"
+  ]
+ },
+ {
+  "id": 2233,
+  "page": 279,
+  "src": "an award of RSUs with a value of $400,000, which value will be converted to a number of shares of our Class A common stock subject to such award using the Conversion Methodology (an “Initial Award”); and ⟪P⟫ an award of RSUs with a value equal to the Annual Award Grant Value multiplied by the fraction obtained by dividing (A) the number of full months during the period beginning on the date the individual first becomes a non-employee director and ending on the one-year anniversary of the date of our then-most recent annual meeting of stockholders by (B) 12, which will be converted to a number of shares of our Class A common stock subject to such award using the Conversion Methodology (a “Pro-Rated Annual Award”).",
+  "mode": "update",
+  "old_src": "An award of RSUs with a value equal to the Annual Award Grant Value multiplied by the fraction obtained by dividing (A) the number of full months during the period beginning on the date the individual first becomes a non-employee director and ending on the one-year anniversary of the date of our then-most recent annual meeting of stockholders by (B) 12, which will be converted to a number of shares of our Class A common stock subject to such award using the Conversion Methodology (a “Pro-Rated Annual Award”).",
+  "old_zh": "一项RSU奖励，其价值等于年度奖励授予价值乘以以下分数：以(A)自该人士首次成为非雇员董事之日起至我们当时最近一次股东年度大会召开之日的一周年止期间内的完整月份数，除以(B)12，所得的分数；该价值将按转换方法折算为该奖励所涉及的A类普通股股数（“按比例年度奖励”）。",
+  "ratio": 0.834,
+  "diff": [
+   "[An] → [an award of RSUs with a value of $400,000, which value will be converted to a number of shares of our Class A common stock subject to such award using the Conversion Methodology (an “Initial Award”); and ⟪P⟫ an]"
+  ]
+ },
+ {
+  "id": 2235,
+  "page": 280,
+  "src": "The Initial Award will vest as follows: 12.5% of the RSUs will vest on the six-month anniversary of the Vesting Commencement Date (as defined below) and the balance of the RSUs will vest in 14 successive equal quarterly installments on each Quarterly Vesting Date thereafter, subject to the non-employee director remaining a service provider to us through the applicable vesting date. “Vesting Commencement Date” means the first Quarterly Vesting Date that occurs on or following the Initial Start Date. The Pro-Rated Annual Award will vest in equal installments on each Quarterly Vesting Date that occurs between the Initial Start Date and the earlier of (i) our next annual meeting of stockholders that occurs after the Pro-Rated Annual Award’s grant date or (ii) the one-year anniversary of our most recent annual meeting of stockholders, provided that, in any event, the Pro-Rated Annual Award will vest in full on the day immediately before the date of our next annual meeting of stockholders that occurs after the Pro-Rated Annual Award’s grant date (for purposes of clarity, each such Quarterly Vesting Date and the final vest date that occurs on the date immediately before our next annual meeting of stockholders or one-year anniversary of our most recent annual meeting of stockholders, as applicable, will be counted as one installment such that, if there are two such Quarterly Vesting Dates, the Pro-Rated Annual Award shall vest in three equal installments), subject to the non-employee director remaining a service provider to us through the applicable vesting date.",
+  "mode": "update",
+  "old_src": "The Initial Award will vest as follows: 12.5% of the RSUs will vest on the six-month anniversary of the Vesting Commencement Date (as defined below) and the balance of the RSUs will vest in 14 successive equal quarterly installments on each Quarterly Vesting Date thereafter, subject to the non-employee director remaining a service provider to us through the applicable vesting date. “Vesting Commencement Date” means the first Quarterly Vesting Date that occurs on or following the Initial Start Date. The Pro-Rated Annual Award will vest in equal installments on each Quarterly Vesting Date that occurs between the Initial Start Date and the earlier of (i) our next annual meeting of stockholders that occurs after the Pro-Rated Annual Award’s grant date or (ii) the one-year anniversary of our most recent annual meeting of stockholders, provided that, in any event, the Pro-Rated Annual Award will vest in full on the day immediately before the date of our next annual meeting of stockholders that occurs after the Pro-Rated Annual Award’s grant date (for purposes of clarity, each such ⟪P⟫ Quarterly Vesting Date and the final vest date that occurs on the date immediately before our next annual meeting of stockholders or one-year anniversary of our most recent annual meeting of stockholders, as applicable, will be counted as one installment such that, if there are two such Quarterly Vesting Dates, the Pro-Rated Annual Award shall vest in three equal installments), subject to the non-employee director remaining a service provider to us through the applicable vesting date.",
+  "old_zh": "初始奖励将按以下方式归属：12.5%的RSU将于归属起始日（定义见下文）满六个月之日归属，其余RSU将于此后每个季度归属日分14期等额逐季归属，前提是该非雇员董事直至适用的归属日期持续为我们提供服务。“归属起始日”指初始起始日当日或之后的首个季度归属日。按比例年度奖励将在初始起始日至以下两者中较早者之间的每个季度归属日等额分期归属：(i)按比例年度奖励授予日之后召开的我们下一次股东年度大会，或(ii)我们最近一次股东年度大会的一周年之日；但无论如何，按比例年度奖励将于其授予日之后召开的我们下一次股东年度大会召开日的前一日全部归属（为明确起见，每个上述⟪P⟫季度归属日以及于我们下一次股东年度大会召开日或我们最近一次股东年度大会一周年之日（如适用）的前一日发生的最终归属日，均将计为一期，因此，如有两个上述季度归属日，则按比例年度奖励应分三期等额归属），前提是该非雇员董事直至适用的归属日期持续为我们提供服务。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2238,
+  "page": 281,
+  "src": "<s1>20</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+  "mode": "new",
+  "similar_old_src": "<s1>5</s1> For purposes of this measure, we include only Fortune 500 customers that are publicly traded and calculate the measure using total expenses as reported in their publicly available financial statements.",
+  "similar_old_zh": "<s1>5</s1> 就该指标而言，我们仅纳入公开上市的《财富》500强客户，并使用其公开财务报表中所报告的总支出计算该指标。"
+ },
+ {
+  "id": 2248,
+  "page": 281,
+  "src": "At Anthropic, we strive to build a team that is aligned with our mission and values. Executive compensation reflects our overall compensation philosophy, which prioritizes competitive pay that targets the 90th percentile of the super intelligence<s1>20</s1> development market, consistent pay for the same role, level, and location, and simplicity of plan design. In 2025, we offered a competitive mix of base salary, long-term equity incentive awards (including stock options and RSUs), and other benefits to attract and retain top talent in a competitive market environment.",
+  "mode": "update",
+  "old_src": "At Anthropic, we strive to build a team that is aligned with our mission and values. Executive compensation reflects our overall compensation philosophy, which prioritizes competitive pay that targets the 90th percentile of the AI development market, consistent pay for the same role, level, and location, and simplicity of plan design. In 2025, we offered a competitive mix of base salary, long-term equity incentive awards (including stock options and RSUs), and other benefits to attract and retain top talent in a competitive market environment.",
+  "old_zh": "在Anthropic，我们致力于打造一支认同我们使命和价值观的团队。高管薪酬体现了我们的整体薪酬理念，该理念优先考虑以AI开发市场第90百分位为目标的有竞争力的薪酬、同一岗位、职级和地点的薪酬一致性以及计划设计的简洁性。2025年，我们提供了由基本工资、长期股权激励奖励（包括股票期权和RSU）及其他福利构成的有竞争力的薪酬组合，以在竞争激烈的市场环境中吸引并留住顶尖人才。",
+  "ratio": 0.98,
+  "diff": [
+   "[AI] → [super intelligence<s1>20</s1>]"
+  ]
+ },
+ {
+  "id": 2254,
+  "page": 282,
+  "src": "<s1>Internal Parity.</s1> We take internal parity into account when determining executive compensation. As co-founders, Dr. Amodei and Ms. Amodei are awarded equal compensation, including any annual cash or equity increases. As a non-co-founder senior leader, Mr. Rao is compensated based on the market data from our peer group for his role, level, and location. We review market data twice a year and make adjustments to our compensation benchmarks as needed.",
+  "mode": "update",
+  "old_src": "<s1>Internal Parity.</s1> We take internal parity into account when determining executive compensation. As co-founders, Dr. Amodei and Ms. Amodei are awarded equal compensation, including any annual cash or equity increases. As a non-co-founder senior leader, Mr. Rao is compensated based on the market ⟪P⟫ data from our peer group for his role, level, and location. We review market data twice a year and make adjustments to our compensation benchmarks as needed.",
+  "old_zh": "<s1>内部公平。</s1>我们在确定高管薪酬时考虑内部公平。作为联合创始人，Amodei博士和Amodei女士获授同等薪酬，包括任何年度现金或股权增幅。作为非联合创始人的高级领导者，Rao先生的薪酬依据我们同业对标组中针对其岗位、职级和地点的市场⟪P⟫数据确定。我们每年两次审视市场数据，并根据需要调整我们的薪酬基准。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2262,
+  "page": 282,
+  "src": "Our Chief Executive Officer and our other executive officers do not set their own compensation, nor are they present when our board of directors sets their individual compensation. Our President reviews and advises on ⟪P⟫ compensation for the seven co-founders but does not make specific recommendations on or participate in decisions related to her compensation or our Chief Executive Officer’s compensation. Our President also provides her evaluation and makes recommendations with respect to base salary and equity awards for each other executive officer, which are considered by our board of directors as it ultimately makes its determinations. Our people team provides further analysis and feedback as requested by our board of directors with regard to the compensation of our executives.",
+  "mode": "update",
+  "old_src": "Our Chief Executive Officer and our other executive officers do not set their own compensation, nor are they present when our board of directors sets their individual compensation. Our President reviews and advises on compensation for the seven co-founders but does not make specific recommendations on or participate in decisions related to her compensation or our Chief Executive Officer’s compensation. Our President also provides her evaluation and makes recommendations with respect to base salary and equity awards for each ⟪P⟫ other executive officer, which are considered by our board of directors as it ultimately makes its determinations. Our people team provides further analysis and feedback as requested by our board of directors with regard to the compensation of our executives.",
+  "old_zh": "我们的首席执行官及其他高级管理人员不会自行设定其薪酬，董事会设定其个人薪酬时，其本人亦不在场。我们的总裁审查七位联合创始人的薪酬并就此提供意见，但不会就其本人薪酬或首席执行官的薪酬提出具体建议或参与相关决定。我们的总裁亦就每位⟪P⟫其他高级管理人员的基本工资和股权奖励提供其评估并提出建议，供董事会在最终作出决定时考虑。我们的人力团队应董事会要求，就高管薪酬提供进一步的分析和反馈。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]",
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2301,
+  "page": 284,
+  "src": "The 2025 Options vested in equal monthly installments over a one-year period beginning on January 1, 2025, subject to the executive’s continuous service with the company through each vest date. The 2025 Options were granted with an exercise price equal to $2.38 per share. The 2025 RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/12<s1>th</s1> of the total 2025 RSUs on February 20, 2026, and on each quarterly anniversary thereafter, subject to the executive’s continuous service with the company through each service-based vest date. The performance-based vesting condition of the 2025 RSUs was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "mode": "update",
+  "old_src": "The 2025 Options vested in equal monthly installments over a one-year period beginning on January 1, 2025, subject to the executive’s continuous service with the company through each vest date. The 2025 Options were granted with an exercise price equal to $2.38 per share. The 2025 RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/12<s1>th</s1> of the total 2025 RSUs on February 20, 2026, and on each quarterly anniversary thereafter, subject to the executive’s continuous service with the company through each vest date. The performance-based vesting condition of the 2025 RSUs will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "old_zh": "2025年期权自2025年1月1日起在一年期内按月等额分期归属，前提是该高管直至每个归属日期持续为本公司提供服务。2025年期权授予时的行权价格为每股2.38美元。2025年RSU将于基于服务的条件和基于业绩的条件均获满足的首个日期归属。基于服务的条件于2026年2月20日及此后每个季度周年日就2025年RSU总数的1/12<s1></s1>获得满足，前提是该高管直至每个归属日期持续为本公司提供服务。2025年RSU的基于业绩的归属条件将于本招股说明书构成其一部分的注册声明生效时获得满足。",
+  "ratio": 0.986,
+  "diff": [
+   "[] → [service-based]",
+   "[will be] → [was]"
+  ]
+ },
+ {
+  "id": 2317,
+  "page": 286,
+  "src": "The employment of our NEOs is “at-will,” meaning we can terminate them at any time, and they can terminate their employment with us at any time. Other than Mr. Rao, our NEOs were not entitled to any severance or change of control benefits during 2025.",
+  "mode": "update",
+  "old_src": "The employment of our NEOs is “at-will,” meaning we can terminate them at any time, and they can terminate their employment with us at any time. Other than Mr. Rao, our NEOs were <s2>not entitled to any severance or change of control benefits during 2025.</s2>",
+  "old_zh": "我们指定高管的雇佣为“随意”雇佣，即我们可随时终止对其的雇佣，其亦可随时终止与我们的雇佣关系。除Rao先生外，我们的指定高管<s2>在2025年期间均无权享有任何离职补偿或控制权变更福利。</s2>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s2>not] → [not]",
+   "[2025.</s2>] → [2025.]"
+  ]
+ },
+ {
+  "id": 2319,
+  "page": 286,
+  "src": "The Rao Offer Letter further provided that if, within 30 days prior to, upon, or at any time following a “change of control” (as defined in <s1>our</s1> 2021 Plan), his employment was terminated by the company without cause or he resigned for good reason, then, subject to his execution of a release of claims in favor of the company and other conditions, 100% of any then-unvested shares subject to his then-outstanding equity awards, including the Rao Options, would accelerate and vest. If, in the change of control, his then-outstanding equity awards would otherwise have been terminated for no consideration at the closing of the change of control event, then those awards would instead have become fully vested as of immediately prior to such closing. <s1>Upon the termination of the Rao Offer Letter in October 2026, we entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit described herein on the same terms, without alteration.</s1>",
+  "mode": "update",
+  "old_src": "The Rao Offer Letter further provided that if, within 30 days prior to, upon, or at any time following a “change of control” (as defined in <s1>our</s1> 2021 Plan), his employment was terminated by the company without cause or he resigned for good reason, then, subject to his execution of a release of claims in favor of the company and other conditions, 100% of any then unvested shares subject to his then outstanding equity awards, including the Rao Options, would accelerate and vest. If, in the change of control, his then-outstanding equity awards would otherwise have been terminated for no consideration at the closing of the change of control event, then those awards would instead have become fully vested as of immediately prior to such closing. <s1>Upon the termination of the Rao Offer Letter in October 2026, we entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit described herein on the same terms, without alteration.</s1>",
+  "old_zh": "Rao录用函进一步规定，如在“控制权变更”（定义见<s1>我们的</s1>2021年计划）之前30天内、发生之时或之后任何时候，本公司无故终止其雇佣或其因正当理由辞职，则在其签署以公司为受益方的放弃索赔声明并满足其他条件的前提下，其当时尚未行使/尚未归属的股权奖励（包括Rao期权）所涉及的当时任何未归属股份将会100%加速归属。如在控制权变更中，其当时尚未行使/尚未归属的股权奖励原本将于控制权变更事件交割时被无偿终止，则该等奖励将会改为于紧接该交割前全部归属。<s1>Rao录用函于2026年10月终止时，我们与Rao先生订立了一份函件协议，按相同条款、不作任何修改地延续本文所述的控制权变更加速归属福利。</s1>",
+  "ratio": 0.998,
+  "diff": [
+   "[then unvested] → [then-unvested]",
+   "[then outstanding] → [then-outstanding]"
+  ]
+ },
+ {
+  "id": 2323,
+  "page": 286,
+  "src": "We have adopted an executive compensation recoupment policy intended to comply with the requirements of Rule 10D-1 under the Exchange Act and the rules of the stock exchange on which our securities are listed (“Clawback Policy”) that became effective upon the effectiveness of the registration statement of which this prospectus forms a part. The Clawback Policy generally requires us to recover erroneously awarded incentive-based compensation that was received by covered executive officers in the event we are required to prepare an accounting restatement due to any material non-compliance with any financial reporting requirement under the securities laws (including any required accounting restatement to correct an error in previously issued financial statements that is material to the previously issued financial statements), or that would result in a material misstatement if the error were corrected in the current period or left uncorrected in the current period. The Clawback Policy generally covers incentive-based compensation received on or after the effective date of the Clawback Policy and during the three-year period prior to the date we are required to prepare the financial restatement. The amount required to be recovered is the excess of the amount of incentive-based compensation received over the amount that otherwise would have been received based on the restated financial measure.",
+  "mode": "update",
+  "old_src": "We have adopted an executive compensation recoupment policy intended to comply with the requirements of Rule 10D-1 under the Exchange Act and the rules of the stock exchange on which our securities are listed (“Clawback Policy”) that will be effective upon the effectiveness of the registration statement of which this prospectus forms a part. The Clawback Policy will generally require us to recover erroneously awarded incentive-based compensation that was received by covered executive officers in the event we are required to prepare an accounting restatement due to any material noncompliance with any financial reporting requirement under the securities laws (including any required accounting restatement to correct an error in previously issued financial statements that is material to the previously issued financial statements), or that would result in a material misstatement if the error were corrected in the current period or left uncorrected in the current period. The Clawback Policy generally covers incentive-based compensation received on or after the effective date of the Clawback Policy and during the three-year period prior to the date we are required to prepare the financial restatement. The amount required to be recovered is the excess of the amount of incentive-based compensation received over the amount that otherwise would have been received based on the restated financial measure.",
+  "old_zh": "我们已采纳一项高管薪酬追回政策（“追回政策”），旨在遵守《交易法》第10D-1条规则以及我们证券上市所在证券交易所规则的要求，该政策将于本招股说明书构成其一部分的注册声明生效时生效。追回政策一般将要求我们在因重大不遵守证券法项下任何财务报告要求而须编制会计重述（包括为更正以往发布的财务报表中的差错而须进行的任何会计重述，而该差错对以往发布的财务报表属重大，或者若在当期更正该差错或在当期不予更正该差错将导致重大错报）时，追回所涵盖高级管理人员收到的错误授予的基于激励的薪酬。追回政策一般涵盖在追回政策生效日期当日或之后、且在我们须编制财务重述之日前三年期间内收到的基于激励的薪酬。须追回的金额为已收到的基于激励的薪酬金额超出根据重述后的财务指标原本应收到金额的部分。",
+  "ratio": 0.994,
+  "diff": [
+   "[will be] → [became]",
+   "[will] → []",
+   "[require] → [requires]",
+   "[noncompliance] → [non-compliance]"
+  ]
+ },
+ {
+  "id": 2325,
+  "page": 286,
+  "src": "We are dedicated to fostering high standards of ethical business conduct and adherence to applicable laws, rules, and regulations. Accordingly, we maintain our Insider Trading Policy, which we believe is appropriately designed to foster compliance with insider trading laws, rules, and regulations, and the listing standards of the ⟪P⟫ Nasdaq Global Select Market that will be applicable to us. Our Insider Trading Policy applies to all of our officers, directors, and employees, as well as designated consultants, and specifically prohibits ownership of financial instruments or participation in investment strategies that hedge the economic risk of owning our equity securities, such as prepaid variable forwards, equity swaps, and collars. Directors, officers, and other employees are prohibited from maintaining company securities in a margin account or otherwise pledging company securities as collateral for a loan, provided that certain limited exceptions may be permitted. In addition, we prohibit our executive officers, directors, and employees from purchasing or selling our securities while in possession of material, non-public information or otherwise utilizing such information for their personal benefit. We maintain a quarterly blackout window where applicable individuals may not trade.",
+  "mode": "update",
+  "old_src": "We are dedicated to fostering high standards of ethical business conduct and adherence to applicable laws, rules, and regulations. Accordingly, we maintain our Insider Trading Policy, which we believe is appropriately ⟪P⟫ designed to foster compliance with insider trading laws, rules, and regulations, and the listing standards of the Nasdaq Global Select Market that will be applicable to us. Our Insider Trading Policy applies to all of our officers, directors, and employees, as well as designated consultants, and specifically prohibits ownership of financial instruments or participation in investment strategies that hedge the economic risk of owning our equity securities, such as prepaid variable forwards, equity swaps, and collars. Directors, officers, and other employees are prohibited from maintaining company securities in a margin account or otherwise pledging company securities as collateral for a loan, provided that certain limited exceptions may be permitted. In addition, we prohibit our executive officers, directors, and employees from purchasing or selling our securities while in possession of material, non-public information or otherwise utilizing such information for their personal benefit. We maintain a quarterly blackout window where applicable individuals may not trade.",
+  "old_zh": "我们致力于倡导高标准的商业道德行为，并遵守适用的法律、规则和法规。因此，我们设有内幕交易政策，我们认为该政策经过适当⟪P⟫设计，可促进遵守内幕交易相关法律、规则和法规以及将适用于我们的纳斯达克全球精选市场上市标准。我们的内幕交易政策适用于我们的全体高级职员、董事和员工以及指定顾问，并明确禁止持有对冲我们股权证券所有权经济风险的金融工具或参与此类投资策略，例如预付可变远期合约、股权互换及上下限期权组合。董事、高级职员及其他员工被禁止在保证金账户中持有公司证券，或以其他方式将公司证券质押作为贷款的担保品，但可能允许若干有限的例外情况。此外，我们禁止高级管理人员、董事和员工在掌握重大非公开信息时买卖我们的证券，或以其他方式利用该等信息谋取个人利益。我们设有季度交易禁止窗口期，适用人员在此期间不得进行交易。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []",
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 2335,
+  "page": 287,
+  "src": "The amounts reported represent the aggregate grant-date fair value of the RSUs or options awarded to the NEOs calculated in accordance with FASB ASC Topic 718. These amounts do not reflect the actual economic value that may be realized by each NEO. The assumptions used in determining the grant-date fair value of the RSUs or options, as applicable, reported in this column are set forth in Note 10 to our consolidated financial statements included elsewhere in this prospectus.",
+  "mode": "update",
+  "old_src": "The amounts reported represent the aggregate grant date fair value of the RSUs or options awarded to the NEOs calculated in accordance with FASB ASC Topic 718. These amounts do not reflect the actual economic value that may be realized by each ⟪P⟫ NEO. The assumptions used in determining the grant date fair value of the RSUs or options, as applicable, reported in this column are set forth in Note 10 to our consolidated financial statements included elsewhere in this prospectus.",
+  "old_zh": "所报告的金额为根据FASB ASC第718号主题计算的向指定高管授予的RSU或期权的授予日公允价值总额。该等金额并不反映每位⟪P⟫指定高管可能实现的实际经济价值。确定本栏所报告RSU或期权（如适用）授予日公允价值时所使用的假设载于本招股说明书其他部分所载合并财务报表附注10。",
+  "ratio": 0.996,
+  "diff": [
+   "[grant date] → [grant-date]",
+   "[⟪P⟫] → []",
+   "[grant date] → [grant-date]"
+  ]
+ },
+ {
+  "id": 2344,
+  "page": 288,
+  "src": "These awards reflect the grant of RSUs subject to both a service-based vesting condition and a performance-based vesting condition, each of which must be satisfied in order for an RSU to vest, as described above in the section titled “—Elements of Executive Compensation—Long-Term Equity Incentive Program.” The amount disclosed represents the aggregate grant-date fair value of such RSU award, computed in accordance with FASB ASC Topic 718, based on the probable outcome of the performance-based condition as of the grant date.",
+  "mode": "update",
+  "old_src": "These awards reflect the grant of RSUs subject to both a service-based vesting condition and a performance-based vesting condition, each of which must be satisfied in order for an RSU to vest, as described above in the section titled “—Elements of Executive Compensation—Long-Term Equity Incentive Program.” The amount disclosed represents the aggregate grant date fair value of such RSU award, computed in accordance with FASB ASC Topic 718, based on the probable outcome of the performance condition as of the grant date.",
+  "old_zh": "这些奖励反映了RSU的授予，该等RSU同时受基于服务的归属条件和基于业绩的归属条件约束，RSU须同时满足上述两项条件方可归属，如上文“—高管薪酬的构成要素—长期股权激励计划”一节所述。所披露金额为该RSU奖励的授予日公允价值总额，系根据FASB ASC第718号主题、基于截至授予日业绩条件的很可能结果计算得出。",
+  "ratio": 0.992,
+  "diff": [
+   "[grant date] → [grant-date]",
+   "[performance] → [performance-based]"
+  ]
+ },
+ {
+  "id": 2351,
+  "page": 288,
+  "src": "<s1>On February 20, 2026, our board of directors granted</s1> 1,431,490 <s1>options to each of Dr. Amodei and Ms. Amodei and</s1> 1,122,840 <s1>options to Mr. Rao (together, the “2026 NEO Options”) and</s1> 2,374,010 <s1>RSUs to each of Dr. Amodei and Ms. Amodei and</s1> 1,862,140 <s1>RSUs to Mr. Rao (together, the “2026 NEO RSUs”). The 2026 NEO Options vest in equal monthly installments over a one-year period beginning on January 16, 2026 for each of Dr. A</s1>modei and Ms. Amodei and on January 30, 2026 for Mr. Rao, subject to the executive’s continuous service with the company through each vest date. The 2026 NEO Options were granted with an exercise price equal to $17.66 per share. The 2026 NEO RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/12th of the total 2026 NEO RSUs on May 20, 2027, and on each quarterly anniversary thereafter, subject to the executive’s continuous service with the company through each service-based vest date. The performance-based vesting condition of the 2026 NEO RSUs was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "mode": "update",
+  "old_src": "On February 20, 2026, our board of directors granted 1,431,490 options to each of Dr. Amodei and Ms. Amodei and 1,122,840 options to Mr. Rao (together, the “2026 NEO Options”) and 2,374,010 RSUs to each of Dr. Amodei and Ms. Amodei and 1,862,140 RSUs to Mr. Rao (together, the “2026 NEO RSUs”). The 2026 NEO Options vest in equal monthly installments over a one-year period beginning on January 16, 2026 for each of Dr. Amodei and Ms. Amodei and on January 30, 2026 for Mr. Rao, subject to the executive’s continuous service with the company through each vest date. The 2026 NEO Options were granted with an exercise price equal to $17.66 per share. The 2026 NEO RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/12th of the total 2026 NEO RSUs on May 20, 2027, and on each quarterly anniversary thereafter, subject to the executive’s continuous service with the company through each vest date. The performance-based vesting condition of the 2026 NEO RSUs will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "old_zh": "2026年2月20日，我们的董事会向Amodei博士及Amodei女士各授予1,431,490份期权，向Rao先生授予1,122,840份期权（合称“2026年NEO期权”），并向Amodei博士及Amodei女士各授予2,374,010份RSU，向Rao先生授予1,862,140份RSU（合称“2026年NEO RSU”）。2026年NEO期权在一年期间内按月等额分期归属，Amodei博士及Amodei女士的归属期自2026年1月16日开始，Rao先生的归属期自2026年1月30日开始，前提是该高管直至每个归属日持续为本公司提供服务。2026年NEO期权授予时的行权价格为每股17.66美元。2026年NEO RSU于基于服务的条件和基于业绩的条件均获满足的首个日期归属。基于服务的条件于2027年5月20日就2026年NEO RSU总数的1/12获得满足，此后于每个季度周年日就相同比例获得满足，前提是该高管直至每个归属日持续为本公司提供服务。2026年NEO RSU的基于业绩的归属条件将于本招股说明书构成其一部分的注册声明生效时获得满足。",
+  "ratio": 0.991,
+  "diff": [
+   "[On] → [<s1>On]",
+   "[granted] → [granted</s1>]",
+   "[options] → [<s1>options]",
+   "[and] → [and</s1>]",
+   "[options] → [<s1>options]",
+   "[and] → [and</s1>]",
+   "[RSUs] → [<s1>RSUs]",
+   "[and] → [and</s1>]",
+   "[RSUs] → [<s1>RSUs]",
+   "[Amodei] → [A</s1>modei]",
+   "[] → [service-based]",
+   "[will be] → [was]"
+  ]
+ },
+ {
+  "id": 2352,
+  "page": 288,
+  "src": "On July 15, 2026, our board of directors granted <s1>537,430</s1> RSUs (“2026 Co-Founder RSUs”) to each of Dr. Amodei and Ms. Amodei. The 2026 Co-Founder RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/16<s2>th</s2> of the total 2026 Co-Founder RSUs on August 20, 2026, and on each quarterly anniversary thereafter, subject to the executive’s continuous service with the company through each service-based vest date. The performance-based vesting condition of the 2026 Co-Founder RSUs was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "mode": "update",
+  "old_src": "On July 15, 2026, our board of directors granted 537,430 RSUs (“2026 Co-Founder RSUs”) to each of Dr. Amodei and Ms. Amodei. The 2026 Co-Founder RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/16<s1>th</s1> of the total 2026 Co-Founder RSUs on August 20, 2026, and on each quarterly anniversary thereafter, subject to the executive’s continuous service with the company through each vest date. The performance-based vesting ⟪P⟫ condition of the 2026 Co-Founder RSUs will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "old_zh": "2026年7月15日，我们的董事会向Amodei博士及Amodei女士各授予537,430份RSU（“2026年联合创始人RSU”）。2026年联合创始人RSU于基于服务的条件和基于业绩的条件均获满足的首个日期归属。基于服务的条件于2026年8月20日就2026年联合创始人RSU总数的1/16<s1></s1>获得满足，此后于每个季度周年日就相同比例获得满足，前提是该高管直至每个归属日持续为本公司提供服务。2026年联合创始人RSU的基于业绩的归属⟪P⟫条件将于本招股说明书构成其一部分的注册声明生效时获得满足。",
+  "ratio": 0.984,
+  "diff": [
+   "[537,430] → [<s1>537,430</s1>]",
+   "[1/16<s1>th</s1>] → [1/16<s2>th</s2>]",
+   "[] → [service-based]",
+   "[⟪P⟫] → []",
+   "[will be] → [was]"
+  ]
+ },
+ {
+  "id": 2353,
+  "page": 289,
+  "src": "On November 9, 2026, our board of directors modified the service-based vesting condition applicable to RSUs that would have satisfied such condition on November 20, 2026, pursuant to their terms, such that the condition will instead be satisfied as of November 19, 2026 (the “RSU Modification”). The RSU Modification applies to RSUs held by our NEOs and members of our board of directors, as applicable.",
+  "mode": "new"
+ },
+ {
+  "id": 2355,
+  "page": 289,
+  "src": "In October 2026, we entered into an Executive Severance Agreement (“Executive Severance Agreement”) with each of our NEOs that provides that, if the NEO’s employment is terminated by the company without “cause” or the NEO resigns for “good reason” (as such terms are defined in the form of Executive Severance Agreement), then, subject to their execution of a release of claims in favor of the company and other conditions, they will be entitled to the following severance payments and benefits: (i) an amount equal to 24 months of their then-current base salary for Dr. Amodei and Ms. Amodei and 12 months of his then-current base salary for Mr. Rao, (ii) an amount equal to 12 months of COBRA premium payments, and (iii) acceleration of 12 months of equity vesting for all outstanding equity awards subject to time-based vesting. We also entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit previously included in the Rao Offer Letter on the same terms, without alteration.",
+  "mode": "update",
+  "old_src": "In October 2026, we entered into an Executive Severance Agreement (“Executive Severance Agreement”) with each of our NEOs that provides that, if the NEO’s employment is terminated by the company without “cause” or the NEO resigns for “good reason” (as such terms are defined in the form of Executive Severance Agreement), then, subject to their execution of a release of claims in favor of the company and other conditions, they will be entitled to the following severance payments and benefits: (i) an amount equal to 24 months of their then-current base salary for Dr. Amodei and Ms. Amodei and 12 months of his then-current base salary for Mr. Rao, (ii) an amount equal to 12 months of COBRA premium payments, and (iii) acceleration of 12 months of equity vesting for all outstanding equity <s1>awards subject to time-based vesting</s1>. We also entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit previously included in the Rao Offer Letter on the same terms, without alteration.",
+  "old_zh": "2026年10月，我们与每位指定高管订立了一份高管离职补偿协议（“高管离职补偿协议”），其中规定，如果指定高管的雇佣被本公司无故（“cause”）终止，或指定高管因正当理由（“good reason”）辞职（该等术语定义见高管离职补偿协议格式），则在其签署以公司为受益方的放弃索赔声明并满足其他条件的前提下，其将有权获得以下离职补偿金及福利：(i)就Amodei博士及Amodei女士而言，相当于其当时24个月基本工资的金额，就Rao先生而言，相当于其当时12个月基本工资的金额；(ii)相当于12个月COBRA保费的金额；以及(iii)<s1>受基于时间的归属约束的</s1>全部尚未归属股权奖励加速归属12个月。我们还与Rao先生订立了一份函件协议，按相同条款、不作任何修改地延续Rao录用函中原先所载的控制权变更加速归属福利。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>awards] → [awards]",
+   "[vesting</s1>.] → [vesting.]"
+  ]
+ },
+ {
+  "id": 2371,
+  "page": 290,
+  "src": "The following table sets forth information regarding outstanding equity awards held by our NEOs as of December 31, 2025:",
+  "mode": "update",
+  "old_src": "The following table sets forth informati<s1>on regarding o</s1>utstanding equity awards held by our NEOs as of December 31, 2025:",
+  "old_zh": "下表列出了截至2025年12月31日我们的指定高管所持<s1>尚未行使/尚未归属</s1>股权奖励的相关信息：",
+  "ratio": 1.0,
+  "diff": [
+   "[informati<s1>on] → [information]",
+   "[o</s1>utstanding] → [outstanding]"
+  ]
+ },
+ {
+  "id": 2375,
+  "page": 290,
+  "src": "The RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/12<s1>th</s1> of the RSUs on the 15-month anniversary of the vesting commencement date (November 20, 2024) and on each three-month anniversary thereafter, subject to the NEO’s continued service with the company through each applicable service-based vest date. The performance-based condition was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "mode": "update",
+  "old_src": "The RSUs vest on the first date upon which both a service-based condition and a performance-based condition are satisfied. The service-based condition is satisfied as to 1/12<s1>th</s1> of the RSUs on the 15-month anniversary of the vesting commencement date (November 20, 2024) and on each three-month anniversary thereafter, subject to the NEO’s continued service with the company through each applicable service-based vest date. The performance-based condition will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "old_zh": "该等RSU于基于服务的条件和基于业绩的条件均获满足的首个日期归属。基于服务的条件于归属起始日（2024年11月20日）满15个月时就该等RSU的1/12<s1></s1>获得满足，此后每满三个月就相同比例获得满足，前提是该指定高管直至每个适用的基于服务的归属日持续为本公司提供服务。基于业绩的条件将于本招股说明书构成其一部分的注册声明生效时获得满足。",
+  "ratio": 0.993,
+  "diff": [
+   "[will be] → [was]"
+  ]
+ },
+ {
+  "id": 2397,
+  "page": 291,
+  "src": "The Rao Offer Letter further provided that if, within 30 days prior to, upon or at any time following a “change of control” (as defined in <s1>our</s1> 2021 Plan), his employment was terminated by the company without cause or he resigned for good reason, then, subject to his execution of a release of claims in favor of the company and his return of company property, 100% of any then-unvested shares subject to his then-outstanding equity awards, including the Rao Options, would accelerate and vest. If, in the change of control, his then-outstanding equity awards would otherwise have been terminated for no consideration at the closing of the change of control event, then those awards would instead become fully vested as of immediately prior to such closing. <s1>Upon the termination of the Rao Offer Letter in October 2026, we entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit described herein on the same terms, without alteration.</s1>",
+  "mode": "update",
+  "old_src": "The Rao Offer Letter further provided that if, within 30 days prior to, upon or at any time following a “change of control” (as defined in <s1>our</s1> 2021 Plan), his employment was terminated by the company without cause or he resigns for good reason, then, subject to his execution of a release of claims in favor of the company and his return of company property, 100% of any then-unvested shares subject to his then-outstanding equity awards, including the Rao Options, would accelerate and vest. If, in the change of control, his then-outstanding equity awards would otherwise have been terminated for no consideration at the closing of the change of control event, then those awards would instead become fully vested as of immediately prior to such closing. <s1>Upon the termination of the Rao Offer Letter in October 2026, we entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit described herein on the same terms, without alteration.</s1>",
+  "old_zh": "Rao录用函进一步规定，如果在“控制权变更”（定义见<s1>我们的</s1>2021年计划）之前30日内、发生时或之后的任何时间，其雇佣被本公司无故终止或其因正当理由辞职，则在其签署以公司为受益方的放弃索赔声明并归还公司财产的前提下，其当时尚未行使/尚未归属的股权奖励（包括Rao期权）所涉的当时任何未归属股份将会100%加速归属。如果在控制权变更中，其当时尚未行使/尚未归属的股权奖励原本将在控制权变更事件交割时被无偿终止，则该等奖励将会改为自紧接该交割之前起完全归属。<s1>Rao录用函于2026年10月终止时，我们与Rao先生订立了一份函件协议，按相同条款、不作任何修改地延续本文所述的控制权变更加速归属福利。</s1>",
+  "ratio": 0.998,
+  "diff": [
+   "[resigns] → [resigned]"
+  ]
+ },
+ {
+  "id": 2400,
+  "page": 291,
+  "src": "During 2025, Mr. Rao was eligible to receive severance benefits under the terms of the Rao Offer Letter, as discussed in the section titled “—Termination and Change of Control Benefits.” None of our other NEOs was eligible to receive severance benefits during 2025. For additional information regarding severance benefits for our NEOs, see the section titled “—Post-Fiscal Year End Compensation Changes and Equity Awards.”",
+  "mode": "update",
+  "old_src": "During 2025, Mr. Rao was eligible to receive severance benefits under the terms of the Rao Offer Letter, as discussed in the section titled “—Termination and Change of Control Benefits.” None of our other NEOs was <s1>eligible to receive severance benefits during 2025. For additional information regarding severance benefits for our NEOs, see the section titled “—Post-Fiscal Year End Compensation Changes and Equity Awards.”</s1>",
+  "old_zh": "2025年度，Rao先生有资格根据Rao录用函的条款获得离职补偿福利，详见“—终止雇佣及控制权变更福利”一节。我们的其他指定高管<s1>在2025年度均无资格获得离职补偿福利。有关我们指定高管离职补偿福利的更多信息，参见“—财年结束后的薪酬变动及股权奖励”一节。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>eligible] → [eligible]",
+   "[Awards.”</s1>] → [Awards.”]"
+  ]
+ },
+ {
+  "id": 2409,
+  "page": 292,
+  "src": "This amount represents the value of acceleration of 1/8<s1>th</s1> of the total number of shares subject to the Rao Options (1,750,000 shares). This amount is based on the fair market value of our Class A common stock of $17.66 per share as of December 31, 2025, minus the option exercise price of $1.30 per share, multiplied by the number of shares subject to acceleration.",
+  "mode": "update",
+  "old_src": "This amount represents the value of acceleration of 1/8<s1>th</s1> of the total number of shares subject to the Rao Options (1,750,000 shares). This amount is based on the fair market value of our Class A common stock of $17.66 per share as of December 31,",
+  "old_zh": "此金额代表Rao期权所涉股份总数的1/8<s1></s1>（1,750,000股）加速归属的价值。此金额系基于截至2025年12月31日我们A类普通股每股17.66美元的公允市场价值，",
+  "ratio": 0.807,
+  "diff": [
+   "[] → [2025, minus the option exercise price of $1.30 per share, multiplied by the number of shares subject to acceleration.]"
+  ]
+ },
+ {
+  "id": 2414,
+  "page": 292,
+  "src": "This amount represents the value of acceleration of 100% of the total number of unvested shares subject to the Rao Options (8,166,670 shares), which right to acceleration is triggered (i) upon Mr. Rao’s Qualifying Termination within 30 days prior to, on, or following a change of control or (ii) if Mr. Rao’s equity awards otherwise would terminate for no consideration in a change of control (without the requirement of a Qualifying Termination). This amount is based on the fair market value of our Class A common stock of $17.66 per share as of December 31, 2025, as determined by our board of directors in good faith, minus the option exercise price of $1.30 per share, multiplied by the number of shares subject to acceleration.",
+  "mode": "update",
+  "old_src": "on, or following a change of control or (ii) if Mr. Rao’s equity awards otherwise would terminate for no consideration in a change of control (without the requirement of a Qualifying Termination). This amount is based on the fair market value of our Class A common stock of $17.66 per share as of December 31, 2025, as determined by our board of directors in good faith,",
+  "old_zh": "发生时或之后发生合资格终止；或(ii)Rao先生的股权奖励原本将在控制权变更中被无偿终止（无需发生合资格终止）。此金额系基于截至2025年12月31日由我们董事会善意确定的我们A类普通股每股17.66美元的公允市场价值，",
+  "ratio": 0.671,
+  "diff": [
+   "[] → [This amount represents the value of acceleration of 100% of the total number of unvested shares subject to the Rao Options (8,166,670 shares), which right to acceleration is triggered (i) upon Mr. Rao’s Qualifying Termination within 30 days prior to,]",
+   "[] → [minus the option exercise price of $1.30 per share, multiplied by the number of shares subject to acceleration.]"
+  ]
+ },
+ {
+  "id": 2417,
+  "page": 292,
+  "src": "<s1>General.</s1> Our 2026 Plan was adopted by our board of directors on September 1, 2026, and approved by our stockholders on <s2>October 22</s2>, 2026. Our 2026 Plan became effective as of the day immediately prior to the day the registration statement of which this prospectus forms a part was declared effective.",
+  "mode": "update",
+  "old_src": "<s1>General.</s1> Our ESPP was adopted by our board of directors on September 1, 2026, and approved by our stockholders on October 22<s2>,</s2> 2026. Our ESPP will become effective as of the day immediately prior to the day the registration statement of which this prospectus forms a part is effective.",
+  "old_zh": "<s1>概述。</s1>我们的ESPP由我们的董事会于2026年9月1日采纳，并于2026年10月22日<s2>，</s2>经我们的股东批准。我们的ESPP将于本招股说明书构成其一部分的注册声明生效之日的前一日起生效。",
+  "ratio": 0.933,
+  "diff": [
+   "[ESPP] → [2026 Plan]",
+   "[October 22<s2>,</s2>] → [<s2>October 22</s2>,]",
+   "[ESPP will become] → [2026 Plan became]",
+   "[is] → [was declared]"
+  ]
+ },
+ {
+  "id": 2418,
+  "page": 292,
+  "src": "Share Reserve.",
+  "mode": "new"
+ },
+ {
+  "id": 2419,
+  "page": 292,
+  "src": "The maximum aggregate number of shares that may be issued under our 2026 Plan is: (i) <s1>1,920,580,692</s1> shares of our Class A common stock; plus (ii) the number of shares of our Class A common stock equal to the total shares of Class A common stock available for issuance pursuant to our 2021 Plan immediately prior to the termination of our 2021 Plan on the effective date of our 2026 Plan; plus (iii) the number of shares of our Class A common stock equal to the total shares of Class A common stock subject to awards previously granted under our 2021 Plan that, after the effective date of our 2026 Plan, would have returned to our 2021 Plan and become available for issuance pursuant to future awards under our 2021 Plan had our 2021 Plan not terminated on the effective date of our 2026 Plan.",
+  "mode": "update",
+  "old_src": "<s1>Share Reserve.</s1> The maximum aggregate number of shares that may be issued under our 2026 Plan is: (i) <s2>{{BLANK}}</s2> shares of our Class A common stock; plus (ii) the number of shares of our Class A common stock equal to the total shares of Voting Common Stock available for issuance pursuant to our 2021 Plan immediately prior to the termination of our 2021 Plan on the effective date of our 2026 Plan; plus (iii) the number of shares of our Class",
+  "old_zh": "<s1>股份储备。</s1>根据我们的2026年计划可发行的股份总数上限为：(i)<s2>{{BLANK}}</s2>股A类普通股；加上(ii)相当于紧接我们的2021年计划于我们的2026年计划生效日期终止之前根据2021年计划可供发行的有表决权普通股总数的A类普通股股份数量；加上(iii)相当于以下有表决权普通股总数的",
+  "ratio": 0.664,
+  "diff": [
+   "[<s1>Share Reserve.</s1>] → []",
+   "[<s2>{{BLANK}}</s2>] → [<s1>1,920,580,692</s1>]",
+   "[Voting Common Stock] → [Class A common stock]",
+   "[] → [A common stock equal to the total shares of Class A common stock subject to awards previously granted under our 2021 Plan that, after the effective date of our 2026 Plan, would have returned to our 2021 Plan and become available for issuance pursuant to future awards under our 2021 Plan had our 2021 Plan not terminated on the effective date of our 2026 Plan.]"
+  ]
+ },
+ {
+  "id": 2420,
+  "page": 292,
+  "src": "In addition, the number of shares that may be issued under our 2026 Plan will be increased on the first day of each fiscal year beginning with our 2027 fiscal year and ending on (and including) the first day of our 2036 fiscal year, in an amount equal to the lesser of: (i) 5% of the total number of shares of our common stock (including only all classes of common stock issued by the company that carry economic rights) outstanding on the last day of the calendar month prior to the date of such automatic increase (calculated on an as-converted basis); and (ii) such number of shares determined by our board of directors.",
+  "mode": "update",
+  "old_src": "In addition, the number of shares that may be issued under our ESPP will be increased on the first day of each fiscal year beginning with our 2027 fiscal year and ending on (and including) the first day of our 2036 fiscal year, in an amount equal to the lesser of: (i) 1% of the total number of shares of our common stock (including only all classes of common stock issued by the company that carry economic rights) outstanding on the last day of the calendar month prior to the date of such automatic increase (calculated on an as-converted basis); and (ii) such number of shares determined by our board of directors.",
+  "old_zh": "此外，自我们的2027财政年度起至我们的2036财政年度第一天（含当日）止，根据我们的ESPP可发行的股份数量将于每个财政年度的第一天增加，增加数额为以下两者中的较少者：(i)在该次自动增加日期前一个日历月最后一天发行在外的我们普通股（仅包括本公司发行的、具有经济权利的所有类别普通股）总数的1%（按转换后基准计算）；及(ii)我们的董事会确定的股份数量。",
+  "ratio": 0.99,
+  "diff": [
+   "[ESPP] → [2026 Plan]",
+   "[1%] → [5%]"
+  ]
+ },
+ {
+  "id": 2421,
+  "page": 293,
+  "src": "To the extent an award should expire or be forfeited or become unexercisable for any reason without having been exercised in full, or is surrendered pursuant to an exchange program, the unissued shares that were subject thereto shall continue to be available under our 2026 Plan for issuance pursuant to future awards. In addition, any shares which are retained by us to satisfy exercise or purchase price or any withholding taxes shall be treated as not issued and shall continue to be available under our 2026 Plan for issuance pursuant to future awards. Shares issued under our 2026 Plan and later forfeited to us due to the failure to vest or repurchased by us at a price no greater than the original purchase price paid to us for the shares shall again be available for future grant under our 2026 Plan. To the extent an award under our 2026 Plan is paid out in cash rather than shares, such cash payment will not reduce the number of shares available for issuance under our 2026 Plan.",
+  "mode": "update",
+  "old_src": "To the extent an award should expire or be forfeited or become unexercisable for any reason without having been exercised in full, or is surrendered pursuant to an exchange program, the unissued shares that were subject thereto shall continue to be available under our 2026 Plan for issuance pursuant to future awards. In ⟪P⟫ addition, any shares which are retained by us to satisfy exercise or purchase price or any withholding taxes shall be treated as not issued and shall continue to be available under our 2026 Plan for issuance pursuant to future awards. Shares issued under our 2026 Plan and later forfeited to us due to the failure to vest or repurchased by us at a price no greater than the original purchase price paid to us for the shares shall again be available for future grant under our 2026 Plan. To the extent an award under our 2026 Plan is paid out in cash rather than shares, such cash payment will not reduce the number of shares available for issuance under our 2026 Plan.",
+  "old_zh": "如果某项奖励因任何原因在未被全部行使的情况下到期、被没收或变为不可行权，或根据交换计划被交回，则其所涉的未发行股份将继续可根据我们的2026年计划用于未来奖励的发行。此外，⟪P⟫我们为支付行权价格或购买价格或任何预扣税而保留的任何股份，均应视为未发行，并应继续可根据我们的2026年计划用于未来奖励的发行。根据我们的2026年计划发行、之后因未能归属而被我们没收或由我们以不高于向我们支付的该等股份原购买价格的价格回购的股份，应再次可根据我们的2026年计划用于未来授予。如果我们的2026年计划项下的某项奖励以现金而非股份支付，则该现金支付将不会减少根据我们的2026年计划可供发行的股份数量。",
+  "ratio": 1.0,
+  "diff": [
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2424,
+  "page": 293,
+  "src": "<s1>Types of Awards.</s1> Our 2026 Plan provides for the grant of stock options, stock appreciation rights, restricted stock, RSUs, and stock bonus awards to our employees, directors, and consultants and the employees and consultants of our subsidiaries.",
+  "mode": "update",
+  "old_src": "<s1>Types of Awards.</s1> Our 2026 Plan provides for the grant of stock options, stock appreciation rights, restricted stock, restricted stock units, and stock bonus awards to our employees, directors, and consultants and the employees and consultants of our subsidiaries.",
+  "old_zh": "<s1>奖励类型。</s1>我们的2026年计划规定可向我们的员工、董事和顾问以及我们子公司的员工和顾问授予股票期权、股票增值权、限制性股票、限制性股票单位及股票红利奖励。",
+  "ratio": 0.953,
+  "diff": [
+   "[restricted stock units,] → [RSUs,]"
+  ]
+ }
+]

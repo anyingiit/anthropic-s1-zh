@@ -1,6 +1,6 @@
 import lxml.html, lxml.etree as ET, json, re, sys, html as H
-SRCURL='https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm'
-IMGPREFIX=sys.argv[3] if len(sys.argv)>3 else '../source/Anthropic, PBC - S-1 (Q2)_files/'
+SRCURL='https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm'
+IMGPREFIX=sys.argv[3] if len(sys.argv)>3 else '../source/Anthropic, PBC - 424B4_files/'
 tr=json.load(open(sys.argv[1]))          # {src: zh}
 OUT=sys.argv[2]
 doc=lxml.html.parse('tagged2.html').getroot()

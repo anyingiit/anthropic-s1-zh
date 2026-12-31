@@ -1,0 +1,693 @@
+[
+ {
+  "id": 2776,
+  "page": 324,
+  "src": "The earlier of (x) the second full trading day on Nasdaq immediately following the public release of our quarterly financial results for the fiscal quarter ending March 31, 2027 (the date of such public release, the “Q1 Earnings Release Date”) and (y) immediately after the close of trading on the 180<s1>th</s1> day after the date of this prospectus",
+  "mode": "update",
+  "old_src": "The earlier of (x) the second full trading day on Nasdaq immediately following the public release of our quarterly financial results for the fiscal quarter ending March 31, 2027 (the date of such public release, the “Q1 Earnings Release Date”) and (y) immediately after the close <s1>of trading on the 180</s1><s2>th</s2> <s1>day after the date of this prospectus</s1> <s6>..................</s6>",
+  "old_zh": "以下两者中较早者：(x)紧随我们公开发布截至2027年3月31日止财政季度的季度财务业绩之后在纳斯达克的第二个完整交易日（该公开发布日期，即“第一季度业绩发布日”）；及(y)紧接<s1>本招股说明书日期后第180</s1><s2></s2><s1>天交易收盘后</s1> <s6>..................</s6>",
+  "ratio": 0.973,
+  "diff": [
+   "[<s1>of] → [of]",
+   "[180</s1><s2>th</s2> <s1>day] → [180<s1>th</s1> day]",
+   "[prospectus</s1> <s6>..................</s6>] → [prospectus]"
+  ]
+ },
+ {
+  "id": 2777,
+  "page": 324,
+  "src": "Up to 2.7 billion shares of Class A common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2778,
+  "page": 324,
+  "src": "Up to 336 million shares of Class N common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2779,
+  "page": 324,
+  "src": "Up to 3.0 billion shares of Class A and Class N common stock.",
+  "mode": "new",
+  "similar_old_src": "<s1>Class N common stock</s1>. Our Class N common stock will not be redeemable at our option or at the option of the holder.",
+  "similar_old_zh": "<s1>N类普通股</s1>。N类普通股将不可由我们选择或由持有人选择赎回。"
+ },
+ {
+  "id": 2780,
+  "page": 324,
+  "src": "34<s1>th</s1> day after the Q1 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>34</s1><s2>th</s2> <s1>day after the Q1 Earnings Release Date</s1> .............................................",
+  "old_zh": "<s1>第一季度业绩发布日后第34</s1><s2></s2><s1>天</s1> .............................................",
+  "ratio": 0.652,
+  "diff": [
+   "[<s1>34</s1><s2>th</s2> <s1>day] → [34<s1>th</s1> day]",
+   "[Date</s1> .............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2781,
+  "page": 324,
+  "src": "Up to 137 million shares of Class A common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2782,
+  "page": 324,
+  "src": "Up to 309 million shares of Class N common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2783,
+  "page": 324,
+  "src": "Up to 447 million shares of Class A and Class N common stock.",
+  "mode": "new",
+  "similar_old_src": "<s1>Class N common stock</s1>. Our Class N common stock will not be redeemable at our option or at the option of the holder.",
+  "similar_old_zh": "<s1>N类普通股</s1>。N类普通股将不可由我们选择或由持有人选择赎回。"
+ },
+ {
+  "id": 2784,
+  "page": 324,
+  "src": "48<s1>th</s1> day after the Q1 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>48</s1><s2>th</s2> <s1>day after the Q1 Earnings Release Date</s1> .............................................",
+  "old_zh": "<s1>第一季度业绩发布日后第48</s1><s2></s2><s1>天</s1> .............................................",
+  "ratio": 0.652,
+  "diff": [
+   "[<s1>48</s1><s2>th</s2> <s1>day] → [48<s1>th</s1> day]",
+   "[Date</s1> .............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2785,
+  "page": 324,
+  "src": "62<s1>nd</s1> day after the Q1 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>62</s1><s2>nd</s2> <s1>day after the Q1 Earnings Release Date</s1> ............................................",
+  "old_zh": "<s1>第一季度业绩发布日后第62</s1><s2></s2><s1>天</s1> ............................................",
+  "ratio": 0.656,
+  "diff": [
+   "[<s1>62</s1><s2>nd</s2> <s1>day] → [62<s1>nd</s1> day]",
+   "[Date</s1> ............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2786,
+  "page": 324,
+  "src": "76<s1>th</s1> day after the Q1 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>76</s1><s2>th</s2> <s1>day after the Q1 Earnings Release Date</s1> .............................................",
+  "old_zh": "<s1>第一季度业绩发布日后第76</s1><s2></s2><s1>天</s1> .............................................",
+  "ratio": 0.652,
+  "diff": [
+   "[<s1>76</s1><s2>th</s2> <s1>day] → [76<s1>th</s1> day]",
+   "[Date</s1> .............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2787,
+  "page": 324,
+  "src": "The second full trading day on Nasdaq immediately following the public release of our quarterly financial results for the fiscal quarter ending June 30, 2027 (the date of such public release, the “Q2 Earnings Release Date”)",
+  "mode": "update",
+  "old_src": "The earlier of (x) the second full trading day on Nasdaq immediately following the public release of our quarterly financial results for the fiscal quarter ending September 30, 2027 (the date of such public release, the “Q3 Earnings Release Date”) and (y) immediately after <s1>the close of trading on the 365</s1><s2>th</s2> <s1>day after the date of this prospectus</s1> <s6>.</s6>",
+  "old_zh": "以下两者中较早者：(x)紧随我们公开发布截至2027年9月30日止财政季度的季度财务业绩之后在纳斯达克的第二个完整交易日（该公开发布日期，即“第三季度业绩发布日”）；及(y)紧接<s1>本招股说明书日期后第365</s1><s2></s2><s1>天交易收盘后</s1> <s6>.</s6>",
+  "ratio": 0.768,
+  "diff": [
+   "[earlier of (x) the] → []",
+   "[September] → [June]",
+   "[“Q3] → [“Q2]",
+   "[and (y) immediately after <s1>the close of trading on the 365</s1><s2>th</s2> <s1>day after the date of this prospectus</s1> <s6>.</s6>] → []"
+  ]
+ },
+ {
+  "id": 2788,
+  "page": 324,
+  "src": "Up to 171 million shares of Class A common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2789,
+  "page": 324,
+  "src": "Up to 387 million shares of Class N common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2790,
+  "page": 324,
+  "src": "Up to 558 million shares of Class A and Class N common stock.",
+  "mode": "new",
+  "similar_old_src": "<s1>Class N common stock</s1>. Our Class N common stock will not be redeemable at our option or at the option of the holder.",
+  "similar_old_zh": "<s1>N类普通股</s1>。N类普通股将不可由我们选择或由持有人选择赎回。"
+ },
+ {
+  "id": 2791,
+  "page": 324,
+  "src": "27<s1>th</s1> day after the Q2 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>27</s1><s2>th</s2> <s1>day after the Q2 Earnings Release Date</s1> ............................................",
+  "old_zh": "<s1>第二季度业绩发布日后第27</s1><s2></s2><s1>天</s1> ............................................",
+  "ratio": 0.656,
+  "diff": [
+   "[<s1>27</s1><s2>th</s2> <s1>day] → [27<s1>th</s1> day]",
+   "[Date</s1> ............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2792,
+  "page": 324,
+  "src": "Up to 154 million shares of Class A common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2793,
+  "page": 324,
+  "src": "Up to 348 million shares of Class N common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2794,
+  "page": 324,
+  "src": "Up to 502 million shares of Class A and Class N common stock.",
+  "mode": "new",
+  "similar_old_src": "<s1>Class N common stock</s1>. Our Class N common stock will not be redeemable at our option or at the option of the holder.",
+  "similar_old_zh": "<s1>N类普通股</s1>。N类普通股将不可由我们选择或由持有人选择赎回。"
+ },
+ {
+  "id": 2795,
+  "page": 324,
+  "src": "41<s1>st</s1> day after the Q2 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>41</s1><s2>st</s2> <s1>day after the Q2 Earnings Release Date</s1> .............................................",
+  "old_zh": "<s1>第二季度业绩发布日后第41</s1><s2></s2><s1>天</s1> .............................................",
+  "ratio": 0.652,
+  "diff": [
+   "[<s1>41</s1><s2>st</s2> <s1>day] → [41<s1>st</s1> day]",
+   "[Date</s1> .............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2796,
+  "page": 324,
+  "src": "55<s1>th</s1> day after the Q2 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>55</s1><s2>th</s2> <s1>day after the Q2 Earnings Release Date</s1> ............................................",
+  "old_zh": "<s1>第二季度业绩发布日后第55</s1><s2></s2><s1>天</s1> ............................................",
+  "ratio": 0.656,
+  "diff": [
+   "[<s1>55</s1><s2>th</s2> <s1>day] → [55<s1>th</s1> day]",
+   "[Date</s1> ............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2797,
+  "page": 324,
+  "src": "69<s1>th</s1> day after the Q2 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>69</s1><s2>th</s2> <s1>day after the Q2 Earnings Release Date</s1> ............................................",
+  "old_zh": "<s1>第二季度业绩发布日后第69</s1><s2></s2><s1>天</s1> ............................................",
+  "ratio": 0.656,
+  "diff": [
+   "[<s1>69</s1><s2>th</s2> <s1>day] → [69<s1>th</s1> day]",
+   "[Date</s1> ............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2798,
+  "page": 324,
+  "src": "83<s1>rd</s1> day after the Q2 Earnings Release Date",
+  "mode": "update",
+  "old_src": "<s1>83</s1><s2>rd</s2> <s1>day after the Q2 Earnings Release Date</s1> ............................................",
+  "old_zh": "<s1>第二季度业绩发布日后第83</s1><s2></s2><s1>天</s1> ............................................",
+  "ratio": 0.656,
+  "diff": [
+   "[<s1>83</s1><s2>rd</s2> <s1>day] → [83<s1>rd</s1> day]",
+   "[Date</s1> ............................................] → [Date]"
+  ]
+ },
+ {
+  "id": 2799,
+  "page": 324,
+  "src": "The earlier of (x) the second full trading day on Nasdaq immediately following the public release of our quarterly financial results for the fiscal quarter ending September 30, 2027 (the date of such public release, the “Q3 Earnings Release Date”) and (y) immediately after the close of trading on the 365<s1>th</s1> day after the date of this prospectus",
+  "mode": "update",
+  "old_src": "The earlier of (x) the second full trading day on Nasdaq immediately following the public release of our quarterly financial results for the fiscal quarter ending September 30, 2027 (the date of such public release, the “Q3 Earnings Release Date”) and (y) immediately after <s1>the close of trading on the 365</s1><s2>th</s2> <s1>day after the date of this prospectus</s1> <s6>.</s6>",
+  "old_zh": "以下两者中较早者：(x)紧随我们公开发布截至2027年9月30日止财政季度的季度财务业绩之后在纳斯达克的第二个完整交易日（该公开发布日期，即“第三季度业绩发布日”）；及(y)紧接<s1>本招股说明书日期后第365</s1><s2></s2><s1>天交易收盘后</s1> <s6>.</s6>",
+  "ratio": 0.997,
+  "diff": [
+   "[<s1>the] → [the]",
+   "[365</s1><s2>th</s2> <s1>day] → [365<s1>th</s1> day]",
+   "[prospectus</s1> <s6>.</s6>] → [prospectus]"
+  ]
+ },
+ {
+  "id": 2800,
+  "page": 324,
+  "src": "Up to 1.4 billion shares of Class A common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2801,
+  "page": 324,
+  "src": "Up to 503 million shares of Class N common stock.",
+  "mode": "new"
+ },
+ {
+  "id": 2802,
+  "page": 324,
+  "src": "Up to 1.9 billion shares of Class A and Class N common stock.",
+  "mode": "new",
+  "similar_old_src": "<s1>Class N common stock</s1>. Our Class N common stock will not be redeemable at our option or at the option of the holder.",
+  "similar_old_zh": "<s1>N类普通股</s1>。N类普通股将不可由我们选择或由持有人选择赎回。"
+ },
+ {
+  "id": 2803,
+  "page": 324,
+  "src": "The shares of Class N common stock will automatically convert into an equal number of shares of Class A common stock upon a transfer effected through: (i) a registered offering or an open market sale of such shares or (ii) a transfer to an unaffiliated third party, subject to certain limitations described in the section titled “Description of Capital Stock.”",
+  "mode": "new",
+  "similar_old_src": "The shares of Class N common stock will automatically convert into an equal number of shares of Class A common stock upon a transfer effected through: (i) a registered offering or an open market sale of such shares or (ii) a transfer to an unaffiliated third party, subject to certain limitations described in the section titled “Description of Capital Stock.” While held as Class N common stock, these shares are non-voting and therefore do not impact the voting power of the holders of our Class A common stock. Upon the conversion of shares of Class N common stock into Class A common stock, however, the resulting shares of Class A common stock will be entitled to one vote per share and the issuance of such shares will dilute the voting power of the existing holders of our Class A common stock. Any shares of Class N common stock that we issue in the future would have the same effect, diluting the economic interests of the holders of our Class A common stock while outstanding, as well as diluting their voting power upon conversion into Class A common stock.",
+  "similar_old_zh": "N类普通股股份在通过以下方式进行转让时，将自动转换为同等数量的A类普通股股份：(i)该等股份的注册发行或公开市场出售，或(ii)转让予非关联第三方，但须受“股本说明”一节所述的若干限制。在作为N类普通股持有期间，该等股份无表决权，因此不影响A类普通股持有人的投票权。然而，N类普通股股份转换为A类普通股后，由此产生的A类普通股股份将享有每股一票的表决权，且该等股份的发行将摊薄A类普通股现有持有人的投票权。我们未来发行的任何N类普通股股份将会产生相同的影响，即在发行在外期间摊薄A类普通股持有人的经济利益，并在转换为A类普通股时摊薄其投票权。"
+ },
+ {
+  "id": 2804,
+  "page": 324,
+  "src": "Totals may not foot due to rounding.",
+  "mode": "update",
+  "old_src": "Note: Totals of percentage of revenue may not foot due to rounding.",
+  "old_zh": "注：占收入百分比的合计数因四舍五入可能无法加总。",
+  "ratio": 0.699,
+  "diff": [
+   "[Note:] → []",
+   "[of percentage of revenue] → []"
+  ]
+ },
+ {
+  "id": 2805,
+  "page": 325,
+  "src": "The non-founder members of our board of directors and our non-founder officers, including our Chief Financial Officer and Chief Accounting Officer, are eligible to sell shares on the first trading day following the date of this prospectus, and all other release dates applicable to employees.",
+  "mode": "new",
+  "similar_old_src": "on or after the commencement of trading of our Class A common stock on the first trading day following the date of this prospectus, up to 10% of the aggregate number of lock-up securities held by such lock-up parties as of the last day of the month preceding the month of the date of this prospectus may be Transferred; and",
+  "similar_old_zh": "自本招股说明书日期后第一个交易日我们的A类普通股开始交易之时或之后，该等锁定方截至本招股说明书日期所在月份前一个月最后一日所持锁定证券总数的最多10%可予转让；及"
+ },
+ {
+  "id": 2808,
+  "page": 325,
+  "src": "Our non-founder directors, officers, and current and former employees and consultants, during the period ending upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the Q1 Earnings Release Date or (y) immediately after the close of the trading day on the 180th day after the date of this prospectus or, if the 180th day is not a trading day, immediately after the close of the last trading day immediately preceding the 180th day;",
+  "mode": "update",
+  "old_src": "<s1>O</s1>ur non-founder directors, officers, and certain of our current and former employees and consultants, during the period ending upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the Q1 Earnings Release Date or <s1>(y) immediately after the close of the trading day on the 180th day after the date of this prospectus or, if the 180th day is not a trading day, immediately after the close of the last trading day immediately preceding the 180th day;</s1>",
+  "old_zh": "<s1>就</s1>我们的非创始人董事、高级职员以及若干现任及前任员工和顾问而言，期限截至以下两者中较早发生者为止：(x)紧随第一季度业绩发布日之后的第二个完整交易日美国东部时间上午6:00，或<s1>(y)紧接本招股说明书日期后第180天的交易日收盘后，或者如果第180天并非交易日，则紧接第180天之前最后一个交易日收盘后；</s1>",
+  "ratio": 0.985,
+  "diff": [
+   "[<s1>O</s1>ur] → [Our]",
+   "[certain of our] → []",
+   "[<s1>(y)] → [(y)]",
+   "[day;</s1>] → [day;]"
+  ]
+ },
+ {
+  "id": 2809,
+  "page": 325,
+  "src": "For certain stockholders holding, in the aggregate, approximately 2.7 billion shares of our Class A common stock (including shares issuable upon the conversion of our outstanding Class N common stock, upon the exercise or settlement of outstanding equity awards, and upon full conversion of outstanding convertible promissory notes) immediately prior to this offering, during the period ending upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the Q1 Earnings Release Date or (y) immediately after the close of the trading day on the 180th day after the date of this prospectus or, if the 180th day is not a trading day, immediately after the close of the last trading day immediately preceding the 180th day;",
+  "mode": "update",
+  "old_src": "For certain stockholders holding approximately{{BLANK}}% of our fully diluted shares immediately prior to this offering, during the period ending upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the Q1 Earnings Release Date or (y) immediately after the close of the trading day on the 180th day after the date of this prospectus or, if the 180th day is not a trading day, immediately after the close of the last trading day immediately preceding the 180th day;",
+  "old_zh": "就紧接本次发行前持有我们约{{BLANK}}%完全摊薄股份的若干股东而言，期限截至以下两者中较早发生者为止：(x)紧随第一季度业绩发布日之后的第二个完整交易日美国东部时间上午6:00，或(y)紧接本招股说明书日期后第180天的交易日收盘后，或者如果第180天并非交易日，则紧接第180天之前最后一个交易日收盘后；",
+  "ratio": 0.78,
+  "diff": [
+   "[holding approximately{{BLANK}}%] → [holding, in the aggregate, approximately 2.7 billion shares]",
+   "[fully diluted] → [Class A common stock (including]",
+   "[] → [issuable upon the conversion of our outstanding Class N common stock, upon the exercise or settlement of outstanding equity awards, and upon full conversion of outstanding convertible promissory notes)]"
+  ]
+ },
+ {
+  "id": 2810,
+  "page": 325,
+  "src": "For certain stockholders holding, in the aggregate, approximately 8.0 billion shares of our Class A common stock (including shares issuable upon the conversion of our outstanding Class N common stock, upon the exercise or settlement of outstanding equity awards, and upon full conversion of outstanding convertible promissory notes) immediately prior to this offering, during the period ending upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the Q3 Earnings Release Date or (y) immediately after the close of the trading day on the 365th day after the date of this prospectus or, if the 365th day is not a trading day, immediately after the close of the last trading day immediately preceding the 365th day; and",
+  "mode": "update",
+  "old_src": "For certain stockholders holding approximately{{BLANK}}% of our fully diluted shares immediately prior to this offering, during the period ending upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the Q3 Earnings Release Date or (y) immediately after the close of the trading day on the 365th day after the date of this prospectus or, if the 365th day is not a trading day, immediately after the close of the last trading day immediately preceding the 365th day; and",
+  "old_zh": "就紧接本次发行前持有我们约{{BLANK}}%完全摊薄股份的若干股东而言，期限截至以下两者中较早发生者为止：(x)紧随第三季度业绩发布日之后的第二个完整交易日美国东部时间上午6:00，或(y)紧接本招股说明书日期后第365天的交易日收盘后，或者如果第365天并非交易日，则紧接第365天之前最后一个交易日收盘后；及",
+  "ratio": 0.782,
+  "diff": [
+   "[holding approximately{{BLANK}}%] → [holding, in the aggregate, approximately 8.0 billion shares]",
+   "[fully diluted] → [Class A common stock (including]",
+   "[] → [issuable upon the conversion of our outstanding Class N common stock, upon the exercise or settlement of outstanding equity awards, and upon full conversion of outstanding convertible promissory notes)]"
+  ]
+ },
+ {
+  "id": 2812,
+  "page": 325,
+  "src": "subject to timed automatic expirations described in the “Underwriting—Lock-Up and Market Standoff Agreements” section of this prospectus.",
+  "mode": "update",
+  "old_src": "subject to timed automatic expirations described in the “Underwriting—Lock-up and Market Standoff Agreements” section of this prospectus.",
+  "old_zh": "但须遵守本招股说明书“承销—锁定及市场限售协议”一节所述的定时自动解除安排。",
+  "ratio": 0.993,
+  "diff": [
+   "[“Underwriting—Lock-up] → [“Underwriting—Lock-Up]"
+  ]
+ },
+ {
+  "id": 2814,
+  "page": 325,
+  "src": "See the section titled “Underwriting—Lock-Up and Market Standoff Agreements” for more information about these transfer restrictions and related expirations and exceptions.",
+  "mode": "update",
+  "old_src": "See the section titled “Underwriting—Lock-up and Market Standoff Agreements” for more information about these transfer restrictions and related expirations and exceptions.",
+  "old_zh": "有关该等转让限制及相关解除和例外情形的更多信息，参见“承销—锁定及市场限售协议”一节。",
+  "ratio": 0.994,
+  "diff": [
+   "[“Underwriting—Lock-up] → [“Underwriting—Lock-Up]"
+  ]
+ },
+ {
+  "id": 2815,
+  "page": 325,
+  "src": "Concurrent Private Placement Shares",
+  "mode": "new"
+ },
+ {
+  "id": 2816,
+  "page": 325,
+  "src": "The shares of Class N common stock sold in the concurrent private placement will not be subject to the lock-up agreements or market standoff agreements described above. These shares will be “restricted securities” within the meaning of Rule 144 and may not be resold absent registration under the Securities Act or an available exemption from registration. In the aggregate, the shares of Class N common stock sold in the concurrent private placement represent a purchase price of approximately <s1>$26.0 billion</s1>, or approximately <s1>313,253,007</s1> shares at the initial public offering price of <s1>$83.00</s1> per share. In general, once we have been subject to the reporting requirements of Section 13 or Section 15(d) of the Exchange Act for at least 90 days, a purchaser that ⟪P⟫ is not our affiliate may resell such shares under Rule 144 after holding them for at least six months, and a purchaser that is our affiliate remains subject to the volume, manner of sale, and notice conditions of Rule 144 described below. See “—Rule 144.” In addition, the shares of our Class A common stock issuable upon conversion of the shares of our Class N common stock to be sold to Google in the concurrent private placement will be registrable securities under the Google RRA, and such shares may be sold pursuant to a registration statement as described under “—Registration Rights” and “Description of Capital Stock—Registration Rights.” Google may require us to submit a registration statement for the resale of these shares on a confidential basis during the Restricted Period described under “Description of Capital Stock—Registration Rights—Registration Rights of Google,” and we will be required to publicly file it after the Restricted Period ends, subject to the deferral right in the Google RRA. Shares of Class N common stock will automatically convert into shares of Class A common stock upon a qualifying transfer. Sales of a substantial number of these shares in the public market, or the perception that such sales could occur, could cause the market price of our Class A common stock to decline.",
+  "mode": "new"
+ },
+ {
+  "id": 2818,
+  "page": 326,
+  "src": "Following the completion of this offering and the concurrent private placement, shares of Class N common stock will consist of:",
+  "mode": "update",
+  "old_src": "Following the completion of this offering, shares of Class N common stock will consist of:",
+  "old_zh": "本次发行完成后，N类普通股股份将包括：",
+  "ratio": 0.829,
+  "diff": [
+   "[offering,] → [offering and the concurrent private placement,]"
+  ]
+ },
+ {
+  "id": 2819,
+  "page": 326,
+  "src": "4,183,675,658 shares, representing shares outstanding as of September 30, 2026, including shares to be issued immediately prior to the completion of this offering pursuant to the Preferred Stock Conversion;",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares, representing shares outstanding as of September 30, 2026 and shares to be issued immediately prior to the completion of this offering pursuant to the Preferred Stock Conversion with respect to all outstanding shares of our non-voting redeemable convertible preferred stock;",
+  "old_zh": "{{BLANK}}股，相当于截至2026年9月30日发行在外的股份，以及就我们全部发行在外的无表决权可赎回可转换优先股，将根据优先股转换于紧接本次发行完成前发行的股份；",
+  "ratio": 0.742,
+  "diff": [
+   "[{{BLANK}}shares,] → [4,183,675,658 shares,]",
+   "[2026 and] → [2026, including]",
+   "[Conversion with respect to all outstanding shares of our non-voting redeemable convertible preferred stock;] → [Conversion;]"
+  ]
+ },
+ {
+  "id": 2820,
+  "page": 326,
+  "src": "846,840,960 shares issued in the Initial Public Benefit Issuance;",
+  "mode": "new"
+ },
+ {
+  "id": 2821,
+  "page": 326,
+  "src": "292,768,653 shares to be issued immediately prior to the completion of this offering in the Convertible Notes Conversion;",
+  "mode": "update",
+  "old_src": "one share of our Class F common stock that will be issued immediately prior to the completion of this offering to the Founder LLC (the “Class F Stock Issuance”);",
+  "old_zh": "紧接本次发行完成前将向Founder LLC发行的一股F类普通股（“F类股份发行”）；",
+  "ratio": 0.652,
+  "diff": [
+   "[one share of our Class F common stock that will] → [292,768,653 shares to]",
+   "[to] → [in]",
+   "[Founder LLC (the “Class F Stock Issuance”);] → [Convertible Notes Conversion;]"
+  ]
+ },
+ {
+  "id": 2822,
+  "page": 326,
+  "src": "1,547,676,309 shares issuable at certain intervals following the completion of this offering pursuant to the conversion of remaining outstanding convertible promissory notes at the applicable fixed conversion price that cannot be converted immediately prior to the completion of this offering without exceeding the holder’s ownership cap;",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares issuable at certain intervals following the completion of this offering pursuant to the conversion of any remaining outstanding convertible promissory notes at the applicable fixed conversion prices that could not be converted immediately prior to the completion of this offering without exceeding such ownership cap; and",
+  "old_zh": "{{BLANK}}股，将于本次发行完成后在若干时间间隔内，因按适用的固定转换价格转换任何剩余尚未偿还的可转换本票（即无法在不超出该持股上限的情况下于紧接本次发行完成前转换的可转换本票）而可发行；及",
+  "ratio": 0.921,
+  "diff": [
+   "[{{BLANK}}shares] → [1,547,676,309 shares]",
+   "[any] → []",
+   "[prices] → [price]",
+   "[could not] → [cannot]",
+   "[such] → [the holder’s]",
+   "[and] → []"
+  ]
+ },
+ {
+  "id": 2823,
+  "page": 326,
+  "src": "848,882 shares issued after September 30, 2026 in connection with our acquisitions of privately-held companies;",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares of our Class A common stock issued after September 30, 2026 in connection with our acquisitions of privately-held companies; and",
+  "old_zh": "2026年9月30日之后就我们收购非上市公司而发行的{{BLANK}}股A类普通股；以及",
+  "ratio": 0.808,
+  "diff": [
+   "[{{BLANK}}shares of our Class A common stock] → [848,882 shares]",
+   "[and] → []"
+  ]
+ },
+ {
+  "id": 2824,
+  "page": 326,
+  "src": "27,991,850 shares issued after September 30, 2026 in the Matching Issuance;",
+  "mode": "new",
+  "similar_old_src": "{{BLANK}}shares of our Class A common stock issued after September 30, 2026 in connection with our acquisitions of privately-held companies; and",
+  "similar_old_zh": "2026年9月30日之后就我们收购非上市公司而发行的{{BLANK}}股A类普通股；以及"
+ },
+ {
+  "id": 2825,
+  "page": 326,
+  "src": "313,253,007 shares to be issued immediately following the completion of this offering pursuant to the concurrent private placement; and",
+  "mode": "new",
+  "similar_old_src": "one share of our Class F common stock that will be issued immediately prior to the completion of this offering to the Founder LLC (the “Class F Stock Issuance”);",
+  "similar_old_zh": "紧接本次发行完成前将向Founder LLC发行的一股F类普通股（“F类股份发行”）；"
+ },
+ {
+  "id": 2826,
+  "page": 326,
+  "src": "any shares issuable in connection with (i) the conversion of any convertible promissory notes that may be issued under our NPAs following the completion of this offering, (ii) draws under our NPAs that are settled directly in shares of Class N common stock following the completion of this offering, (iii) the Public Benefit Issuances, (iv) donations that we match under our Donation Matching Plan, and (v) certain contractual rights to private placements following the completion of this offering.",
+  "mode": "update",
+  "old_src": "any shares issuable in connection with (i) the conversion of any convertible promissory notes that may be issued under our NPAs following the completion of this offering, (ii) draws under our NPAs that are settled directly in shares of Class N common stock following the completion of this offering, (iii) donations that we match under our Donation Matching Plan, and (iv) certain contractual rights to private placements, whether concurrent with or following the completion of this offering.",
+  "old_zh": "与以下事项相关的任何可发行股份：(i)转换本次发行完成后可能根据我们的NPA发行的任何可转换本票，(ii)本次发行完成后根据我们的NPA进行且直接以N类普通股股份结算的提款，(iii)我们根据捐赠匹配计划进行匹配的捐赠，以及(iv)若干私募配售合同权利（无论与本次发行完成同时进行或在本次发行完成后进行）。",
+  "ratio": 0.935,
+  "diff": [
+   "[] → [the Public Benefit Issuances, (iv)]",
+   "[(iv)] → [(v)]",
+   "[placements, whether concurrent with or] → [placements]"
+  ]
+ },
+ {
+  "id": 2828,
+  "page": 326,
+  "src": "Additionally, certain holders of our Class N common stock are entitled to registration rights with respect to their shares, the exercise of which could facilitate sales of large blocks of our shares into the public market ⟪P⟫ following any applicable lock-up period. See the section titled “Description of Capital Stock—Registration Rights” for a description of these registration rights.",
+  "mode": "update",
+  "old_src": "Additionally, certain holders of our Class N common stock are entitled to registration rights with respect to their shares, the exercise of which could facilitate sales of large blocks of our shares into the public market following any applicable lock-up period. See the section titled “Description of Capital Stock—Registration Rights” for a description of these registration rights.",
+  "old_zh": "此外，我们N类普通股的若干持有人有权就其股份享有注册权，行使该等权利可能便利在任何适用锁定期届满后向公开市场大宗出售我们的股份。有关该等注册权的说明，参见“股本说明—注册权”一节。",
+  "ratio": 1.0,
+  "diff": [
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 2831,
+  "page": 327,
+  "src": "In general, Rule 144 provides that our affiliates or persons selling shares of our Class A common stock on behalf of our affiliates are entitled to sell upon expiration of the lock-up and market standoff agreements described above, within any three-month period, a number of shares of our Class A common stock that does not exceed the greater of:",
+  "mode": "update",
+  "old_src": "In general, Rule 144 provides that our affiliates or persons selling shares of our Class A common stock on behalf of our affiliates are entitled to sell upon expiration of the market standoff agreements and lock-up agreements ⟪P⟫ described above, within any three-month period, a number of shares of our Class A common stock that does not exceed the greater of:",
+  "old_zh": "一般而言，第144条规则规定，我们的关联方或代表我们关联方出售我们A类普通股股份的人士，有权在上述市场限售协议及锁定协议到期后，⟪P⟫在任何三个月期间内出售数量不超过以下两者中较大者的我们A类普通股股份：",
+  "ratio": 0.95,
+  "diff": [
+   "[] → [lock-up and]",
+   "[and lock-up agreements ⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 2832,
+  "page": 327,
+  "src": "1% of the number of shares of our Class A common stock then outstanding, which will equal 75,831,040 shares immediately after the completion of this offering; or",
+  "mode": "update",
+  "old_src": "1% of the number of shares of our capital stock then outstanding, which will equal{{BLANK}}shares immediately after the completion of this offering; or",
+  "old_zh": "当时发行在外的我们股本股份数量的1%，紧接本次发行完成后该数量将为{{BLANK}}股；或",
+  "ratio": 0.872,
+  "diff": [
+   "[capital] → [Class A common]",
+   "[equal{{BLANK}}shares] → [equal 75,831,040 shares]"
+  ]
+ },
+ {
+  "id": 2837,
+  "page": 327,
+  "src": "Pursuant to our IRA and the Google RRA, after the completion of this offering and the closing of the concurrent private placement, certain holders of our Class A common stock (including those issuable upon conversion of our Class N common stock), or certain transferees, will be entitled to certain rights with respect to the registration of the offer and sale of those shares under the Securities Act. See the section titled “Description of Capital Stock—Registration Rights” for a description of these registration rights. If the offer and sale of these shares of our Class A common stock are registered, the shares will be freely tradable without restriction under the Securities Act, subject to the Rule 144 limitations applicable to affiliates, and a large number of shares may be sold into the public market.",
+  "mode": "update",
+  "old_src": "Pursuant to our <s1>IRA and the Google RRA,</s1> after the completion of this offering, the holders of up to <s1>{{BLANK}}</s1> shares of our Class A common stock, or certain transferees, will be entitled to certain rights with respect to the registration of the offer and sale of those shares under the Securities Act. See the section titled “Description of Capital Stock—Registration Rights” for a description of these registration rights. If the offer and sale of these shares of our Class A common stock are registered, the shares will be freely tradable without restriction under the Securities Act, subject to the Rule 144 limitations applicable to affiliates, and a large number of shares may be sold into the public market.",
+  "old_zh": "根据我们的<s1>IRA及Google注册权协议，</s1>本次发行完成后，最多<s1>{{BLANK}}</s1>股我们A类普通股的持有人或若干受让人将有权就根据《证券法》注册该等股份的要约及出售享有若干权利。有关该等注册权的说明，参见“股本说明—注册权”一节。如果该等A类普通股股份的要约及出售已经注册，则该等股份将可根据《证券法》不受限制地自由交易（但须遵守适用于关联方的第144条规则限制），并且大量股份可能被出售至公开市场。",
+  "ratio": 0.898,
+  "diff": [
+   "[<s1>IRA] → [IRA]",
+   "[RRA,</s1>] → [RRA,]",
+   "[offering,] → [offering and]",
+   "[] → [closing of the concurrent private placement, certain]",
+   "[of up to <s1>{{BLANK}}</s1> shares] → []",
+   "[stock,] → [stock (including those issuable upon conversion of our Class N common stock),]"
+  ]
+ },
+ {
+  "id": 2839,
+  "page": 327,
+  "src": "We intend to file one or more registration statements on Form S-8 under the Securities Act promptly after the effectiveness of the registration statement of which this prospectus forms a part to register shares of our Class A common stock subject to RSUs and options outstanding, as well as reserved for future issuance, under our 2021 Plan, 2026 Plan, and ESPP, as well as the resale of certain shares of our Class A common stock previously issued under our 2021 Plan. Such registration statements on Form S-8 are expected to become effective ⟪P⟫ immediately upon filing, and shares of our Class A common stock covered by such registration statements will then become eligible for sale in the public market, subject to applicable limitations under Rule 144, vesting restrictions, and any applicable lock-up and market standoff agreements. See the section titled “Executive Compensation—Equity Plans” for a description of our equity compensation plans.",
+  "mode": "update",
+  "old_src": "We intend to file one or more registration statements on Form S-8 under the Securities Act promptly after the effectiveness of this offering to register shares of our Class A common stock subject to RSUs and options outstanding, as well as reserved for future issuance, under our 2021 Plan, 2026 Plan, and ESPP, as well as the resale of certain shares of our Class A common stock previously issued under our 2021 Plan. Such registration statements on Form S-8 are expected to become effective immediately upon filing, and shares of our Class A common stock covered by such registration statements will then become eligible for sale in the public market, subject to applicable limitations under Rule 144, vesting restrictions, and any applicable market standoff agreements and lock-up agreements. See the section titled “Executive Compensation—Equity Plans” for a description of our equity compensation plans.",
+  "old_zh": "我们拟在本次发行生效后尽快根据《证券法》提交一份或多份表格S-8注册声明，以注册我们2021年计划、2026年计划及ESPP项下受尚未行使的RSU及期权约束以及预留供未来发行的A类普通股股份，以及先前根据我们2021年计划发行的若干A类普通股股份的转售。该等表格S-8注册声明预计将在提交后立即生效，届时该等注册声明所涵盖的我们A类普通股股份将可在公开市场出售，但须遵守第144条规则项下的适用限制、归属限制以及任何适用的市场限售协议及锁定协议。有关我们股权激励计划的说明，参见“高管薪酬—股权计划”一节。",
+  "ratio": 0.948,
+  "diff": [
+   "[] → [the registration statement of which]",
+   "[offering] → [prospectus forms a part]",
+   "[] → [⟪P⟫]",
+   "[] → [lock-up and]",
+   "[agreements and lock-up] → []"
+  ]
+ },
+ {
+  "id": 2859,
+  "page": 330,
+  "src": "This discussion is for informational purposes only and is not tax advice. You are urged to consult your tax advisor with respect to the application of the U.S. federal income tax laws to your particular situation, as well as any tax consequences of the purchase, ownership, and disposition of our Class A common stock arising under the U.S. federal non-income tax laws (such as gift and estate tax laws) or under the laws of any state, local, non-U.S., or other taxing jurisdiction or under any applicable tax treaty.",
+  "mode": "update",
+  "old_src": "This discussion is for informational purposes only and is not tax advice. You are urged to consult your tax advisor with respect to the application of the U.S. federal income tax laws to your particular situation, as well as any tax consequences of the purchase, ownership and disposition of our Class A common stock arising under the U.S. federal non-income tax laws (such as gift or estate tax laws) or under the laws of any state, local, non-U.S., or other taxing jurisdiction or under any applicable tax treaty.",
+  "old_zh": "本讨论仅供参考，并不构成税务建议。我们敦促您就美国联邦所得税法律对您特定情况的适用，以及根据美国联邦非所得税法律（如赠与税或遗产税法律）或任何州、地方、非美国或其他征税司法管辖区的法律或任何适用税收协定，购买、拥有及处置我们A类普通股所产生的任何税务后果，咨询您的税务顾问。",
+  "ratio": 0.994,
+  "diff": [
+   "[ownership] → [ownership,]",
+   "[or] → [and]"
+  ]
+ },
+ {
+  "id": 2863,
+  "page": 330,
+  "src": "a corporation (or any other entity treated as a corporation for U.S. federal income tax purposes) created or organized in the United States or under the laws of the United States, any state thereof, or the District of Columbia;",
+  "mode": "update",
+  "old_src": "a corporation (or any other entity treated as a corporation for U.S. federal income tax purposes) created or organized in the United States or under the laws of the United States, any state thereof or the District of Columbia;",
+  "old_zh": "在美国或根据美国、其任何州或哥伦比亚特区的法律创建或组建的公司（或就美国联邦所得税而言被视为公司的任何其他实体）；",
+  "ratio": 0.998,
+  "diff": [
+   "[thereof] → [thereof,]"
+  ]
+ },
+ {
+  "id": 2875,
+  "page": 331,
+  "src": "our Class A common stock constitutes a U.S. real property interest by reason of our status as a “United States real property holding corporation” (“USRPHC”) for U.S. federal income tax purposes at any time within the shorter of the five-year period preceding your disposition of, or your holding period for, our Class A common stock, and, in the case where shares of our Class A common stock are regularly traded on an established securities market, you own, or are treated as owning, more than 5% of our Class A common stock at any time during the foregoing period.",
+  "mode": "update",
+  "old_src": "our Class A common stock constitutes a United States real property interest by reason of our status as a “United States real property holding corporation” (“USRPHC”) for U.S. federal income tax purposes at any time within the shorter of the five-year period preceding your disposition of, or your holding period for, our Class A common stock, and, in the case where shares of our Class A common stock are regularly traded on an established securities market, you own, or are treated as owning, more than 5% of our Class A common stock at any time during the foregoing period.",
+  "old_zh": "在您处置我们的A类普通股之前的五年期间或您对我们A类普通股的持有期（以较短者为准）内的任何时间，因我们就美国联邦所得税而言属于“美国不动产控股公司”（“USRPHC”），我们的A类普通股构成美国不动产权益，并且，在我们A类普通股股份在成熟证券市场定期交易的情况下，您在上述期间内的任何时间拥有或被视为拥有我们A类普通股的5%以上。",
+  "ratio": 0.989,
+  "diff": [
+   "[United States] → [U.S.]"
+  ]
+ },
+ {
+  "id": 2887,
+  "page": 334,
+  "src": "We, the selling stockholders, and the underwriters named below have entered into an underwriting agreement with respect to the shares of Class A common stock being offered. Subject to certain conditions, each underwriter has severally agreed to purchase the number of shares of Class A common stock indicated in the following table. Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC are the representatives of the underwriters (“representatives”).",
+  "mode": "update",
+  "old_src": "We, the selling stockholders, and the underwriters named below will enter into an underwriting agreement with respect to the shares of Class A common stock being offered. Subject to certain conditions, each underwriter will severally agree to purchase the number of shares of Class A common stock indicated in the following table. Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC are the representatives of the underwriters (“representatives”).",
+  "old_zh": "我们、出售股东与下列承销商将就所发售的A类普通股股份订立承销协议。在满足若干条件的前提下，每家承销商将各自（而非连带）同意购买下表所示数量的A类普通股股份。Goldman Sachs & Co. LLC和Morgan Stanley & Co. LLC为承销商的代表（“承销商代表”）。",
+  "ratio": 0.98,
+  "diff": [
+   "[will enter] → [have entered]",
+   "[will] → [has]",
+   "[agree] → [agreed]"
+  ]
+ },
+ {
+  "id": 2889,
+  "page": 334,
+  "src": "We have granted to the underwriters an option, exercisable for 30 days from the date of this prospectus, to purchase up to an additional <s1>147,000,000</s1> shares of Class A common stock at the initial public offering price set forth on the cover page of this prospectus. The underwriters may exercise this option solely for the purpose of covering over-allotments, if any, made in connection with the offering of the shares of Class A common stock offered by this prospectus. If any shares are purchased pursuant to this option, the underwriters will severally purchase shares in approximately the same proportion as set forth in the table above. The underwriters do not expect sales to discretionary accounts to exceed five percent of the total number of shares of Class A common stock offered.",
+  "mode": "update",
+  "old_src": "We will grant to the underwriters an option, exercisable for 30 days from the date of this prospectus, to purchase up to an additional <s1>{{BLANK}}</s1> shares of Class A common stock at the public offering price listed on the cover page of this prospectus, less underwriting discounts and commissions. The underwriters may exercise this option solely for the purpose of covering over-allotments, if any, made in connection with the offering of the shares of common stock offered by this prospectus. If any shares are purchased pursuant to this option, the underwriters will severally purchase shares in approximately the same proportion as set forth in the table above. The underwriters do not expect sales to discretionary accounts to exceed five percent of the total number of shares of Class A common stock offered.",
+  "old_zh": "我们将向承销商授予一项选择权，该选择权可自本招股说明书日期起30天内行使，据此承销商可按本招股说明书封面所列的公开发行价格减去承销折扣及佣金，额外购买最多<s1>{{BLANK}}</s1>股A类普通股。承销商仅可为补足与本招股说明书所发售普通股股份的发售有关的超额配售（如有）之目的而行使该选择权。如果根据该选择权购买了任何股份，承销商将按与上表所列大致相同的比例各自购买股份。承销商预计向全权委托账户的销售不会超过所发售A类普通股股份总数的百分之五。",
+  "ratio": 0.936,
+  "diff": [
+   "[will grant] → [have granted]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>147,000,000</s1>]",
+   "[] → [initial]",
+   "[listed] → [set forth]",
+   "[prospectus, less underwriting discounts and commissions.] → [prospectus.]",
+   "[] → [Class A]"
+  ]
+ },
+ {
+  "id": 2892,
+  "page": 334,
+  "src": "Bookrunners",
+  "mode": "new"
+ },
+ {
+  "id": 2909,
+  "page": 334,
+  "src": "Co-managers",
+  "mode": "new"
+ },
+ {
+  "id": 2915,
+  "page": 335,
+  "src": "The following table shows the per share and total underwriting discounts and commissions to be paid to the underwriters by us and the selling stockholders. Such amounts are shown assuming both no exercise and full exercise of the underwriters’ option to purchase <s1>147,000,000</s1> additional shares of Class A common stock. The underwriters will not receive any discount or commission on any shares of our Class A common stock sold pursuant to this option.",
+  "mode": "update",
+  "old_src": "The following table shows the per share and total underwriting discounts and commissions to be paid to the underwriters by us and the selling stockholders. Such amounts are shown assuming both no exercise and full exercise of the underwriters’ option to purchase <s1>{{BLANK}}</s1> additional shares of Class A common stock.",
+  "old_zh": "下表列示我们和出售股东将向承销商支付的每股及总计承销折扣及佣金。该等金额按承销商额外购买<s1>{{BLANK}}</s1>股A类普通股的选择权未行使和全额行使两种假设列示。",
+  "ratio": 0.8,
+  "diff": [
+   "[<s1>{{BLANK}}</s1>] → [<s1>147,000,000</s1>]",
+   "[] → [The underwriters will not receive any discount or commission on any shares of our Class A common stock sold pursuant to this option.]"
+  ]
+ },
+ {
+  "id": 2918,
+  "page": 335,
+  "src": "Shares of Class A common stock sold by the underwriters to the public will <s1>initially</s1> be offered at the initial public offering price set forth on the cover of this prospectus. Any shares sold by the underwriters to securities dealers may be sold at a discount of up to <s1>$0.3320</s1> per share from the initial public offering price. After the initial offering of the shares, the representatives may change the offering price and the other selling terms. The offering of the shares by the underwriters is subject to receipt and acceptance and subject to the underwriters’ right to reject any order in whole or in part.",
+  "mode": "update",
+  "old_src": "Shares of Class A common stock sold by the underwriters to the public will initially be offered at the initial public offering price set forth on the cover of this prospectus. Any shares sold by the underwriters to securities dealers may be sold at a discount of up to $<s1>{{BLANK}}</s1> per share from the initial public offering price. After the initial offering of the shares, the representatives may change the offering price and the other selling terms. The offering of the shares by the underwriters is subject to receipt and acceptance and subject to the underwriters’ right to reject any order in whole or in part.",
+  "old_zh": "承销商向公众出售的A类普通股股份最初将按本招股说明书封面所载的首次公开发行价格发售。承销商向证券交易商出售的任何股份，可按较首次公开发行价格最多每股<s1>{{BLANK}}</s1>美元的折扣出售。在股份首次发售后，承销商代表可更改发行价格及其他销售条款。承销商发售股份须以收到并接受为前提，并受限于承销商全部或部分拒绝任何订单的权利。",
+  "ratio": 0.988,
+  "diff": [
+   "[initially] → [<s1>initially</s1>]",
+   "[$<s1>{{BLANK}}</s1>] → [<s1>$0.3320</s1>]"
+  ]
+ },
+ {
+  "id": 2919,
+  "page": 335,
+  "src": "Certain members of our board of directors and entities affiliated or associated with them have indicated an interest in purchasing shares of our Class A common stock in this offering at the initial public offering price at an aggregate purchase price of up to <s1>$305 million</s1>. Because these indications of interest are not binding agreements or commitments to purchase, the underwriters could determine to sell more, fewer, or no shares to any of these individuals or entities, and these individuals or entities could determine to purchase more, fewer, or no shares in this offering. The underwriters will receive the same underwriting discounts and commissions on shares of our Class A common stock purchased by these individuals or entities as they will from other shares of our Class A common stock sold to the public in this offering. Any shares purchased by these individuals or entities will be subject to lock-up restrictions described in the section titled “Shares Eligible for Future Sale.”",
+  "mode": "new"
+ },
+ {
+  "id": 2921,
+  "page": 335,
+  "src": "We have agreed with the underwriters that during the period beginning the date of this prospectus and ending upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results (which for this purpose does not include “flash” numbers or preliminary, partial earnings) for the fiscal quarter ending March 31, 2027 (the date of such public release, the ⟪P⟫ “Q1 Earnings Release Date”) or (y) immediately after the close of the trading day on the 180th day after the date of this prospectus (the “180th Day”) (such period, the “company lock-up period”), without the prior written consent of the representatives, on behalf of the underwriters, subject to certain exceptions, we will not (a) offer, sell, contract to sell, pledge, grant any option to purchase, make any short sale, or otherwise transfer or dispose of, directly or indirectly, or file with or confidentially submit to the SEC a registration statement under the Securities Act relating to, any shares of our Class A common stock or other securities substantially similar to our Class A common stock, including but not limited to any options or warrants to purchase shares of our Class A common stock or any securities that are convertible into or exchangeable for, or that represent the right to receive, shares of Class A common stock (including our Class N common stock) or any such substantially similar securities, and any shares of Class A common stock issuable upon exercise, conversion, or exchange of any of the foregoing, or publicly disclose the intention to make any offer, sale, pledge, disposition, or filing, or (b) enter into any swap or other agreement that transfers, in whole or in part, any of the economic consequences of ownership of any of our Class A common stock or any such other securities, whether any such transaction described in (a) or (b) above is to be settled by delivery of shares of our Class A common stock or such other securities, in cash, or otherwise, or publicly disclose the intention to enter into any such equity swap or transfer arrangement.",
+  "mode": "update",
+  "old_src": "We have agreed with the underwriters that during the period beginning the date of this prospectus and ending <s1>upon the earlier to occur of (x) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results (which for this purpose does not include “flash” numbers or preliminary, partial earnings) for the fiscal quarter ending March 31, 2027 (the date of such public release, the “Q1 Earnings Release Date”) or (y) immediately after the close of the trading day on the 180th day after the date of this prospectus (the “180th Day”)</s1> (such period, the “company lock-up period”), without the prior written consent of the representatives, on behalf of the underwriters, subject to certain exceptions, we will not (a) offer, sell, contract to sell, pledge, grant any option to purchase, make any short sale, or otherwise transfer or dispose of, directly or indirectly, or file with or confidentially submit to the SEC a registration statement under the Securities Act relating to, any shares of our Class A common stock or other securities substantially similar to our Class A common stock, including but not limited to any options or warrants to purchase shares of our Class A common stock or any securities that are convertible into or exchangeable for, or that represent the right to receive, shares of Class A common stock (including our Class N common stock) or any such substantially similar securities, and any shares of Class A common stock issuable upon exercise, conversion, or exchange of any of the foregoing, or publicly disclose the intention to make any offer, sale, pledge, disposition, or filing, or (b) enter into any swap or other agreement that transfers, in whole or in part, any of the economic consequences of ownership of any of our Class A common stock or any such other securities, whether any such transaction described in (a) or (b) above is to be settled by delivery of shares of our Class A common stock or such other securities, in cash, or otherwise, or publicly disclose the intention to enter into any such equity swap or transfer arrangement.",
+  "old_zh": "我们已与承销商约定，在自本招股说明书日期起至<s1>以下两者中较早发生者为止的期间内：(x)我们公开发布截至2027年3月31日止财季的季度财务业绩（就此而言，不包括“快报”数据或初步、部分盈利）（该公开发布之日称为“第一季度业绩发布日”）后紧接的第二个完整交易日美国东部时间上午6:00，或(y)紧随本招股说明书日期后第180天（“第180天”）的交易日收盘之后</s1>（该期间称为“公司锁定期”），未经承销商代表（代表承销商）事先书面同意，除若干例外情况外，我们将不会：(a)直接或间接发售、出售、订约出售、质押、授予任何购买期权、卖空或以其他方式转让或处置我们的任何A类普通股股份或与我们A类普通股实质类似的其他证券，包括但不限于购买我们A类普通股股份的任何期权或认股权证，或可转换为或可交换为A类普通股股份或任何该等实质类似证券、或代表收取该等股份或证券之权利的任何证券（包括我们的N类普通股），以及在行使、转换或交换任何前述证券时可发行的任何A类普通股股份，或根据《证券法》就上述任何证券向SEC提交或以保密方式递交注册声明，或公开披露作出任何发售、出售、质押、处置或提交的意向；或(b)订立任何互换或其他协议，以全部或部分转让我们任何A类普通股或任何该等其他证券所有权的任何经济后果，无论上述(a)或(b)所述的任何该等交易是以交付我们的A类普通股股份或该等其他证券、以现金或以其他方式结算，或公开披露订立任何该等股权互换或转让安排的意向。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>upon] → [upon]",
+   "[] → [⟪P⟫]",
+   "[Day”)</s1>] → [Day”)]"
+  ]
+ },
+ {
+  "id": 2925,
+  "page": 336,
+  "src": "These restrictions do not apply to: (a) the shares sold in this offering, (b) the issuance by us of our common stock upon the exercise (including any net exercise) of an option or warrant, the vesting and settlement (including any net settlement) of RSUs or similar equity awards, or the reclassification, exchange, or conversion of a security, in each case outstanding on the date of this prospectus and identified herein, (c) the grant or issuance by us, or exercise or settlement (in cash, shares of our common stock, or otherwise), of options, stock appreciation rights, restricted stock awards, RSUs, performance stock awards, or any other type of equity award or arrangement to our employees, officers, directors, advisors, or consultants pursuant to our employee benefit plans described herein or the issuance by us of our common stock pursuant to our ESPP described herein, (d) the filing by us of one or more registration statements with the SEC on Form S-8 or any successor form thereto with respect to securities granted or to be granted pursuant to any of our employee benefit plans or the ESPP described herein, (e) facilitating the establishment or amendment of a trading plan on behalf of our stockholders, employees, officers, or directors pursuant to Rule 10b5-1 under the Exchange Act for the transfer of shares of our common stock; provided that (i) such plan does not provide for the transfer of our common stock during the company lock-up period (except to the extent otherwise allowed pursuant to the terms of a lock-up agreement) and (ii) to the extent a public announcement or filing under the Exchange Act, if any, is required of, or voluntarily made by, us regarding the establishment or amendment of such plan, such announcement or filing shall include a statement to the effect that no transfer of our common stock may be made under such plan during any lock-up period to which such stockholder, employee, officer, or director is bound, (f) facilitating sales of our common stock on behalf of our employees to satisfy the withholding taxes payable upon the vesting, exercise, or settlement of such employee’s equity awards pursuant to our employee benefit plans described herein, (g) the exchange or conversion (or other means by which shares of one class or series become another class or series) of any class or series of our capital stock for any other class or series of our capital stock, (h) the issuance by us of convertible notes or shares of common stock upon the conversion of convertible notes or Class N common stock issued or issuable under the NPAs described herein, (i) the issuance by us of shares of common stock in connection with charitable donations or pursuant to our donation matching program as described herein, (j) the submission of a confidential registration statement in connection with the exercise of any registration rights described herein and any preparations related thereto, provided that such submission or preparations do not require or result in the public filing of a registration statement with the SEC or any other public announcement of such proposed registration by us or any third party during the company lock-up period (and no such filing, public announcement, or activity shall be voluntarily made or taken by us or any third party during the company lock-up period), and provided further that we must notify the underwriters in this offering prior to making any such submission, (k) the issuance of shares of Class F common stock and Class E common stock as described herein, (l) the issuance by us of shares of common stock in any private placement concurrent with this offering as described herein, and (m) the sale, exchange, or issuance of, or entry into an agreement to sell, exchange, or issue, our common stock or any securities convertible into or exercisable or exchangeable for our common stock (including, without limitation, options, restricted stock, RSUs, or warrants) in connection with any acquisition of the equity interests or assets of any person, the acquisition by us or our subsidiaries by any means of any license, right to use, business, properties, assets, products, technologies, or person, in one or a series of transactions (whether by means of merger, stock or equity purchase, asset purchase, or otherwise), including pursuant to an employee benefit plan assumed by us in ⟪P⟫ connection with such transaction, or in connection with joint ventures, commercial relationships, or other strategic or collaborative corporate transactions or alliances, or any announcement or filing of a registration statement related thereto.",
+  "mode": "update",
+  "old_src": "These restrictions do not apply to: (a) the shares sold in this offering, (b) the issuance by us of our common stock upon the exercise (including any net exercise) of an option or warrant, the vesting and settlement (including any net settlement) of restricted stock units or similar equity awards, or the reclassification, exchange, or conversion of a security, in each case outstanding on the date of this prospectus and identified herein, (c) the grant or issuance by us, or exercise or settlement (in cash, shares of our common stock, or otherwise), of options, stock appreciation rights, restricted stock awards, restricted stock units, performance ⟪P⟫ stock awards, or any other type of equity award or arrangement to our employees, officers, directors, advisors, or consultants pursuant to our employee benefit plans described herein or the issuance by us of our common stock pursuant to our employee stock purchase plan described herein, (d) the filing by us of one or more registration statements with the SEC on Form S-8 or any successor form thereto with respect to securities granted or to be granted pursuant to any of our employee benefit plans or the employee stock purchase plan described herein, (e) facilitating the establishment or amendment of a trading plan on behalf of our stockholders, employees, officers, or directors pursuant to Rule 10b5-1 under the Exchange Act for the transfer of shares of our common stock; provided that (i) such plan does not provide for the transfer of our common stock during the company lock-up period (except to the extent otherwise allowed pursuant to the terms of a lock-up agreement) and (ii) to the extent a public announcement or filing under the Exchange Act, if any, is required of, or voluntarily made by, us regarding the establishment or amendment of such plan, such announcement or filing shall include a statement to the effect that no transfer of our common stock may be made under such plan during any lock-up period to which such stockholder, employee, officer, or director is bound, (f) facilitating sales of our common stock on behalf of our employees to satisfy the withholding taxes payable upon the vesting, exercise, or settlement of such employee’s equity awards pursuant to our employee benefit plans described herein, (g) the exchange or conversion (or other means by which shares of one class or series become another class or series) of any class or series of our capital stock for any other class or series of our capital stock, (h) the issuance by us of convertible notes or shares of common stock upon the conversion of convertible notes or Class N common stock issued or issuable under the note purchase agreements described herein, (i) the issuance by us of shares of common stock in connection with charitable donations or pursuant to our donation matching program as described herein, (j) the submission of a confidential registration statement in connection with the exercise of any registration rights described herein and any preparations related thereto, provided that such submission or preparations do not require or result in the public filing of a registration statement with the SEC or any other public announcement of such proposed registration by us or any third party during the company lock-up period (and no such filing, public announcement, or activity shall be voluntarily made or taken by us or any third party during the company lock-up period), and provided further that we must notify the underwriters in this offering prior to making any such submission, (k) the issuance of shares of Class F common stock and Class E common stock as described herein, (l) the issuance by us of shares of common stock in any private placement concurrent with this offering as described herein, and (m) the sale, exchange, or issuance of, or entry into an agreement to sell, exchange, or issue, our common stock or any securities convertible into or exercisable or exchangeable for our common stock (including, without limitation, options, restricted stock, restricted stock units, or warrants) in connection with any acquisition of the equity interests or assets of any person, the acquisition by us or our subsidiaries by any means of any license, right to use, business, properties, assets, products, technologies, or person, in one or a series of transactions (whether by means of merger, stock or equity purchase, asset purchase, or otherwise), including pursuant to an employee benefit plan assumed by us in connection with such transaction, or in connection with joint ventures, commercial relationships or other strategic or collaborative corporate transactions or alliances, or any announcement or filing of a registration statement related thereto.",
+  "old_zh": "该等限制不适用于：(a)在本次发行中出售的股份；(b)我们在期权或认股权证行使（包括任何净额行使）、限制性股票单位或类似股权奖励的归属及结算（包括任何净额结算）或证券的重新分类、交换或转换时发行我们的普通股，且在上述各情形下，该等期权、认股权证、奖励或证券于本招股说明书日期发行在外并已在本文中列明；(c)我们根据本文所述的雇员福利计划向我们的雇员、高级职员、董事、顾问或咨询人员授予或发行期权、股票增值权、限制性股票奖励、限制性股票单位、⟪P⟫业绩股票奖励或任何其他类型的股权奖励或安排，或者行使或结算（以现金、我们的普通股股份或其他方式）该等期权、股票增值权、奖励或安排，或我们根据本文所述的员工股票购买计划发行我们的普通股；(d)我们就根据我们的任何雇员福利计划或本文所述员工股票购买计划已授予或将授予的证券，以表格S-8或其任何后续表格向SEC提交一份或多份注册声明；(e)协助我们的股东、雇员、高级职员或董事根据《交易法》第10b5-1条规则制定或修订有关转让我们普通股股份的交易计划，前提是：(i)该计划并未规定在公司锁定期内转让我们的普通股（但根据锁定协议条款另行允许的除外）；以及(ii)如果我们须就该计划的制定或修订根据《交易法》作出公告或提交文件（如有），或我们自愿就此作出公告或提交文件，则该公告或文件应包含一项声明，大意是在该股东、雇员、高级职员或董事受其约束的任何锁定期内，不得根据该计划转让我们的普通股；(f)代表我们的雇员协助出售我们的普通股，以缴纳根据本文所述雇员福利计划在该雇员的股权奖励归属、行使或结算时应付的预扣税；(g)将我们任何类别或系列的股本交换或转换（或通过使某一类别或系列股份成为另一类别或系列股份的其他方式）为我们任何其他类别或系列的股本；(h)我们发行可转换票据，或在根据本文所述票据购买协议已发行或可发行的可转换票据或N类普通股转换时发行普通股股份；(i)我们就慈善捐赠或根据本文所述的捐赠匹配计划发行普通股股份；(j)就行使本文所述的任何注册权以保密方式递交注册声明及与之相关的任何准备工作，前提是该递交或准备工作在公司锁定期内不要求或导致我们或任何第三方向SEC公开提交注册声明或就该拟议注册作出任何其他公告（并且在公司锁定期内，我们或任何第三方不得自愿作出任何该等提交、公告或活动），并且进一步规定，我们必须在作出任何该等递交前通知本次发行的承销商；(k)按本文所述发行F类普通股及E类普通股股份；(l)我们在本文所述与本次发行同时进行的任何私募配售中发行普通股股份；以及(m)就收购任何人士的股权或资产，或我们或我们的子公司以任何方式在一项或一系列交易中（无论是通过合并、股票或股权购买、资产购买或其他方式）收购任何许可、使用权、业务、财产、资产、产品、技术或人士（包括根据我们就该交易所承接的雇员福利计划），或就合营企业、商业关系或其他战略性或合作性公司交易或联盟，出售、交换或发行我们的普通股或可转换为或可行使或交换为我们普通股的任何证券（包括但不限于期权、限制性股票、限制性股票单位或认股权证），或订立出售、交换或发行该等普通股或证券的协议，或与之相关的任何公告或注册声明的提交。",
+  "ratio": 0.983,
+  "diff": [
+   "[restricted stock units] → [RSUs]",
+   "[restricted stock units,] → [RSUs,]",
+   "[⟪P⟫] → []",
+   "[employee stock purchase plan] → [ESPP]",
+   "[employee stock purchase plan] → [ESPP]",
+   "[note purchase agreements] → [NPAs]",
+   "[restricted stock units,] → [RSUs,]",
+   "[] → [⟪P⟫]",
+   "[relationships] → [relationships,]"
+  ]
+ }
+]

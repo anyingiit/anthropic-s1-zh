@@ -1,0 +1,725 @@
+[
+ {
+  "id": 0,
+  "page": 0,
+  "src": "Filed Pursuant to Rule 424(b)(4) Registration Nos. 333-299633 and 333-300148",
+  "mode": "new"
+ },
+ {
+  "id": 1,
+  "page": 0,
+  "src": "This is an initial public offering of shares of Class A common stock of Anthropic, PBC. We are selling 956,351,354 shares of Class A common stock and the selling stockholders identified in this prospectus are selling an additional 23,648,646 shares of Class A common stock. We will not receive any proceeds from the sale of shares of our Class A common stock by any of the selling stockholders.",
+  "mode": "update",
+  "old_src": "This is an initial public offering of shares of Class A common stock of Anthropic, PBC. We are selling{{BLANK}}shares of Class A common stock and the selling stockholders identified in this prospectus are selling an additional{{BLANK}}shares of Class A common stock. We will not receive any proceeds from the sale of shares of our Class A common stock by any of the selling stockholders.",
+  "old_zh": "本次发行为Anthropic, PBC的A类普通股股份的首次公开发行。我们将出售{{BLANK}}股A类普通股，本招股说明书中列明的出售股东将额外出售{{BLANK}}股A类普通股。我们将不会从任何出售股东出售我们A类普通股股份中获得任何所得款项。",
+  "ratio": 0.945,
+  "diff": [
+   "[selling{{BLANK}}shares] → [selling 956,351,354 shares]",
+   "[additional{{BLANK}}shares] → [additional 23,648,646 shares]"
+  ]
+ },
+ {
+  "id": 2,
+  "page": 0,
+  "src": "Prior to this offering, there has been no public market for our Class A common stock. The initial public offering price per share is $83.00. We have been approved to list our Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.”",
+  "mode": "update",
+  "old_src": "Prior to this offering, there has been no public market for our Class A common stock. It is currently estimated that the initial public offering price per share will be between ${{BLANK}}and ${{BLANK}}. We have applied to list our Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.”",
+  "old_zh": "在本次发行之前，我们的A类普通股不存在公开市场。目前估计首次公开发行价格将介于每股{{BLANK}}美元至{{BLANK}}美元之间。我们已申请将我们的A类普通股在纳斯达克全球精选市场上市，股票代码为“ANT”。",
+  "ratio": 0.848,
+  "diff": [
+   "[It is currently estimated that the] → [The]",
+   "[will be between ${{BLANK}}and ${{BLANK}}.] → [is $83.00.]",
+   "[applied] → [been approved]"
+  ]
+ },
+ {
+  "id": 3,
+  "page": 0,
+  "src": "We have a novel capital and corporate governance structure. We are incorporated as a public benefit corporation under Delaware law, a structure consistent with our commitment to artificial intelligence (“AI”) safety and responsibility. As a public benefit corporation, we are required to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose identified in our amended and restated certificate of incorporation: the responsible development and maintenance of advanced AI for the long-term benefit of humanity. We created our Long-Term Benefit Trust (the “LTBT”) to help ensure that Anthropic, PBC is managed in a manner that responsibly balances its goals as a public benefit corporation. The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock does not otherwise have voting rights with respect to matters submitted to stockholders generally and has no economic rights. Immediately prior to the completion of this offering, we will also issue a single share of Class F common stock, a special class of our common stock, to a limited liability company organized by our co-founders (the “Founder LLC”). Dario Amodei, our Chief Executive Officer and a member of our board of directors, and Daniela Amodei, our President and Chairperson of our board of directors, together with our five other co-founders, will initially be the sole members of the Founder LLC. Our Class F common stock, which will be held by the Founder LLC, will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors. Our Class F common stock will not have any economic rights. Immediately prior to the completion of this offering, we will also authorize a special class of our common stock, Class E common stock, which will be issued to our employees, excluding our co-founders. Our Class E common stock will be entitled to vote only on certain limited matters and will not have any economic rights. In addition, we have authorized Class A common stock and Class N common stock. The rights of the holders of Class A common stock and Class N common stock are identical, except with respect to voting and conversion. Each share of Class A common stock is entitled to one vote and shares of Class N common stock have no voting rights, except as otherwise required by law. The holders of our Class N common stock are primarily strategic business partners, and shares of Class N common stock will generally convert to Class A common stock upon a sale or transfer to an unaffiliated third party. Our Class A common stock is not convertible. See the sections titled “Risk Factors—Risks Related to our Governance Structure,” “Our Governance Structure and Its Goals,” and “Description of Capital Stock” for more information.",
+  "mode": "update",
+  "old_src": "We have a novel capital and corporate governance structure. We are incorporated as a public benefit corporation under Delaware law, a structure consistent with our commitment to artificial intelligence (“AI”) safety and responsibility. As a public benefit corporation, we are required to balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the specific public benefit purpose identified in our amended and restated certificate of incorporation: the responsible development and maintenance of advanced AI for the long-term benefit of humanity. We created our Long-Term Benefit Trust (the “LTBT”) to help ensure that Anthropic, PBC is managed in a manner that responsibly balances its goals as a public benefit corporation. The LTBT is intended to operate as an independent body of financially disinterested trustees with expertise in AI safety, national security, public policy, and social enterprise. Through a special class of common stock, Class T common stock, the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors. Our Class T common stock does not otherwise have voting rights with respect to matters submitted to stockholders generally and has no economic rights. Immediately prior to the completion of this offering, we will also issue a single share of Class F common stock, a special class of our common stock, to a limited liability company organized by our co-founders (the “Founder LLC”). Dario Amodei, our Chief Executive Officer and a member of our board of directors, and Daniela Amodei, our President and Chairperson of our board of directors, together with our five other co-founders, will initially be the sole members of the Founder LLC. Our Class F common stock, which will be held by the Founder LLC, will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors. Our Class F common stock will not have any economic rights. Upon the completion of this offering, we will also authorize a special class of our common stock, Class E common stock, which will be issued to our employees, excluding our co-founders. Our Class E common stock will be entitled to vote only on certain limited matters and will not have any economic rights. In addition, we have authorized Class A common stock and Class N common stock. The rights of the holders of Class A common stock and Class N common stock are identical, except with respect to voting and conversion. Each share of Class A common stock is entitled to one vote per share and shares of Class N common stock have no voting rights, except as otherwise required by law. The holders of our Class N common stock are primarily strategic business partners, and shares of Class N common stock will generally convert to Class A common stock upon a sale or transfer to an unaffiliated third party. Our Class A common stock is not convertible. See the sections titled “Risk Factors—Risks Related to our Governance Structure,” “Our Governance Structure and Its Goals,” and “Description of Capital Stock” for more information.",
+  "old_zh": "我们拥有新颖的资本及公司治理结构。我们根据特拉华州法律注册成立为一家公益公司，这一结构与我们对人工智能（“AI”）安全与责任的承诺相一致。作为一家公益公司，我们须平衡股东的金钱利益、受我们行为重大影响者的最佳利益，以及我们经修订及重述的公司注册证书中确定的特定公共利益宗旨：为人类的长期利益负责任地开发和维护先进AI。我们设立了长期利益信托（“LTBT”），以帮助确保Anthropic, PBC以负责任地平衡其作为公益公司各项目标的方式进行管理。LTBT拟作为一个独立机构运作，由在AI安全、国家安全、公共政策及社会企业领域具备专业知识的无财务利害关系的受托人组成。通过一类特殊的普通股，即T类普通股，LTBT一般有权选举和罢免T类董事，T类董事合计将构成董事会法定成员的多数。除此之外，我们的T类普通股就一般提交股东表决的事项不享有表决权，且不享有任何经济权利。紧接本次发行完成前，我们还将向一家由我们的联合创始人组建的有限责任公司（“Founder LLC”）发行一股F类普通股，F类普通股为我们普通股中的一个特殊类别。我们的首席执行官兼董事会成员Dario Amodei，以及我们的总裁兼董事会主席Daniela Amodei，连同我们的其他五位联合创始人，在初始阶段将是Founder LLC的唯一成员。由Founder LLC持有的我们的F类普通股，就一般提交股东表决的事项（包括选举除T类董事以外的董事），将有权享有合计相当于我们已发行股本股份总投票权50.1%的票数。我们的F类普通股将不享有任何经济权利。本次发行完成时，我们还将授权设立我们普通股中的另一个特殊类别，即E类普通股，E类普通股将发行给我们的员工（不包括我们的联合创始人）。我们的E类普通股将仅有权就若干有限事项进行表决，且将不享有任何经济权利。此外，我们已授权设立A类普通股和N类普通股。A类普通股持有人与N类普通股持有人的权利相同，但表决权和转换权除外。除法律另有规定外，每股A类普通股享有每股一票的表决权，N类普通股股份不享有表决权。我们N类普通股的持有人主要为战略业务合作伙伴，N类普通股股份在出售或转让予非关联第三方时一般将转换为A类普通股。我们的A类普通股不可转换。更多信息参见“风险因素—与我们的治理结构相关的风险”“我们的治理结构及其目标”及“股本说明”各节。",
+  "ratio": 0.996,
+  "diff": [
+   "[Upon] → [Immediately prior to]",
+   "[per share] → []"
+  ]
+ },
+ {
+  "id": 5,
+  "page": 0,
+  "src": "See the section titled “<a1>Risk Factors</a1>” beginning on page <a1>30</a1> to read about factors you should consider before buying shares of our Class A common stock.",
+  "mode": "update",
+  "old_src": "See the section titled “<a1>Risk Factors</a1>” beginning on page <a1>26</a1> to read about factors you should consider before buying shares of our Class A common stock.",
+  "old_zh": "有关您在购买我们A类普通股股份前应考虑的因素，参见第<a1>26</a1>页开始的“<a1>风险因素</a1>”一节。",
+  "ratio": 0.987,
+  "diff": [
+   "[<a1>26</a1>] → [<a1>30</a1>]"
+  ]
+ },
+ {
+  "id": 6,
+  "page": 0,
+  "src": "Neither the Securities and Exchange Commission nor any other regulatory body has approved or disapproved of these securities or passed upon the accuracy or adequacy of this prospectus. Any representation to the contrary is a criminal offense.",
+  "mode": "update",
+  "old_src": "Neither the Securities and Exchange Commission nor any other regulatory body has approved or disapproved of these securities or <s1>passed upon the accuracy or adequacy of this prospectus. Any representation to the contrary is a criminal offense.</s1>",
+  "old_zh": "美国证券交易委员会及任何其他监管机构均未批准或否决该等证券，<s1>亦未判定本招股说明书是否准确或充分。任何与此相反的陈述均属刑事犯罪。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>passed] → [passed]",
+   "[offense.</s1>] → [offense.]"
+  ]
+ },
+ {
+  "id": 7,
+  "page": 0,
+  "src": "The underwriters will not receive any discount or commission on any shares of our Class A common stock sold pursuant to their option to purchase additional shares of Class A common stock from us. See the section titled “Underwriting” for a description of the compensation payable to the underwriters.",
+  "mode": "new",
+  "similar_old_src": "See the section titled “Underwriting” for a description of the compensation payable to the underwriters.",
+  "similar_old_zh": "有关应付承销商报酬的说明，参见“承销”一节。"
+ },
+ {
+  "id": 8,
+  "page": 0,
+  "src": "To the extent that the underwriters sell more than 980,000,000 shares of Class A common stock, the underwriters have the option to purchase up to an additional 147,000,000 shares of Class A common stock from Anthropic, PBC at the initial public offering price.",
+  "mode": "update",
+  "old_src": "To the extent that the underwriters sell more than{{BLANK}}shares of Class A common stock, the underwriters have the option to purchase up to an additional{{BLANK}}shares of Class A common stock from Anthropic, PBC at the initial public offering price less the underwriting discount.",
+  "old_zh": "如承销商出售超过{{BLANK}}股A类普通股，承销商有权选择以首次公开发行价格减去承销折扣的价格，向Anthropic, PBC额外购买最多{{BLANK}}股A类普通股。",
+  "ratio": 0.862,
+  "diff": [
+   "[than{{BLANK}}shares] → [than 980,000,000 shares]",
+   "[additional{{BLANK}}shares] → [additional 147,000,000 shares]",
+   "[price less the underwriting discount.] → [price.]"
+  ]
+ },
+ {
+  "id": 9,
+  "page": 0,
+  "src": "The underwriters expect to deliver the shares against payment in New York, New York, on or about November 20, 2026.",
+  "mode": "update",
+  "old_src": "The underwriters expect to deliver the shares against payment in New York, New York, on or about{{BLANK}}.",
+  "old_zh": "承销商预计于{{BLANK}}或前后在纽约州纽约市于付款时交付股份。",
+  "ratio": 0.887,
+  "diff": [
+   "[about{{BLANK}}.] → [about November 20, 2026.]"
+  ]
+ },
+ {
+  "id": 10,
+  "page": 0,
+  "src": "We have entered into an agreement with each of Advanced Micro Devices, Inc., Broadcom Inc., Google LLC (funding a portion of its previously committed investment obligations under the Google 2026 NPA (as defined below)), Micron Technology, Inc., Microsoft Corporation, NVIDIA Corporation, and TSMC Partners, Ltd., pursuant to which they have agreed, severally and not jointly, to purchase an aggregate of $26.0 billion of our Class N common stock in a private placement at a price per share equal to the initial public offering price. The private placement is contingent upon, and is scheduled to close immediately subsequent to, the completion of this offering as well as the satisfaction of certain conditions as further described in the section titled “Concurrent Private Placement.” The underwriters will not receive any underwriting discounts or commissions on the shares of Class N common stock sold in the concurrent private placement. The shares of Class N common stock sold in the concurrent private placement will not be registered in this offering and will not be subject to lock-up agreements with the underwriters, but will be “restricted securities” under the Securities Act of 1933, as amended (the “Securities Act”), and may be resold only pursuant to an effective registration statement or an available exemption from registration.",
+  "mode": "new"
+ },
+ {
+  "id": 11,
+  "page": 0,
+  "src": "Certain members of our board of directors and entities affiliated or associated with them have indicated an interest in purchasing shares of our Class A common stock in this offering at the initial public offering price at an aggregate purchase price of up to $305 million. Because these indications of interest are not binding agreements or commitments to purchase, the underwriters could determine to sell more, fewer, or no shares to any of these individuals or entities and these individuals or entities could determine to purchase more, fewer, or no shares in this offering. The underwriters will receive the same underwriting discounts and commissions on shares of our Class A common stock purchased by these individuals or entities as they will from other shares of our Class A common stock sold to the public in this offering. Any <s1>shares purchased by these individuals or entities will be subject to lock-up restrictions described in the section titled “Shares Eligible for Future Sale.”</s1>",
+  "mode": "new"
+ },
+ {
+  "id": 12,
+  "page": 0,
+  "src": "Prospectus dated November 18, 2026",
+  "mode": "new"
+ },
+ {
+  "id": 14,
+  "page": 0,
+  "src": "980,000,000 Shares",
+  "mode": "new"
+ },
+ {
+  "id": 47,
+  "page": 11,
+  "src": "Through and including December 13, 2026 (the 25th day after the date of this prospectus), all dealers effecting transactions in these securities, whether or not participating in this offering, may be required to deliver a prospectus. This is in addition to a dealer’s obligation to deliver a prospectus when acting as an underwriter and with respect to an unsold allotment or subscription.",
+  "mode": "update",
+  "old_src": "Through and including{{BLANK}}(the 25th day after the date of this prospectus), all dealers effecting transactions in these securities, whether or not participating in this offering, may be required to deliver a prospectus. This is in addition to a dealer’s obligation to deliver a prospectus when acting as an underwriter and with respect to an unsold allotment or subscription.",
+  "old_zh": "截至{{BLANK}}（含该日，即本招股说明书日期后第25天），所有进行该等证券交易的交易商，无论是否参与本次发行，均可能须交付招股说明书。此项义务是交易商作为承销商行事时以及就未售出的配售或认购部分交付招股说明书的义务之外的额外义务。",
+  "ratio": 0.964,
+  "diff": [
+   "[including{{BLANK}}(the] → [including December 13, 2026 (the]"
+  ]
+ },
+ {
+  "id": 70,
+  "page": 11,
+  "src": "<a1>CONCURRENT PRIVATE PLACEMENT</a1>",
+  "mode": "new"
+ },
+ {
+  "id": 79,
+  "page": 12,
+  "src": "“<s1>accelerators</s1>” refer to processors purpose-built or adapted for the large-scale computations required to pre-train, post-train, refine, and run super intelligence models. These processors are significantly more efficient and faster than general-purpose processors for these workloads.",
+  "mode": "update",
+  "old_src": "“<s1>AI accelerators</s1>” refer to processors purpose-built or adapted for the large-scale computations required to pre-train, post-train, refine, and run AI models. These processors are significantly more efficient and faster than general-purpose processors for AI workloads.",
+  "old_zh": "“<s1>AI加速器</s1>”指专为AI模型预训练、后训练、优化及运行所需的大规模计算而构建或改造的处理器。对于AI工作负载而言，这些处理器的效率和速度显著高于通用处理器。",
+  "ratio": 0.946,
+  "diff": [
+   "[“<s1>AI accelerators</s1>”] → [“<s1>accelerators</s1>”]",
+   "[AI] → [super intelligence]",
+   "[AI] → [these]"
+  ]
+ },
+ {
+  "id": 80,
+  "page": 12,
+  "src": "“<s1>agent loop</s1>” refers to the iterative cycle in which an SI agent receives a task, takes an action, such as planning a project, running code, or calling a tool, observes the result, and decides its next step, with this cycle repeating until the task is complete. The agent loop is the core execution pattern underlying agentic SI behavior.",
+  "mode": "update",
+  "old_src": "“<s1>agent loop</s1>” refers to the iterative cycle in which an AI agent receives a task, takes an action, such as planning a project, running code, or calling a tool, observes the result, and decides its next step, with this cycle repeating until the task is complete. The agent loop is the core execution pattern underlying agentic AI behavior.",
+  "old_zh": "“<s1>智能体循环</s1>”指AI智能体接收任务、采取行动（例如规划项目、运行代码或调用工具）、观察结果并决定下一步行动的迭代循环，该循环不断重复，直至任务完成。智能体循环是智能体AI行为所依托的核心执行模式。",
+  "ratio": 0.994,
+  "diff": [
+   "[AI] → [SI]",
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 81,
+  "page": 12,
+  "src": "“<s1>agentic AI</s1>” or “<s1>agentic SI</s1>” refers to systems that, with varying degrees of autonomy, can plan, determine, and sequence actions and execute them to accomplish defined objectives, including through interaction with external tools, services, datasets, and environments on behalf of a user.",
+  "mode": "update",
+  "old_src": "“<s1>agentic AI</s1>” refers to AI systems that, with varying degrees of autonomy, can plan, determine, and sequence actions and execute them to accomplish defined objectives, including through interaction with external tools, services, datasets, and environments on behalf of a user.",
+  "old_zh": "“<s1>智能体AI</s1>”指能够以不同程度的自主性规划、确定行动并为其排序，以及执行该等行动以实现既定目标（包括通过代表用户与外部工具、服务、数据集及环境进行交互的方式）的AI系统。",
+  "ratio": 0.966,
+  "diff": [
+   "[] → [or “<s1>agentic SI</s1>”]",
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 82,
+  "page": 12,
+  "src": "“<s1>API</s1>” refers to application programming interface, a standardized interface that allows external software to access a system’s capabilities programmatically. SI model providers may offer APIs that allow software developers to send inputs to a model and receive outputs, enabling integration into the software developers’ products and workflows.",
+  "mode": "update",
+  "old_src": "“<s1>API</s1>” refers to application programming interface, a standardized interface that allows external software to access a system’s capabilities programmatically. AI model providers may offer APIs that allow software developers to send inputs to an AI model and receive outputs, enabling integration into the software developers’ products and workflows.",
+  "old_zh": "“<s1>API</s1>”指应用程序编程接口，即允许外部软件以编程方式访问系统功能的标准化接口。AI模型提供商可能提供API，允许软件开发者向AI模型发送输入并接收输出，从而能够集成到软件开发者的产品和工作流中。",
+  "ratio": 0.991,
+  "diff": [
+   "[AI] → [SI]",
+   "[an AI] → [a]"
+  ]
+ },
+ {
+  "id": 83,
+  "page": 12,
+  "src": "“<s1>Applied AI</s1>” refers to a discipline and organizational function focused on embedding SI capabilities directly into production business environments to address specific customer requirements. Applied AI teams, which include forward-deployed engineers, work with enterprises to design and deploy custom solutions, specialized workflows, and domain-specific implementations tailored to a customer’s own systems and processes.",
+  "mode": "update",
+  "old_src": "“<s1>Applied AI</s1>” refers to a discipline and organizational function focused on embedding AI capabilities directly into production business environments to address specific customer requirements. Applied AI teams, which include forward-deployed engineers, work with enterprises to design and deploy custom solutions, specialized workflows, and domain-specific implementations tailored to a customer’s own systems and processes.",
+  "old_zh": "“<s1>应用AI</s1>”指一门专注于将AI能力直接嵌入生产业务环境以满足特定客户需求的学科及组织职能。应用AI团队（包括前置部署工程师）与企业合作，设计和部署根据客户自身系统和流程量身打造的定制解决方案、专业化工作流及特定领域实施方案。",
+  "ratio": 0.998,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 84,
+  "page": 12,
+  "src": "“<s1>artificial intelligence</s1>” or “<s1>AI</s1>” refers to a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments. For purposes of this prospectus, we use the terms “artificial intelligence,” “AI,” “super intelligence,” and “SI” interchangeably.",
+  "mode": "update",
+  "old_src": "“<s1>AI</s1>” refers to artificial intelligence, a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments.",
+  "old_zh": "“<s1>AI</s1>”指人工智能，即一种基于机器的系统，其从数据中学习或通过数据进行训练，并为实现明确或隐含的目标、以不同程度的自主性处理该等数据，以推断模式、生成输出（例如预测、内容、建议及决策），并作用于物理或虚拟环境。",
+  "ratio": 0.798,
+  "diff": [
+   "[] → [“<s1>artificial intelligence</s1>” or]",
+   "[artificial intelligence,] → []",
+   "[] → [For purposes of this prospectus, we use the terms “artificial intelligence,” “AI,” “super intelligence,” and “SI” interchangeably.]"
+  ]
+ },
+ {
+  "id": 85,
+  "page": 12,
+  "src": "“<s1>closing the loop</s1>” refers to a development cycle in which successive versions of an SI model assist in building the next, with the goal of compounding capability gains over time.",
+  "mode": "update",
+  "old_src": "“<s1>closing the loop</s1>” refers to a development cycle in which successive versions of an AI model assist in building the next, with the goal of compounding capability gains over time.",
+  "old_zh": "“<s1>闭环</s1>”指一种开发周期，在该周期中，AI模型的每一代版本协助构建下一代版本，目标是使能力提升随时间推移不断复合增长。",
+  "ratio": 0.994,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 86,
+  "page": 12,
+  "src": "“<s1>compute</s1>” refers to the computational processing resources used to train and run SI models, including, without limitation, specialized accelerators, memory, networking, storage, and power systems that are deployed in data centers or other physical computing environments.",
+  "mode": "update",
+  "old_src": "“<s1>compute</s1>” refers to the computational processing resources used to train and run AI models, including, without limitation, specialized AI accelerators, memory, networking, storage, and power systems that are deployed in data centers or other physical computing environments.",
+  "old_zh": "“<s1>算力</s1>”指用于训练和运行AI模型的计算处理资源，包括但不限于部署在数据中心或其他物理计算环境中的专用AI加速器、内存、网络、存储及电力系统。",
+  "ratio": 0.991,
+  "diff": [
+   "[AI] → [SI]",
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 88,
+  "page": 12,
+  "src": "“<s1>computer use</s1>” refers to an SI capability that allows a model to observe and interact with a graphical user interface, such as clicking, typing, and navigating applications, similar to how a human operator would.",
+  "mode": "update",
+  "old_src": "“<s1>computer use</s1>” refers to an AI capability that allows a model to observe and interact with a graphical user interface, such as clicking, typing, and navigating applications, similar to how a human operator would.",
+  "old_zh": "“<s1>计算机使用（computer use）</s1>”指一种AI能力，使模型能够观察图形用户界面并与之交互，例如点击、输入及在应用程序中导航，类似于人类操作员的操作方式。",
+  "ratio": 0.995,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 90,
+  "page": 12,
+  "src": "“<s1>context window</s1>” refers to the maximum amount of text, code, or other content, measured in tokens, that an SI model can process in a given request, encompassing instructions, prior conversation history, user input, and the model’s output.",
+  "mode": "update",
+  "old_src": "“<s1>context window</s1>” refers to the maximum amount of text, code, or other content, measured in tokens, that an AI model can process in a given request, encompassing instructions, prior conversation history, user input, and the model’s output.",
+  "old_zh": "“<s1>上下文窗口</s1>”指AI模型在单次请求中能够处理的文本、代码或其他内容的最大数量（以token计量），涵盖指令、先前对话历史、用户输入及模型的输出。",
+  "ratio": 0.996,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 91,
+  "page": 12,
+  "src": "“<s1>CSP</s1>” refers to a cloud service provider, a technology company that owns and operates large-scale cloud computing infrastructure and provides on-demand compute, storage, and networking. CSPs may also serve as distribution channels through which SI products and services are made available to customers. The largest ⟪P⟫ CSPs, sometimes referred to as hyperscalers, operate at global scale with significant infrastructure and market concentration.",
+  "mode": "update",
+  "old_src": "“<s1>CSP</s1>” refers to a cloud services provider, a technology company that owns and operates large-scale cloud computing infrastructure and provides on-demand compute, storage, and networking. CSPs may also serve as distribution channels through which AI products and services are made available to customers. The largest ⟪P⟫ CSPs, sometimes referred to as hyperscalers, operate at global scale with significant infrastructure and market concentration.",
+  "old_zh": "“<s1>CSP</s1>”指云服务提供商，即拥有并运营大规模云计算基础设施并按需提供算力、存储及网络服务的科技公司。CSP亦可能充当分销渠道，AI产品与服务通过该等渠道向客户提供。最大的⟪P⟫CSP（有时称为超大规模云服务商）在全球范围内运营，拥有庞大的基础设施并具有较高的市场集中度。",
+  "ratio": 0.997,
+  "diff": [
+   "[services] → [service]",
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 94,
+  "page": 13,
+  "src": "“<s1>frontier intelligence</s1>” refers to SI systems at the current leading edge of capability and safety, performing at or near the highest levels of any existing system across a broad range of tasks.",
+  "mode": "update",
+  "old_src": "“<s1>frontier AI</s1>” refers to AI systems at the current leading edge of capability and safety, performing at or near the highest levels of any existing system across a broad range of tasks.",
+  "old_zh": "“<s1>前沿AI</s1>”指在能力和安全方面处于当前领先水平、在广泛任务中表现达到或接近任何现有系统最高水平的AI系统。",
+  "ratio": 0.957,
+  "diff": [
+   "[AI</s1>”] → [intelligence</s1>”]",
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 95,
+  "page": 13,
+  "src": "“<s1>hallucinations</s1>” refer to outputs in which an SI model generates factually incorrect or fabricated information with apparent confidence.",
+  "mode": "update",
+  "old_src": "“<s1>hallucinations</s1>” refer to outputs in which an AI model generates factually incorrect or fabricated information with apparent confidence.",
+  "old_zh": "“<s1>幻觉</s1>”指AI模型以看似确信的方式生成事实错误或捏造信息的输出。",
+  "ratio": 0.993,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 96,
+  "page": 13,
+  "src": "“<s1>inference</s1>” refers to the process by which a trained SI model processes an input and generates an output. Inference occurs each time a user or agent interacts with an SI system.",
+  "mode": "update",
+  "old_src": "“<s1>inference</s1>” refers to the process by which a trained AI model processes an input and generates an output. Inference occurs each time a user or agent interacts with an AI system.",
+  "old_zh": "“<s1>推理</s1>”（inference）指经过训练的AI模型处理输入并生成输出的过程。每当用户或智能体与AI系统交互时，即会发生推理。",
+  "ratio": 0.989,
+  "diff": [
+   "[AI] → [SI]",
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 97,
+  "page": 13,
+  "src": "“<s1>interleaved thinking</s1>” refers to a capability whereby an SI model interposes discrete reasoning steps between successive tool calls within a single response, rather than confining its reasoning to a single planning phase at the outset.",
+  "mode": "update",
+  "old_src": "“<s1>interleaved thinking</s1>” refers to a capability whereby an AI model interposes discrete reasoning steps between successive tool calls within a single response, rather than confining its reasoning to a single planning phase at the outset.",
+  "old_zh": "“<s1>交错思考</s1>”指AI模型在单次回复中于连续的工具调用之间插入离散推理步骤的能力，而非将其推理局限于开始时的单一规划阶段。",
+  "ratio": 0.996,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 98,
+  "page": 13,
+  "src": "“<s1>interpretability</s1>” refers to research into how and why SI models produce specific outputs, with the goal of making model behavior more transparent and verifiable, especially in high-stakes applications.",
+  "mode": "update",
+  "old_src": "“<s1>interpretability</s1>” refers to research into how and why AI models produce specific outputs, with the goal of making model behavior more transparent and verifiable, especially in high-stakes applications.",
+  "old_zh": "“<s1>可解释性</s1>”指对AI模型如何以及为何产生特定输出的研究，目的是使模型行为更加透明和可验证，尤其是在高风险应用中。",
+  "ratio": 0.995,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 100,
+  "page": 13,
+  "src": "“<s1>LLMs</s1>” refer to large language models, or SI models trained primarily on large datasets to understand and generate natural language and computer code.",
+  "mode": "update",
+  "old_src": "“<s1>LLMs</s1>” refer to large language models, or AI models trained primarily on large datasets to understand and generate natural language and computer code.",
+  "old_zh": "“<s1>大语言模型（LLM）</s1>”指大型语言模型，即主要基于大型数据集训练、用于理解和生成自然语言及计算机代码的AI模型。",
+  "ratio": 0.993,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 102,
+  "page": 13,
+  "src": "“<s1>model weights</s1>” refer to the numerical parameters encoding a trained SI model’s behavior, which are the primary intellectual asset of a frontier intelligence developer, representing the accumulated investment in compute, data, and research.",
+  "mode": "update",
+  "old_src": "“<s1>model weights</s1>” refer to the numerical parameters encoding a trained AI model’s behavior, which are the primary intellectual asset of a frontier AI developer, representing the accumulated investment in compute, data, and research.",
+  "old_zh": "“<s1>模型权重</s1>”指编码经训练AI模型行为的数值参数，是前沿AI开发者的主要知识资产，代表在算力、数据及研究方面的累计投入。",
+  "ratio": 0.966,
+  "diff": [
+   "[AI] → [SI]",
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 103,
+  "page": 13,
+  "src": "“<s1>multi-agent orchestration</s1>” refers to an architecture in which multiple SI agents collaborate on a shared task, with one coordinating while others execute subtasks in parallel, enabling more complex, long-horizon work than a single agent can complete alone.",
+  "mode": "update",
+  "old_src": "“<s1>multi-agent orchestration</s1>” refers to an architecture in which multiple AI agents collaborate on a shared task, with one coordinating while others execute subtasks in parallel, enabling more complex, long-horizon work than a single agent can complete alone.",
+  "old_zh": "“<s1>多智能体编排</s1>”指一种由多个AI智能体协作完成共同任务的架构，其中一个智能体负责协调，其他智能体并行执行子任务，从而能够完成比单个智能体单独所能完成的更复杂的长周期任务。",
+  "ratio": 0.996,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 104,
+  "page": 13,
+  "src": "“<s1>Net Revenue Retention</s1>” reflects customer expansion, contraction, and churn as of a measurement date. We calculate Net Revenue Retention by dividing the Qualified Customers’ Current Period revenue by their Base Period revenue. A Qualified Customer is a customer with at least $1 of revenue during the Base Period, excluding subscribers to our Claude Pro, Max, and Ultra plans, whose fixed-price subscriptions do not reflect ⟪P⟫ the expansion and contraction behavior this metric is intended to capture. The Base Period is the three months ending a year prior to the measurement date. The Current Period is the three months ending as of the measurement date.",
+  "mode": "update",
+  "old_src": "“<s1>Net Revenue Retention</s1>” reflects customer expansion, contraction, and churn as of a measurement date. We calculate Net Revenue Retention by dividing the Qualified Customers’ Current Period revenue by their Base Period revenue. A Qualified Customer is a customer with at least $1 of revenue during the Base Period, excluding subscribers to our Claude Pro and Max plans, whose fixed-price subscriptions do not reflect the ⟪P⟫ expansion and contraction behavior this metric is intended to capture. The Base Period is the three months ending a year prior to the measurement date. The Current Period is the three months ending as of the measurement date.",
+  "old_zh": "“<s1>净收入留存率（Net Revenue Retention）</s1>”反映截至计量日的客户扩张、收缩及流失情况。我们以合格客户的当期收入除以其基期收入计算净收入留存率。合格客户是指在基期内收入至少为1美元的客户，但不包括我们Claude Pro和Max方案的订阅用户，因为其固定价格订阅无法反映本指标拟捕捉的⟪P⟫扩张和收缩行为。基期为截至计量日一年前之日的三个月期间。当期为截至计量日的三个月期间。",
+  "ratio": 0.991,
+  "diff": [
+   "[Pro] → [Pro, Max,]",
+   "[Max] → [Ultra]",
+   "[] → [⟪P⟫]",
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 105,
+  "page": 14,
+  "src": "“<s1>open-weight</s1>” refers to an SI model whose trained model weights are publicly released, allowing third parties to download, run, and modify the model, subject to the terms of the model’s license, without necessarily providing access to the underlying training data or code.",
+  "mode": "update",
+  "old_src": "“<s1>open-weight</s1>” refers to an AI model whose trained model weights, or the numerical parameters encoding the model’s learned behavior, are publicly released, allowing third parties to download, run, and modify the model, subject to the terms of the model’s license, without necessarily providing access to the underlying training data or code.",
+  "old_zh": "“<s1>开放权重</s1>”指其经训练的模型权重（即编码模型所学行为的数值参数）已公开发布的AI模型，允许第三方在遵守该模型许可条款的前提下下载、运行和修改该模型，但不一定提供对底层训练数据或代码的访问。",
+  "ratio": 0.886,
+  "diff": [
+   "[AI] → [SI]",
+   "[weights, or the numerical parameters encoding the model’s learned behavior,] → [weights]"
+  ]
+ },
+ {
+  "id": 107,
+  "page": 14,
+  "src": "“<s1>persistent</s1>,” in the context of SI applications, refers to denoting data, state, or context that is continuously retained beyond the boundary of a single operation, session, or interaction, remaining accessible for reuse across subsequent steps, sessions, or workflows without requiring reinitialization.",
+  "mode": "update",
+  "old_src": "“<s1>persistent</s1>,” in the context of AI applications, refers to denoting data, state, or context that is continuously retained beyond the boundary of a single operation, session, or interaction, remaining accessible for reuse across subsequent steps, sessions, or workflows without requiring reinitialization.",
+  "old_zh": "“<s1>持久化的</s1>”在AI应用语境下，用于指数据、状态或上下文在单次操作、会话或交互的边界之外持续保留，并可在后续步骤、会话或工作流中重复使用，而无需重新初始化。",
+  "ratio": 0.997,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 109,
+  "page": 14,
+  "src": "“<s1>pre-training</s1>” refers to the initial stage of training an SI model, in which the model learns general patterns and representations from large-scale datasets of text, code, and other data, typically by predicting the next token in a sequence. The output of pre-training is a base model with broad capabilities that has not yet been adapted for any specific deployment context.",
+  "mode": "update",
+  "old_src": "“<s1>pre-training</s1>” refers to the initial stage of training an AI model, in which the model learns general patterns and representations from large-scale datasets of text, code, and other data, typically by predicting the next token in a sequence. The output of pre-training is a base model with broad capabilities that has not yet been adapted for any specific deployment context.",
+  "old_zh": "“<s1>预训练</s1>”指AI模型训练的初始阶段，在该阶段中，模型通常通过预测序列中的下一个token，从文本、代码及其他数据的大规模数据集中学习一般模式和表征。预训练的产出是一个具备广泛能力但尚未针对任何特定部署场景进行调整的基础模型。",
+  "ratio": 0.997,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 111,
+  "page": 14,
+  "src": "“<s1>prompt</s1> <s1>injection</s1>” refers to an adversarial technique in which malicious instructions are embedded in content an SI model is asked to process, such as websites, documents, or tool outputs, with the aim of overriding or manipulating the model’s intended behavior, typically without the user’s knowledge.",
+  "mode": "update",
+  "old_src": "“<s1>prompt</s1> <s1>injection</s1>” refers to an adversarial technique in which malicious instructions are embedded in content an AI model is asked to process, such as websites, documents, or tool outputs, with the aim of overriding or manipulating the model’s intended behavior, typically without the user’s knowledge.",
+  "old_zh": "“<s1>提示</s1><s1>注入</s1>”（prompt injection）指一种对抗性技术，即将恶意指令嵌入AI模型被要求处理的内容（例如网站、文档或工具输出）中，目的是覆盖或操纵模型的预期行为，且通常在用户不知情的情况下进行。",
+  "ratio": 0.997,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 112,
+  "page": 14,
+  "src": "“<s1>prosumers</s1>” refer to individual users who subscribe to SI tools to perform knowledge work.",
+  "mode": "update",
+  "old_src": "“<s1>prosumers</s1>” refer to individual users who subscribe to AI tools to perform knowledge work.",
+  "old_zh": "“<s1>专业消费者</s1>”指订阅AI工具以从事知识工作的个人用户。",
+  "ratio": 0.989,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 113,
+  "page": 14,
+  "src": "“<s1>reinforcement learning</s1>” refers to a machine learning approach in which a model learns to perform a task by taking actions, receiving feedback signals called rewards, and adjusting its behavior to maximize the rewards it accrues over time. In contemporary SI development, reinforcement learning is widely used to refine model behavior after pre-training, including to improve helpfulness, accuracy, and adherence to safety guidelines.",
+  "mode": "update",
+  "old_src": "“<s1>reinforcement learning</s1>” refers to a machine learning approach in which a model learns to perform a task by taking actions, receiving feedback signals called rewards, and adjusting its behavior to maximize the rewards it accrues over time. In contemporary AI development, reinforcement learning is widely used to refine model behavior after pre-training, including to improve helpfulness, accuracy, and adherence to safety guidelines.",
+  "old_zh": "“<s1>强化学习</s1>”指一种机器学习方法，在该方法中，模型通过采取行动、接收被称为奖励的反馈信号并调整其行为以最大化其随时间累积的奖励，从而学会执行任务。在当代AI开发中，强化学习被广泛用于在预训练后优化模型行为，包括提升有用性、准确性及对安全准则的遵守程度。",
+  "ratio": 0.998,
+  "diff": [
+   "[AI] → [SI]"
+  ]
+ },
+ {
+  "id": 116,
+  "page": 14,
+  "src": "“<s1>super intelligence</s1>” or “<s1>SI</s1>” refers to a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments. For purposes of this prospectus, to avoid confusion, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably. On September 29, 2026, the President of the United States issued Executive Order 14434, which directs federal executive departments and agencies to use the terms “Super Intelligence” and “SI” in place of “Artificial Intelligence” and “AI.”",
+  "mode": "new",
+  "similar_old_src": "“<s1>AI</s1>” refers to artificial intelligence, a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments.",
+  "similar_old_zh": "“<s1>AI</s1>”指人工智能，即一种基于机器的系统，其从数据中学习或通过数据进行训练，并为实现明确或隐含的目标、以不同程度的自主性处理该等数据，以推断模式、生成输出（例如预测、内容、建议及决策），并作用于物理或虚拟环境。"
+ },
+ {
+  "id": 117,
+  "page": 14,
+  "src": "“<s1>systems integrators</s1>” refer to third-party technology and professional services firms that design, build, and deploy integrated solutions for customers by combining products and services from multiple technology vendors into unified systems tailored to customer needs.",
+  "mode": "update",
+  "old_src": "“<s1>SIs</s1>” refer to systems integrators, or third-party technology and professional services firms that design, build, and deploy integrated solutions for customers by combining products and services from multiple technology vendors into unified systems tailored to customer needs.",
+  "old_zh": "“<s1>系统集成商（SI）</s1>”指第三方技术及专业服务公司，其通过将多个技术供应商的产品和服务整合为根据客户需求量身定制的统一系统，为客户设计、构建和部署集成解决方案。",
+  "ratio": 0.956,
+  "diff": [
+   "[“<s1>SIs</s1>”] → [“<s1>systems integrators</s1>”]",
+   "[systems integrators, or] → []"
+  ]
+ },
+ {
+  "id": 118,
+  "page": 15,
+  "src": "“<s1>tokens</s1>” refer to numeric units into which an SI model converts the data it processes, including text, images, audio, and video, the number of which varies by the model and tokenizer applied. Tokens are the smallest individual units of data a language model processes and can correspond to words, subwords, characters, or bytes. A tokenizer is the component of a model that converts customer inputs into the sequence of tokens the model processes and then converts the processed tokens into the outputs provided to customers.",
+  "mode": "update",
+  "old_src": "“<s1>tokens</s1>” refer to numeric units into which an AI model converts the data it processes, including text, images, audio, and video, the number of which varies by the model and tokenizer applied. Tokens are the smallest individual units of a language model and can correspond to words, subwords, characters, or bytes. A tokenizer is the component of a model that converts customer inputs into the sequence of tokens the model processes and then converts the processed tokens into the outputs provided to customers.",
+  "old_zh": "“<s1>token（词元）</s1>”指AI模型将其处理的数据（包括文本、图像、音频及视频）转换而成的数值单位，其数量因所应用的模型和分词器而异。token是语言模型的最小单个单位，可对应于单词、子词、字符或字节。分词器是模型的组件，负责将客户输入转换为模型所处理的token序列，再将处理后的token转换为向客户提供的输出。",
+  "ratio": 0.984,
+  "diff": [
+   "[AI] → [SI]",
+   "[] → [data]",
+   "[] → [processes]"
+  ]
+ },
+ {
+  "id": 119,
+  "page": 17,
+  "src": "<s1>1</s1> For purposes of this prospectus, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably.",
+  "mode": "new",
+  "similar_old_src": "<s1>5</s1> For purposes of this measure, we include only Fortune 500 customers that are publicly traded and calculate the measure using total expenses as reported in their publicly available financial statements.",
+  "similar_old_zh": "<s1>5</s1> 就该指标而言，我们仅纳入公开上市的《财富》500强客户，并使用其公开财务报表中所报告的总支出计算该指标。"
+ },
+ {
+  "id": 121,
+  "page": 17,
+  "src": "This summary highlights selected information that is presented in greater detail elsewhere in this prospectus. This summary does not contain all of the information you should consider before investing in our Class A common stock. You should read this entire prospectus carefully, including the sections titled “Risk Factors,” “Special Note Regarding Forward-looking Statements,” “Management’s Discussion and Analysis of Financial Condition and Results of Operations,” “Business,” and “Our Governance Structure and Its Goals,” as well as our consolidated financial statements and the related notes included elsewhere in this prospectus, before making an investment decision. Unless the context otherwise requires, the terms “Anthropic,” “the company,” “we,” “us,” and “our” in this prospectus refer to Anthropic, PBC and its consolidated subsidiaries, and references to our “common stock” refer to our Class A common stock, Class N common stock, and Class F common stock (and, where the context requires, our Class T common stock and our Class E common stock).",
+  "mode": "update",
+  "old_src": "<s1>This summary highlights se</s1>lected information that is presented in greater detail elsewhere in this prospectus. This summary does not contain all of the information you should consider before investing in our Class A common stock. You should read this entire prospectus carefully, including the sections titled “Risk Factors,” “Special Note Regarding Forward-looking Statements,” “Management’s Discussion and Analysis of Financial Condition and Results of Operations,” “Business,” and “<s1>Our Governance Structure and Its Goals,” as well as our consolidated financial statements and the related notes included elsewhere in this prospectus, before making an investment decision. Unless the context otherwise requires, the terms “Anthropic,” “the company,” “we,” “us,” and “our” in this prospectus refer to Anthropic, PBC and its consolidated subsidiaries, and referen</s1>ces to our “common stock” refer to our Class A common stock, Class N common stock, and Class F common stock (and, where the context requires, our Class T common stock and our Class E common stock).",
+  "old_zh": "<s1>本概要重点介绍</s1>在本招股说明书其他部分更详细呈现的部分信息。本概要并未包含您在投资我们A类普通股前应考虑的全部信息。在作出投资决定前，您应仔细阅读本招股说明书全文，包括“风险因素”“关于前瞻性陈述的特别说明”“管理层对财务状况及经营业绩的讨论与分析”“业务”及“<s1>我们的治理结构及其目标”各节，以及载于本招股说明书其他部分的合并财务报表及相关附注。除文义另有所指外，本招股说明书中的“Anthropic”“本公司”“我们”及“我们的”均指Anthropic, PBC及其合并子公司，</s1>所提及的我们的“普通股”指我们的A类普通股、N类普通股及F类普通股（以及在文义需要时，我们的T类普通股及E类普通股）。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>This] → [This]",
+   "[se</s1>lected] → [selected]",
+   "[“<s1>Our] → [“Our]",
+   "[referen</s1>ces] → [references]"
+  ]
+ },
+ {
+  "id": 123,
+  "page": 17,
+  "src": "For the first time in history, intelligence is something humans can build. The cognitive capability to reason, analyze, synthesize, decide, and create is producible at scale and accessible on demand. We believe this abundance of super intelligence<s1>1</s1> will rapidly transform every sector of the global economy in ways greater than the impact of industrialization, electricity, semiconductors, and the internet. If this technology truly delivers on its potential—with the risks well managed—it could significantly accelerate global growth and dramatically improve quality of life for people around the world.",
+  "mode": "update",
+  "old_src": "For the first time in history, intelligence is something humans can build. The cognitive capability to reason, analyze, synthesize, decide, and create is producible at scale and accessible on demand. We believe this abundance of AI will rapidly transform every sector of the global economy in ways greater than the impact of industrialization, electricity, semiconductors, and the internet. AI that truly delivers on its potential—with the risks well managed—could significantly accelerate global growth and dramatically improve quality of life for people around the world.",
+  "old_zh": "有史以来第一次，智能成为人类可以构建之物。推理、分析、综合、决策和创造的认知能力可以规模化地生产，并可按需获取。我们相信，这种AI的充裕将迅速变革全球经济的每一个行业，其影响将超过工业化、电力、半导体和互联网。真正发挥其潜力（同时风险得到妥善管理）的AI，可能会显著加速全球增长，并大幅改善世界各地人们的生活质量。",
+  "ratio": 0.967,
+  "diff": [
+   "[AI] → [super intelligence<s1>1</s1>]",
+   "[AI that] → [If this technology]",
+   "[managed—could] → [managed—it could]"
+  ]
+ },
+ {
+  "id": 124,
+  "page": 17,
+  "src": "Anthropic was founded in 2021 by a team of researchers responsible for many of the breakthroughs that define SI. We are first and foremost a research lab—our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier intelligence and shape the standards for its safe and responsible development. Our frontier intelligence, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest enterprise adoption of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to <s1>$17.0 billion</s1> for the <s1>three months ended September 30, 2026</s1>. This rapid and growing adoption generates two self-reinforcing dynamics—an improvement loop that advances Claude and an investment loop that helps fund our continued research at the frontier.",
+  "mode": "update",
+  "old_src": "Anthropic was founded in 2021 by a team of researchers responsible for many of the breakthroughs that define AI. We are first and foremost a research lab—our mission is <s1>the responsible development and maintenance of advanced AI for the long-term benefit of humanity</s1>. This mission directs our focus—along with our talent and culture, our frontier and safety research, our approach to compute, and our enterprise strategy, it is one of the core advantages that set us apart. These advantages enable us to continuously advance frontier AI and shape the standards for its safe and responsible development. Our frontier AI, Claude, is delivered to customers through our models, platform, and applications. Claude has experienced the fastest enterprise adoption of any technology in history, as demonstrated by revenue growing from $0 at commercial launch in the first quarter of 2023 to <s1>${{BLANK}}for the three months ended September 30, 2026.</s1> This rapid and growing adoption generates two self-reinforcing dynamics—an improvement loop that advances Claude and an investment loop that helps fund our continued research in <s1>frontier</s1> AI.",
+  "old_zh": "Anthropic由一支研究团队于2021年创立，该团队缔造了定义AI的诸多突破。我们首先是一家研究实验室——我们的使命是<s1>为人类的长期利益负责任地开发和维护先进AI</s1>。这一使命指引着我们的专注——与我们的人才与文化、我们的前沿与安全研究、我们的算力策略以及我们的企业战略一道，它是使我们脱颖而出的核心优势之一。这些优势使我们能够持续推进前沿AI，并为其安全和负责任的开发塑造标准。我们的前沿AI，即Claude，通过我们的模型、平台及应用向客户提供。Claude经历了历史上所有技术中最快的企业采用，收入从2023年第一季度商业发布时的0美元增长至<s1>截至2026年9月30日止三个月的{{BLANK}}美元</s1>即为明证。这一快速且不断增长的采用产生了两种自我强化的动态——推动Claude进步的改进循环，以及帮助为我们在<s1>前沿</s1>AI领域的持续研究提供资金的投资循环。",
+  "ratio": 0.972,
+  "diff": [
+   "[AI.] → [SI.]",
+   "[<s1>the] → [the]",
+   "[humanity</s1>.] → [humanity.]",
+   "[AI] → [intelligence]",
+   "[AI,] → [intelligence,]",
+   "[<s1>${{BLANK}}for] → [<s1>$17.0 billion</s1> for]",
+   "[three] → [<s1>three]",
+   "[2026.</s1>] → [2026</s1>.]",
+   "[in <s1>frontier</s1> AI.] → [at the frontier.]"
+  ]
+ },
+ {
+  "id": 126,
+  "page": 17,
+  "src": "<s1>Mission & Focus</s1>. All of our efforts are guided by a singular focus on our mission. This focus enables us to concentrate talent, research, and compute investment on the highest-value work for humanity and to avoid conflicting priorities. Achieving our mission means the world gains the enormous benefits of frontier intelligence while mitigating the most significant risks, and we believe this requires safety and capability to advance together.",
+  "mode": "update",
+  "old_src": "<s1>Mission & Focus.</s1> All of our efforts are guided by a singular focus on our mission. This focus enables us to concentrate talent, research, and compute investment on the highest-value work for humanity and to avoid conflicting priorities. Achieving our mission means the world gains the enormous benefits of frontier AI while mitigating the most significant risks, and we believe this requires safety and capability to advance together.",
+  "old_zh": "<s1>使命与专注。</s1>我们的所有努力均以专注于使命这一唯一焦点为指引。这种专注使我们能够将人才、研究和算力投资集中于对人类最具价值的工作，并避免相互冲突的优先事项。实现我们的使命意味着世界在获得前沿AI巨大益处的同时，减轻最重大的风险，而我们相信，这需要安全与能力共同推进。",
+  "ratio": 0.984,
+  "diff": [
+   "[Focus.</s1>] → [Focus</s1>.]",
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 127,
+  "page": 17,
+  "src": "<s1>Talent & Culture.</s1> Our mission and focus enable us to attract and retain world-class talent, including researchers and engineers who want their work to shape a better future. We also have a culture that promotes a low-ego, truth-seeking environment, where frontier capability and safety are mutually reinforcing. We believe our culture has driven our talent density as we have scaled.",
+  "mode": "update",
+  "old_src": "<s1>Talent & Culture.</s1> Our mission and focus enable us to attract and retain world-class talent, including researchers and engineers who want their work to shape a better future. We also have a culture that promotes a low-ego, truth-seeking environment, where frontier AI capability and safety are mutually reinforcing. We believe our culture has driven our talent density as we have scaled.",
+  "old_zh": "<s1>人才与文化。</s1>我们的使命与专注使我们能够吸引和留住世界一流的人才，包括希望其工作能塑造更美好未来的研究人员和工程师。我们还拥有一种文化，倡导营造谦逊低调、追求真理的环境，在这种环境中，前沿AI能力与安全相辅相成。我们相信，在我们规模扩张的过程中，我们的文化造就了我们的人才密度。",
+  "ratio": 0.996,
+  "diff": [
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 128,
+  "page": 17,
+  "src": "<s1>Frontier & Safety Research.</s1> We believe that sustained, focused research at the frontier of intelligence is required to build the most capable and safest super intelligence systems. Our frontier capabilities and safety research are deeply integrated and directly shape model design, training, and deployment, helping us produce systems that are more reliable, steerable, and well suited for real-world deployment, particularly in demanding enterprise environments. We translate our research leadership into innovation velocity and have consistently released better models, platform capabilities, and applications. Each version of a Claude model assists in building the next, helping to compress development timelines and produce compounding improvements in the ⟪P⟫ speed at which we innovate. We refer to this recursive dynamic as “closing the loop,” and we believe it is one of the most significant structural advantages in frontier intelligence.",
+  "mode": "update",
+  "old_src": "<s1>Frontier & Safety Research.</s1> We believe that sustained, focused research at the frontier of intelligence is required to build the most capable and safest AI systems. Our frontier capabilities and safety research are deeply integrated and directly shape model design, training, and deployment, helping us produce systems that are more reliable, steerable, and well-suited for real-world deployment, particularly in demanding enterprise environments. We translate our research leadership into innovation velocity, and have consistently released better models, platform capabilities, and applications. Each version of a Claude model assists in building the next, helping to compress development timelines and produce compounding improvements in the speed at which we innovate. We refer to this recursive dynamic as “closing the loop,” and we believe it is one of the most significant structural advantages in frontier AI.",
+  "old_zh": "<s1>前沿与安全研究。</s1>我们相信，要构建能力最强、最安全的AI系统，必须在智能的前沿开展持续而专注的研究。我们的前沿能力研究与安全研究深度融合，直接影响模型的设计、训练和部署，帮助我们打造更可靠、更可控、更适合现实世界部署的系统，尤其是在要求严苛的企业环境中。我们将研究领先优势转化为创新速度，持续推出更优秀的模型、平台能力和应用。每一版Claude模型都协助构建下一版，有助于缩短开发周期，并使我们的创新速度获得复利式提升。我们将这一递归动态称为“闭环”，并认为这是前沿AI领域最重要的结构性优势之一。",
+  "ratio": 0.98,
+  "diff": [
+   "[AI] → [super intelligence]",
+   "[well-suited] → [well suited]",
+   "[velocity,] → [velocity]",
+   "[] → [⟪P⟫]",
+   "[AI.] → [intelligence.]"
+  ]
+ },
+ {
+  "id": 129,
+  "page": 18,
+  "src": "<s1>Our Approach to Compute</s1>. We manage compute as a single, fungible pool from multiple strategic partners, and we dynamically direct available compute between workloads based on where the marginal unit is expected to be most productive at any given time. We believe that this approach to compute enables us to deliver superior models, serve more customers, and achieve greater productivity from our compute investment. This compute efficiency creates the foundation for us to advance frontier capabilities through research and model development, meet growing demand from customers, and provide for internal usage of Claude. We have achieved this through our research breakthroughs and our multi-chip compute architecture across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs, enabling us to orchestrate workloads to optimize for price and performance. To support our research, model development, customer demand, and internal usage of Claude, we continue to invest at scale. As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of approximately <s2>$900.9 billion</s2>, substantially all of which is related to compute and infrastructure. These commitments include approximately <s2>$451.6 billion</s2> expected to be incurred before December 31, 2030, and substantially all of the remainder is expected to be incurred between 2031 and 2045. Approximately <s2>$70.7 billion</s2> of these commitments are due in the 12 months following September 30, 2026. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations” for more information.",
+  "mode": "update",
+  "old_src": "<s1>Our Approach to Compute</s1>. We manage compute as a single, fungible pool from multiple strategic partners, and we dynamically direct available compute between workloads based on where the marginal unit is expected to be most productive at any given time. We believe that this approach to compute enables us to deliver superior models, serve more customers, and achieve greater productivity from our compute investment. This compute efficiency creates the foundation for us to advance the frontier of AI capabilities through research and model development, meet growing demand from customers, and provide for internal usage of Claude. <s2>We have achieved this through our research breakthroughs and our multi-chip compute architecture across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs, enabling us to orchestrate workloads to optimize for price and performance</s2>. To support our research, model development, customer demand, and internal usage of Claude, we continue to invest at scale. As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of more than $<s2>{{BLANK}}</s2>, substantially all of which is related to compute and infrastructure. These commitments include approximately $<s2>{{BLANK}}</s2> expected to be incurred before December 31, 2030, and substantially all of the remainder is expected to be incurred between 2031 and 2045. Approximately $<s2>{{BLANK}}</s2> of these commitments are due in the next 12 months. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations” for more information.",
+  "old_zh": "<s1>我们的算力策略</s1>。我们将来自多个战略合作伙伴的算力作为单一的可互换资源池进行管理，并根据在任一特定时点边际单位算力预计在何处最具生产率，在各工作负载之间动态调配可用算力。我们相信，这一算力策略使我们能够交付更出色的模型、服务更多客户，并从算力投资中获得更高的生产率。这种算力效率为我们奠定了基础，使我们能够通过研究和模型开发推进AI能力的前沿、满足客户日益增长的需求，并支持Claude的内部使用。<s2>我们通过研究突破以及横跨AWS Trainium、Google TPU、NVIDIA GPU和AMD GPU的多芯片算力架构实现了这一点，使我们能够编排工作负载以优化价格与性能</s2>。为支持我们的研究、模型开发、客户需求及Claude的内部使用，我们持续进行规模化投资。截至2026年9月30日及其后，我们已订立采购承诺和租赁协议（包括短期承诺以及尚未开始的租赁），承诺支出总额超过<s2>{{BLANK}}</s2>美元，其中几乎全部与算力及基础设施相关。这些承诺中约<s2>{{BLANK}}</s2>美元预计将在2030年12月31日之前发生，剩余部分几乎全部预计将在2031年至2045年间发生。这些承诺中约<s2>{{BLANK}}</s2>美元将在未来12个月内到期。更多信息，参见“管理层对财务状况及经营业绩的讨论与分析—流动性及资本资源—合同义务”一节。",
+  "ratio": 0.963,
+  "diff": [
+   "[the] → []",
+   "[of AI] → []",
+   "[<s2>We] → [We]",
+   "[performance</s2>.] → [performance.]",
+   "[more than $<s2>{{BLANK}}</s2>,] → [approximately <s2>$900.9 billion</s2>,]",
+   "[$<s2>{{BLANK}}</s2>] → [<s2>$451.6 billion</s2>]",
+   "[$<s2>{{BLANK}}</s2>] → [<s2>$70.7 billion</s2>]",
+   "[next] → []",
+   "[months.] → [months following September 30, 2026.]"
+  ]
+ },
+ {
+  "id": 130,
+  "page": 18,
+  "src": "<s1>Enterprise Strategy.</s1> Our enterprise strategy is built on the belief that frontier intelligence is most valuable in real-world settings, as deployment across enterprises is where economic impact is greatest and where the improvement loop from customer feedback is richest. Accordingly, we have organized our research priorities, our product roadmap, and our go-to-market and Applied AI teams around enterprise use cases, which range from routine knowledge work to the most complex problems. The customer feedback we gather directs our research focus and makes Claude more capable over time. This broadens where Claude can be deployed and further expands enterprise adoption, which helps ensure that the benefits of our technology reach people and organizations at scale.",
+  "mode": "update",
+  "old_src": "<s1>Enterprise Strategy.</s1> Our enterprise strategy is built on the belief that frontier AI is most valuable in real-world settings, as deployment across enterprises is where economic impact is greatest and where the improvement loops from customer feedback are richest. Accordingly, we have organized our research priorities, our product roadmap, and our go-to-market and Applied AI teams around enterprise use cases, which range from routine knowledge work to the most complex problems. The customer feedback we gather directs our research focus and makes Claude more <s2>capable</s2> over time. This broadens where Claude can be deployed and further expands enterprise adoption, which helps ensure that the benefits of our AI reach people and organizations at scale.",
+  "old_zh": "<s1>企业战略。</s1>我们的企业战略建立在这样一种信念之上：前沿AI在现实世界场景中最具价值，因为在企业中的部署是经济影响最大、来自客户反馈的改进循环最丰富的地方。因此，我们围绕企业用例（从日常知识工作到最复杂的问题）来组织我们的研究重点、产品路线图以及市场推广（go-to-market）团队和应用AI团队。我们收集的客户反馈指引我们的研究方向，并使Claude随着时间推移<s2>能力</s2>日益增强。这拓宽了Claude可部署的领域，并进一步扩大企业采用，从而有助于确保我们AI的益处能够规模化地惠及个人和组织。",
+  "ratio": 0.979,
+  "diff": [
+   "[AI] → [intelligence]",
+   "[loops] → [loop]",
+   "[are] → [is]",
+   "[<s2>capable</s2>] → [capable]",
+   "[AI] → [technology]"
+  ]
+ },
+ {
+  "id": 131,
+  "page": 18,
+  "src": "The Transformation of Intelligence",
+  "mode": "new"
+ },
+ {
+  "id": 132,
+  "page": 18,
+  "src": "We believe that Powerful AI, a highly capable and impactful form of frontier intelligence characterized by the following key attributes, will become widely available within a few years:",
+  "mode": "update",
+  "old_src": "We believe that Powerful AI, a highly capable and impactful form of frontier AI characterized by the following key attributes, will become widely available within a few years:",
+  "old_zh": "我们相信，强大AI——一种能力极强、影响深远的前沿AI形态，具有以下关键特征——将在数年内得到广泛普及：",
+  "ratio": 0.961,
+  "diff": [
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 136,
+  "page": 18,
+  "src": "the ability to coordinate across multiple instances and collaborate with both humans and other systems; and",
+  "mode": "update",
+  "old_src": "the ability to coordinate across multiple instances and collaborate with both humans and other AI systems; and",
+  "old_zh": "能够在多个实例之间进行协调，并与人类及其他AI系统协作；以及",
+  "ratio": 0.986,
+  "diff": [
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 137,
+  "page": 18,
+  "src": "the ability to interface with the physical world by controlling laboratory equipment, robotic systems, and other machines through digital connections.",
+  "mode": "update",
+  "old_src": "the ability to interface with the physical world by digitally controlling laboratory equipment, robotic systems, and other machines through digital connections.",
+  "old_zh": "能够通过数字连接以数字方式控制实验室设备、机器人系统及其他机器，从而与物理世界交互。",
+  "ratio": 0.968,
+  "diff": [
+   "[digitally] → []"
+  ]
+ },
+ {
+  "id": 139,
+  "page": 19,
+  "src": "<s1>2</s1> See the section titled “Industry, Market, and Other Data” for a description of how we calculate annual economic value attributable to knowledge workers globally.",
+  "mode": "update",
+  "old_src": "<s1>1</s1> See the section titled “Industry, Market, and Other Data” for a description of how we calculate annual economic value attributable to knowledge workers globally.",
+  "old_zh": "<s1>1</s1> 有关我们如何计算全球知识工作者所创造年度经济价值的说明，参见“行业、市场及其他数据”一节。",
+  "ratio": 0.994,
+  "diff": [
+   "[<s1>1</s1>] → [<s1>2</s1>]"
+  ]
+ },
+ {
+  "id": 140,
+  "page": 19,
+  "src": "<s1>3</s1> IDC, The Economic Impact of AI: 2026 Edition, doc # US54452226, April 2026. Reflects cumulative economic impact as the sum of the annual impact estimated for each year from 2025 through 2031. Includes the annual value created across AI solutions and services, investments in the AI infrastructure supply chain, and enhancements in enterprise productivity and efficiency unlocked by AI.",
+  "mode": "update",
+  "old_src": "<s1>7</s1> IDC, The Economic Impact of AI: 2026 Edition, doc # US54452226, April 2026. Reflects the annual value created across AI solutions and services, investments in the AI infrastructure supply chain, and enhancements in enterprise productivity and efficiency unlocked by AI.",
+  "old_zh": "<s1>7</s1> IDC，The Economic Impact of AI: 2026 Edition，文件编号US54452226，2026年4月。反映AI解决方案和服务、AI基础设施供应链投资以及由AI释放的企业生产率和效率提升所创造的年度价值。",
+  "ratio": 0.821,
+  "diff": [
+   "[<s1>7</s1>] → [<s1>3</s1>]",
+   "[] → [cumulative economic impact as the sum of the annual impact estimated for each year from 2025 through 2031. Includes]"
+  ]
+ },
+ {
+  "id": 141,
+  "page": 19,
+  "src": "<s1>4</s1> IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+  "mode": "update",
+  "old_src": "<s1>9</s1> IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+  "old_zh": "<s1>9</s1> IQVIA Institute for Human Data Science，Global Medicine Use Trends 2026，2026年2月。",
+  "ratio": 0.989,
+  "diff": [
+   "[<s1>9</s1>] → [<s1>4</s1>]"
+  ]
+ }
+]

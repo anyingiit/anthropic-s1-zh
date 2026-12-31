@@ -1,0 +1,568 @@
+[
+ {
+  "id": 1728,
+  "page": 212,
+  "src": "Diffusion also accelerates as we deliver value to our customers by unlocking new capabilities and by delivering existing capabilities at a lower cost per task. Customers’ cost per task can decrease for two reasons: newer, more capable model versions can complete tasks more efficiently, and we may reduce the prices we charge for our models. For example, with the release of Fable 5.1 in September 2026, we reduced the cost of typical workloads by approximately 25% compared to Fable 5, with savings of up to 45% for complex coding and highly agentic tasks. Similarly, with the release of Opus 5.5 that same month, we reduced customers’ cost per task by approximately 40% compared to Opus 5. In each case, the reduction was a combination of a lower price and improved efficiency, the contributions of which depend on the task. Because of our compute efficiency, we have been able to make these improvements while preserving our margins.",
+  "mode": "update",
+  "old_src": "Diffusion also accelerates as we deliver value to our customers by unlocking new capabilities and by delivering existing capabilities at a lower cost per task. Customers’ cost per task can decrease for two reasons: newer, more capable model versions can complete tasks more efficiently, and we may reduce the prices we charge for our models. For example, with the release of Claude Fable 5.1 in September 2026, we reduced the cost of typical workloads by approximately 25% compared to Fable 5, with savings of up to 45% for complex coding and highly agentic tasks. Similarly, with the release of Opus 5.5 that same month, we reduced customers’ cost per task by approximately 40% compared to Opus 5. In each case, the reduction was a combination of a lower price and improved efficiency, the contributions of which depend on the task. Because of our compute efficiency, we have been able to make these improvements while preserving our margins.",
+  "old_zh": "当我们通过开启新能力以及以更低的单任务成本提供现有能力来为客户创造价值时，普及也会随之加速。客户的单任务成本可能因两个原因而下降：能力更强的较新模型版本能够更高效地完成任务，以及我们可能降低模型的收费价格。例如，随着2026年9月Claude Fable 5.1的发布，与Fable 5相比，我们将典型工作负载的成本降低了约25%，对于复杂编程和高度智能体化的任务，节省幅度最高可达45%。同样，随着同月Opus 5.5的发布，与Opus 5相比，我们将客户的单任务成本降低了约40%。在上述每种情况下，成本降低均是价格下调与效率提升共同作用的结果，二者各自的贡献取决于具体任务。得益于我们的算力效率，我们得以在实现这些改进的同时保持利润率。",
+  "ratio": 0.996,
+  "diff": [
+   "[Claude] → []"
+  ]
+ },
+ {
+  "id": 1729,
+  "page": 212,
+  "src": "In the past, when we have launched new model versions that deliver a significant increase in capability and a lower cost per task, we have generally seen customers expand their use of our intelligence service. For example, we launched Opus 4.5 in November 2025 with greater capabilities and a lower price and cost per task than its predecessor, Opus 4.1. Following that launch, our total quarter-over-quarter revenue growth accelerated from 48% for the three months ended December 31, 2025 to 132% for the three months ended March 31, 2026. This growth reflected the combined effect of several factors. These included lower prices and improved capability that unlocked new use cases, the emergence of new products, and expanded customer adoption. More recently, in September 2026, we launched Opus 5.5, which delivered a significant increase in capability and a lower cost per task compared to previously available models, and many customers have since migrated to it from older models.",
+  "mode": "update",
+  "old_src": "<s1>In the past, when we have launched new model versions that deliver a significant increase in capability and a lower cost per task, we have generally seen customers expand their use of our intelligence service. For example, we launched Opus 4.5 in November 2025 with greater capabilities and a lower price and cost per task than its</s1> predecessor Opus 4.1. Following that launch, our total quarter-over-quarter revenue growth accelerated from 48% for the three months ended December 31, 2025 to 132% for the three months ended March 31, 2026. This growth reflected the combined effect of several factors. These included lower prices and improved capability that unlocked new use cases, the emergence of new products, and expanded customer adoption. More recently, in September 2026, we launched Opus 5.5, which delivered a significant increase in capability and a lower cost per task compared to previously available models, and many customers have since migrated to it from older models.",
+  "old_zh": "<s1>过去，当我们推出能力显著提升且单任务成本更低的新模型版本时，我们通常会看到客户扩大对我们智能服务的使用。例如，我们于2025年11月推出了Opus 4.5，与其</s1>前代Opus 4.1相比，其能力更强、价格及单任务成本更低。该版本推出后，我们的总收入环比增长率从截至2025年12月31日止三个月的48%加速至截至2026年3月31日止三个月的132%。这一增长反映了多项因素的综合作用，包括开启新用例的更低价格和更强能力、新产品的涌现以及客户采用的扩大。最近，我们于2026年9月推出了Opus 5.5，与此前可用的模型相比，其能力显著提升且单任务成本更低，此后许多客户已从较早的模型迁移至该模型。",
+  "ratio": 0.999,
+  "diff": [
+   "[<s1>In] → [In]",
+   "[its</s1> predecessor] → [its predecessor,]"
+  ]
+ },
+ {
+  "id": 1733,
+  "page": 212,
+  "src": "<s1>High Talent Density.</s1> As of September 30, 2026, with approximately 5,300 employees, our TTM revenue per employee was over $6.6 million—a reflection of what we believe is the deepest concentration of AI research ⟪P⟫ talent in the world. We cultivate a low-ego, high-impact, and mission-aligned culture that minimizes friction, which we believe results in an organization that produces output disproportionate to its headcount.",
+  "mode": "update",
+  "old_src": "<s1>High Talent Density.</s1> As of September 30, 2026, with approximately 5,300 <s2>employees, our TTM revenue per employee was over $6.6 million</s2>—a reflection of what we believe is the deepest concentration of AI research talent in the world. We cultivate a low-ego, high-impact, and mission-aligned culture that minimizes friction, which we believe results in an organization that produces output disproportionate to its headcount.",
+  "old_zh": "<s1>高人才密度。</s1>截至2026年9月30日，我们拥有约5,300名<s2>员工，过去十二个月人均收入超过660万美元</s2>——我们相信，这反映出我们汇聚了全球最密集的AI研究人才。我们培育一种低自我、高影响力且与使命一致的文化，最大限度地减少摩擦，我们相信这使我们的组织能够产出与其员工人数不成比例的成果。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s2>employees,] → [employees,]",
+   "[million</s2>—a] → [million—a]",
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 1735,
+  "page": 213,
+  "src": "<s1>Internal Usage of Claude</s1>. Our operating efficiency reflects the structural advantages of an organization that is one of the most intensive users of its own technology. <s2>For example, over 90% of the contributions to our codebase in</s2> September 2026 <s2>were written by Claude. Additionally, the average daily volume of code contributed to our codebase per engineer in the</s2> three <s2>months ended</s2> September 30, 2026 <s2>was over 45 times the average daily volume in the year ended December 31, 2024.</s2> Claude is embedded in workflows across all teams, providing a substantial increase in the overall productivity of our organization, with each new model version accelerating this effect.",
+  "mode": "update",
+  "old_src": "<s1>Internal Usage of Claude</s1>. Our operating efficiency reflects the structural advantages of an organization that is one of the most intensive users of its own technology. <s2>For example, over 90% of the contributions to our codebase in September 2026 were written by Claude. Additionally, the average daily volume of code contributed to our codebase per engineer in the three months ended September 30, 2026 was over 45 times the average daily volume in the year ended December 31, 2024.</s2> Claude is embedded in workflows across all teams, providing a substantial increase in the overall productivity of our organization, with each new model version accelerating this effect.",
+  "old_zh": "<s1>Claude的内部使用</s1>。我们的运营效率体现了一个作为自身技术最密集使用者之一的组织所具备的结构性优势。<s2>例如，2026年9月我们代码库中超过90%的贡献由Claude编写。此外，截至2026年9月30日止三个月，每名工程师向我们代码库贡献的日均代码量是截至2024年12月31日止年度日均量的45倍以上。</s2>Claude已嵌入所有团队的工作流中，大幅提升了我们组织的整体生产率，而每一个新模型版本都在加速这一效应。",
+  "ratio": 1.0,
+  "diff": [
+   "[in] → [in</s2>]",
+   "[were] → [<s2>were]",
+   "[the] → [the</s2>]",
+   "[months ended] → [<s2>months ended</s2>]",
+   "[was] → [<s2>was]"
+  ]
+ },
+ {
+  "id": 1737,
+  "page": 213,
+  "src": "Building at the frontier requires large-scale investments, and our financial model demonstrates that we can make those investments while generating increasingly attractive returns. This is evidenced when comparing the three months ended September 30, 2026 to the three months ended September 30, 2025:",
+  "mode": "update",
+  "old_src": "Building frontier AI requires large-scale investments, and our financial model demonstrates that we can make those investments while generating increasingly attractive returns. <s1>This is evidenced when comparing the three months ended June 30, 2026 to the three months ended June 30, 2025:</s1>",
+  "old_zh": "构建前沿AI需要大规模投资，而我们的财务模型表明，我们能够在进行这些投资的同时产生日益可观的回报。<s1>将截至2026年6月30日止三个月与截至2025年6月30日止三个月进行比较即可证明这一点：</s1>",
+  "ratio": 0.946,
+  "diff": [
+   "[] → [at the]",
+   "[AI] → []",
+   "[<s1>This] → [This]",
+   "[June] → [September]",
+   "[June] → [September]",
+   "[2025:</s1>] → [2025:]"
+  ]
+ },
+ {
+  "id": 1738,
+  "page": 213,
+  "src": "Revenue increased 1,127%;",
+  "mode": "new"
+ },
+ {
+  "id": 1739,
+  "page": 213,
+  "src": "Compute and infrastructure expense increased 382%;",
+  "mode": "update",
+  "old_src": "Compute and infrastructure expense increased 300%;",
+  "old_zh": "算力及基础设施费用增长300%；",
+  "ratio": 0.96,
+  "diff": [
+   "[300%;] → [382%;]"
+  ]
+ },
+ {
+  "id": 1740,
+  "page": 213,
+  "src": "Other operating expenses, excluding the Bartz settlement, increased 729%;",
+  "mode": "new"
+ },
+ {
+  "id": 1741,
+  "page": 213,
+  "src": "Operating margin improved from (224)% to (3)%; and",
+  "mode": "new"
+ },
+ {
+  "id": 1742,
+  "page": 213,
+  "src": "Adjusted Operating Margin improved from (93)% to 15%.",
+  "mode": "update",
+  "old_src": "Adjusted Operating Margin increased from (129)% to 19%.",
+  "old_zh": "经调整经营利润率从(129)%提升至19%。",
+  "ratio": 0.87,
+  "diff": [
+   "[increased] → [improved]",
+   "[(129)%] → [(93)%]",
+   "[19%.] → [15%.]"
+  ]
+ },
+ {
+  "id": 1743,
+  "page": 213,
+  "src": "This combination of unprecedented revenue growth, compute efficiency, and operating efficiency driving this model gives us the confidence to keep investing at scale, in both the near term and the long term.",
+  "mode": "update",
+  "old_src": "This combination of unprecedented revenue growth, compute efficiency, and operating efficiency driving this model gives us the confidence to keep investing at scale, both near-term and long-term.",
+  "old_zh": "前所未有的收入增长、算力效率和运营效率共同驱动这一模型，这种组合使我们有信心在近期和长期内持续进行规模化投资。",
+  "ratio": 0.963,
+  "diff": [
+   "[] → [in]",
+   "[near-term] → [the near term]",
+   "[long-term.] → [the long term.]"
+  ]
+ },
+ {
+  "id": 1744,
+  "page": 213,
+  "src": "To support our research, model development, customer demand, and internal usage of Claude, we continue to invest at scale. As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of approximately <s1>$900.9 billion</s1>. These commitments include approximately <s1>$451.6 billion</s1> expected to be incurred before December 31, 2030, and substantially all of the remainder is expected to be incurred between 2031 and 2045. Approximately <s1>$70.7 billion</s1> of these commitments are due in the 12 months following September 30, 2026. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations” for more information.",
+  "mode": "update",
+  "old_src": "To support our research, model development, customer demand, and internal usage of Claude, we continue to invest at scale. As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of more than ${{BLANK}}. These commitments include approximately ${{BLANK}}expected to be incurred before December 31, 2030, and substantially all of the remainder is expected to be incurred between 2031 and 2045. Approximately ${{BLANK}}of these commitments are due in the next 12 months. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations” for more information.",
+  "old_zh": "为支持我们的研究、模型开发、客户需求及Claude的内部使用，我们持续进行规模化投资。截至2026年9月30日及其后，我们已订立采购承诺和租赁协议（包括短期承诺以及尚未开始的租赁），承诺支出总额超过{{BLANK}}美元。这些承诺中约{{BLANK}}美元预计将在2030年12月31日之前发生，剩余部分几乎全部预计将在2031年至2045年间发生。这些承诺中约{{BLANK}}美元将在未来12个月内到期。更多信息，参见“管理层对财务状况及经营业绩的讨论与分析—流动性及资本资源—合同义务”一节。",
+  "ratio": 0.928,
+  "diff": [
+   "[more than ${{BLANK}}.] → [approximately <s1>$900.9 billion</s1>.]",
+   "[${{BLANK}}expected] → [<s1>$451.6 billion</s1> expected]",
+   "[${{BLANK}}of] → [<s1>$70.7 billion</s1> of]",
+   "[next] → []",
+   "[months.] → [months following September 30, 2026.]"
+  ]
+ },
+ {
+  "id": 1746,
+  "page": 213,
+  "src": "Our growth strategy reflects our conviction that sustained leadership at the frontier requires continuous investment in our people and culture, compute and infrastructure, Claude’s intelligence, capability, and safety, the breadth of Claude’s availability, customer adoption and expansion, entry into new markets, and strategic transactions and partnerships that accelerate our mission.",
+  "mode": "update",
+  "old_src": "Our growth strategy reflects our conviction that sustained leadership in frontier AI requires continuous investment in our people and culture, compute and infrastructure, Claude’s intelligence, capability, and safety, the breadth of Claude’s availability, customer adoption and expansion, entering new markets, and strategic transactions and partnerships that accelerate our mission.",
+  "old_zh": "我们的增长战略体现了我们的信念：在前沿AI领域保持持续领先，需要在以下方面持续投资：我们的人员和文化，算力及基础设施，Claude的智能、能力与安全，Claude可用性的广度，客户采用和扩展，进入新市场，以及加速实现我们使命的战略交易与合作伙伴关系。",
+  "ratio": 0.978,
+  "diff": [
+   "[in] → [at the]",
+   "[AI] → []",
+   "[entering] → [entry into]"
+  ]
+ },
+ {
+  "id": 1747,
+  "page": 213,
+  "src": "<s1>Invest in our Talent and Culture</s1><s2>.</s2> Talent is one of our most important advantages, and maintaining our talent density requires retaining exceptional people and recruiting world-class talent,",
+  "mode": "new",
+  "similar_old_src": "<s1>Invest in our Talent and Culture</s1><s2>.</s2> Talent is one of our most important advantages, and maintaining our talent density requires retaining exceptional people and recruiting world-class talent, including researchers and engineers, who share our mission. At the same time, we leverage Claude itself to grow our business without growing headcount linearly, resulting in extraordinary contributions per employee. We intend to continue investing in our low-ego, high-impact, and mission-aligned culture that has driven our talent density as we have scaled.",
+  "similar_old_zh": "<s1>投资于我们的人才与文化</s1><s2>。</s2>人才是我们最重要的优势之一，而保持我们的人才密度需要留住杰出人才，并招募认同我们使命的世界级人才，包括研究人员和工程师。同时，我们利用Claude本身来发展业务，而无需线性增加员工人数，从而实现了非凡的人均贡献。我们计划继续投资于我们低自我、高影响力且与使命一致的文化，这一文化在我们规模扩张的过程中推动了我们的人才密度。"
+ },
+ {
+  "id": 1748,
+  "page": 214,
+  "src": "<s1>17</s1> IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+  "mode": "update",
+  "old_src": "<s1>12</s1> IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+  "old_zh": "<s1>12</s1> IQVIA Institute for Human Data Science，《Global Medicine Use Trends 2026》，2026年2月。",
+  "ratio": 0.989,
+  "diff": [
+   "[<s1>12</s1>] → [<s1>17</s1>]"
+  ]
+ },
+ {
+  "id": 1749,
+  "page": 214,
+  "src": "including researchers and engineers, who share our mission. At the same time, we leverage Claude itself to grow our business without growing headcount linearly, resulting in extraordinary contributions per employee. We intend to continue investing in our low-ego, high-impact, and mission-aligned culture that has driven our talent density as we have scaled.",
+  "mode": "update",
+  "old_src": "<s1>Invest in our Talent and Culture</s1><s2>.</s2> Talent is one of our most important advantages, and maintaining our talent density requires retaining exceptional people and recruiting world-class talent, including researchers and engineers, who share our mission. At the same time, we leverage Claude itself to grow our business without growing headcount linearly, resulting in extraordinary contributions per employee. We intend to continue investing in our low-ego, high-impact, and mission-aligned culture that has driven our talent density as we have scaled.",
+  "old_zh": "<s1>投资于我们的人才与文化</s1><s2>。</s2>人才是我们最重要的优势之一，而保持我们的人才密度需要留住杰出人才，并招募认同我们使命的世界级人才，包括研究人员和工程师。同时，我们利用Claude本身来发展业务，而无需线性增加员工人数，从而实现了非凡的人均贡献。我们计划继续投资于我们低自我、高影响力且与使命一致的文化，这一文化在我们规模扩张的过程中推动了我们的人才密度。",
+  "ratio": 0.79,
+  "diff": [
+   "[<s1>Invest in our Talent and Culture</s1><s2>.</s2> Talent is one of our most important advantages, and maintaining our talent density requires retaining exceptional people and recruiting world-class talent,] → []"
+  ]
+ },
+ {
+  "id": 1751,
+  "page": 214,
+  "src": "<s1>Advance Claude’s Intelligence, Capability, and Safety</s1><s2>.</s2> Maintaining our leadership at the frontier requires sustained investment in the research breakthroughs that drive each successive generation of Claude models. We plan to continue advancing Claude’s core intelligence and safety in tandem, expanding the frontier of what our models can reliably do—from extending the complexity and duration of autonomous work, to pioneering new ways our technology can be applied across professional domains, such as software development, financial services, insurance, healthcare, life sciences, law, education, retail and commerce, telecommunications, professional services, technology, and cybersecurity. As Claude’s capabilities advance, we believe it will address entirely new categories of use, resulting in deeper adoption and greater demand for our platform.",
+  "mode": "update",
+  "old_src": "<s1>Advance Claude’s Intelligence, Capability, and Safety</s1><s2>.</s2> Maintaining our leadership in frontier AI requires sustained investment in the research breakthroughs that drive each successive generation of Claude models. We plan to continue advancing Claude’s core intelligence and safety in tandem, expanding the frontier of what AI systems can reliably do—from extending the complexity and duration of autonomous work, to pioneering new ways AI can be applied across professional domains, such as software development, financial services, insurance, healthcare, life sciences, legal, education, retail and commerce, telecommunications, professional services, technology, and cybersecurity. As Claude’s capabilities advance, we believe it will address entirely new categories of use, resulting in deeper adoption and greater demand for our platform.",
+  "old_zh": "<s1>推进Claude的智能、能力与安全</s1><s2>。</s2>保持我们在前沿AI领域的领先地位，需要对推动每一代Claude模型的研究突破进行持续投资。我们计划继续同步推进Claude的核心智能与安全，拓展AI系统能够可靠完成之事的前沿——从扩展自主工作的复杂性和持续时间，到开创AI在各专业领域的全新应用方式，例如软件开发、金融服务、保险、医疗健康、生命科学、法律、教育、零售和商业、电信、专业服务、科技以及网络安全。我们相信，随着Claude能力的进步，其将满足全新类别的使用需求，从而带来更深入的采用和对我们平台更大的需求。",
+  "ratio": 0.973,
+  "diff": [
+   "[in] → [at the]",
+   "[AI] → []",
+   "[AI systems] → [our models]",
+   "[AI] → [our technology]",
+   "[legal,] → [law,]"
+  ]
+ },
+ {
+  "id": 1752,
+  "page": 214,
+  "src": "<s1>Make Claude Available Everywhere</s1><s2>.</s2> We plan to continue making Claude’s intelligence accessible across every surface where work happens. Today, customers access Claude through our own platform and applications, including Claude Code, Claude Cowork, Claude.ai, Claude Security, Claude Design, and Claude Science; through cloud marketplace integrations with AWS, GCP, and Azure; and through embedding in enterprise applications. We plan to expand these channels and reach new customers where they already work. As Claude appears across more of the surfaces where work happens, we expect our brand to strengthen, driving further adoption.",
+  "mode": "update",
+  "old_src": "<s1>Make Claude Available Everywhere</s1><s2>.</s2> We plan to continue our efforts to make Claude’s intelligence accessible across every surface where work happens. Today, customers access Claude through our own platform and applications, including Claude Code, Claude Cowork, Claude.ai, Claude Security, Claude Design, and Claude Science; through cloud marketplace integrations with AWS, GCP, and Azure; and through embedding in enterprise applications. We plan to expand these channels and reach new customers where they already work. As Claude appears across more of the surfaces where work happens, we expect our brand to strengthen, driving further adoption.",
+  "old_zh": "<s1>让Claude无处不在</s1><s2>。</s2>我们计划继续努力，使Claude的智能能够在每一个开展工作的界面上获得。目前，客户通过我们自有的平台及应用（包括Claude Code、Claude Cowork、Claude.ai、Claude Security、Claude Design和Claude Science）、通过与AWS、GCP和Azure的云市场集成，以及通过嵌入企业应用来使用Claude。我们计划扩展这些渠道，并在新客户已经开展工作的地方触达他们。随着Claude出现在更多开展工作的界面上，我们预计我们的品牌将得到强化，从而推动进一步的采用。",
+  "ratio": 0.985,
+  "diff": [
+   "[our efforts to make] → [making]"
+  ]
+ },
+ {
+  "id": 1753,
+  "page": 214,
+  "src": "<s1>Drive Adoption Across Existing and New Customers</s1>. We intend to grow our direct go-to-market and Applied AI teams to deepen enterprise relationships, build custom agentic solutions for complex deployments, and help customers expand Claude across their operations. We are focused on building a global brand that is synonymous with frontier intelligence that enterprises and prosumers trust to be reliable, secure, and steerable. We intend to deepen our cloud distribution partnerships and expand the enablement of partner field teams to sell, deploy, and integrate Claude. We also plan to continue investing in our prosumer channel, where individual users often become internal advocates who pull Claude into their organizations. We are growing our ability to serve international customers through the expansion of regional offices and partnerships, and we expect international expansion to be a meaningful driver of growth as global demand for AI accelerates.",
+  "mode": "update",
+  "old_src": "<s1>Drive Adoption Across Existing and New Customers</s1>. We intend to grow our direct go-to-market and Applied AI teams to deepen enterprise relationships, build custom agentic solutions for complex deployments, and help customers expand Claude across their operations. We are focused on building a global brand that is synonymous with frontier AI that enterprises and prosumers trust to be reliable, secure, and steerable. We intend to deepen our cloud distribution partnerships and expand the enablement of partner field teams to sell, deploy, and integrate Claude. We also plan to continue investing in our prosumer channel, where individual users often become internal advocates who pull Claude into their organizations. We are growing our ability to serve international customers through the expansion of regional offices and partnerships, and we expect international expansion to be a meaningful driver of growth as global demand for AI accelerates.",
+  "old_zh": "<s1>推动现有客户和新客户的采用</s1>。我们计划扩充我们的直接市场推广团队和应用AI团队，以深化企业关系、为复杂部署构建定制化的智能体解决方案，并帮助客户在其运营中扩展Claude的使用。我们专注于打造一个全球品牌，使其成为企业和专业消费者信赖的可靠、安全且可引导的前沿AI的代名词。我们计划深化我们的云分销合作伙伴关系，并扩大对合作伙伴一线销售团队的赋能，以销售、部署和集成Claude。我们还计划继续投资于我们的专业消费者渠道，在该渠道中，个人用户往往成为将Claude引入其组织的内部倡导者。我们正通过扩展区域办事处和合作伙伴关系，增强服务国际客户的能力，并且我们预计，随着全球对AI的需求加速增长，国际扩张将成为重要的增长驱动力。",
+  "ratio": 0.993,
+  "diff": [
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 1754,
+  "page": 214,
+  "src": "<s1>Extend the Frontier into New Markets</s1>. As frontier intelligence continues to advance, we see potential for it to accelerate novel discoveries and open entirely new markets, reaching domains from healthcare and life sciences to robotics and the physical world. For example, in the life sciences sector, where annual global pharmaceutical spend is expected to exceed $2 trillion in 2026,<s2>17</s2> Claude is used in drug discovery and development by our customers, our biotechnology partners, and our own researchers. We are building AI agents that support scientists at each stage of that process. To build the best tools for the industry, we have invested in deep life sciences expertise of our own, hiring industry experts, building a molecular biology lab, acquiring Coefficient Bio, and partnering with industry leaders. Beyond knowledge work, we believe frontier intelligence has the power to transform physical work. Advances in Claude’s general capabilities, together with our Model Hardware Standard, now allow it to operate lab and manufacturing equipment such as microscopes, liquid handlers, and off-the- ⟪P⟫ shelf robotic arms. We believe that compounding model capabilities will continue to unlock transformative opportunities across many other sectors of the global economy.",
+  "mode": "update",
+  "old_src": "<s1>Extend the Frontier into New Markets</s1>. As frontier AI continues to advance, we see potential for it to accelerate novel discoveries and open entirely new markets, reaching domains from healthcare and life sciences to robotics and the physical world. For example, in the life sciences sector, where annual global pharmaceutical spend is expected to exceed $2 trillion in 2026, Claude is used in drug discovery and development by our customers, our biotechnology partners, and our own researchers.<s2>12</s2> We are building AI agents that support scientists at each stage of that process. To build the best tools for the industry, we have invested in deep life sciences expertise of our own, hiring industry experts, building a molecular biology lab, acquiring Coefficient Bio, and partnering with industry leaders. Beyond knowledge work, we believe frontier AI has the power to transform physical work. Advances in Claude’s general capabilities, together with our Model Hardware Standard, now allow it to operate lab and manufacturing equipment such as microscopes, liquid handlers, and off-the-shelf robotic arms. We believe that compounding model capabilities will continue to unlock transformative opportunities across many other sectors of the global economy.",
+  "old_zh": "<s1>将前沿拓展至新市场</s1>。随着前沿AI的持续进步，我们看到其有潜力加速新发现并开辟全新市场，覆盖从医疗健康和生命科学到机器人技术和物理世界等领域。例如，在生命科学领域，2026年全球年度药品支出预计将超过2万亿美元，我们的客户、我们的生物技术合作伙伴以及我们自己的研究人员均在药物发现与开发中使用Claude。<s2>12</s2>我们正在构建在该流程各个阶段为科学家提供支持的AI智能体。为了为该行业打造最好的工具，我们已投资建立自身深厚的生命科学专业能力，包括聘请行业专家、建设分子生物学实验室、收购Coefficient Bio，以及与行业领导者合作。在知识工作之外，我们相信前沿AI有能力变革体力工作。Claude通用能力的进步，加上我们的Model Hardware Standard（模型硬件标准），如今使其能够操作显微镜、液体处理仪以及现成机械臂等实验室和制造设备。我们相信，不断复合增长的模型能力将继续在全球经济的许多其他领域开启变革性机遇。",
+  "ratio": 0.987,
+  "diff": [
+   "[AI] → [intelligence]",
+   "[2026,] → [2026,<s2>17</s2>]",
+   "[researchers.<s2>12</s2>] → [researchers.]",
+   "[AI] → [intelligence]",
+   "[off-the-shelf] → [off-the- ⟪P⟫ shelf]"
+  ]
+ },
+ {
+  "id": 1755,
+  "page": 215,
+  "src": "<s1>Pursue Strategic Transactions and Partnerships</s1>. We intend to selectively pursue acquisitions, investments, and strategic partnerships, including ecosystem partnerships with systems integrators, consultants, and data platforms, that accelerate our mission, expand our reach, and strengthen our competitive position. In a talent-constrained industry, acquisitions can be an efficient path to adding exceptional technical talent that can immediately contribute to advancing Claude’s capabilities. We may also pursue transactions that strengthen our infrastructure position or deepen our capabilities in strategically important domains. For example, in April 2026, we completed the acquisition of Coefficient Bio, Inc., a computational biology company, to accelerate our research in the life sciences. We may also pursue partnerships, such as our recently launched AI services company, Ode with Anthropic, in which we have partnered with leading private equity firms to bring Claude’s capabilities to mid-sized companies across sectors, building solutions on the Claude Platform and supporting customers over the long term. Ecosystem partnerships also expand our reach, allowing customers to adopt Claude through systems integrators, consultants, and data platforms.",
+  "mode": "update",
+  "old_src": "<s1>Pursue Strategic Transactions and Partnerships</s1>. We intend to selectively pursue acquisitions, investments, and strategic partnerships, including ecosystem partnerships with SIs, consultants, and data platforms, that accelerate our mission, expand our reach, and strengthen our competitive ⟪P⟫ position. In a talent-constrained industry, acquisitions can be an efficient path to adding exceptional technical talent that can immediately contribute to advancing Claude’s capabilities. We may also pursue transactions that strengthen our infrastructure position or deepen our capabilities in strategically important domains. For example, in April 2026, we completed the acquisition of Coefficient Bio, Inc., a computational biology company, to accelerate our research in the life sciences. We may also pursue partnerships, such as our recently launched AI services company, Ode with Anthropic, in which we have partnered with leading private equity firms to bring Claude’s capabilities to mid-sized companies across sectors, building solutions on the Claude Platform and supporting customers over the long term. Ecosystem partnerships also expand our reach, allowing customers to adopt Claude through SIs, consultants, and data platforms.",
+  "old_zh": "<s1>寻求战略交易与合作伙伴关系</s1>。我们计划有选择地寻求能够加速实现我们的使命、扩大我们的覆盖范围并增强我们竞争地位的收购、投资和战略合作伙伴关系，包括与系统集成商、咨询公司和数据平台建立的生态系统合作伙伴关系。⟪P⟫在一个人才受限的行业中，收购可以成为增加杰出技术人才的有效途径，这些人才能够立即为推进Claude的能力作出贡献。我们也可能寻求能够强化我们的基础设施地位或深化我们在战略重要领域能力的交易。例如，2026年4月，我们完成了对计算生物学公司Coefficient Bio, Inc.的收购，以加速我们在生命科学领域的研究。我们也可能寻求合作伙伴关系，例如我们近期推出的AI服务公司Ode with Anthropic，我们在其中与多家领先的私募股权公司合作，将Claude的能力带给各行业的中型公司，在Claude Platform上构建解决方案并为客户提供长期支持。生态系统合作伙伴关系也扩大了我们的覆盖范围，使客户能够通过系统集成商、咨询公司和数据平台采用Claude。",
+  "ratio": 0.984,
+  "diff": [
+   "[SIs,] → [systems integrators,]",
+   "[⟪P⟫] → []",
+   "[SIs,] → [systems integrators,]"
+  ]
+ },
+ {
+  "id": 1757,
+  "page": 215,
+  "src": "We are building at every layer of frontier intelligence. Our Claude model family provides the underlying intelligence. The Claude Platform makes that intelligence available as a set of composable primitives that developers and enterprises can assemble into their own solutions. Our applications draw on those same primitives, packaged into products customers can deploy directly. Because we build these layers cohesively, improvements at any layer compound across the stack and benefit our customers. We believe this integrated approach has made us a partner of choice for customers transforming their business through AI. Customers can adopt, govern, and scale our technology immediately, and each new primitive and application we release expands the range of workflows they can run on Claude.",
+  "mode": "update",
+  "old_src": "We are building at every layer of frontier AI. Our Claude model family provides the underlying intelligence. Our Claude Platform makes that intelligence available as a set of composable primitives that developers and enterprises can assemble into their own solutions. Our applications draw on those same primitives, packaged into products customers can deploy directly. Because we build these layers cohesively, improvements at any layer compound across the stack and benefit our customers. We believe this integrated approach has made us a partner of choice for customers transforming their business through AI. Customers can adopt, govern, and scale our technology immediately, and each new primitive and application we release expands the range of workflows they can run on Claude.",
+  "old_zh": "我们正在前沿AI的每一层进行构建。我们的Claude模型家族提供底层智能。我们的Claude Platform将这种智能以一组可组合的基础构件的形式提供，开发者和企业可以将其组装成自己的解决方案。我们的应用借助同样的基础构件，并将其打包成客户可以直接部署的产品。由于我们以一体化的方式构建这些层级，任何一层的改进都会在整个技术栈中产生复合效应，并使我们的客户受益。我们相信，这种一体化的方式使我们成为借助AI实现业务转型的客户的首选合作伙伴。客户可以立即采用、治理和扩展我们的技术，而我们发布的每一个新的基础构件和应用都会扩大他们可以在Claude上运行的工作流范围。",
+  "ratio": 0.987,
+  "diff": [
+   "[AI.] → [intelligence.]",
+   "[Our] → [The]"
+  ]
+ },
+ {
+  "id": 1760,
+  "page": 215,
+  "src": "We also design our products to close the gap between what Claude can do and how fully customers use it, which we believe is important to helping customers realize the value of frontier intelligence. Rather than requiring customers to learn how the underlying models work, we build products that allow them to interact with Claude as they would with a colleague, simply and naturally, so they can adopt new capabilities as they become available. We believe that as we extend the frontier and broaden our application surfaces, customers realize value faster, embed Claude more deeply into their operations, and increasingly rely on us as a primary provider for their AI transformation.",
+  "mode": "update",
+  "old_src": "We also design our products to close the gap between what Claude can do and how fully customers use it, which we believe is important to helping customers realize the value of frontier intelligence. Rather than requiring customers to learn how the underlying models work, we build products that allow them to interact with Claude as they would with a colleague, simply and naturally, so they can adopt new capabilities as they become available. We believe that as we extend the frontier and broaden our application surfaces, customers realize value faster, embed <s1>Claude more deeply into their operations, and increasingly rely on us as a primary provider for their AI transformation.</s1>",
+  "old_zh": "我们在设计产品时，还致力于缩小Claude能够做到的事情与客户对其使用充分程度之间的差距，我们相信这对于帮助客户实现前沿智能的价值十分重要。我们并不要求客户了解底层模型的工作原理，而是打造使客户能够像与同事互动一样简单自然地与Claude互动的产品，使他们能够在新能力推出时即加以采用。我们相信，随着我们拓展前沿并扩大应用界面，客户将更快地实现价值，<s1>将Claude更深入地嵌入其运营，并日益依赖我们作为其AI转型的主要提供商。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>Claude] → [Claude]",
+   "[transformation.</s1>] → [transformation.]"
+  ]
+ },
+ {
+  "id": 1763,
+  "page": 216,
+  "src": "<s1>Mythos (including Fable)</s1>. Our most capable model class, delivering frontier performance across all domains and solving problems AI has not reliably handled before, especially in coding and long-running agentic tasks. Given its advanced capabilities in sensitive areas like software vulnerability discovery and biology, we deploy this underlying model in two distinct configurations. Fable is generally available and runs with our production safeguards, which block or limit performance on certain sensitive topics, including by routing requests to a less capable Claude model. Mythos runs with safeguards calibrated for vetted organizations and individuals doing cybersecurity and life sciences work, and is available through our trusted-access programs, including our Cyber Verification Program. We first made the class available in April 2026 as Claude Mythos Preview through Project Glasswing. We made Fable 5 generally available and offered Mythos 5 to Project Glasswing participants in June 2026, released Mythos 5.1 and Fable 5.1 in September 2026, and released Mythos 5.2 and Fable 5.2 in November 2026.",
+  "mode": "update",
+  "old_src": "<s1>Mythos (including Fable)</s1>. Our most capable model class, delivering frontier performance across all domains and solving problems AI has not reliably handled before, especially in coding and long-running agentic tasks. Given its advanced capabilities in sensitive areas like software vulnerability discovery and biology, we deploy this underlying model in two distinct configurations. Fable is generally available and runs with our production safeguards, which block or limit performance on certain sensitive topics, including by routing requests to a less capable Claude model. Mythos runs with safeguards calibrated for vetted organizations and individuals doing cybersecurity and life sciences work, and is available through our trusted-access programs, including our Cyber Verification Program. We first made the class available in April 2026 as Claude Mythos Preview through Project Glasswing, made Fable 5 generally available and offered Mythos 5 to Project Glasswing participants in June 2026, and released Mythos 5.1 and Fable 5.1 in September 2026.",
+  "old_zh": "<s1>Mythos（包括Fable）</s1>。我们能力最强的模型系列，在所有领域均提供前沿性能，能够解决AI此前未能可靠处理的问题，尤其是在编程和长时间运行的智能体任务方面。鉴于其在软件漏洞发现和生物学等敏感领域的先进能力，我们以两种不同的配置部署这一底层模型。Fable已全面开放，并在我们的生产安全保障措施下运行，这些措施会阻止或限制其在某些敏感主题上的表现，包括将请求路由至能力较弱的Claude模型。Mythos在为从事网络安全和生命科学工作的经审查组织和个人校准的安全保障措施下运行，并通过我们的受信访问计划（包括我们的Cyber Verification Program（网络安全验证计划））提供。我们于2026年4月首次通过Project Glasswing以Claude Mythos Preview的形式提供该模型系列，于2026年6月全面开放Fable 5并向Project Glasswing参与者提供Mythos 5，并于2026年9月发布了Mythos 5.1和Fable 5.1。",
+  "ratio": 0.97,
+  "diff": [
+   "[Glasswing,] → [Glasswing. We]",
+   "[and] → []",
+   "[] → [2026, and released Mythos 5.2 and Fable 5.2 in November]"
+  ]
+ },
+ {
+  "id": 1764,
+  "page": 216,
+  "src": "<s1>Opus.</s1> Our powerful workhorse model class for reasoning-intensive tasks. Our most recent Opus release, Opus 5.5, is designed to serve as the enterprise daily driver, powering agents that run projects end to end and advancing capabilities across agentic coding, computer use, and knowledge work. Opus models consistently rank among leading models on key industry benchmarks.",
+  "mode": "update",
+  "old_src": "<s1>Opus.</s1> Our powerful workhorse model class for reasoning-intensive tasks. Our most recent Opus release, Claude Opus 5.5, is designed to serve as the enterprise daily driver, powering agents that run projects end to end and advancing capabilities across agentic coding, computer use, and knowledge work. Opus models consistently rank among leading models on key industry benchmarks.",
+  "old_zh": "<s1>Opus。</s1>我们面向推理密集型任务的强大主力模型系列。我们最新发布的Opus版本Claude Opus 5.5旨在成为企业日常主力模型，为端到端运行项目的智能体提供支持，并提升智能体编程、计算机使用（computer use）和知识工作等方面的能力。Opus模型在关键行业基准测试中始终位居领先模型之列。",
+  "ratio": 0.991,
+  "diff": [
+   "[Claude] → []"
+  ]
+ },
+ {
+  "id": 1798,
+  "page": 218,
+  "src": "<s1>Claude Code.</s1> A coding agent, available as a terminal tool, desktop app, web interface, and mobile app, with native integrations for GitHub and popular IDEs (Integrated Development Environments). Claude Code handles multi-step software development tasks—planning, writing, editing, testing, debugging, and committing code—across large codebases with sustained context and supports parallel agent sessions, so a single developer can keep multiple tasks moving at once.",
+  "mode": "update",
+  "old_src": "<s1>Claude Code.</s1> A coding agent, available as a terminal tool, desktop app, web interface, and mobile app, with native integrations for GitHub and popular IDEs (Integrated Development Environments). Claude Code handles multi-step software development tasks—planning, writing, editing, testing, debugging, and committing code—across large codebases with sustained context and supports parallel agent sessions, so a single developer can keep multiple tasks moving in parallel.",
+  "old_zh": "<s1>Claude Code。</s1>一款编程智能体，以终端工具、桌面应用、网页界面和移动应用形式提供，并与GitHub及主流IDE（集成开发环境）原生集成。Claude Code能够凭借持续的上下文，在大型代码库中处理多步骤软件开发任务——规划、编写、编辑、测试、调试和提交代码，并支持并行智能体会话，使单个开发者能够同时推进多项任务。",
+  "ratio": 0.985,
+  "diff": [
+   "[in parallel.] → [at once.]"
+  ]
+ },
+ {
+  "id": 1802,
+  "page": 219,
+  "src": "<s1>Claude Tag</s1>. A collaborative agent that works alongside teams in productivity tools like Slack, where users tag Claude into any channel or thread and delegate work in plain language. With the context of the surrounding conversation, enterprise software tools, shared documents, and channel-scoped memory, Claude returns answers, drafts, analyses, and pull requests directly in-thread, operating as an ambient teammate that knows when to proactively join the conversation. Claude Tag brings Claude into the multiplayer workflows where teams already coordinate, extending adoption from individuals to entire organizations.",
+  "mode": "update",
+  "old_src": "<s1>Claude Tag</s1>. A collaborative agent that works alongside teams in productivity tools like Slack where users tag Claude into any channel or thread and delegate work in plain language. With the context of the surrounding conversation, enterprise software tools, shared documents, and channel-scoped memory, Claude returns answers, drafts, analyses, and pull requests directly in-thread, operating as an ambient teammate that knows when to proactively join the conversation. Claude Tag brings Claude into the multiplayer workflows where teams already coordinate, extending adoption from individuals to entire organizations.",
+  "old_zh": "<s1>Claude Tag</s1>。一款协作型智能体，在Slack等生产力工具中与团队协同工作，用户可在任何频道或讨论串中标记Claude，并以日常语言委派工作。借助周边对话、企业软件工具、共享文档以及频道范围内记忆所提供的上下文，Claude直接在讨论串内返回答案、草稿、分析和拉取请求（pull request），作为一名知道何时主动加入对话的常驻队友开展工作。Claude Tag将Claude引入团队已在其中开展协调的多人工作流，将采用范围从个人扩展至整个组织。",
+  "ratio": 0.999,
+  "diff": [
+   "[Slack] → [Slack,]"
+  ]
+ },
+ {
+  "id": 1804,
+  "page": 219,
+  "src": "<s1>Claude Science</s1>. An AI workbench for scientific research that brings literature analysis, data processing, and manuscript preparation into a single desktop environment. Researchers describe an analysis in plain language, and Claude Science queries more than 60 scientific databases to complete it end to end. Claude Science executes computationally intensive workloads on a lab’s own machines, institutional computing clusters, or on-demand cloud resources, without requiring researchers to manage the underlying infrastructure. It returns publication-ready figures and manuscripts—with natively rendered scientific outputs, fully reproducible code, agent-powered verification, and traceable results. Claude Science extends Claude into scientific research, putting frontier capabilities directly in the hands of researchers working on some of the world’s hardest problems.",
+  "mode": "update",
+  "old_src": "<s1>Claude Science</s1>. An AI workbench for scientific research that brings literature analysis, data processing, and manuscript preparation into a single desktop environment. Researchers describe an analysis in plain language, and Claude Science queries more than 60 scientific databases to complete it end-to-end. Claude Science executes computationally intensive workloads on a lab’s own machines, institutional computing clusters, or on-demand cloud resources, without requiring researchers to manage the underlying infrastructure. It returns publication-ready figures and manuscripts—with natively rendered scientific outputs, fully reproducible code, agent-powered verification, and traceable results. Claude Science extends Claude into scientific research, putting frontier capabilities directly in the hands of researchers working on some of the world’s hardest problems.",
+  "old_zh": "<s1>Claude Science</s1>。一款面向科学研究的AI工作台，将文献分析、数据处理和稿件准备整合到单一桌面环境中。研究人员以日常语言描述一项分析，Claude Science即可查询60多个科学数据库，端到端地完成该分析。Claude Science在实验室的自有机器、机构计算集群或按需云资源上执行计算密集型工作负载，而无需研究人员管理底层基础设施。它交付可直接用于发表的图表和稿件，并附有原生渲染的科学输出、完全可复现的代码、由智能体驱动的核验以及可追溯的结果。Claude Science将Claude延伸至科学研究领域，将前沿能力直接交到致力于攻克世界上一些最艰巨难题的研究人员手中。",
+  "ratio": 0.998,
+  "diff": [
+   "[end-to-end.] → [end to end.]"
+  ]
+ },
+ {
+  "id": 1806,
+  "page": 219,
+  "src": "Customers in regulated industries and beyond use our most capable models for sensitive work. These customers must keep their data private, and we must be able to detect misuse. In September 2026, we announced Enterprise Frontier Safeguards, which is designed to address both needs. The activity data we use for automated safety monitoring is stored in the customer’s own cloud account, under the customer’s encryption keys and access controls. Our automated systems review recent activity for signs of serious misuse and send ⟪P⟫ alerts of such misuse directly to the customer’s security team. No review by Anthropic employees is required. We developed Enterprise Frontier Safeguards with more than 100 customers in industries including financial services, healthcare, and the public sector. We are rolling out this feature in phases and, until the completion of the rollout, eligible customers receive zero data retention on Fable 5, Fable 5.1, and Fable 5.2, meaning that, except where needed to comply with applicable law or combat misuse or harm, we do not store their inputs or outputs after we process a request.",
+  "mode": "update",
+  "old_src": "Customers in regulated industries and beyond use our most capable models for sensitive work. These customers must keep their data private, and we must be able to detect misuse. In September 2026, we announced Enterprise Frontier Safeguards, which is designed to address both needs. The activity data we use for automated safety monitoring is stored in the customer’s own cloud account, under the customer’s encryption keys and access controls. Our automated systems review recent activity for signs of serious misuse and send ⟪P⟫ alerts of such misuse directly to the customer’s security team. No review by Anthropic employees is required. We developed Enterprise Frontier Safeguards with more than 100 customers in industries including financial services, healthcare, and the public sector. We are rolling out this feature in phases and, until the completion of the rollout, eligible customers receive zero data retention on Fable 5 and Fable 5.1, meaning that, except where needed to comply with applicable law or combat misuse or harm, we do not store their inputs or outputs after we process a request.",
+  "old_zh": "受监管行业及其他行业的客户使用我们能力最强的模型处理敏感工作。这些客户必须保持其数据的私密性，而我们必须能够检测滥用行为。2026年9月，我们宣布推出Enterprise Frontier Safeguards（企业前沿安全保障措施），旨在同时满足这两项需求。我们用于自动化安全监控的活动数据存储在客户自己的云账户中，受客户的加密密钥和访问控制保护。我们的自动化系统会审查近期活动是否存在严重滥用的迹象，并将⟪P⟫此类滥用的警报直接发送给客户的安全团队。整个过程无需Anthropic员工进行审查。我们与金融服务、医疗健康和公共部门等行业的100多家客户共同开发了Enterprise Frontier Safeguards。我们正在分阶段推出该功能，在推出完成之前，符合条件的客户可就Fable 5和Fable 5.1享受零数据留存，即除为遵守适用法律或打击滥用或危害所需的情况外，我们在处理请求后不会存储其输入或输出。",
+  "ratio": 0.994,
+  "diff": [
+   "[5] → [5, Fable 5.1,]",
+   "[5.1,] → [5.2,]"
+  ]
+ },
+ {
+  "id": 1809,
+  "page": 220,
+  "src": "<s1>Claude for Financial Services.</s1> Provides financial professionals with pre-built, customizable AI agents for common finance workflows, such as drafting pitch books, reviewing earnings, running know-your-customer screenings, and conducting financial analysis. Claude for Financial Services plugs directly into the data sources financial firms already use (e.g., market data, data warehouses) and runs inside the tools financial professionals utilize—such as Excel, PowerPoint, Word, Outlook, and Claude’s own apps.",
+  "mode": "update",
+  "old_src": "<s1>Claude for Financial Services.</s1> Provides finance professionals with pre-built, customizable AI agents for common finance workflows, such as drafting pitch books, reviewing earnings, running know-your-customer screenings, and conducting financial analysis. Claude for Financial Services plugs directly into the data sources those firms already use (e.g., market data, data warehouses) and runs inside the tools financial professionals utilize—such as Excel, PowerPoint, Word, Outlook, and Claude’s own apps.",
+  "old_zh": "<s1>Claude for Financial Services。</s1>为金融专业人士提供预构建、可定制的AI智能体，用于常见的金融工作流，例如起草推介材料（pitch book）、审阅盈利情况、开展了解你的客户（KYC）筛查以及进行财务分析。Claude for Financial Services直接接入这些机构已在使用的数据源（例如市场数据、数据仓库），并在金融专业人士使用的工具内运行，例如Excel、PowerPoint、Word、Outlook以及Claude自身的应用。",
+  "ratio": 0.982,
+  "diff": [
+   "[finance] → [financial]",
+   "[those] → [financial]"
+  ]
+ },
+ {
+  "id": 1811,
+  "page": 220,
+  "src": "<s1>Claude for Healthcare.</s1> Gives providers, payers, and health technology companies frontier models with domain intelligence across clinical reasoning, medical coding, and long-horizon agentic operations, as well as tools designed to support HIPAA compliance for medical and operational workflows. Claude for Healthcare also connects to industry systems including the Centers for Medicare & Medicaid Services Coverage Database, ICD-10, and National Provider Identifier (NPI) Registry, with agent skills for Fast Healthcare Interoperability Resources (FHIR) development and prior authorization reviews.",
+  "mode": "update",
+  "old_src": "<s1>Claude for Healthcare.</s1> Gives providers, payers, and health technology companies frontier models with domain intelligence across clinical reasoning, medical coding, and long-horizon agentic operations and tools designed to support HIPAA compliance for medical and operational workflows. Claude for Healthcare also connects to industry systems including the Centers for Medicare & Medicaid Services Coverage Database, ICD-10, and National Provider Identifier (NPI) Registry, with agent skills for Fast Healthcare Interoperability Resources (FHIR) development and prior authorization reviews.",
+  "old_zh": "<s1>Claude for Healthcare。</s1>为医疗服务提供方、支付方和健康科技公司提供前沿模型，具备涵盖临床推理、医疗编码和长周期智能体运营的领域智能，以及旨在支持医疗和运营工作流遵守HIPAA的工具。Claude for Healthcare还连接至多个行业系统，包括美国联邦医疗保险和医疗补助服务中心（Centers for Medicare & Medicaid Services）覆盖范围数据库、ICD-10以及国家医疗服务提供方标识（NPI）登记库，并配有用于快速医疗互操作性资源（FHIR）开发和事先授权审核的智能体技能。",
+  "ratio": 0.99,
+  "diff": [
+   "[operations and] → [operations, as well as]"
+  ]
+ },
+ {
+  "id": 1813,
+  "page": 220,
+  "src": "<s1>Claude for Legal.</s1> Provides legal professionals, including in-house counsel, law firm attorneys, and legal operations teams, with pre-built AI agents for common legal workflows. Claude for Legal plugs directly into the systems and tools legal professionals already rely on. Through MCP connectors, Claude for Legal connects to e-discovery and legal data intelligence platforms like Relativity, AI contracting platforms like Ironclad, legal research databases, deal rooms, and matter management systems. Each agent and workflow is configurable to a team’s own precedents, processes, escalation chains, risk calibration, and house style—with controls designed to support attorney-client privilege, ethical walls, and confidentiality obligations.",
+  "mode": "update",
+  "old_src": "<s1>Claude for Legal.</s1> Provides legal professionals, in-house counsel, law firm attorneys, and legal operations teams with pre-built AI agents for common legal workflows. Claude for Legal plugs directly into the systems and tools legal professionals already rely on. Through MCP connectors, Claude for Legal connects to e-discovery and legal data intelligence platforms like Relativity, AI contracting platforms like Ironclad, legal research databases, deal rooms, and matter management systems. Each agent and workflow is configurable to a team’s own precedents, processes, escalation chains, risk calibration, and house style—with controls designed to support attorney-client privilege, ethical walls, and confidentiality obligations.",
+  "old_zh": "<s1>Claude for Legal。</s1>为法律专业人士、企业内部法律顾问、律师事务所律师和法务运营团队提供预构建的AI智能体，用于常见的法律工作流。Claude for Legal直接接入法律专业人士已在依赖的系统和工具。通过MCP连接器，Claude for Legal可连接至Relativity等电子证据开示和法律数据智能平台、Ironclad等AI合同平台、法律研究数据库、交易数据室以及案件管理系统。每个智能体和工作流均可按照团队自身的先例、流程、上报链条、风险校准和内部风格进行配置，并配有旨在支持律师－客户特权、信息隔离墙和保密义务的控制措施。",
+  "ratio": 0.993,
+  "diff": [
+   "[] → [including]",
+   "[teams] → [teams,]"
+  ]
+ },
+ {
+  "id": 1823,
+  "page": 221,
+  "src": "<s1>AWS Trainium.</s1> Our strategic collaboration with Amazon provides us with access to accelerators, including custom-designed Trainium chips, and compute infrastructure, as well as the opportunity to influence future generations of Trainium chips.",
+  "mode": "update",
+  "old_src": "<s1>AWS Trainium.</s1> Our strategic collaboration with Amazon provides us with access to AI accelerators, including custom-designed Trainium chips, and compute infrastructure, as well as the opportunity to influence future generations of Trainium chips.",
+  "old_zh": "<s1>AWS Trainium。</s1>我们与Amazon的战略合作使我们能够获得AI加速器（包括定制设计的Trainium芯片）和算力基础设施，并有机会对未来几代Trainium芯片施加影响。",
+  "ratio": 0.994,
+  "diff": [
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1825,
+  "page": 221,
+  "src": "<s1>NVIDIA GPUs.</s1> Our strategic partnership with NVIDIA, together with our arrangements with Microsoft, SpaceXAI, Nscale, Lambda, and other cloud providers, provides us with access to compute capacity powered by NVIDIA GPUs, including NVIDIA Grace Blackwell and Vera Rubin GPU systems, as well as the opportunity to collaborate directly with NVIDIA on design and engineering to optimize future NVIDIA hardware for our workload profile.",
+  "mode": "update",
+  "old_src": "<s1>NVIDIA GPUs.</s1> Our strategic partnership with NVIDIA Corporation (“NVIDIA”), together with our arrangements with Microsoft, SpaceXAI, Nscale, Lambda, and other cloud providers, provides us with access to compute capacity powered by NVIDIA GPUs, including NVIDIA Grace Blackwell and Vera Rubin GPU systems, as well as the opportunity to collaborate directly with NVIDIA on design and engineering to optimize future NVIDIA hardware for our workload profile.",
+  "old_zh": "<s1>NVIDIA GPU。</s1>我们与NVIDIA Corporation（“NVIDIA”）的战略合作伙伴关系，连同我们与Microsoft、SpaceXAI、Nscale、Lambda及其他云服务提供商的安排，使我们能够获得由NVIDIA GPU（包括NVIDIA Grace Blackwell及Vera Rubin GPU系统）提供支持的算力容量，并有机会在设计和工程方面与NVIDIA直接合作，针对我们的工作负载特征优化未来的NVIDIA硬件。",
+  "ratio": 0.974,
+  "diff": [
+   "[NVIDIA Corporation (“NVIDIA”),] → [NVIDIA,]"
+  ]
+ },
+ {
+  "id": 1827,
+  "page": 221,
+  "src": "We can onboard new chip platforms in a fraction of the time it once took. Historically, bringing a new chip platform into production required intense engineering effort over many months. By leveraging Claude, our engineering teams can now bring new chip platforms into production more quickly. This speed and efficiency also rely on the robust foundation we have already built across multiple chip families, including a proprietary orchestration layer designed to seamlessly test and measure performance against our actual workloads. As a result, we are able to adopt new accelerators as they ⟪P⟫ become available, expanding our access to compute capacity while reducing our dependence on any single hardware provider.",
+  "mode": "update",
+  "old_src": "We can onboard new chip platforms in a fraction of the time it once took. Historically, bringing a new chip platform into production required intense engineering effort over many months. By leveraging Claude, our engineering teams can now bring new chip platforms into production more quickly. This speed and efficiency also relies on the robust foundation we have already built across multiple chip families, including a proprietary orchestration layer designed to seamlessly test and measure performance against our actual workloads. As a result, we are able to adopt new AI accelerators as they ⟪P⟫ become available, expanding our access to compute capacity while reducing our dependence on any single hardware provider.",
+  "old_zh": "我们引入新芯片平台所需的时间仅为过去的一小部分。过去，将新芯片平台投入生产需要历时数月的高强度工程投入。借助Claude，我们的工程团队现在能够更快地将新芯片平台投入生产。这种速度和效率还依赖于我们已在多个芯片家族上构建的稳固基础，包括一个专有编排层，该编排层旨在针对我们的实际工作负载无缝测试和衡量性能。因此，我们能够在新的AI加速器⟪P⟫上市时即予采用，从而在扩大算力容量获取的同时，降低对任何单一硬件供应商的依赖。",
+  "ratio": 0.995,
+  "diff": [
+   "[relies] → [rely]",
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1830,
+  "page": 222,
+  "src": "Historically, we purchased compute under fixed-time agreements. As our compute requirements have scaled, we have transitioned to a hybrid model in which, in addition to purchasing compute as a cloud service, we also procure specialized accelerators directly and operate this hardware in dedicated data center facilities leased and operated on our behalf, to our specification. We refer to this additional source of compute as Anthropic Direct. This transition is driven in part by the scale of our compute requirements as well as the potential long-term economic advantages of direct infrastructure leasing and hosting. Our first data center facility became operational this year.",
+  "mode": "update",
+  "old_src": "Historically, we purchased compute under fixed-time agreements. As our compute requirements have scaled, we have transitioned to a hybrid model in which, in addition to purchasing compute as a cloud service, we also procure specialized AI accelerators directly and operate this hardware in dedicated data center facilities leased and operated on our behalf, to our specification. We refer to this additional source of compute as Anthropic Direct. This transition is driven in part by the scale of our compute requirements as well as the potential long-term economic advantages of direct infrastructure leasing and hosting. <s1>Our first data center facility became operational this year.</s1>",
+  "old_zh": "过去，我们以固定期限协议采购算力。随着我们的算力需求不断扩大，我们已转向一种混合模式：除以云服务形式采购算力外，我们还直接采购专用AI加速器，并在按照我们的规格、代表我们租赁和运营的专用数据中心设施中运行这些硬件。我们将这一额外的算力来源称为Anthropic Direct。这一转变在一定程度上是由我们的算力需求规模以及直接租赁和托管基础设施的潜在长期经济优势所推动的。<s1>我们的首个数据中心设施已于今年投入运营。</s1>",
+  "ratio": 0.998,
+  "diff": [
+   "[AI] → []",
+   "[<s1>Our] → [Our]",
+   "[year.</s1>] → [year.]"
+  ]
+ },
+ {
+  "id": 1831,
+  "page": 222,
+  "src": "Anthropic Direct also lets us separate our commitment to data center capacity from our commitment to the accelerators deployed inside it. Because data centers require longer lead times but represent a smaller fraction of total compute costs, this approach enables us to secure data center capacity early while deferring larger accelerator investments until our specific compute needs are more certain.",
+  "mode": "update",
+  "old_src": "Anthropic Direct also lets us separate our commitment to data center capacity from our commitment to the AI accelerators deployed inside it. Because data centers require longer lead times but represent a smaller fraction of total compute costs, this approach enables us to secure data center capacity early while deferring larger accelerator investments until our specific compute needs are more certain.",
+  "old_zh": "Anthropic Direct还使我们能够将对数据中心容量的承诺与对其中部署的AI加速器的承诺区分开来。由于数据中心需要较长的筹备周期，但在算力总成本中所占比例较小，这一方式使我们能够提前锁定数据中心容量，同时将规模更大的加速器投资推迟至我们的具体算力需求更加明确之时。",
+  "ratio": 0.996,
+  "diff": [
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1833,
+  "page": 222,
+  "src": "<s1>Compute Infrastructure Equipment.</s1> We procure specialized accelerators and associated components, including CPUs and high-bandwidth memory, through master equipment leases, including the 2026 Lease Arrangement, pursuant to which we receive such hardware for deployment in dedicated data center facilities operated by others on our behalf. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations—Infrastructure Equipment Leases” for more information regarding the terms of these leases.",
+  "mode": "update",
+  "old_src": "<s1>Compute Infrastructure Equipment.</s1> We procure specialized AI accelerators and associated components, including CPUs and high-bandwidth memory, through master equipment leases, including the 2026 Lease Arrangement, pursuant to which we receive such hardware for deployment in dedicated data center facilities operated by others on our behalf. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Contractual Obligations—Infrastructure Equipment Leases” for more information regarding the terms of these leases.",
+  "old_zh": "<s1>算力基础设施设备。</s1>我们通过设备租赁主协议（包括2026年租赁安排）采购专用AI加速器及相关组件（包括CPU和高带宽内存），根据该等协议，我们接收此类硬件，以部署于由他人代表我们运营的专用数据中心设施中。有关该等租赁条款的更多信息，参见“管理层对财务状况及经营业绩的讨论与分析——流动性及资本资源——合同义务——基础设施设备租赁”一节。",
+  "ratio": 0.997,
+  "diff": [
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1836,
+  "page": 222,
+  "src": "Our data center infrastructure projects are currently located primarily in the United States. As we continue to expand our global customer base and research operations, we are pursuing additional data center capacity internationally to support our full range of workloads.",
+  "mode": "update",
+  "old_src": "Our data center infrastructure projects are currently located primarily in the United States. As we continue to expand our global customer base and research operations<s1>, we are pursuing additional data center capacity internationally to support our full range of workloads.</s1>",
+  "old_zh": "我们的数据中心基础设施项目目前主要位于美国。随着我们继续扩大全球客户群和研究业务<s1>，我们正在国际范围内寻求更多的数据中心容量，以支持我们全部类型的工作负载。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[operations<s1>,] → [operations,]",
+   "[workloads.</s1>] → [workloads.]"
+  ]
+ },
+ {
+  "id": 1842,
+  "page": 223,
+  "src": "Our customer base has grown rapidly in both the number and scale of customer relationships, with organizations expanding from initial use cases into enterprise-wide production deployments. As of September 30, 2026, we had more than 11,900 customers with $100,000 or more of revenue on a TTM basis, up from more than 950 as of September 30, 2025.",
+  "mode": "update",
+  "old_src": "Our customer base has grown rapidly in both the number and scale of customer relationships, with organizations expanding from initial use cases into enterprise-wide production deployments. As of September 30, 2026, we had more than 11,900 customers with $100,000 or more of revenue on a TTM basis, up from more than <s1>950 as of September 30, 2025.</s1>",
+  "old_zh": "我们的客户群在客户关系的数量和规模方面均实现快速增长，各组织从最初的用例扩展至全企业范围的生产部署。截至2026年9月30日，我们拥有超过11,900家按过去十二个月计算贡献收入10万美元或以上的客户，<s1>而截至2025年9月30日为超过950家。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>950] → [950]",
+   "[2025.</s1>] → [2025.]"
+  ]
+ },
+ {
+  "id": 1848,
+  "page": 223,
+  "src": "Knowledge workers, including researchers, developers, analysts, and writers, subscribe to our Claude Pro, Max, and Ultra plans to perform complex cognitive work, including drafting analyses, synthesizing research, writing and reviewing code, building financial models, and automating workflows. With Claude Cowork, non-technical prosumers build agentic workflows across their applications without writing code, accomplishing in minutes what previously required hours of manual effort.",
+  "mode": "update",
+  "old_src": "Knowledge workers, including researchers, developers, analysts, and writers, subscribe to Claude Pro and Claude Max to perform complex cognitive work, including drafting analyses, synthesizing research, writing and reviewing code, building financial models, and automating workflows. With Claude Cowork, non-technical prosumers build agentic workflows across their applications without writing code, accomplishing in minutes what previously required hours of manual effort.",
+  "old_zh": "知识工作者，包括研究人员、开发者、分析师和写作者，订阅Claude Pro和Claude Max以开展复杂的认知工作，包括起草分析报告、综合研究成果、编写和审阅代码、构建财务模型以及实现工作流自动化。借助Claude Cowork，非技术背景的专业消费者无需编写代码即可跨其应用构建智能体工作流，在数分钟内完成以往需要数小时人工处理的工作。",
+  "ratio": 0.972,
+  "diff": [
+   "[] → [our]",
+   "[Pro] → [Pro, Max,]",
+   "[Claude Max] → [Ultra plans]"
+  ]
+ },
+ {
+  "id": 1853,
+  "page": 224,
+  "src": "Customers realize value from Claude in three primary ways: more productive employees, faster processes, and embedded intelligence in their products. These outcomes are different expressions of the same intelligence, each drawing on the same models and primitives.",
+  "mode": "update",
+  "old_src": "Customers realize value from Claude in three primary ways: more productive employees, faster processes, and <s1>embedded intelligence in their products</s1>. These outcomes are different expressions of the same intelligence, each drawing on the same models and primitives.",
+  "old_zh": "客户主要通过三种方式从Claude中实现价值：员工更高效、流程更快捷，以及<s1>在其产品中嵌入智能</s1>。这些成果是同一种智能的不同表现形式，均依托于相同的模型和基础构件。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>embedded] → [embedded]",
+   "[products</s1>.] → [products.]"
+  ]
+ },
+ {
+  "id": 1854,
+  "page": 224,
+  "src": "<s1>More Productive Employees.</s1> Adoption most often begins here. An individual experiences the impact that a frontier model can have on their own output—for instance, hours of financial analysis or code review completed in minutes—and that conviction spreads from the first user to their team, and from one team to the entire company. This happens for Claude Code in software development; Claude Cowork delivers this for knowledge workers more broadly. Our Claude Enterprise plan provides the governance, security, and administration to support adoption of Claude at organizational scale.",
+  "mode": "update",
+  "old_src": "<s1>More Productive Employees.</s1> Adoption most often begins here. An individual experiences the impact that a frontier AI model can have on their own output—for instance, hours of financial analysis or code review completed in minutes—and that conviction spreads from the first user to their team, and from one team to the entire company. This happens for Claude Code in software development; Claude Cowork delivers this for knowledge workers more broadly. Our Claude Enterprise plan provides the governance, security, and administration to support adoption of Claude at organizational scale.",
+  "old_zh": "<s1>员工更高效。</s1>采用最常从这里开始。个人亲身体验到前沿AI模型对其自身产出可能产生的影响——例如，在数分钟内完成需要数小时的财务分析或代码审查——这种信念从第一位用户扩散至其团队，再从一个团队扩散至整个公司。这一过程在软件开发领域通过Claude Code发生；Claude Cowork则为更广泛的知识工作者实现这一点。我们的Claude Enterprise方案提供治理、安全和管理功能，以支持在组织规模上采用Claude。",
+  "ratio": 0.997,
+  "diff": [
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1856,
+  "page": 224,
+  "src": "<s1>Embedded Intelligence.</s1> At the deepest level, Claude moves from an operational advantage to a commercial one. Product teams build on the Claude Platform to embed frontier models into their own products, including customer-facing agents, AI-native features, and entirely new product lines that were not previously viable without AI capabilities. Claude is both a tool the organization uses and an ingredient in the value it delivers to its own customers.",
+  "mode": "update",
+  "old_src": "<s1>Embedded Intelligence.</s1> At the deepest level, Claude moves from an operational advantage to a commercial one. Product teams build on the Claude Platform to embed frontier AI into their own products, including customer-facing agents, AI-native features, and entirely new product lines that were not previously viable without AI capabilities. Claude is both a tool the organization uses and an ingredient in the value it delivers to its own customers.",
+  "old_zh": "<s1>嵌入式智能。</s1>在最深层次上，Claude从一项运营优势转变为一项商业优势。产品团队基于Claude Platform进行构建，将前沿AI嵌入其自身产品，包括面向客户的智能体、AI原生功能，以及在不具备AI能力的情况下此前不可行的全新产品线。Claude既是组织使用的工具，也是组织向其自身客户交付价值的组成要素。",
+  "ratio": 0.991,
+  "diff": [
+   "[AI] → [models]"
+  ]
+ },
+ {
+  "id": 1857,
+  "page": 224,
+  "src": "Across all three dimensions, a significant share of expansion requires minimal to no new deployment at all. Each new version of a Claude model is designed to improve the performance of existing use cases: employees produce higher-quality work, encoded processes run with greater accuracy and reliability, and embedded products deliver more value to end users. As a result, customers can increase usage, utilize higher subscription tiers, and bring additional workflows onto the platform without a new sales cycle or procurement decision.",
+  "mode": "update",
+  "old_src": "Across all three dimensions, a significant share of expansion requires minimal to no new deployment at all. Each new version of a Claude model is designed to improve the performance of existing use cases: employees produce higher-quality work, encoded processes run with greater accuracy and reliability, and embedded products deliver more value to end users. <s1>As a result, customers can increase usage, utilize higher subscription tiers, and bring additional workflows onto the platform without a new sales cycle or procurement decision.</s1>",
+  "old_zh": "在所有这三个维度上，相当大比例的扩展只需极少甚至完全无需新的部署。Claude模型的每一个新版本都旨在提升现有用例的表现：员工产出更高质量的工作，经编码的流程以更高的准确性和可靠性运行，嵌入式产品为终端用户带来更多价值。<s1>因此，客户无需经历新的销售周期或采购决策，即可增加使用量、使用更高的订阅档位，并将更多工作流引入平台。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>As] → [As]",
+   "[decision.</s1>] → [decision.]"
+  ]
+ }
+]

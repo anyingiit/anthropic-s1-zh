@@ -1,6 +1,6 @@
 import lxml.html, json, re, sys
 tr=json.load(open(sys.argv[1])); OUT=sys.argv[2]
-IMGPREFIX=sys.argv[3] if len(sys.argv)>3 else '../source/Anthropic, PBC - S-1 (Q2)_files/'
+IMGPREFIX=sys.argv[3] if len(sys.argv)>3 else '../source/Anthropic, PBC - 424B4_files/'
 doc=lxml.html.parse('tagged2.html').getroot()
 units=json.load(open('units.json')); raw=json.load(open('units_raw.json'))
 UZH={}; HEAD={}
@@ -111,5 +111,5 @@ for n,p in enumerate(pages):
     md.append(f'<!-- 原文第 {n+1} 页 / page {n+1} -->')
 txt='\n\n'.join(md)
 txt=re.sub(r'\n{3,}','\n\n',txt)
-open(OUT,'w',encoding='utf-8').write('# Anthropic, PBC — S-1 注册声明（中文译本）\n\n'+txt+'\n')
+open(OUT,'w',encoding='utf-8').write('# Anthropic, PBC — 招股说明书（中文译本）\n\n'+txt+'\n')
 print('md chars',len(txt))

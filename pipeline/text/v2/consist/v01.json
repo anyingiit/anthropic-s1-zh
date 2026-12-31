@@ -1,0 +1,587 @@
+[
+ {
+  "en": "public benefit",
+  "zh": "公共利益",
+  "v1_examples": [
+   {
+    "id": 1996,
+    "src": "Public Benefit Corporation",
+    "zh": "公益公司"
+   },
+   {
+    "id": 191,
+    "src": "Our Commitment to Public Benefit",
+    "zh": "我们对公共利益的承诺"
+   },
+   {
+    "id": 196,
+    "src": "Public Benefit Corporation Status",
+    "zh": "公益公司地位"
+   }
+  ],
+  "items": [
+   {
+    "id": 2051,
+    "batch": "d026",
+    "src": "We founded Anthropic on the belief that the most transformative technology in human history demands an extraordinary level of responsibility, and that responsibility extends far beyond building safe systems. We intend to direct a meaningful portion of our resources toward ensuring that frontier intelligence is safe and its benefits are broadly distributed, which we refer to as our public benefit initiatives. These initiatives include the Initial Public Benefit Issuance and the future Public Benefit Issuances. In addition, our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to philanthropic causes. For additional information regarding these pledges, including related risks, see the section titled “Risk Factors—Risks Related to Ownership of our Class A Common Stock.” Separate from the co-founders’ pledges, we also maintain a donation matching program through which employees can pledge a meaningful portion of their equity awards toward charitable giving, which we match with shares of our Class N common stock. Further, certain donor-advised funds may from time to time receive donations of shares directly from us or from one or more of our stockholders, and we are party to certain irrevocable proxy agreements with such donor-advised funds, as described under “Certain Relationships and Related Person Transactions—Irrevocable Proxy Agreements.”",
+    "zh": "我们创立Anthropic所基于的信念是，人类历史上最具变革性的技术需要非同寻常的责任感，且这种责任远不止于构建安全的系统。我们拟将相当一部分资源用于确保前沿智能安全且其惠益得到广泛分配，我们将其称为我们的公益举措。该等举措包括首次公益发行及未来的公益发行。此外，我们的联合创始人均已承诺将其在Anthropic的个人股权的80%用于慈善事业。有关该等承诺的更多信息（包括相关风险），参见“风险因素—与持有我们A类普通股相关的风险”一节。除联合创始人的承诺外，我们还设有一项捐赠匹配计划，员工可通过该计划承诺将其相当一部分股权奖励用于慈善捐赠，我们将以N类普通股股份进行匹配。此外，若干捐赠人建议基金可能不时直接从我们或我们的一名或多名股东处获得股份捐赠，且我们与该等捐赠人建议基金订立了若干不可撤销投票委托协议，如“若干关系及关联人交易—不可撤销投票委托协议”一节所述。"
+   },
+   {
+    "id": 192,
+    "batch": "d002",
+    "src": "We founded Anthropic on the belief that the most transformative technology in human history demands an extraordinary level of responsibility, and that responsibility extends far beyond building safe systems. We intend to direct a meaningful portion of our resources toward ensuring that frontier intelligence is safe and its benefits are broadly distributed, which we refer to as our public benefit initiatives.",
+    "zh": "我们创立Anthropic，是基于这样一种信念：人类历史上最具变革性的技术需要非凡程度的责任担当，而这种责任远不止于构建安全的系统。我们打算将相当一部分资源用于确保前沿智能是安全的且其益处得到广泛分配，我们将此称为我们的公益举措。"
+   },
+   {
+    "id": 193,
+    "batch": "d002",
+    "src": "As part of these initiatives, we contributed 846,840,960 shares of our Class N common stock, representing 5% of our fully diluted shares as of June 30, 2026 (assuming full conversion of the Amazon Notes, as defined below), to Anthropic Public Benefit Fund, LLC (the “Anthropic Public Benefit Fund”), our wholly owned subsidiary dedicated to the Company Purpose (as defined below) (such issuance, the “Initial Public Benefit Issuance”). Our board of directors has also approved a framework under which it may, in its discretion, issue shares of our Class N common stock to the Anthropic Public Benefit Fund (or other designee) representing up to an additional 2% of our then-outstanding <s1>shares</s1> (plus any shares subject to options, restricted stock units (“RSUs”), and other convertible securities and any shares held by the Anthropic Public Benefit Fund) each time our share price appreciates 50% above the <s1>prior share price milestone</s1>, beginning with our initial public offering price (the “Public Benefit Issuances”). In addition, our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to philanthropic causes. For additional information regarding these pledges, including related risks, see the section titled “Risk Factors—Risks Related to Ownership of our Class A Common Stock.” Separate from the co-founders’ pledges, we also maintain a donation matching program through which employees can pledge a meaningful portion of their equity awards toward charitable giving, which we match with shares of our Class N common stock.",
+    "zh": "作为这些举措的一部分，我们已向Anthropic Public Benefit Fund, LLC（“Anthropic Public Benefit Fund”）——我们致力于公司宗旨（定义见下文）的全资子公司——出资846,840,960股N类普通股，占我们截至2026年6月30日完全摊薄股份的5%（假设Amazon票据（定义见下文）全部转换）（该次发行称为“首次公益发行”）。我们的董事会还批准了一项框架，据此，自我们的首次公开发行价格起，每当我们的股价较<s1>前一股价里程碑</s1>上涨50%时，董事会可酌情决定向Anthropic Public Benefit Fund（或其他指定方）发行N类普通股，数量最多为我们当时发行在外<s1>股份</s1>（加上受期权、限制性股票单位（“RSU”）及其他可转换证券约束的任何股份以及Anthropic Public Benefit Fund持有的任何股份）的额外2%（“公益发行”）。此外，我们的联合创始人均已承诺将其在Anthropic所持个人股权的80%用于慈善事业。有关这些承诺的更多信息（包括相关风险），参见“风险因素—与持有我们A类普通股相关的风险”一节。除联合创始人的承诺外，我们还设有一项捐赠匹配计划，员工可据此承诺将其股权奖励的相当一部分用于慈善捐赠，我们以N类普通股进行匹配。"
+   },
+   {
+    "id": 302,
+    "batch": "d003",
+    "src": "Following the completion of this offering and the concurrent private placement, based on 6,626,752,642 shares of our Class A common stock outstanding and 5,323,285,271 shares of Class N common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement (each as defined below)), Amazon.com, Inc. (together with its affiliates, “Amazon”) and Google LLC will hold 1,936,452,353 and 1,774,959,745 shares of our Class N common stock, respectively, representing 34.4% and 31.5% of our outstanding Class N common stock, respectively, and 14.6% and 13.4% of our outstanding capital stock, respectively. In addition, if the Amazon Notes (as defined below) were converted in full without giving effect to the ownership cap described in the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes—Outstanding Notes,” which Amazon has elected not to waive in connection with this offering, and assuming no other changes to the number of shares of our capital stock outstanding, Amazon would hold 3,484,128,662 shares of our Class N common stock, representing 48.5% of our outstanding Class N common stock and 23.6% of our outstanding capital stock.",
+    "zh": "本次发行及同步私募配售完成后，基于截至2026年9月30日发行在外的6,626,752,642股A类普通股和5,323,285,271股N类普通股（已使优先股转换、可转换票据转换、F类股份发行、首次公益发行及RSU结算（各自定义见下文）生效），Amazon.com, Inc.（连同其关联方，“Amazon”）和Google LLC将分别持有1,936,452,353股和1,774,959,745股N类普通股，分别占我们发行在外N类普通股的34.4%和31.5%，以及分别占我们已发行股本的14.6%和13.4%。此外，如果Amazon票据（定义见下文）在不考虑“管理层对财务状况及经营业绩的讨论与分析—流动性及资本资源—可转换票据—未偿票据”一节所述持股上限（Amazon已选择不就本次发行豁免该持股上限）的情况下全部转换，并假设我们发行在外的股本股份数量无其他变化，Amazon将持有3,484,128,662股N类普通股，占我们发行在外N类普通股的48.5%及我们已发行股本的23.6%。"
+   },
+   {
+    "id": 351,
+    "batch": "d003",
+    "src": "Initial Public Benefit Issuance",
+    "zh": "首次公益发行"
+   },
+   {
+    "id": 393,
+    "batch": "d003",
+    "src": "The unaudited pro forma net loss per share and pro forma weighted-average number of shares used in computing pro forma net loss per share give effect to (i) the Preferred Stock Conversion, as if such conversion had occurred on January 1, 2025, (ii) the Convertible Notes Conversion, as if such conversion had occurred on January 1, 2025, (iii) the elimination of the change in fair value recognized on convertible promissory notes that converted into shares of our redeemable convertible preferred stock during the periods presented and that convert in the Convertible Notes Conversion, in each case as if such notes had converted on January 1, 2025, (iv) stock-based compensation expense related to RSUs for which the service-based vesting condition was satisfied or partially satisfied, and as if the performance-based condition had been satisfied on January 1, 2025, of $671 million and $7.5 billion for the year ended December 31, 2025 and the nine months ended September 30, 2026, respectively, (v) the net issuance of 43,150 and 16,775,835 shares of our Class A common stock upon the vesting and settlement of RSUs, for which the service-based vesting condition was satisfied, and as if the performance-based condition had been satisfied on January 1, 2025, for the year ended December 31, 2025 and the nine months ended September 30, 2026, respectively, and (vi) the filing and effectiveness of our amended and restated certificate of incorporation in Delaware that will become effective immediately prior to the completion of this offering. The pro forma weighted-average number of shares does not give effect to the Initial Public Benefit Issuance, as shares of our Class N common stock held by our wholly owned subsidiary are not considered outstanding for accounting purposes.",
+    "zh": "未经审计备考每股净亏损及计算备考每股净亏损所用的备考股份加权平均数反映了以下事项的影响：(i)优先股转换，假设该转换已于2025年1月1日发生；(ii)可转换票据转换，假设该转换已于2025年1月1日发生；(iii)消除就所呈报期间内转换为我们可赎回可转换优先股股份的可转换本票以及在可转换票据转换中转换的可转换本票所确认的公允价值变动，在每种情况下均假设该等票据已于2025年1月1日转换；(iv)与已满足或部分满足基于服务的归属条件的RSU相关的股权激励费用（并假设基于业绩的条件已于2025年1月1日满足），截至2025年12月31日止年度及截至2026年9月30日止九个月分别为6.71亿美元和75亿美元；(v)在已满足基于服务的归属条件的RSU归属及结算后（并假设基于业绩的条件已于2025年1月1日满足），截至2025年12月31日止年度及截至2026年9月30日止九个月分别净额发行43,150股和16,775,835股A类普通股；以及(vi)我们将于紧接本次发行完成前生效的经修订及重述的公司注册证书在特拉华州的提交及生效。备考股份加权平均数并未反映首次公益发行的影响，因为由我们的全资子公司持有的N类普通股股份在会计上不被视为发行在外。"
+   },
+   {
+    "id": 2553,
+    "batch": "d029",
+    "src": "We have based our calculation of the percentage of beneficial ownership prior to this offering and the concurrent private placement on <s1>6,626,752,642</s1> shares of our Class A common stock, <s1>5,323,285,271</s1> shares of our Class N common stock, and one share of our Class T common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, the Initial Public Benefit Issuance, and the RSU Settlement).",
+    "zh": "我们计算本次发行及同步私募配售前实益所有权百分比的依据是截至2026年9月30日发行在外的<s1>6,626,752,642</s1>股A类普通股、<s1>5,323,285,271</s1>股N类普通股及一股T类普通股（已考虑优先股转换、可转换票据转换、首次公益发行及RSU结算的影响）。"
+   },
+   {
+    "id": 2613,
+    "batch": "d029",
+    "src": "As of September 30, 2026, assuming the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement occurred as of such date, there were <s1>6,626,752,642</s1> shares of our Class A common stock outstanding, held by <s1>4,786</s1> stockholders of record, <s1>5,323,285,271</s1> shares of our Class N common stock outstanding, held by <s1>81</s1> stockholders of record, one share of our Class T common stock outstanding, held by one stockholder of record, one share of our Class F common stock outstanding, held by one stockholder of record, and no shares of our Class E common stock or preferred stock outstanding.",
+    "zh": "截至2026年9月30日，假设优先股转换、可转换票据转换、F类股份发行、首次公益发行及RSU结算均已于该日发生，我们共有<s1>6,626,752,642</s1>股A类普通股发行在外，由<s1>4,786</s1>名登记在册股东持有；<s1>5,323,285,271</s1>股N类普通股发行在外，由<s1>81</s1>名登记在册股东持有；一股T类普通股发行在外，由一名登记在册股东持有；一股F类普通股发行在外，由一名登记在册股东持有；且无任何E类普通股或优先股发行在外。"
+   },
+   {
+    "id": 2744,
+    "batch": "d030",
+    "src": "Following the completion of this offering and the concurrent private placement, based on the number of shares of our capital stock outstanding as of September 30, 2026 and assuming the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement occurred as of September 30, 2026, we will have a total of <s1>7,583,103,996</s1> shares of our Class A common stock, <s1>5,636,538,278</s1> shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding. Of these outstanding shares, all <s1>980,000,000</s1> shares of our Class A common stock sold by us and the selling stockholders in this offering will be freely tradable, except that any shares purchased in this offering by our affiliates, as that term is defined in Rule 144 under the Securities Act, would only be able to be sold in compliance with the Rule 144 limitations described below. The <s1>313,253,007</s1> shares of our Class N common stock to be sold in the concurrent private placement (and the shares of Class A common stock issuable upon conversion thereof) will not be registered under the Securities Act and will be “restricted securities” as defined in Rule 144, but will not be subject to the lock-up or market standoff agreements described below. See “—Concurrent Private Placement Shares.”",
+    "zh": "本次发行及同步私募配售完成后，基于截至2026年9月30日发行在外的股本股份数量，并假设优先股转换、可转换票据转换、F类股份发行、首次公益发行及RSU结算已于2026年9月30日发生，我们将共有<s1>7,583,103,996</s1>股A类普通股、<s1>5,636,538,278</s1>股N类普通股、一股T类普通股及一股F类普通股发行在外。在该等发行在外的股份中，我们及出售股东在本次发行中出售的全部<s1>980,000,000</s1>股A类普通股均将可自由交易，但我们的关联方（定义见《证券法》第144条规则）在本次发行中购买的任何股份将仅可在遵守下文所述第144条规则限制的情况下出售。将在同步私募配售中出售的<s1>313,253,007</s1>股N类普通股（以及其转换后可发行的A类普通股股份）将不会根据《证券法》进行注册，并将属于第144条规则所定义的“受限制证券”，但将不受下文所述锁定协议或市场限售协议的约束。参见“—同步私募配售股份”一节。"
+   },
+   {
+    "id": 2826,
+    "batch": "d031",
+    "src": "any shares issuable in connection with (i) the conversion of any convertible promissory notes that may be issued under our NPAs following the completion of this offering, (ii) draws under our NPAs that are settled directly in shares of Class N common stock following the completion of this offering, (iii) the Public Benefit Issuances, (iv) donations that we match under our Donation Matching Plan, and (v) certain contractual rights to private placements following the completion of this offering.",
+    "zh": "与以下事项相关的任何可发行股份：(i)转换本次发行完成后可能根据我们的NPA发行的任何可转换本票，(ii)本次发行完成后根据我们的NPA进行且直接以N类普通股股份结算的提款，(iii)公益发行，(iv)我们根据捐赠匹配计划进行匹配的捐赠，以及(v)有关在本次发行完成后进行私募配售的若干合同权利。"
+   },
+   {
+    "id": 2820,
+    "batch": "d031",
+    "src": "846,840,960 shares issued in the Initial Public Benefit Issuance;",
+    "zh": "在首次公益发行中发行的846,840,960股股份；"
+   },
+   {
+    "id": 1004,
+    "batch": "d014",
+    "src": "We operate as a Delaware public benefit corporation. As a public benefit corporation, we cannot provide any assurance that we will achieve the Company Purpose.",
+    "zh": "我们以特拉华州公益公司形式经营。作为公益公司，我们无法保证我们将实现公司宗旨。"
+   },
+   {
+    "id": 1010,
+    "batch": "d015",
+    "src": "In addition, we intend to direct a meaningful portion of our resources toward our public benefit initiatives, which may include contributions to nonprofit organizations, research institutions, underserved communities, and other third parties that may not otherwise have access to frontier intelligence capabilities. These initiatives, which include the Initial Public Benefit Issuance and the future Public Benefit Issuances, have been, and may continue to be, substantial in scale, and we expect to significantly grow these efforts over time. The benefits of such expenditures may be difficult or impossible to measure in financial terms and may not result in any direct or measurable benefit to our business or our stockholders. The amount of resources directed toward these initiatives may, in any given period, reduce our revenue, increase our expenses, or otherwise affect our results of operations.",
+    "zh": "此外，我们拟将相当一部分资源投向我们的公益举措，其中可能包括向非营利组织、研究机构、服务不足的社区以及其他原本可能无法获得前沿智能能力的第三方作出捐赠。这些举措（包括首次公益发行及未来的公益发行）过去规模庞大，并且可能继续规模庞大，我们预计将随着时间推移大幅扩大这些工作。此类支出的效益可能难以或无法以财务方式衡量，并可能不会为我们的业务或股东带来任何直接或可衡量的利益。投向这些举措的资源数额在任何特定期间均可能减少我们的收入、增加我们的费用或以其他方式影响我们的经营业绩。"
+   },
+   {
+    "id": 1011,
+    "batch": "d015",
+    "src": "As a Delaware public benefit corporation, we may be subject to increased litigation concerning our board of directors’ obligation to balance our stockholders’ pecuniary interests, the best interests of those materially affected by our conduct, and the Company Purpose, the occurrence of which may have an adverse impact on our business, financial condition, and results of operations.",
+    "zh": "作为特拉华州公益公司，我们可能面临更多有关董事会平衡股东的金钱利益、受我们行为重大影响者的最佳利益以及公司宗旨之义务的诉讼，而此类诉讼的发生可能对我们的业务、财务状况及经营业绩产生不利影响。"
+   },
+   {
+    "id": 1067,
+    "batch": "d015",
+    "src": "Our amended and restated certificate of incorporation that will become effective immediately prior to the completion of this offering authorizes us to issue up to an aggregate of 300,000,000,000 shares of Class A common stock, 100,000,000,000 shares of Class N common stock, one share of Class T common stock, one share of Class F common stock, 30,000,000,000 shares of Class E common stock, and 30,000,000,000 shares of preferred stock, with such rights, powers, and preferences as may be determined by our board of directors (subject to limitations in our amended and restated certificate of incorporation, which will become effective immediately prior to the completion of this offering, or prescribed by Delaware law). Subject to compliance with applicable rules and regulations, we may issue shares of our capital stock or securities convertible into shares of our capital stock from time to time in connection with a financing, an acquisition, an investment, our equity incentive plans, the conversion of our outstanding convertible promissory notes, the conversion of our Class N common stock, our public benefit initiatives, which may include issuances of equity to third parties such as nonprofit organizations, research institutions, or other recipients, or otherwise, including the Public Benefit Issuances. Any such issuances may result in substantial dilution to the holders of our Class A common stock and cause the market price of our Class A common stock to decline. For a discussion of the dilutive impact of our Class N common stock on the holders of our Class A common stock, see the section titled “—A substantial number of shares of our Class N common stock will be outstanding upon the completion of this offering and the concurrent private placement, which will dilute the voting power of the holders of our Class A common stock upon conversion.”",
+    "zh": "我们将于紧接本次发行完成前生效的经修订及重述的公司注册证书授权我们发行最多合计300,000,000,000股A类普通股、100,000,000,000股N类普通股、一股T类普通股、一股F类普通股、30,000,000,000股E类普通股及30,000,000,000股优先股，该等优先股的权利、权力及优先权可由董事会确定（受限于我们将于紧接本次发行完成前生效的经修订及重述的公司注册证书中的限制或特拉华州法律规定的限制）。在遵守适用规则及法规的前提下，我们可能不时就融资、收购、投资、股权激励计划、发行在外的可转换本票转换、N类普通股转换、我们的公益举措（可能包括向非营利组织、研究机构或其他接受方等第三方发行股权）或其他原因，而发行股本股份或可转换为股本股份的证券，包括公益发行。任何该等发行均可能导致A类普通股持有人的权益被大幅摊薄，并导致A类普通股的市场价格下跌。有关N类普通股对A类普通股持有人的摊薄影响的讨论，参见“—本次发行及同步私募配售完成后，我们将有大量N类普通股发行在外，该等股份转换后将摊薄A类普通股持有人的投票权”一节。"
+   },
+   {
+    "id": 1076,
+    "batch": "d015",
+    "src": "The market price of our Class A common stock may decline due to sales of a large number of shares of our Class A common stock in the market after this offering. The potential for such sales to occur may also depress the market price of our Class A common stock. Following the completion of this offering and the concurrent private placement, based on <s1>6,626,752,642</s1> shares of our Class A common stock outstanding and <s1>5,323,285,271</s1> shares of Class N common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement), we will have a total of <s1>7,583,103,996</s1> shares of Class A common stock outstanding and <s1>5,636,538,278</s1> shares of Class N ⟪P⟫ common stock outstanding. Our directors, executive officers, and the holders of substantially all of our capital stock and securities convertible into or exchangeable for our capital stock have entered into market standoff agreements with us or have entered into lock-up agreements with Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC, on behalf of the underwriters, under which they have agreed, subject to specific exceptions including specified early expiration provisions, to certain restrictions on their ability to transfer any shares of our Class A common stock or Class N common stock or securities directly or indirectly convertible into or exchangeable or exercisable for our Class A common stock or Class N common stock during the period ending (i) in the case of our co-founders and certain of our stockholders holding more than 0.5% of our fully diluted shares prior to this offering, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending September 30, 2027 and (B) immediately after the close of the trading day on the 365th day after the date of this prospectus, and (ii) in the case of all other such holders, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending March 31, 2027 and (B) immediately after the close of the trading day on the 180th day after the date of this prospectus. In addition, up to 315 million shares of our Class A common stock may become eligible for sale beginning on the first trading day following the date of this prospectus, and up to 3.4 billion additional shares may become eligible for sale prior to the expiration of the period described in clause (ii) above. Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC may release stockholders from the lock-up agreements, and we may, generally only with their consent, release stockholders from the market standoff agreements, in each case prior to the end of the applicable period. See the sections titled “Underwriting” and “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements” for further information about these agreements, including the specified early expiration provisions. The shares of our Class N common stock to be sold in the concurrent private placement will not be subject to any market standoff agreement or lock-up agreement. These shares will be “restricted securities” under the Securities Act and may be resold only pursuant to an effective registration statement or an available exemption from registration, including Rule 144, and certain of the purchasers may have registration rights as described under “Description of Capital Stock—Registration Rights.” Because shares of our Class N common stock convert into shares of our Class A common stock upon a qualifying transfer, sales of these shares, or the perception that such sales may occur, could cause the market price of our Class A common stock to decline.",
+    "zh": "本次发行后，在市场上大量出售A类普通股股份可能导致A类普通股的市场价格下跌。该等出售发生的可能性亦可能压低A类普通股的市场价格。本次发行及同步私募配售完成后，基于截至2026年9月30日发行在外的<s1>6,626,752,642</s1>股A类普通股及<s1>5,323,285,271</s1>股N类普通股（在实施优先股转换、可转换票据转换、首次公益发行及RSU结算后），我们将共有<s1>7,583,103,996</s1>股A类普通股及<s1>5,636,538,278</s1>股N类普通股发行在外。⟪P⟫我们的董事、高级管理人员以及几乎全部股本及可转换为或可交换为股本的证券的持有人已与我们订立市场限售协议，或已与代表承销商的Goldman Sachs & Co. LLC和Morgan Stanley & Co. LLC订立锁定协议，据此，该等人士同意在以下期间内，就其转让任何A类普通股或N类普通股股份，或可直接或间接转换为、交换为或行权认购A类普通股或N类普通股的证券的能力接受若干限制（受特定例外情况（包括特定提前解除条款）的约束），该期间截至：(i)就我们的联合创始人及本次发行前持有我们完全摊薄股份0.5%以上的若干股东而言，以下两者中较早者：(A)紧随我们公开发布截至2027年9月30日止财政季度的季度财务业绩后第二个完整交易日的美国东部时间上午6:00，及(B)本招股说明书日期后第365日当日交易收盘后即时；及(ii)就所有其他该等持有人而言，以下两者中较早者：(A)紧随我们公开发布截至2027年3月31日止财政季度的季度财务业绩后第二个完整交易日的美国东部时间上午6:00，及(B)本招股说明书日期后第180日当日交易收盘后即时。此外，最多3.15亿股A类普通股可能自本招股说明书日期后的首个交易日起开始可供出售，另有最多34亿股股份可能在上文第(ii)项所述期间届满前可供出售。Goldman Sachs & Co. LLC和Morgan Stanley & Co. LLC可以在适用期间结束前解除股东的锁定协议，而我们一般仅在取得其同意后方可在适用期间结束前解除股东的市场限售协议。有关该等协议的进一步信息（包括特定提前解除条款），参见“承销”及“未来可供出售的股份—锁定协议及市场限售协议”各节。将在同步私募配售中出售的N类普通股股份将不受任何市场限售协议或锁定协议的约束。该等股份将为《证券法》项下的“受限制证券”，仅可根据有效的注册声明或可获得的注册豁免（包括第144条规则）转售，且若干购买方可能享有“股本说明—注册权”一节所述的注册权。由于N类普通股股份在合格转让时将转换为A类普通股股份，出售该等股份或市场认为可能发生该等出售，均可能导致A类普通股的市场价格下跌。"
+   },
+   {
+    "id": 1156,
+    "batch": "d016",
+    "src": "The number of shares of Class N common stock issued on a pro forma and pro forma as adjusted basis includes shares issued in the Initial Public Benefit Issuance, which (i) are considered legally outstanding, (ii) are not considered outstanding for accounting purposes while held by our wholly owned subsidiary, and (iii) accordingly are not reflected as outstanding in the table above.",
+    "zh": "备考及经调整备考基准下已发行的N类普通股股份数量包括在首次公益发行中发行的股份，该等股份(i)在法律上被视为已发行在外，(ii)在由我们的全资子公司持有期间，就会计目的而言不被视为已发行在外，且(iii)因此未在上表中反映为已发行在外。"
+   },
+   {
+    "id": 1158,
+    "batch": "d016",
+    "src": "The pro forma and pro forma as adjusted columns in the table above are based on <s1>6,626,752,642</s1> shares of our Class A common stock, <s1>5,323,285,271</s1> shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement), and exclude the following:",
+    "zh": "上表中备考及经调整备考栏基于截至2026年9月30日发行在外的<s1>6,626,752,642</s1>股A类普通股、<s1>5,323,285,271</s1>股N类普通股、一股T类普通股及一股F类普通股（已使优先股转换、可转换票据转换、F类股份发行、首次公益发行及RSU结算生效），且不包括以下各项："
+   },
+   {
+    "id": 1166,
+    "batch": "d016",
+    "src": "<s1>Net tangible book value per share is determined by dividing our total tangible assets less our total liabilities and redeemable convertible preferred stock by the number of shares of our Class A common stock and Class N common stock outstanding; because our Class T common stock, Class F common stock, and Class E common stock have no</s1> economic rights, they are excluded from the per share calculation. Our historical net tangible book value as of September 30, 2026 was $(150.6) billion, or $(68.47) per share. Our pro forma net tangible book value as of September 30, 2026 was $23.4 <s1>billion</s1>, or $1.96 per share, based on the total number of shares of our Class A common stock and Class N common stock outstanding as of September 30, 2026, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement.",
+    "zh": "<s1>每股有形账面净值的计算方法为：以有形资产总额减去负债总额及可赎回可转换优先股后的金额，除以发行在外的A类普通股及N类普通股股份数量；由于我们的T类普通股、F类普通股及E类普通股不享有</s1>经济权利，因此不纳入每股计算。截至2026年9月30日，我们的历史有形账面净值为-1,506亿美元，即每股-68.47美元。基于截至2026年9月30日发行在外的A类普通股及N类普通股股份总数，并在使优先股转换、可转换票据转换、首次公益发行及RSU结算生效后，截至2026年9月30日，我们的备考有形账面净值为234<s1>亿美元</s1>，即每股1.96美元。"
+   },
+   {
+    "id": 1169,
+    "batch": "d016",
+    "src": "The following table presents, as of September 30, 2026, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement, the differences between the ⟪P⟫ existing stockholders and the new investors purchasing shares of our Class A common stock in this offering and Class N common stock in the concurrent private placement with respect to the number of shares purchased from us, the total consideration paid or to be paid to us, which includes net proceeds received from the issuance of our capital stock, and the average price per share paid or to be paid to us at the initial public offering price of <s1>$83.00</s1> per share, before deducting underwriting discounts and commissions and estimated offering expenses payable by us:",
+    "zh": "下表列示了截至2026年9月30日，在使优先股转换、可转换票据转换、首次公益发行及RSU结算生效后，⟪P⟫现有股东与在本次发行中购买我们A类普通股及在同步私募配售中购买N类普通股的新投资者之间在以下方面的差异：向我们购买的股份数量、已向或将向我们支付的总对价（包括发行我们股本所收到的所得款项净额），以及按首次公开发行价格每股<s1>83.00美元</s1>计算、已向或将向我们支付的每股平均价格，均未扣除承销折扣及佣金以及由我们支付的估计发行费用："
+   },
+   {
+    "id": 1180,
+    "batch": "d016",
+    "src": "The number of shares of our Class A common stock, Class N common stock, Class T common stock, and Class F common stock that will be outstanding after this offering and the concurrent private placement is based on <s1>6,626,752,642</s1> shares of our Class A common stock, <s1>5,323,285,271</s1> shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement), and excludes:",
+    "zh": "本次发行及同步私募配售后将发行在外的A类普通股、N类普通股、T类普通股及F类普通股的数量，系基于截至2026年9月30日（在使优先股转换、可转换票据转换、F类股份发行、首次公益发行及RSU结算生效后）发行在外的<s1>6,626,752,642</s1>股A类普通股、<s1>5,323,285,271</s1>股N类普通股、一股T类普通股及一股F类普通股计算，且不包括："
+   },
+   {
+    "id": 1302,
+    "batch": "d018",
+    "src": "We expect compute and infrastructure expenses to increase in absolute dollars and remain our largest operating expense for the foreseeable future as additional committed compute becomes available to us under multi-year arrangements with CSPs, and as we continue to invest in additional compute. These expenses are paid and recognized as compute becomes available to us, rather than when committed, and are generally fixed in the near term given the majority of our compute is contracted under multi-year commitments that we typically procure 12 to 18 months in advance of availability. When customer demand or research needs exceed this long-term capacity, we procure short-term compute that currently costs significantly more than comparable compute procured under our multi-year commitments. We deploy this committed compute as a single, shared resource across all workloads, and thus plan, incur, and assess it on a total basis rather than by individual workload. As a result, compute and infrastructure expenses as a percentage of revenue will depend primarily on how our revenue scales relative to our total committed compute cost base. In addition, as part of our public benefit initiatives, we intend to direct a meaningful portion of our resources, which may include compute, toward ensuring that the benefits of frontier intelligence are broadly accessible, and we expect to significantly scale these efforts over time.",
+    "zh": "我们预计，随着更多已承诺算力根据与CSP的多年期安排可供我们使用，以及我们继续投资于额外算力，算力及基础设施费用按绝对金额计将增加，并在可预见的未来仍将是我们最大的经营费用。这些费用在算力可供我们使用时（而非在作出承诺时）支付和确认，并且在短期内一般是固定的，因为我们大部分算力是根据多年期承诺签约的，而我们通常在算力可供使用前12至18个月采购该等算力。当客户需求或研究需要超过该长期容量时，我们会采购短期算力，而短期算力目前的成本显著高于根据我们多年期承诺采购的可比算力。我们将这些已承诺算力作为在所有工作负载之间共享的单一资源进行部署，因此按总体而非按单个工作负载对其进行规划、承担和评估。因此，算力及基础设施费用占收入的百分比将主要取决于我们的收入相对于已承诺算力总成本基础的增长情况。此外，作为我们公益举措的一部分，我们拟将相当一部分资源（可能包括算力）用于确保前沿智能的惠益可被广泛获取，并且我们预计将随着时间推移大幅扩大这些工作的规模。"
+   }
+  ]
+ },
+ {
+  "en": "Cash Flows",
+  "zh": "现金流量",
+  "v1_examples": [
+   {
+    "id": 1500,
+    "src": "Cash Flows",
+    "zh": "现金流量"
+   },
+   {
+    "id": 3213,
+    "src": "Cash flows from operating activities:",
+    "zh": "经营活动现金流量："
+   },
+   {
+    "id": 3223,
+    "src": "Cash flows from investing activities:",
+    "zh": "投资活动现金流量："
+   }
+  ],
+  "items": [
+   {
+    "id": 479,
+    "batch": "d005",
+    "src": "Our ability to meet the substantial and growing financial obligations of these requirements to secure compute depends on our ability to generate significant revenue growth. We must grow our customer base and expand revenue rapidly in order to generate the cash flows necessary to satisfy these commitments. However, our revenue is primarily consumption-based, and much of it is not subject to long-term contractual commitments, while our compute and infrastructure commitments generally extend over multiple years. As a result, we may enter into these obligations based on revenue expectations that may not be realized. If our revenue growth does not keep pace with our compute-related payment obligations, if we are unable to successfully convert our compute investment into revenue-generating customer workloads, if we fail to raise additional capital on acceptable terms, or if we experience other adverse developments affecting our liquidity, we may be unable to satisfy these obligations. Any such failure could also result in defaults under our agreements, loss of access to critical resources, and reputational harm. In particular, a default under certain commercial agreements could trigger cross-default provisions under the A&R Credit Agreement (as defined below) and certain of our outstanding convertible promissory notes, potentially resulting in the acceleration of substantially all of our outstanding, and any future, indebtedness. Such cross-defaults could set off a cascading series of adverse consequences, including the exercise of remedies by multiple creditors, the termination of key commercial arrangements, enforcement actions against our assets, and severe liquidity constraints. An acceleration of our indebtedness, combined with the loss of access to critical data center infrastructure, among other things, could impair our ability to train and deploy models, serve customers, and fund ongoing operations, which could have an adverse effect on our business, financial condition, and results of operations. For more information, see the sections titled “—We have incurred significant indebtedness in order to operate and grow our business, including to fund our substantial compute commitments, and our ability to service this indebtedness may be constrained by our cash flows and liquidity” and “—We may not have the ability to raise the funds necessary to repay the principal and accrued interest of our outstanding convertible promissory notes or the A&R Credit Agreement in cash when required by the terms of the notes or the A&R Credit Agreement, as applicable, or at their maturity.”",
+    "zh": "我们履行为获取算力而承担的大额且不断增长的财务义务的能力，取决于我们实现显著收入增长的能力。我们必须扩大客户群并快速增加收入，以产生履行该等承诺所需的现金流。然而，我们的收入主要按用量计费，其中大部分不受长期合同承诺的约束，而我们的算力及基础设施承诺通常跨越多年。因此，我们可能会基于可能无法实现的收入预期而承担该等义务。如果我们的收入增长跟不上与算力相关的付款义务，如果我们无法成功将算力投资转化为可产生收入的客户工作负载，如果我们未能以可接受的条款筹集额外资本，或者如果我们遇到影响流动性的其他不利情况，我们可能无法履行该等义务。任何此类未能履行的情况还可能导致我们在相关协议项下违约、丧失获取关键资源的渠道以及遭受声誉损害。特别是，若干商业协议项下的违约可能触发A&R信贷协议（定义见下文）以及我们若干发行在外的可转换本票项下的交叉违约条款，从而可能导致我们几乎全部现有及任何未来债务加速到期。该等交叉违约可能引发一系列连锁不利后果，包括多个债权人行使救济措施、关键商业安排终止、针对我们资产的执法行动以及严重的流动性紧张。债务加速到期，加之（除其他外）丧失获取关键数据中心基础设施的渠道，可能损害我们训练和部署模型、服务客户以及为持续经营提供资金的能力，从而可能对我们的业务、财务状况及经营业绩产生不利影响。更多信息请参见“——我们为经营和发展业务（包括为大额算力承诺提供资金）已承担大量债务，而我们偿付该等债务的能力可能受到现金流和流动性的限制”及“——在我们发行在外的可转换本票或A&R信贷协议的条款（如适用）要求时或其到期时，我们可能无法筹集以现金偿还其本金及应计利息所需的资金”各节。"
+   },
+   {
+    "id": 506,
+    "batch": "d006",
+    "src": "In addition, to date we have financed our compute primarily under arrangements with CSPs, with costs recognized as compute is made available to us. We may in the future finance a greater portion of our compute on an upfront basis, including through finance leases, prepayments, debt-financed purchases of equipment, or similar arrangements. If we were to do so, we may incur significant cash outflows in advance of compute availability or related revenue, which could increase demands on our cash flows and liquidity and our need to raise additional capital. Such arrangements could also increase our capital intensity and alter our cash-flow profile.",
+    "zh": "此外，迄今为止，我们主要通过与CSP订立的安排为我们的算力提供资金，相关成本在算力可供我们使用时确认。未来，我们可能以预付方式为更大比例的算力提供资金，包括通过融资租赁、预付款、以债务融资购买设备或类似安排。如果我们这样做，我们可能在算力可用或产生相关收入之前发生大量现金流出，这可能增加对我们现金流和流动性的需求，以及我们筹集额外资本的需要。该等安排还可能提高我们的资本密集度并改变我们的现金流状况。"
+   },
+   {
+    "id": 507,
+    "batch": "d006",
+    "src": "Accordingly, it is critical that we maintain strong revenue growth, grow revenue efficiently relative to our committed compute, infrastructure, and personnel costs, and manage our cash flows effectively. To the extent that such efforts are insufficient to meet our capital needs, we may need to obtain additional capital through equity or debt financings. If we raise additional funds through future issuances of equity, equity-linked securities, or convertible debt securities, our existing stockholders could suffer dilution, and any new securities we issue could have rights, preferences, and privileges superior to those of holders of our common stock. Further, the conversion of our outstanding convertible securities will cause additional dilution to our existing stockholders. Any debt financing that we may secure in the future may involve restrictive covenants relating to our capital raising activities and other financial and operational matters, potentially making it more difficult for us to obtain additional capital and to pursue business opportunities.",
+    "zh": "因此，至关重要的是，我们须保持强劲的收入增长，相对于我们已承诺的算力、基础设施和人员成本实现高效的收入增长，并有效管理我们的现金流。如果该等努力不足以满足我们的资本需求，我们可能需要通过股权或债务融资获得额外资本。如果我们通过未来发行股权、股权挂钩证券或可转换债务证券筹集额外资金，我们的现有股东可能遭受摊薄，且我们发行的任何新证券可能拥有优于我们普通股持有人的权利、优先权及特权。此外，我们发行在外的可转换证券的转换将对我们的现有股东造成额外摊薄。我们未来可能获得的任何债务融资可能涉及与我们的融资活动及其他财务和经营事项相关的限制性契诺，从而可能使我们更难以获得额外资本和把握商业机会。"
+   },
+   {
+    "id": 597,
+    "batch": "d008",
+    "src": "In addition, a significant portion of our revenue and accounts receivable is associated with transactions conducted with a limited number of CSPs that act as distribution and billing channels for our models. During the years ended December 31, 2023, 2024, and 2025 and the nine months ended September 30, 2026, revenue generated from sales to customers through CSP marketplaces represented approximately <s1>11%</s1>, <s1>32%</s1>, <s1>47%</s1>, and <s1>44%</s1>, respectively, of total revenue. As of December 31, 2024 and 2025 and September 30, 2026, net accounts receivable from sales through CSP marketplaces to customers represented <s1>42%</s1>, <s1>60%</s1>, and <s1>52%</s1>, respectively, of our net accounts receivable. These platforms bill end customers, collect payments on our behalf, and remit such amounts to us, net of applicable platform and other fees. Any change to, or termination of, one of our significant distribution relationships could adversely affect our business by disrupting customer access to our models, reducing usage, or increasing customer acquisition, onboarding, and migration costs. In these third-party arrangements, we generally maintain separate contractual arrangements with end customers governing access to, and pricing for, our models, independent of the applicable platform, and changes in, or termination of, a particular distribution relationship would not independently eliminate those contractual relationships. However, customers may be unwilling or unable to transition to alternative access points on commercially acceptable terms or timelines, or at all, following a disruption, which could result in revenue loss, increased costs, or adverse impacts to our growth, margins, and results of operations. In addition, any delay, dispute, or operational issue affecting a platform’s collection or remittance of customer payments could adversely affect our cash flows and working capital.",
+    "zh": "此外，我们很大一部分收入和应收账款与同有限数量的CSP进行的交易相关，该等CSP充当我们模型的分销和计费渠道。截至2023年、2024年及2025年12月31日止年度以及截至2026年9月30日止九个月，通过CSP云市场向客户销售所产生的收入分别约占总收入的<s1>11%</s1>、<s1>32%</s1>、<s1>47%</s1>及<s1>44%</s1>。截至2024年及2025年12月31日以及2026年9月30日，通过CSP云市场向客户销售所产生的应收账款净额分别占我们应收账款净额的<s1>42%</s1>、<s1>60%</s1>及<s1>52%</s1>。这些平台向终端客户开具账单，代表我们收取款项，并在扣除适用的平台费用及其他费用后将该等款项汇付给我们。我们任何重要分销关系的变更或终止，均可能因扰乱客户对我们模型的访问、减少使用量，或增加客户获取、引入及迁移成本，而对我们的业务产生不利影响。在这些第三方安排中，我们通常与终端客户另行订立合同安排，独立于适用平台而约定对我们模型的访问及其定价，而某一特定分销关系的变更或终止本身不会消除该等合同关系。然而，在发生中断后，客户可能不愿意或无法按商业上可接受的条款或时间表过渡到替代访问渠道，或根本无法过渡，这可能导致收入损失、成本增加，或对我们的增长、利润率及经营业绩产生不利影响。此外，影响平台收取或汇付客户款项的任何延迟、争议或运营问题，均可能对我们的现金流和营运资金产生不利影响。"
+   },
+   {
+    "id": 607,
+    "batch": "d008",
+    "src": "In order to operate and grow our business, including to fund our substantial compute commitments, we have incurred a substantial amount of debt, which requires significant interest and principal payments. <s1>As of September 30, 2026</s1>, our total indebtedness was <s1>$6.2 billion</s1>, reflecting the aggregate principal amount outstanding under the convertible promissory notes issued to Amazon (through Amazon Web Services, Inc.) pursuant to the Convertible Note Purchase Agreement, dated as of September 19, 2023, by and between us and Amazon (the “Amazon 2023 NPA”) and the New Convertible Note Purchase Agreement, dated as of November 22, 2024, by and between us and Amazon (the “Amazon 2024 NPA”) (all such notes issued thereunder, collectively, the “Amazon Notes”). We may also incur additional indebtedness to meet our future financing needs. We have guaranteed the obligations of certain of our subsidiaries that are party to AI infrastructure arrangements, as well as pursuant to agreements we entered into in connection with an equipment lease with a third-party partner, Broadcom, in March 2026 to procure specialized accelerators and associated components (pursuant to which Broadcom subsequently assigned a portion of such arrangement to a designated financial partner, and may further assign a portion of such arrangement to one or more additional financial partners) (together with any related lease entered into with an assignee, the “2026 Lease Arrangement”). In addition, we have the ability to issue, if needed, up to $42.0 billion in aggregate principal amount of convertible promissory notes to Broadcom or, subject to our consent (not to be unreasonably withheld), a designated financial partner pursuant to a note purchase agreement that we entered into with Broadcom in March 2026 (as amended to date, the “Infrastructure Partner 2026 NPA”) to finance obligations under the 2026 Lease Arrangement. We may be required to use a substantial portion of our cash flows from operations to pay interest, principal, or other required payments on our indebtedness.",
+    "zh": "为经营和发展业务（包括为大额算力承诺提供资金），我们已承担大量债务，需要支付大额利息和本金。<s1>截至2026年9月30日</s1>，我们的债务总额为<s1>62亿美元</s1>，反映了向Amazon（通过Amazon Web Services, Inc.）发行的可转换本票项下的未偿本金总额，该等可转换本票系根据我们与Amazon于2023年9月19日订立的可转换票据购买协议（“Amazon 2023 NPA”）以及我们与Amazon于2024年11月22日订立的新可转换票据购买协议（“Amazon 2024 NPA”）发行（据此发行的所有该等票据统称为“Amazon票据”）。我们也可能承担额外债务以满足未来的融资需求。我们已为若干参与AI基础设施安排的子公司的义务提供担保，并根据我们于2026年3月就与第三方合作伙伴Broadcom的一项设备租赁所订立的协议提供担保，该设备租赁旨在采购专用加速器及相关组件（Broadcom随后已据此将该安排的一部分转让给一名指定财务合作伙伴，并可能将该安排的一部分进一步转让给一名或多名其他财务合作伙伴）（连同与受让方订立的任何相关租赁，统称“2026年租赁安排”）。此外，根据我们于2026年3月与Broadcom订立的一项票据购买协议（经迄今修订，“基础设施合作伙伴2026 NPA”），我们有能力在需要时向Broadcom或（经我们同意，且我们不得不合理地拒绝同意）一名指定财务合作伙伴发行本金总额最高420亿美元的可转换本票，为2026年租赁安排项下的义务提供资金。我们可能需要将经营活动现金流的相当大部分用于支付债务的利息、本金或其他规定款项。"
+   },
+   {
+    "id": 609,
+    "batch": "d008",
+    "src": "Our ability to make scheduled payments in respect of, to pay interest on, or to refinance our indebtedness, including the A&R Credit Agreement and our outstanding convertible promissory notes, depends on our future performance, which is subject to economic, financial, competitive, and other factors beyond our control. Such payments will reduce the funds available to us for working capital, capital expenditures, and other corporate purposes and may limit our ability to obtain additional financing for working capital, capital expenditures, expansion plans, and other investments. Our business may not be able to generate cash flows from operations in the future that are sufficient to service our debt and make necessary capital expenditures. If we are unable to generate such cash flows, we may be required to adopt one or more alternatives, such as selling assets or obtaining additional debt financing or equity capital on terms that may be onerous or highly dilutive. Our ability to refinance our indebtedness will depend on the capital markets and our financial condition at such time. We may not be able to engage in any of these activities or engage in these activities on desirable terms, which could result in a default on our debt obligations and adversely affect our financial condition. Further, the terms of the A&R Credit Agreement and the Infrastructure Partner 2026 NPA include a number of covenants that limit our ability and our subsidiaries’ ability to, among other things, incur additional indebtedness, create liens, make asset sales or investments, engage in mergers or other fundamental changes, pay dividends or distributions, repurchase or redeem equity interests, and enter into transactions with affiliates. The terms of the A&R Credit Agreement may restrict our current and future operations and could adversely affect our ability to ⟪P⟫ finance our future operations or capital needs. For more information, see the sections titled “—We may require additional capital to meet our substantial ongoing obligations and support our business growth, and our ability to generate sufficient revenue and secure additional capital on acceptable terms is critical to our continued operations and competitive position” and “—If the market for our models, platform, and applications develops more slowly than we expect or declines, our growth may slow or stall, and our business, financial condition, and results of operations could be adversely affected.”",
+    "zh": "我们就债务（包括A&R信贷协议及我们发行在外的可转换本票）按期付款、支付利息或进行再融资的能力，取决于我们的未来业绩，而未来业绩受我们无法控制的经济、金融、竞争及其他因素影响。该等付款将减少我们可用于营运资金、资本支出及其他公司用途的资金，并可能限制我们为营运资金、资本支出、扩张计划及其他投资获得额外融资的能力。我们的业务未来可能无法从经营活动中产生足以偿付债务和进行必要资本支出的现金流。如果我们无法产生该等现金流，我们可能需要采取一种或多种替代方案，例如出售资产，或以可能苛刻或具有高度摊薄性的条款获得额外债务融资或股权资本。我们对债务进行再融资的能力将取决于届时的资本市场状况和我们的财务状况。我们可能无法进行任何此类活动，或无法以理想条款进行此类活动，这可能导致我们的债务义务违约，并对我们的财务状况产生不利影响。此外，A&R信贷协议及基础设施合作伙伴2026 NPA的条款包含多项契诺，限制我们及我们子公司（除其他外）承担额外债务、设立留置权、出售资产或进行投资、进行合并或其他根本性变更、支付股息或分配、回购或赎回股权以及与关联方进行交易的能力。A&R信贷协议的条款可能限制我们当前和未来的运营，⟪P⟫并可能对我们为未来运营或资本需求提供资金的能力产生不利影响。更多信息，参见“—我们可能需要额外资本以履行大量持续性义务并支持业务增长，而我们能否产生足够收入并以可接受的条款获得额外资本，对我们的持续经营和竞争地位至关重要”及“—如果我们的模型、平台及应用的市场发展慢于预期或出现萎缩，我们的增长可能放缓或停滞，我们的业务、财务状况及经营业绩可能受到不利影响”各节。"
+   },
+   {
+    "id": 975,
+    "batch": "d014",
+    "src": "We have incurred substantial net operating losses (“NOLs”) during our history. In general, under Sections 382 and 383 of the Internal Revenue Code of 1986, as amended (the “Code”), a corporation that undergoes an “ownership change” is subject to annual limitations on its ability to utilize its pre-change U.S. federal NOL carryforwards and certain other tax attributes, including tax credit carryforwards, to offset its future taxable income or tax liabilities. For these purposes, an ownership change generally occurs if the percentage of a corporation’s stock (by value) owned by one or more “5-percent shareholders” increases by more than 50 percentage points over a rolling three-year period. We have experienced ownership changes in the past, and we may experience ownership changes in the future, including as a result of this offering or subsequent shifts in our stock ownership, some of which may be outside our control. NOLs and other tax attributes of companies we have acquired are, and of companies we may acquire may be, subject to similar limitations. Similar provisions of state tax law and the tax laws of non-U.S. jurisdictions may also limit our ability to utilize state and non-U.S. NOL carryforwards and other tax attributes. In addition, certain states, including California, have suspended or otherwise limited the use of NOL carryforwards and other tax attributes, which could accelerate or permanently increase our state income tax liabilities. Separately, under current law, U.S. federal NOLs arising in taxable years beginning after December 31, 2017 may be used to offset only 80% of taxable income in any year, whether or not an ownership change occurs. As a result of the foregoing, even if we attain profitability, we may be unable to use all or a material portion of our NOLs and other tax attributes, which could adversely affect our future cash flows and results of operations.",
+    "zh": "我们在历史上产生了大量净经营亏损（“NOL”）。一般而言，根据经修订的《1986年国内税收法典》（“《税收法典》”）第382条及第383条，发生“所有权变更”的公司，在利用其变更前的美国联邦NOL结转及若干其他税收属性（包括税收抵免结转）抵减其未来应纳税所得额或纳税义务的能力方面，须受到年度限制。就此而言，若一名或多名“5%股东”持有的公司股票（按价值计算）比例在滚动三年期内增加超过50个百分点，一般即发生所有权变更。我们过去曾经发生所有权变更，未来亦可能发生所有权变更，包括由于本次发行或我们股票所有权的后续变动而发生，其中部分可能超出我们的控制范围。我们已收购公司的NOL及其他税收属性受到、以及我们可能收购的公司的NOL及其他税收属性可能受到类似限制。州税法的类似规定以及非美国司法管辖区的税法亦可能限制我们利用州及非美国NOL结转及其他税收属性的能力。此外，包括加利福尼亚州在内的某些州已暂停或以其他方式限制NOL结转及其他税收属性的使用，这可能加速或永久性增加我们的州所得税纳税义务。另外，根据现行法律，在2017年12月31日之后开始的纳税年度产生的美国联邦NOL，在任何年度仅可用于抵减应纳税所得额的80%，无论是否发生所有权变更。基于上述原因，即使我们实现盈利，我们可能无法使用全部或重大部分的NOL及其他税收属性，这可能对我们未来的现金流和经营业绩产生不利影响。"
+   },
+   {
+    "id": 1419,
+    "batch": "d019",
+    "src": "We have generated losses from our operations, as reflected in our accumulated deficit of <s1>$156.2 billion</s1>, which includes <s1>$135.1 billion</s1> related to changes in the fair value of our convertible notes driven by increases in our enterprise valuation and derivative liabilities since 2023, including <s1>$94.3 billion</s1> during the <s1>nine months ended September 30, 2026</s1>. Additionally, we have generated negative cash flows from operating and investing activities in 2023, 2024, and 2025, driven by ongoing expenditures to support business growth including investments to secure access to more compute and infrastructure capacity. We generated positive cash flows <s2>from operating activities of</s2> <s3>$6.6 billion</s3> <s2>for the</s2> <s4>nine months ended September 30, 2026</s4><s2>. We continue to invest</s2> in our own data center infrastructure and enter into compute and infrastructure capacity arrangements to support anticipated demand for our intelligence service. Given the long lead times between contracting for, purchasing, or leasing compute and that compute becoming available to serve workloads, we secure these arrangements well in advance of anticipated demand. To secure certain data center development projects, which require significant capital commitments in advance of deployment, we have in some cases relied, and expect to continue to rely, on arrangements with financing sources or partners who guarantee the lease ⟪P⟫ obligations to support the development of data center capacity that is expected to host such partners’ chips or computing infrastructure. Our ability to expand compute and infrastructure capacity through these arrangements in the future may depend on the continued willingness and ability of a limited number of CSPs, partners, and financing sources to enter into and perform under such arrangements. In some cases, we may also make payments in advance of the delivery of the equipment or infrastructure. We anticipate making significant and increased investments for the foreseeable future, including for owned or leased compute and infrastructure in advance of delivery. These investments help ensure we have the technological resources to maintain and expand our position at the frontier of AI.",
+    "zh": "我们的经营已产生亏损，这体现在我们的累计亏损中，金额为<s1>1,562亿美元</s1>，其中包括<s1>1,351亿美元</s1>与自2023年以来我们的企业估值上升所驱动的可转换票据及衍生负债公允价值变动相关的金额，其中<s1>截至2026年9月30日止九个月</s1>期间的金额为<s1>943亿美元</s1>。此外，我们在2023年、2024年和2025年的经营及投资活动产生了负现金流，这是由支持业务增长的持续支出所驱动的，包括为获取更多算力及基础设施产能而进行的投资。<s4>截至2026年9月30日止九个月</s4>，我们<s2>经营活动产生的</s2>正现金流<s2>为</s2><s3>66亿美元</s3><s2>。我们继续投资于</s2>自有数据中心基础设施，并订立算力及基础设施产能安排，以支持对我们智能服务的预期需求。鉴于从签约采购、购买或租赁算力到该算力可用于处理工作负载之间存在较长的前置时间，我们会在预期需求出现之前很早就锁定这些安排。为锁定若干需要在部署前作出重大资本承诺的数据中心开发项目，我们在某些情况下曾依赖并预期将继续依赖与融资来源或合作伙伴之间的安排，由其为租赁义务提供担保，⟪P⟫以支持预期将托管该等合作伙伴的芯片或计算基础设施的数据中心产能的开发。我们未来通过这些安排扩展算力及基础设施产能的能力，可能取决于数量有限的CSP、合作伙伴及融资来源是否继续愿意并能够订立及履行此类安排。在某些情况下，我们还可能在设备或基础设施交付之前付款。我们预计在可预见的未来将进行大量且不断增加的投资，包括在交付之前对自有或租赁的算力及基础设施进行投资。这些投资有助于确保我们拥有维持并扩大我们在AI前沿地位所需的技术资源。"
+   },
+   {
+    "id": 1420,
+    "batch": "d019",
+    "src": "Our increasing efforts to build out our compute and infrastructure require substantial capital expenditures and are changing the cash flow profile of our business. Whereas the compute purchased through our CSP arrangements is generally paid for as the compute becomes available to us, we expect an increasing portion of our compute and infrastructure investment to take the form of capital expenditures and other commitments, including lease obligations, that require significant upfront payments well in advance of the related compute becoming operational. We expect our capital expenditures to increase significantly as we expand our build-out, and we expect these investments to result in significant net cash used in operating and investing activities for the foreseeable future. Our net cash used in these activities may increase regardless of whether our financial performance improves. The magnitude and timing of these investments are inherently uncertain and may change materially over short periods, including as a result of decisions to accelerate or expand our build-out, and such changes could rapidly and significantly affect our cash flows for a given period. In addition, these investments are subject to known trends and uncertainties that could adversely affect our results of operations. The compute and chips necessary for frontier model development are available from a limited number of suppliers and geographies and are subject to intense competition, supply constraints, and evolving export controls, and we have historically operated in a compute-constrained environment in which demand for compute has exceeded the supply available to us. In addition, certain of the CSPs and chip partners on which we rely provide us capital or credit support, serve as our infrastructure vendors, and develop and offer AI models and services that compete with ours. These relationships could give rise to conflicts of interest that affect our access to compute, its cost, the prioritization of our workloads, or the terms on which such capital or credit support is provided. For a discussion of these and other risks, see the section titled “Risk Factors.”",
+    "zh": "我们为建设算力及基础设施而不断加大的投入需要大量资本支出，并正在改变我们业务的现金流特征。通过CSP安排购买的算力一般在该算力可供我们使用时付款，而我们预计，我们的算力及基础设施投资中将有越来越大的部分采取资本支出及其他承诺（包括租赁义务）的形式，这些承诺需要在相关算力投入运营之前很久即支付大额前期款项。我们预计，随着建设规模的扩大，我们的资本支出将大幅增加，并预计这些投资将在可预见的未来导致经营及投资活动使用大量现金净额。无论我们的财务业绩是否改善，我们在这些活动中使用的现金净额都可能增加。这些投资的规模和时间本身具有不确定性，并可能在短期内发生重大变化，包括由于加快或扩大建设的决定而发生变化，而此类变化可能迅速且显著地影响我们特定期间的现金流。此外，这些投资受到可能对我们的经营业绩产生不利影响的已知趋势和不确定性的影响。前沿模型开发所需的算力和芯片可从数量有限的供应商和地区获得，并面临激烈竞争、供应限制以及不断变化的出口管制，而且我们历来在算力受限的环境中运营，对算力的需求一直超过我们可获得的供应。此外，我们所依赖的若干CSP和芯片合作伙伴为我们提供资本或信用支持、担任我们的基础设施供应商，并开发和提供与我们相竞争的AI模型及服务。这些关系可能产生利益冲突，从而影响我们获取算力的渠道、算力成本、我们工作负载的优先级，或提供此类资本或信用支持的条款。有关上述风险及其他风险的讨论，参见“风险因素”一节。"
+   },
+   {
+    "id": 1421,
+    "batch": "d019",
+    "src": "We believe our existing available cash and cash equivalents and short-term investments, together with cash generated from sales and amounts available under our A&R Credit Facility, will be sufficient to support working capital, operating and finance lease payments, and capital expenditure requirements for at least the next 12 months from the date of this prospectus. However, our future capital requirements will depend on many factors, including our revenue growth, the timing and extent of our investments in compute and infrastructure capacity, including additional or expanded CSP, equipment lease, and data center arrangements, the success and expansion of our sales, marketing, and business development strategies, any potential future investment in complementary businesses, products, technologies, assets, and talent, risks associated with the AI industry, and other factors described under “—Key Factors Affecting Our Performance.” As a result of these and other factors, we may be required to seek additional financing sooner than we currently anticipate. If we determine that additional financing is required, we may not be able to raise it on terms acceptable to us or at all. Any such financing, if completed, may be costly, dilutive, or lead to restrictions on how we operate our business. If we are unable to raise additional capital when required, or if we cannot expand our operations or otherwise capitalize on our business opportunities because we lack sufficient capital, our business, financial condition, results of operations, and cash flows would be adversely affected.",
+    "zh": "我们认为，我们现有的可用现金及现金等价物和短期投资，连同销售产生的现金以及A&R信贷融资项下的可用金额，将足以满足自本招股说明书日期起至少未来12个月的营运资金、经营租赁及融资租赁付款以及资本支出需求。然而，我们未来的资本需求将取决于诸多因素，包括我们的收入增长、我们对算力及基础设施产能投资（包括新增或扩大的CSP、设备租赁及数据中心安排）的时间和规模、我们的销售、营销及业务拓展战略的成效和扩展、未来对互补性业务、产品、技术、资产和人才的任何潜在投资、与AI行业相关的风险，以及“—影响我们业绩的关键因素”一节中所述的其他因素。由于上述因素及其他因素，我们可能需要比目前预期更早地寻求额外融资。如果我们确定需要额外融资，我们可能无法以我们可接受的条款筹集资金，或根本无法筹集资金。任何此类融资如得以完成，可能成本高昂、造成摊薄，或导致对我们业务经营方式的限制。如果我们无法在需要时筹集额外资本，或者如果我们因缺乏足够资本而无法扩大经营或以其他方式把握业务机会，我们的业务、财务状况、经营业绩和现金流将会受到不利影响。"
+   },
+   {
+    "id": 1422,
+    "batch": "d019",
+    "src": "Over the longer term, we expect to have significant cash requirements as we continue to invest in our business, primarily for compute and infrastructure, including our data center infrastructure build-out, as well as for general operating needs. We expect to fund these long-term cash requirements through a combination of cash flows from operations, proceeds from equity financings, including the net proceeds from this offering and the concurrent private placement, proceeds from debt financings and potential future indebtedness, and financing arrangements with our partners, including under our note purchase agreements and our equipment lease and ⟪P⟫ data center arrangements. Our ability to meet these requirements over the long term depends on our ability to grow our revenue and generate cash flows from operations and to access additional capital on acceptable terms. If sufficient funds are not available, we may be required to reduce, defer, or forgo planned investments, which could adversely affect our business, competitive position, and results of operations.",
+    "zh": "从更长期来看，随着我们继续投资于业务，我们预计将有大量现金需求，主要用于算力及基础设施（包括我们的数据中心基础设施建设），以及一般经营需求。我们预计将通过以下方式的组合为这些长期现金需求提供资金：经营活动产生的现金流、股权融资所得款项（包括本次发行及同步私募配售的所得款项净额）、债务融资及潜在未来债务的所得款项，以及与合作伙伴之间的融资安排，包括我们的票据购买协议以及设备租赁和⟪P⟫数据中心安排项下的融资安排。我们长期满足这些需求的能力，取决于我们增加收入、通过经营活动产生现金流以及以可接受的条款获得额外资本的能力。如果无法获得足够资金，我们可能需要削减、推迟或放弃计划中的投资，这可能对我们的业务、竞争地位和经营业绩产生不利影响。"
+   },
+   {
+    "id": 3556,
+    "batch": "d035",
+    "src": "Certain data center and power developers with which the Company has leases and cost reimbursement arrangements are VIEs. Judgment is required to identify the activities that most significantly impact the economic performance of these VIEs based on their purpose and design. This judgment includes, but is not limited to, consideration of the expected economic life of the leased assets relative to the term of the Company’s leases, estimated fair value of the facilities, and each entity’s ability to generate cash flows during and after the lease term. Decisions pertaining to the remarketing of the assets, including but not limited to, negotiating with future lessees and sales of the assets, were determined to have the most significant impact on the economic performance of the VIEs. Because the Company has determined that it does not have the power to direct the activities that most significantly impact the economic performance of these entities, it is not the primary beneficiary.",
+    "zh": "与本公司订有租赁及成本偿付安排的若干数据中心及电力开发商为VIE。识别对该等VIE经济绩效影响最为重大的活动时，需要根据其目的及设计作出判断。该判断包括但不限于考虑租赁资产的预计经济寿命相对于本公司租赁期限的情况、设施的估计公允价值，以及各实体在租赁期内及租赁期后产生现金流的能力。经认定，与资产再营销相关的决策（包括但不限于与未来承租人进行谈判及出售资产）对该等VIE的经济绩效影响最为重大。由于本公司已认定其无权主导对该等实体经济绩效影响最为重大的活动，因此本公司并非主要受益人。"
+   }
+  ]
+ },
+ {
+  "en": "Fair Value of Convertible Notes",
+  "zh": "可转换票据的公允价值",
+  "v1_examples": [
+   {
+    "id": 3109,
+    "src": "Fair Value of Convertible Notes",
+    "zh": "可转换票据的公允价值"
+   },
+   {
+    "id": 1594,
+    "src": "Fair Value of Convertible Notes, Derivative Liabilities, and SAFEs",
+    "zh": "可转换票据、衍生负债及SAFE的公允价值"
+   },
+   {
+    "id": 384,
+    "src": "Change in fair value of convertible notes, derivative liabilities, and SAFEs",
+    "zh": "可转换票据、衍生负债及SAFE的公允价值变动"
+   }
+  ],
+  "items": [
+   {
+    "id": 370,
+    "batch": "d003",
+    "src": "Includes change in fair value of convertible notes, derivative liabilities, and simple agreements for future equity (“SAFEs”), which were $1.0 billion, $5.4 billion, and $34.3 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $20.1 billion and $94.3 billion for the nine months ended September 30, 2025 and 2026, respectively. These changes were primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods.",
+    "zh": "包括可转换票据、衍生负债及未来股权简单协议（“SAFE”）的公允价值变动，截至2023年、2024年及2025年12月31日止年度分别为10亿美元、54亿美元及343亿美元，截至2025年及2026年9月30日止九个月分别为201亿美元及943亿美元。该等变动主要是由于我们的企业估值在各相应期间内上升，导致我们发行在外的可转换本票的公允价值增加。"
+   },
+   {
+    "id": 666,
+    "batch": "d009",
+    "src": "<s1>We have incurred net losses in each year since our founding, including net losses of</s1> <s2>$1.5 billion</s2><s1>,</s1> <s2>$8.3 billion</s2><s1>, and</s1> <s2>$42.0 billion</s2> <s1>for the years ended December 31, 2023, 2024, and 2025, respectively, and</s1> <s3>$104.0 billion for</s3> <s4>the</s4> <s4>nine months ended September 30, 2026</s4>, and we may not achieve or sustain profitability in the future. These net losses included changes in fair value of convertible notes, derivative liabilities, and SAFEs of <s4>$1.0 billion</s4>, <s4>$5.4 billion</s4>, and <s4>$34.3 billion</s4> for the years ended December 31, 2023, 2024, and 2025, respectively, and <s4>$94.3 billion for the nine months ended September 30, 2026,</s4> primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods. While we have experienced significant revenue growth in recent periods, our business is highly capital intensive, and our ability to remain at the frontier of AI capabilities and secure sufficient compute depends in meaningful part on our ability to generate and sustain substantial revenue and improve our operating efficiencies. Further, our revenue growth may not be sustainable, and our rate of growth may decrease. We expect our costs will increase over time and our losses will continue as we expect to invest significant resources towards growing our business and operating as a public company.",
+    "zh": "<s1>自成立以来，我们每年均产生净亏损，包括截至2023年、2024年及2025年12月31日止年度分别产生净亏损</s1><s2>15亿美元</s2><s1>、</s1><s2>83亿美元</s2><s1>及</s1><s2>420亿美元</s2><s1>，以及</s1><s4>截至</s4><s4>2026年9月30日止九个月</s4><s3>产生净亏损1,040亿美元</s3>，我们未来可能无法实现或维持盈利。这些净亏损包括截至2023年、2024年及2025年12月31日止年度可转换票据、衍生负债及SAFE的公允价值变动分别为<s4>10亿美元</s4>、<s4>54亿美元</s4>及<s4>343亿美元</s4>，以及<s4>截至2026年9月30日止九个月的943亿美元，</s4>主要是由于我们的未偿还可转换本票的公允价值因各相应期间我们的企业估值上升而增加所致。尽管我们近期实现了显著的收入增长，但我们的业务属于高度资本密集型，我们能否保持在AI能力前沿并获得足够的算力，在相当程度上取决于我们能否产生并维持可观的收入以及提高运营效率。此外，我们的收入增长可能无法持续，我们的增长率可能下降。我们预计我们的成本将随时间推移而增加，且我们的亏损将会持续，因为我们预计将投入大量资源以发展业务并作为上市公司运营。"
+   },
+   {
+    "id": 1324,
+    "batch": "d018",
+    "src": "Includes change in fair value of convertible notes, derivative liabilities, and SAFEs, which were $1.0 billion, $5.4 billion, and $34.3 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $20.1 billion and $94.3 billion for the nine months ended September 30, 2025 and 2026, respectively. These changes were primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods.",
+    "zh": "包括可转换票据、衍生负债及SAFE的公允价值变动，截至2023年、2024年及2025年12月31日止年度分别为10亿美元、54亿美元和343亿美元，截至2025年及2026年9月30日止九个月分别为201亿美元和943亿美元。这些变动主要是由于在各相应期间内我们的企业估值上升导致我们发行在外的可转换本票的公允价值增加所致。"
+   },
+   {
+    "id": 1339,
+    "batch": "d018",
+    "src": "Change in fair value of convertible notes, derivative liabilities, and SAFEs for the <s1>nine months ended September 30, 2026</s1> <s1>increased</s1> by <s1>$74.2 billion</s1>, or <s1>369%</s1>, compared to the <s1>nine months ended September 30, 2025</s1>. This change was primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation from 2025 to 2026.",
+    "zh": "<s1>截至2026年9月30日止九个月</s1>的可转换票据、衍生负债及SAFE的公允价值变动较<s1>截至2025年9月30日止九个月</s1><s1>增加</s1><s1>742亿美元</s1>，增幅为<s1>369%</s1>。该变动主要是由于2025年至2026年我们的企业估值上升，导致我们发行在外的可转换本票的公允价值增加。"
+   },
+   {
+    "id": 1363,
+    "batch": "d018",
+    "src": "Change in fair value of convertible notes, derivative liabilities, and SAFEs for the year ended December 31, 2024 increased by <s1>$4.4</s1> billion, or <s1>420%</s1>, compared to the year ended December 31, 2023. The increase was primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation from 2023 to 2024.",
+    "zh": "截至2024年12月31日止年度的可转换票据、衍生负债及SAFE的公允价值变动较截至2023年12月31日止年度增加<s1>44</s1>亿美元，增幅为<s1>420%</s1>。该增长主要是由于2023年至2024年我们的企业估值上升，导致我们发行在外的可转换本票的公允价值增加。"
+   },
+   {
+    "id": 1373,
+    "batch": "d018",
+    "src": "We define Adjusted Net Income (Loss) as net loss excluding (i) stock-based compensation expense, (ii) non-cash charitable contributions, (iii) the Bartz settlement, (iv) the change in fair value of convertible notes, derivative liabilities, and SAFEs, (v) the change in fair value of certain mark-to-market financial instruments, and (vi) the related income tax effects of these adjustments.",
+    "zh": "我们将经调整净利润（亏损）定义为净亏损剔除(i)股权激励费用、(ii)非现金慈善捐赠、(iii)Bartz和解费用、(iv)可转换票据、衍生负债及SAFE的公允价值变动、(v)若干按市值计价金融工具的公允价值变动以及(vi)该等调整的相关所得税影响后的金额。"
+   },
+   {
+    "id": 1378,
+    "batch": "d018",
+    "src": "Includes change in fair value of convertible notes, derivative liabilities, and SAFEs, which were $1.0 billion, $5.4 billion, $34.3 billion, $20.1 billion, and $94.3 billion for the years ended December 31, 2023, 2024, and 2025, and the nine months ended September 30, 2025 and 2026, respectively, primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods.",
+    "zh": "包括可转换票据、衍生负债及SAFE的公允价值变动，截至2023年、2024年及2025年12月31日止年度以及截至2025年及2026年9月30日止九个月分别为10亿美元、54亿美元、343亿美元、201亿美元和943亿美元，主要是由于在各相应期间内我们的企业估值上升导致我们发行在外的可转换本票的公允价值增加。"
+   },
+   {
+    "id": 1416,
+    "batch": "d019",
+    "src": "Includes change in fair value of convertible notes, derivative liabilities, and SAFEs, which were $5.7 billion, $5.2 billion, $9.2 billion, $14.2 billion, $12.8 billion, $59.6 billion, and $21.9 billion for the three months ended March 31, 2025, June 30, 2025, September 30, 2025, December 31, 2025, March 31, 2026, June 30, 2026, and September 30, 2026, respectively, primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods.",
+    "zh": "包括可转换票据、衍生负债及SAFE的公允价值变动，截至2025年3月31日、2025年6月30日、2025年9月30日、2025年12月31日、2026年3月31日、2026年6月30日和2026年9月30日止三个月分别为57亿美元、52亿美元、92亿美元、142亿美元、128亿美元、596亿美元和219亿美元，主要是由于在各相应期间内我们的企业估值上升导致我们发行在外的可转换本票的公允价值增加。"
+   },
+   {
+    "id": 1595,
+    "batch": "d021",
+    "src": "We elected to account for our convertible notes at fair value pursuant to Accounting Standards Codification (“ASC”) Topic 825, Financial Instruments. The convertible notes are recognized at their estimated fair value on our consolidated balance sheet, and changes in fair value are recorded in change in fair value of convertible notes, derivative liabilities, and SAFEs in our consolidated statement of operations. We elected the fair value option to eliminate the accounting complexity that would otherwise result from separately accounting for the liability and equity components of the convertible notes under the traditional bifurcation model.",
+    "zh": "我们选择根据《会计准则汇编》（“ASC”）主题825“金融工具”，以公允价值对我们的可转换票据进行会计处理。可转换票据以其估计公允价值在我们的合并资产负债表中确认，公允价值变动计入我们合并经营报表中的“可转换票据、衍生负债及SAFE的公允价值变动”。我们选择公允价值选择权，是为了消除若根据传统分拆模型对可转换票据的负债和权益成分分别进行会计处理而将会产生的会计复杂性。"
+   },
+   {
+    "id": 1599,
+    "batch": "d021",
+    "src": "The fair value option election described above also applied to the SAFEs that we issued during the year ended December 31, 2023. The SAFEs were measured at estimated fair value using the same scenario-based framework, with the monetary settlement amount fixed at inception and the number of equity shares received upon conversion being variable; consistent with the convertible notes, changes in fair value were recorded in change in fair value of convertible notes, derivative liabilities, and SAFEs in the consolidated statement of operations. All SAFEs were converted into redeemable convertible preferred stock during the years ended December 31, 2023 and 2024, and no SAFEs remained outstanding as of December 31, 2024 or 2025. No SAFEs were outstanding at any point during the <s1>nine months ended September 30, 2026</s1>. Accordingly, the primary ongoing estimation exposure under the fair value option relates to the convertible notes and rollover notes described above.",
+    "zh": "上述公允价值选择权的选择同样适用于我们在截至2023年12月31日止年度发行的SAFE。SAFE采用相同的情景分析框架按估计公允价值计量，其货币结算金额在初始时即已固定，而转换时获得的股权股份数量是可变的；与可转换票据一致，公允价值变动计入合并经营报表中的可转换票据、衍生负债及SAFE的公允价值变动。所有SAFE均已在截至2023年及2024年12月31日止年度内转换为可赎回可转换优先股，截至2024年或2025年12月31日均无发行在外的SAFE。在<s1>截至2026年9月30日止九个月</s1>内的任何时点均无发行在外的SAFE。因此，公允价值选择权下主要的持续性估计风险敞口与上述可转换票据及展期票据相关。"
+   }
+  ]
+ },
+ {
+  "en": "option to purchase additional shares",
+  "zh": "购买额外股份的选择权",
+  "v1_examples": [
+   {
+    "id": 275,
+    "src": "Underwriters’ option to purchase additional shares of Class A common stock from us",
+    "zh": "承销商向我们购买额外A类普通股股份的选择权"
+   }
+  ],
+  "items": [
+   {
+    "id": 7,
+    "batch": "d001",
+    "src": "The underwriters will not receive any discount or commission on any shares of our Class A common stock sold pursuant to their option to purchase additional shares of Class A common stock from us. See the section titled “Underwriting” for a description of the compensation payable to the underwriters.",
+    "zh": "对于根据承销商向我们购买额外A类普通股股份的选择权而出售的任何我们的A类普通股股份，承销商将不会收取任何折扣或佣金。有关应付承销商报酬的说明，参见“承销”一节。"
+   },
+   {
+    "id": 281,
+    "batch": "d003",
+    "src": "7,583,103,996 shares (or 7,730,103,996 shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)",
+    "zh": "7,583,103,996股（如承销商全额行使其购买额外A类普通股股份的选择权，则为7,730,103,996股）"
+   },
+   {
+    "id": 290,
+    "batch": "d003",
+    "src": "13,219,642,276 shares (or 13,366,642,276 shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)",
+    "zh": "13,219,642,276股（如承销商全额行使其购买额外A类普通股股份的选择权，则为13,366,642,276股）"
+   },
+   {
+    "id": 292,
+    "batch": "d003",
+    "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering and the sale of shares of our Class N common stock by us in the concurrent private placement will be approximately $104.8 billion (or approximately $117.0 billion if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the initial public offering price of $83.00 per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "按照每股83.00美元的首次公开发行价格计算，并扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的我们的N类普通股股份）以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份以及同步私募配售中我们出售N类普通股股份的所得款项净额约为1,048亿美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为1,170亿美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 2546,
+    "batch": "d029",
+    "src": "The following table sets forth certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026 and as adjusted to reflect the sale of our Class A common stock offered by us and the selling stockholders in this offering and the sale of our Class N common stock in the concurrent private placement assuming no exercise of the underwriters’ option to purchase additional shares of our Class A common stock, for:",
+    "zh": "下表列示截至2026年9月30日，以及经调整以反映我们和出售股东在本次发行中出售所发售的A类普通股以及同步私募配售中N类普通股的出售后（假设承销商未行使购买额外A类普通股的选择权），下列人士对我们股本的实益所有权的若干信息："
+   },
+   {
+    "id": 1130,
+    "batch": "d016",
+    "src": "We estimate that the net proceeds to us from the sale of shares of our Class A common stock in this offering and shares of our Class N common stock in the concurrent private placement will be approximately <s1>$104.8 billion</s1>, based upon the initial public offering price of <s1>$83.00</s1> per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us, or approximately <s1>$117.0 billion</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "基于首次公开发行价格每股<s1>83.00美元</s1>，并在扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的N类普通股股份）以及由我们支付的估计发行费用后，我们估计本次发行中出售A类普通股股份及同步私募配售中出售N类普通股股份给我们带来的所得款项净额约为<s1>1,048亿美元</s1>；如承销商向我们购买额外A类普通股股份的选择权获全额行使，则约为<s1>1,170亿美元</s1>。我们将不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1157,
+    "batch": "d016",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us were exercised in full, pro forma as adjusted cash, cash equivalents, and short-term investments; additional paid-in capital; total stockholders’ equity (deficit); total capitalization; and shares of Class A common stock outstanding as of September 30, 2026 would be <s1>$244.6</s1> billion, <s1>$315.7</s1> billion, <s1>$141.1</s1> billion, <s1>$250.8</s1> billion, and <s1>7,730,103,996</s1> shares of Class A common stock, respectively.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则截至2026年9月30日经调整备考的现金、现金等价物及短期投资、额外实收资本、股东权益（亏损）合计、资本总额以及发行在外A类普通股股份将分别为<s1>2,446亿美元</s1>、<s1>3,157亿美元</s1>、<s1>1,411亿美元</s1>、<s1>2,508亿美元</s1>及<s1>7,730,103,996</s1>股A类普通股。"
+   },
+   {
+    "id": 1168,
+    "batch": "d016",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full, the pro forma as adjusted net tangible book value per share of our Class A common stock would be <s1>$10.50</s1> per share, and the dilution in pro forma net tangible book value per share to new investors purchasing shares of Class A common stock in this offering and Class N common stock in the concurrent private placement would be <s1>$72.50</s1> per share.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则A类普通股每股经调整备考有形账面净值将为每股<s1>10.50美元</s1>，而在本次发行中购买A类普通股股份及在同步私募配售中购买N类普通股股份的新投资者的每股备考有形账面净值摊薄将为每股<s1>72.50美元</s1>。"
+   },
+   {
+    "id": 1179,
+    "batch": "d016",
+    "src": "Except as otherwise indicated, the above discussion and tables assume no exercise of the underwriters’ option to purchase additional shares of our Class A common stock from us. If the underwriters’ option to purchase additional shares of our Class A common stock were exercised in full, our existing stockholders would own <s1>89.4%</s1> and our new investors would own <s1>8.3%</s1> of the total number of shares of our Class A common stock and Class N common stock outstanding upon completion of this offering and the concurrent private placement.",
+    "zh": "除另有说明外，上述讨论及表格均假设承销商未行使向我们购买额外A类普通股的选择权。如承销商全额行使购买额外A类普通股的选择权，我们的现有股东将会持有本次发行及同步私募配售完成后我们发行在外的A类普通股及N类普通股总数的<s1>89.4%</s1>，我们的新投资者将会持有<s1>8.3%</s1>。"
+   },
+   {
+    "id": 1232,
+    "batch": "d017",
+    "src": "We intend to fund these investments through the revenue we generate and the capital that we raise. As of <s1>September 30, 2026</s1>, and prior to taking into account the net proceeds to us from this offering and the concurrent private placement, we had <s1>$146.6 billion</s1> of liquidity, consisting of <s1>$95.6 billion</s1> of cash and cash equivalents, <s1>$36.3 billion</s1> of short-term investments, and <s1>$14.8 billion</s1> of availability under our A&R Credit Facility (as defined below). We also maintain significant funding support from our strategic partners, including up to <s1>$77.0 billion</s1> in available financing capacity under our NPAs and up to <s1>$5.0 billion</s1> in equity commitments (of which $10.0 billion and $2.5 billion, respectively, will be reduced upon the closing of the concurrent private placement, the proceeds of which are included in the net proceeds described below). In addition, we estimate that the net proceeds to us from this offering and the concurrent private placement will be approximately <s1>$104.8 billion</s1>, based upon the initial public offering price of <s1>$83.00</s1> per share and after deducting underwriting discounts and commissions and estimated offering expenses payable by us, or approximately <s1>$117.0 billion</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full.",
+    "zh": "我们拟以我们产生的收入和我们筹集的资本为这些投资提供资金。截至<s1>2026年9月30日</s1>，在未计入本次发行及同步私募配售给我们带来的所得款项净额之前，我们拥有<s1>1,466亿美元</s1>的流动性，包括<s1>956亿美元</s1>的现金及现金等价物、<s1>363亿美元</s1>的短期投资，以及我们的A&R信贷融资（定义见下文）项下<s1>148亿美元</s1>的可用额度。我们还获得了来自战略合作伙伴的大量资金支持，包括我们的NPA项下最高<s1>770亿美元</s1>的可用融资额度，以及最高<s1>50亿美元</s1>的股权承诺（上述可用融资额度和股权承诺将在同步私募配售交割时分别减少100亿美元和25亿美元，同步私募配售的所得款项已计入下文所述的所得款项净额）。此外，基于首次公开发行价格每股<s1>83.00</s1>美元，并扣除承销折扣及佣金以及预计由我们支付的发行费用后，我们估计本次发行及同步私募配售给我们带来的所得款项净额约为<s1>1,048亿美元</s1>；如承销商全额行使向我们购买额外A类普通股的选择权，则约为<s1>1,170亿美元</s1>。"
+   }
+  ]
+ },
+ {
+  "en": "Adoption of Claude",
+  "zh": "Claude的采用",
+  "v1_examples": [
+   {
+    "id": 1206,
+    "src": "Adoption of Claude",
+    "zh": "Claude的采用"
+   },
+   {
+    "id": 156,
+    "src": "Enterprise Adoption of Claude",
+    "zh": "企业对Claude的采用"
+   },
+   {
+    "id": 188,
+    "src": "<s1>Claude’s Adoption.</s1> We intend to grow our direct go-to-market and Applied AI teams, deepen cloud distribution partnerships, invest in brand and marketing, and expand our international presence to drive adoption of Claude as the trusted AI partner for organizations worldwide.",
+    "zh": "<s1>Claude的采用。</s1>我们打算壮大我们的直接市场推广团队和应用AI团队，深化云分销合作伙伴关系，投资于品牌和营销，并扩大我们的国际业务布局，以推动Claude成为全球组织值得信赖的AI合作伙伴。"
+   }
+  ],
+  "items": [
+   {
+    "id": 153,
+    "batch": "d002",
+    "src": "<s1>Claude Cowork.</s1> All digital work is ultimately an expression of code, and Claude’s mastery of it powers Virtual Collaborators capable of handling complex work far beyond software development. Claude Cowork extends the agentic architecture of Claude Code to knowledge workers broadly by translating a user’s intent into completed work, autonomously reading files, navigating applications, and executing multi-step workflows on a user’s desktop while the underlying code is abstracted away. By extending beyond Claude Code with applications purpose-built for specific professions and industry verticals, we accelerate Claude’s diffusion into new categories of knowledge work and deepen our presence across the enterprise. As of September 30, 2026, adoption of Claude Cowork, which we made available as a research preview in January 2026, outpaced the adoption Claude Code achieved at the equivalent point following its research preview release in February 2025. In September 2026, we began merging Claude Cowork and Claude.ai, bringing agentic and conversational work into a unified application. Users can now move from a simple question to complex, multi-step tasks in the same conversation.",
+    "zh": "<s1>Claude Cowork。</s1>所有数字工作归根结底都是代码的一种表达，而Claude对代码的精通，赋能虚拟协作者处理远超软件开发范畴的复杂工作。Claude Cowork将Claude Code的智能体架构广泛拓展至知识工作者：它将用户的意图转化为已完成的工作，在用户桌面上自主读取文件、操作应用程序并执行多步骤工作流，而底层代码则被抽象隐藏。通过在Claude Code之外推出专为特定职业和垂直行业打造的应用，我们加速了Claude在新类别知识工作中的普及，并深化了我们在企业中的布局。截至2026年9月30日，Claude Cowork（我们于2026年1月以研究预览版形式推出）的采用程度，已超过Claude Code在其于2025年2月以研究预览版发布后同等时间点所达到的采用程度。2026年9月，我们开始将Claude Cowork与Claude.ai合并，将智能体工作与对话式工作整合至一个统一的应用中。用户现在可以在同一对话中从一个简单问题过渡到复杂的多步骤任务。"
+   },
+   {
+    "id": 183,
+    "batch": "d002",
+    "src": "We believe the diffusion of super intelligence through the global economy represents one of the largest opportunities in history to improve how humans live and work, and it is just beginning. In our view, the world has only begun to use the capabilities of today’s frontier models, and the gap between what Claude can do and how broadly it is used represents one of our largest growth opportunities, alongside continued advances at the frontier. Claude’s capabilities have evolved significantly in recent years, and we expect they will continue advancing rapidly. This will lead not only to an expanding addressable market, but also to an expanding scope of impact on the world. We aim to ensure that impact is as positive as possible. Our core advantages, the speed and scale of enterprise adoption of Claude, and our unprecedented financial model enable us to continue investing aggressively to build a future enabled by this technology that benefits humanity broadly. Elements of our growth strategy include:",
+    "zh": "我们相信，超级智能在全球经济中的普及代表着历史上改善人类生活和工作方式的最大机遇之一，而这一进程才刚刚开始。我们认为，世界才刚刚开始使用当今前沿模型的能力，Claude能做什么与其被使用的广泛程度之间的差距，与前沿领域的持续进步一道，构成我们最大的增长机遇之一。近年来Claude的能力已显著演进，我们预计其将继续快速进步。这不仅将带来不断扩大的潜在市场，还将带来对世界不断扩大的影响范围。我们致力于确保这种影响尽可能积极。我们的核心优势、企业采用Claude的速度和规模，以及我们前所未有的财务模型，使我们能够继续积极投资，构建一个由这项技术赋能、广泛造福人类的未来。我们增长战略的要素包括："
+   },
+   {
+    "id": 1253,
+    "batch": "d017",
+    "src": "<s1>Ecosystem Partnerships</s1>. Major global systems integrators have built dedicated Claude practices with teams trained to deploy our platform and applications. Go-to-market alliances with leading data platforms embed Claude into data infrastructure that enterprises already operate, facilitating adoption of Claude within existing workflows and making it easier for enterprises to realize value from Claude.",
+    "zh": "<s1>生态系统合作伙伴关系</s1>。全球主要系统集成商已建立专门的Claude业务部门，配备经过培训、能够部署我们平台及应用的团队。与领先数据平台建立的市场推广联盟将Claude嵌入企业已在运营的数据基础设施之中，促进Claude在现有工作流中的采用，并使企业更容易从Claude中实现价值。"
+   },
+   {
+    "id": 1282,
+    "batch": "d017",
+    "src": "We compare this measure against our largest Fortune 500 customers, who are further along in their adoption of AI. For the three months ended September 30, 2026, revenue from our top 10 Fortune 500 customers represented, on average, less than 1% of their total expenses—still a small fraction of their overall spend, but over eight times the average of our Fortune 500 customers with $100,000 or more of revenue on a TTM basis. We believe the difference reflects the substantial runway we have to deepen adoption, both within our largest customers and within customers earlier in their adoption of Claude.<s1>9</s1>",
+    "zh": "我们将这一指标与我们最大的《财富》500强客户进行比较，这些客户在AI采用方面更为深入。截至2026年9月30日止三个月，来自我们前10大《财富》500强客户的收入平均占其总支出的比例不到1%——仍仅占其整体支出的一小部分，但已超过我们按过去十二个月计算贡献收入10万美元或以上的《财富》500强客户平均水平的八倍。我们认为，这一差距反映出我们在深化采用方面拥有广阔的空间，无论是在我们的最大客户中，还是在处于Claude采用较早阶段的客户中。<s1>9</s1>"
+   },
+   {
+    "id": 1687,
+    "batch": "d022",
+    "src": "All digital work is ultimately an expression of code, and Claude’s mastery of it powers Virtual Collaborators capable of handling complex work far beyond software development. Claude Cowork extends the agentic architecture of Claude Code to knowledge workers broadly by translating a user’s intent into completed work, autonomously reading files, navigating applications, and executing multi-step workflows on a user’s desktop while the underlying code is abstracted away. By extending beyond Claude Code with applications purpose-built for specific professions and industry verticals, we accelerate Claude’s diffusion into new categories of knowledge work and deepen our presence across the enterprise. As of September 30, 2026, adoption of Claude Cowork, ⟪P⟫ which we made available as a research preview in January 2026, outpaced the adoption Claude Code achieved at the equivalent point following its research preview release in February 2025. In September 2026, we began merging Claude Cowork and Claude.ai, bringing agentic and conversational work into a unified application. Users can now move from a simple question to complex, multi-step tasks in the same conversation.",
+    "zh": "所有数字化工作归根结底都是代码的一种表达，而Claude对代码的精通为能够处理远超软件开发范畴的复杂工作的虚拟协作者提供了动力。Claude Cowork将Claude Code的智能体架构广泛扩展至知识工作者，将用户的意图转化为已完成的工作，在用户桌面上自主读取文件、浏览应用程序并执行多步骤工作流，同时将底层代码抽象化。通过在Claude Code之外拓展专为特定职业和垂直行业打造的应用，我们加速Claude向新的知识工作类别普及，并深化我们在整个企业中的布局。截至2026年9月30日，Claude Cowork的采用情况⟪P⟫（我们于2026年1月以研究预览版形式推出Claude Cowork）已超过Claude Code在2025年2月发布研究预览版后同等时间点所达到的采用水平。2026年9月，我们开始将Claude Cowork与Claude.ai合并，将智能体工作与对话式工作整合到一个统一的应用中。用户现在可以在同一对话中从简单的问题过渡到复杂的多步骤任务。"
+   },
+   {
+    "id": 1714,
+    "batch": "d022",
+    "src": "<s1>Ecosystem Partnerships</s1>. Major global systems integrators have built dedicated Claude practices with teams trained to deploy our platform and applications. Go-to-market alliances with leading data platforms embed Claude into data infrastructure that enterprises already operate, facilitating adoption of Claude within existing workflows and making it easier for enterprises to realize value from Claude. To accelerate the growth and capability of this ecosystem, in March 2026, we launched the Claude Partner Network, committing an initial $100 million in 2026 to fund partner training, technical certification, and joint market development with the firms that bring Claude into enterprise environments. As of September 30, 2026, this network comprised over 150,000 practitioners across",
+    "zh": "<s1>生态系统合作伙伴关系</s1>。全球主要系统集成商已建立专门的Claude业务部门，配备经过培训、能够部署我们平台及应用的团队。与领先数据平台建立的市场推广联盟将Claude嵌入企业已在运营的数据基础设施之中，促进Claude在现有工作流中的采用，并使企业更容易从Claude中实现价值。为加速这一生态系统的发展和能力提升，我们于2026年3月推出了Claude Partner Network（Claude合作伙伴网络），承诺在2026年首期投入1亿美元，用于资助合作伙伴培训、技术认证，以及与将Claude引入企业环境的公司开展联合市场开发。截至2026年9月30日，该网络由超过150,000名从业人员组成，他们来自"
+   },
+   {
+    "id": 1854,
+    "batch": "d023",
+    "src": "<s1>More Productive Employees.</s1> Adoption most often begins here. An individual experiences the impact that a frontier model can have on their own output—for instance, hours of financial analysis or code review completed in minutes—and that conviction spreads from the first user to their team, and from one team to the entire company. This happens for Claude Code in software development; Claude Cowork delivers this for knowledge workers more broadly. Our Claude Enterprise plan provides the governance, security, and administration to support adoption of Claude at organizational scale.",
+    "zh": "<s1>员工更高效。</s1>采用最常从这里开始。个人亲身体验到前沿模型对其自身产出可能产生的影响——例如，在数分钟内完成需要数小时的财务分析或代码审查——这种信念从第一位用户扩散至其团队，再从一个团队扩散至整个公司。这一过程在软件开发领域通过Claude Code发生；Claude Cowork则为更广泛的知识工作者实现这一点。我们的Claude Enterprise方案提供治理、安全和管理功能，以支持在组织规模上采用Claude。"
+   }
+  ]
+ },
+ {
+  "en": "underwriters’ option to purchase additional shares",
+  "zh": "承销商购买额外股份的选择权",
+  "v1_examples": [
+   {
+    "id": 275,
+    "src": "Underwriters’ option to purchase additional shares of Class A common stock from us",
+    "zh": "承销商向我们购买额外A类普通股股份的选择权"
+   }
+  ],
+  "items": [
+   {
+    "id": 292,
+    "batch": "d003",
+    "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering and the sale of shares of our Class N common stock by us in the concurrent private placement will be approximately $104.8 billion (or approximately $117.0 billion if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the initial public offering price of $83.00 per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "按照每股83.00美元的首次公开发行价格计算，并扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的我们的N类普通股股份）以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份以及同步私募配售中我们出售N类普通股股份的所得款项净额约为1,048亿美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为1,170亿美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 2546,
+    "batch": "d029",
+    "src": "The following table sets forth certain information with respect to the beneficial ownership of our capital stock as of September 30, 2026 and as adjusted to reflect the sale of our Class A common stock offered by us and the selling stockholders in this offering and the sale of our Class N common stock in the concurrent private placement assuming no exercise of the underwriters’ option to purchase additional shares of our Class A common stock, for:",
+    "zh": "下表列示截至2026年9月30日，以及经调整以反映我们和出售股东在本次发行中出售所发售的A类普通股以及同步私募配售中N类普通股的出售后（假设承销商未行使购买额外A类普通股的选择权），下列人士对我们股本的实益所有权的若干信息："
+   },
+   {
+    "id": 1130,
+    "batch": "d016",
+    "src": "We estimate that the net proceeds to us from the sale of shares of our Class A common stock in this offering and shares of our Class N common stock in the concurrent private placement will be approximately <s1>$104.8 billion</s1>, based upon the initial public offering price of <s1>$83.00</s1> per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us, or approximately <s1>$117.0 billion</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "基于首次公开发行价格每股<s1>83.00美元</s1>，并在扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的N类普通股股份）以及由我们支付的估计发行费用后，我们估计本次发行中出售A类普通股股份及同步私募配售中出售N类普通股股份给我们带来的所得款项净额约为<s1>1,048亿美元</s1>；如承销商向我们购买额外A类普通股股份的选择权获全额行使，则约为<s1>1,170亿美元</s1>。我们将不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1157,
+    "batch": "d016",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us were exercised in full, pro forma as adjusted cash, cash equivalents, and short-term investments; additional paid-in capital; total stockholders’ equity (deficit); total capitalization; and shares of Class A common stock outstanding as of September 30, 2026 would be <s1>$244.6</s1> billion, <s1>$315.7</s1> billion, <s1>$141.1</s1> billion, <s1>$250.8</s1> billion, and <s1>7,730,103,996</s1> shares of Class A common stock, respectively.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则截至2026年9月30日经调整备考的现金、现金等价物及短期投资、额外实收资本、股东权益（亏损）合计、资本总额以及发行在外A类普通股股份将分别为<s1>2,446亿美元</s1>、<s1>3,157亿美元</s1>、<s1>1,411亿美元</s1>、<s1>2,508亿美元</s1>及<s1>7,730,103,996</s1>股A类普通股。"
+   },
+   {
+    "id": 1168,
+    "batch": "d016",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full, the pro forma as adjusted net tangible book value per share of our Class A common stock would be <s1>$10.50</s1> per share, and the dilution in pro forma net tangible book value per share to new investors purchasing shares of Class A common stock in this offering and Class N common stock in the concurrent private placement would be <s1>$72.50</s1> per share.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则A类普通股每股经调整备考有形账面净值将为每股<s1>10.50美元</s1>，而在本次发行中购买A类普通股股份及在同步私募配售中购买N类普通股股份的新投资者的每股备考有形账面净值摊薄将为每股<s1>72.50美元</s1>。"
+   },
+   {
+    "id": 1179,
+    "batch": "d016",
+    "src": "Except as otherwise indicated, the above discussion and tables assume no exercise of the underwriters’ option to purchase additional shares of our Class A common stock from us. If the underwriters’ option to purchase additional shares of our Class A common stock were exercised in full, our existing stockholders would own <s1>89.4%</s1> and our new investors would own <s1>8.3%</s1> of the total number of shares of our Class A common stock and Class N common stock outstanding upon completion of this offering and the concurrent private placement.",
+    "zh": "除另有说明外，上述讨论及表格均假设承销商未行使向我们购买额外A类普通股的选择权。如承销商全额行使购买额外A类普通股的选择权，我们的现有股东将会持有本次发行及同步私募配售完成后我们发行在外的A类普通股及N类普通股总数的<s1>89.4%</s1>，我们的新投资者将会持有<s1>8.3%</s1>。"
+   },
+   {
+    "id": 1232,
+    "batch": "d017",
+    "src": "We intend to fund these investments through the revenue we generate and the capital that we raise. As of <s1>September 30, 2026</s1>, and prior to taking into account the net proceeds to us from this offering and the concurrent private placement, we had <s1>$146.6 billion</s1> of liquidity, consisting of <s1>$95.6 billion</s1> of cash and cash equivalents, <s1>$36.3 billion</s1> of short-term investments, and <s1>$14.8 billion</s1> of availability under our A&R Credit Facility (as defined below). We also maintain significant funding support from our strategic partners, including up to <s1>$77.0 billion</s1> in available financing capacity under our NPAs and up to <s1>$5.0 billion</s1> in equity commitments (of which $10.0 billion and $2.5 billion, respectively, will be reduced upon the closing of the concurrent private placement, the proceeds of which are included in the net proceeds described below). In addition, we estimate that the net proceeds to us from this offering and the concurrent private placement will be approximately <s1>$104.8 billion</s1>, based upon the initial public offering price of <s1>$83.00</s1> per share and after deducting underwriting discounts and commissions and estimated offering expenses payable by us, or approximately <s1>$117.0 billion</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full.",
+    "zh": "我们拟以我们产生的收入和我们筹集的资本为这些投资提供资金。截至<s1>2026年9月30日</s1>，在未计入本次发行及同步私募配售给我们带来的所得款项净额之前，我们拥有<s1>1,466亿美元</s1>的流动性，包括<s1>956亿美元</s1>的现金及现金等价物、<s1>363亿美元</s1>的短期投资，以及我们的A&R信贷融资（定义见下文）项下<s1>148亿美元</s1>的可用额度。我们还获得了来自战略合作伙伴的大量资金支持，包括我们的NPA项下最高<s1>770亿美元</s1>的可用融资额度，以及最高<s1>50亿美元</s1>的股权承诺（上述可用融资额度和股权承诺将在同步私募配售交割时分别减少100亿美元和25亿美元，同步私募配售的所得款项已计入下文所述的所得款项净额）。此外，基于首次公开发行价格每股<s1>83.00</s1>美元，并扣除承销折扣及佣金以及预计由我们支付的发行费用后，我们估计本次发行及同步私募配售给我们带来的所得款项净额约为<s1>1,048亿美元</s1>；如承销商全额行使向我们购买额外A类普通股的选择权，则约为<s1>1,170亿美元</s1>。"
+   }
+  ]
+ },
+ {
+  "en": "included elsewhere in this prospectus",
+  "zh": "载于本招股说明书其他部分",
+  "v1_examples": [
+   {
+    "id": 1307,
+    "src": "Bartz settlement consists of the charge we recorded in 2025 to settle the Bartz litigation. See Note 13 to our consolidated financial statements included elsewhere in this prospectus for additional information.",
+    "zh": "Bartz和解费用为我们于2025年就和解Bartz诉讼而计提的费用。更多信息，参见载于本招股说明书其他部分的合并财务报表附注13。"
+   },
+   {
+    "id": 1405,
+    "src": "In the three months ended September 30, 2025, we recorded a <s1>$1.5 billion</s1> charge to settle the Bartz litigation. See Note 13 to our consolidated financial statements included elsewhere in this prospectus.",
+    "zh": "在截至2025年9月30日止三个月内，我们就Bartz诉讼的和解计提了<s1>15亿美元</s1>的费用。参见载于本招股说明书其他部分的我们合并财务报表附注13。"
+   },
+   {
+    "id": 1612,
+    "src": "See Note 1 to our consolidated financial statements included elsewhere in this prospectus for a description of recently adopted accounting pronouncements and recently issued accounting pronouncements not yet adopted.",
+    "zh": "有关近期采用的会计公告以及近期发布但尚未采用的会计公告的说明，参见载于本招股说明书其他部分的合并财务报表附注1。"
+   }
+  ],
+  "items": [
+   {
+    "id": 367,
+    "batch": "d003",
+    "src": "The following tables summarize our consolidated financial and other data. We have derived the summary consolidated statements of operations data for the years ended December 31, 2023, 2024, and 2025 from our audited consolidated financial statements included elsewhere in this prospectus. We have derived the summary consolidated statements of operations data for the nine months ended September 30, 2025 and 2026, and the summary consolidated balance sheet data as of September 30, 2026, from our unaudited interim consolidated financial statements included elsewhere in this prospectus. The summary consolidated financial data in this section are not intended to replace our consolidated financial statements and related notes and are qualified in their entirety by our consolidated financial statements and related notes included elsewhere in this prospectus. Our historical results are not necessarily indicative of the results that may be expected in the future and our results for the nine months ended September 30, 2026 are not necessarily indicative of the results that may be expected for the full year ending December 31, 2026 or any other period. The following summary consolidated financial and other data should be read in conjunction with the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and our consolidated financial statements and related notes thereto included elsewhere in this prospectus.",
+    "zh": "下表概述了我们的合并财务及其他数据。截至2023年、2024年及2025年12月31日止年度的合并经营报表数据概要，摘自本招股说明书其他部分所载的经审计的合并财务报表。截至2025年及2026年9月30日止九个月的合并经营报表数据概要以及截至2026年9月30日的合并资产负债表数据概要，摘自本招股说明书其他部分所载的未经审计的中期合并财务报表。本节中的合并财务数据概要无意取代我们的合并财务报表及相关附注，且其全部内容均受本招股说明书其他部分所载的我们的合并财务报表及相关附注的限定。我们的历史业绩不一定预示未来可能取得的业绩，且我们截至2026年9月30日止九个月的业绩不一定预示截至2026年12月31日止全年或任何其他期间可能取得的业绩。以下合并财务及其他数据概要应与“管理层对财务状况及经营业绩的讨论与分析”一节以及本招股说明书其他部分所载的我们的合并财务报表及相关附注一并阅读。"
+   },
+   {
+    "id": 1519,
+    "batch": "d020",
+    "src": "Other than hosting services and lease commitments incurred in the normal course of business, funding commitments related to our equity method investments, and guaranty and cost reimbursement arrangements with developers to support data center capacity development (see Notes <s1>3</s1>, <s1>7</s1>, and <s1>13</s1> to our consolidated financial statements included elsewhere in this prospectus for more information), we did not have during the periods presented, and we do not currently have, any off-balance sheet financing arrangements.",
+    "zh": "除在正常业务过程中产生的托管服务及租赁承诺、与我们的权益法投资相关的出资承诺，以及为支持数据中心容量开发而与开发商订立的担保及成本偿付安排（更多信息参见本招股说明书其他部分所载的我们的合并财务报表附注<s1>3</s1>、<s1>7</s1>及<s1>13</s1>）外，我们在所呈报期间内并无、且目前亦无任何表外融资安排。"
+   },
+   {
+    "id": 1531,
+    "batch": "d020",
+    "src": "Consists of operating leases for corporate offices and compute and infrastructure with a weighted-average remaining lease term of 10.3 years as of September 30, 2026. See Note 7 to our consolidated financial statements included elsewhere in this prospectus for more information.",
+    "zh": "包括公司办公场所以及算力及基础设施的经营租赁，截至2026年9月30日，其加权平均剩余租赁期为10.3年。更多信息参见本招股说明书其他部分所载的我们的合并财务报表附注7。"
+   },
+   {
+    "id": 1532,
+    "batch": "d020",
+    "src": "Consists of finance leases for compute and infrastructure with a weighted-average remaining lease term of 4.8 years as of September 30, 2026. See Note 7 to our consolidated financial statements included elsewhere in this prospectus for more information.",
+    "zh": "包括算力及基础设施的融资租赁，截至2026年9月30日，其加权平均剩余租赁期为4.8年。更多信息参见本招股说明书其他部分所载的我们的合并财务报表附注7。"
+   },
+   {
+    "id": 1533,
+    "batch": "d020",
+    "src": "Primarily consists of future minimum payments under CSP hosting and other third-party infrastructure service agreements. The table reflects future minimum payments under our non-cancelable purchase commitments with a remaining term in excess of one year. See Note 13 to our consolidated financial statements included elsewhere in this prospectus for more information.",
+    "zh": "主要包括CSP托管及其他第三方基础设施服务协议项下的未来最低付款额。该表反映了我们剩余期限超过一年的不可撤销采购承诺项下的未来最低付款额。更多信息参见本招股说明书其他部分所载的我们的合并财务报表附注13。"
+   },
+   {
+    "id": 1539,
+    "batch": "d020",
+    "src": "In addition, the table above does not reflect commitments entered into after <s1>September 30, 2026</s1>, with aggregate future minimum payment obligations of approximately <s1>$105.7 billion</s1>, primarily consisting of data center leases and CSP hosting and other third-party infrastructure service agreements. We also entered into certain agreements after <s1>September 30, 2026</s1> that are short term in nature. Minimum payments under such contracts are approximately <s1>$6.6 billion</s1>. See <s1>Note 17</s1> to our consolidated financial statements included elsewhere in this prospectus for more information on commitments entered into subsequent to <s1>September 30, 2026</s1>.",
+    "zh": "此外，上表并未反映<s1>2026年9月30日</s1>之后订立的承诺，其未来最低付款义务总额约为<s1>1,057亿美元</s1>，主要包括数据中心租赁以及CSP托管及其他第三方基础设施服务协议。我们亦于<s1>2026年9月30日</s1>之后订立了若干短期性质的协议。该等合同项下的最低付款额约为<s1>66亿美元</s1>。有关<s1>2026年9月30日</s1>之后订立的承诺的更多信息，参见本招股说明书其他部分所载的我们的合并财务报表<s1>附注17</s1>。"
+   }
+  ]
+ }
+]

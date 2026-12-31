@@ -1,85 +1,83 @@
 {
   "schema_version": 1,
-  "project": "Anthropic, PBC S-1 招股说明书中文译文（非官方）",
+  "project": "Anthropic, PBC 招股说明书中文译文（非官方）",
   "source": {
-    "title": "Anthropic, PBC — Form S-1 Registration Statement",
+    "title": "Anthropic, PBC — Prospectus (Form 424B4)",
     "issuer": "Anthropic, PBC",
-    "form_type": "S-1",
-    "filing_status": "首次公开递交（初步招股说明书，价格与股数待定；尚无注册号）",
+    "form_type": "424B4",
+    "filing_status": "最终招股说明书，依据第 424(b)(4) 条规则提交；招股说明书日期 2026-11-18",
     "sec_cik": "2130357",
-    "accession_number": "0001628280-26-067168",
-    "filed_date": "2026-10-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
-    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/",
-    "captured_at": "2026-10-26T16:16:15Z",
-    "captured_at_range": [
-      "2026-10-26T16:11:47Z",
-      "2026-10-26T16:16:16Z"
-    ],
-    "captured_at_basis": "由维护者 Mac 上浏览器另存文件的修改时间推断（图片 16:11:47 起，PDF 16:12:54，HTML 16:16:15，UTC）；HTML 首行含 'saved from url' 注释，与 EDGAR 地址一致",
-    "capture_notes": "HTML 为浏览器“网页，完整”另存，保存时“沉浸式翻译”扩展处于激活状态，文件内含其注入的样式与属性（imt-*）；流水线 clean.py 会将其清除。PDF 为同一页面打印输出，仅作版面参考，未入库，压缩版作为 v1.0.0 Release 附件（见 files.pdf）。",
+    "accession_number": "0001628280-26-074944",
+    "filed_date": "2026-11-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/",
+    "captured_at": "2026-12-30T18:09:17Z",
+    "captured_at_basis": "从 EDGAR 直接下载，取下载文件的修改时间（UTC）",
+    "capture_notes": "EDGAR 文件带 SGML 提交外壳、图片与网页同目录；pipeline/text/prep_edgar.py 去掉外壳和 EDGAR 统计脚本、把图片地址改为 _files/ 目录，文字未改，图片与 EDGAR 逐字节相同。没有另存 PDF。",
     "files": {
       "html": {
-        "path": "source/Anthropic, PBC - S-1 (Q2).html",
-        "sha256": "68ee5da1ad72ce396a625c3a98fe0ebd138e135b4ead3298fbaf1f206bd2ee63",
-        "encoding": "windows-1252"
+        "path": "source/Anthropic, PBC - 424B4.html",
+        "sha256": "b6a0e08ae13aab4c8bff03a7e96aa360f8b771375f536ed38d0abbd3ca36362e",
+        "encoding": "utf-8（内容为纯 ASCII）"
       },
-      "pdf": {
-        "path": null,
+      "edgar_original": {
+        "name": "anthropicpbc-424b4.htm",
         "stored_in_repo": false,
-        "original": {
-          "size_bytes": 169064083,
-          "sha256": "71dda160876e76fb931fc515aa9e8904e6a97c157daf85c9f71f878a6c300541",
-          "location": "维护者 Mac ~/Downloads/Anthropic, PBC - S-1 (Q2).pdf（超过 GitHub 单文件上限，未上传）"
-        },
-        "release_asset": {
-          "url": "https://github.com/anyingiit/anthropic-s1-zh/releases/download/v1.0.0/anthropic-s1-source-0001628280-26-067168.pdf",
-          "release": "v1.0.0",
-          "size_bytes": 13704179,
-          "sha256": "9dc1677e3d3459fd669ae53b10d6a1a6ce63e518ec46956a9ab73fd34f3eed89",
-          "pages": 289,
-          "compression": "Ghostscript pdfwrite, CompatibilityLevel=1.6, PDFSETTINGS=/ebook"
-        },
-        "note": "浏览器打印的版面参考 PDF；Release 附件为压缩版（页数与文字不变，图片降采样）"
+        "size_bytes": 14400540,
+        "sha256": "5dd1d97066e6b7f3a9955da65b53c1aec6589ac46c68c53fd34d0154137df1f9"
       },
-      "assets_dir": "source/Anthropic, PBC - S-1 (Q2)_files/",
+      "assets_dir": "source/Anthropic, PBC - 424B4_files/",
+      "images": 45,
+      "pages": 429,
       "checksums": "source/SHA256SUMS"
     }
   },
   "translation": {
-    "version": "1.1.1",
-    "released": "2026-10-30",
+    "version": "2.0.0",
+    "released": "2026-12-30",
     "language": "zh-Hans",
-    "based_on_source_accession": "0001628280-26-067168",
+    "based_on_source_accession": "0001628280-26-074944",
     "official": false,
     "files": {
       "html": {
         "path": "translation/Anthropic S-1 中文译文.html",
-        "sha256": "5abaa2f7f8c03f06c7b2df98fcfc2c861bf59dc539fca0bbbab2599f57af1e22",
+        "sha256": "d4b81ae96d6b38476aebb0f4ce0788be5495c6a251432205d36a1e8c70f218ae",
         "note": "保留原版绝对定位排版；图片引用 ../source/…_files/，并叠加可复制的中文文字层"
       },
       "markdown": {
         "path": "translation/Anthropic S-1 中文译文.md",
-        "sha256": "70e79ff164bffc93a89fcc0b2519de0cb18ee8959568724d6b8d50b9c64dc2d9",
+        "sha256": "0276e650e6607447c96dccbbd48d3cf02d05ffd40f31436f7285a9deb8fe1dd3",
         "note": "图片链接 translation/图片中文版/*.jpg（中文渲染图）"
       },
-      "translated_images_dir": "translation/图片中文版/"
+      "translated_images_dir": "translation/图片中文版/",
+      "note": "文件名沿用 v1（含 “S-1”），以免已有链接失效"
     },
     "stats": {
-      "text_units": 4036,
-      "batches": 52,
-      "images_total": 42,
-      "images_with_translated_text": 41,
-      "consistency_fixes": 17,
-      "review_fixes_v1_1_0": {
-        "text_rules": 69,
-        "strings_changed": 71,
-        "layout_changes": 190
+      "text_units": 3943,
+      "text_units_carried_from_v1": 2738,
+      "text_units_translated_v2": 1205,
+      "batches": 36,
+      "review_fixes_rev1": 75,
+      "review_fixes_rev2": 39,
+      "consistency_fixes": 10,
+      "images_total": 45,
+      "images_with_translated_text": 43,
+      "image_overlays": 44,
+      "images_updated": 26,
+      "images_new": 3,
+      "layout_changes": {
+        "L1": 29,
+        "L3": 5,
+        "L8": 1,
+        "N1": 1,
+        "N2": 53,
+        "N5": 1,
+        "N6": 99
       },
-      "layout_changes_v1_1_1": 7
+      "overlap_check": "check_overlap.js：字距 +0em 与 +0.02em 均为 0 处"
     },
-    "process": "文本：每批初译 → 一审（rev1）→ 终审（rev2）→ 全文术语一致性检查（consist）；图片：初译 → 一审 → 终审。均由多个 AI 代理完成，未经人工逐句校对。",
-    "review_records": "docs/审校记录/；v1.1.0 外部审校处理结果见 docs/v1.1.0/",
+    "process": "文本：与 v1 原文逐条比对，未变的 2,738 条沿用 v1 译文；新增或改动的 1,205 条分 36 批，每批初译 → 一审（rev1）→ 二审（rev2，对抗式复核）→ 全文术语一致性检查（consist）；图片：有改动的 26 张初译 → 一审 → 终审。均由多个 AI 代理完成，未经人工逐句校对。",
+    "review_records": "docs/审校记录/（v2.0.0 在 docs/审校记录/v2.0.0/）；v1.1.0 外部审校处理结果见 docs/v1.1.0/",
     "previous_versions": [
       {
         "version": "1.0.0",
@@ -90,19 +88,86 @@
         "version": "1.1.0",
         "released": "2026-10-27",
         "git_commit": "ea84712"
+      },
+      {
+        "version": "1.1.1",
+        "released": "2026-10-30",
+        "git_commit": "41ece0d",
+        "based_on_source_accession": "0001628280-26-067168",
+        "stats": {
+          "text_units": 4036,
+          "batches": 52,
+          "images_total": 42,
+          "images_with_translated_text": 41,
+          "consistency_fixes": 17,
+          "review_fixes_v1_1_0": {
+            "text_rules": 69,
+            "strings_changed": 71,
+            "layout_changes": 190
+          },
+          "layout_changes_v1_1_1": 7
+        }
       }
     ]
   },
   "glossary": {
-    "version": "1.1.0",
+    "version": "2.0.0",
     "path": "translation/术语表.md",
     "pipeline_copy": "pipeline/text/glossary/GLOSSARY.md",
-    "entries_approx": 2300,
-    "sha256": "d3f391cd39873af1ec8b64ea2cf9259c372cbe686c17d8e6b9b653f3181be280"
+    "entries_approx": 2330,
+    "sha256": "d4fd7d83c4b122be88b82d07774e417a74c52c814a72e65c1e11f8ec2b26f368",
+    "v2_addendum": "pipeline/text/v2/glossary/V2_ADDENDUM.md"
   },
   "translator": "Claude（Anthropic）多代理流水线；维护者 winshyon（GitHub @anyingiit）",
   "build": {
     "script": "pipeline/build.sh",
-    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 于 2026-10-27、v1.1.1 于 2026-10-30 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
-  }
+    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 于 2026-10-27、v1.1.1 于 2026-10-30、v2.0.0 于 2026-12-30 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
+  },
+  "previous_sources": [
+    {
+      "title": "Anthropic, PBC — Form S-1 Registration Statement",
+      "issuer": "Anthropic, PBC",
+      "form_type": "S-1",
+      "filing_status": "首次公开递交（初步招股说明书，价格与股数待定；尚无注册号）",
+      "sec_cik": "2130357",
+      "accession_number": "0001628280-26-067168",
+      "filed_date": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/",
+      "captured_at": "2026-10-26T16:16:15Z",
+      "captured_at_range": [
+        "2026-10-26T16:11:47Z",
+        "2026-10-26T16:16:16Z"
+      ],
+      "captured_at_basis": "由维护者 Mac 上浏览器另存文件的修改时间推断（图片 16:11:47 起，PDF 16:12:54，HTML 16:16:15，UTC）；HTML 首行含 'saved from url' 注释，与 EDGAR 地址一致",
+      "capture_notes": "HTML 为浏览器“网页，完整”另存，保存时“沉浸式翻译”扩展处于激活状态，文件内含其注入的样式与属性（imt-*）；流水线 clean.py 会将其清除。PDF 为同一页面打印输出，仅作版面参考，未入库，压缩版作为 v1.0.0 Release 附件（见 files.pdf）。",
+      "files": {
+        "html": {
+          "path": "source/archive/S-1 2026-10-26/Anthropic, PBC - S-1 (Q2).html",
+          "sha256": "68ee5da1ad72ce396a625c3a98fe0ebd138e135b4ead3298fbaf1f206bd2ee63",
+          "encoding": "windows-1252"
+        },
+        "pdf": {
+          "path": null,
+          "stored_in_repo": false,
+          "original": {
+            "size_bytes": 169064083,
+            "sha256": "71dda160876e76fb931fc515aa9e8904e6a97c157daf85c9f71f878a6c300541",
+            "location": "维护者 Mac ~/Downloads/Anthropic, PBC - S-1 (Q2).pdf（超过 GitHub 单文件上限，未上传）"
+          },
+          "release_asset": {
+            "url": "https://github.com/anyingiit/anthropic-s1-zh/releases/download/v1.0.0/anthropic-s1-source-0001628280-26-067168.pdf",
+            "release": "v1.0.0",
+            "size_bytes": 13704179,
+            "sha256": "9dc1677e3d3459fd669ae53b10d6a1a6ce63e518ec46956a9ab73fd34f3eed89",
+            "pages": 289,
+            "compression": "Ghostscript pdfwrite, CompatibilityLevel=1.6, PDFSETTINGS=/ebook"
+          },
+          "note": "浏览器打印的版面参考 PDF；Release 附件为压缩版（页数与文字不变，图片降采样）"
+        },
+        "assets_dir": "source/archive/S-1 2026-10-26/Anthropic, PBC - S-1 (Q2)_files/",
+        "checksums": "source/archive/S-1 2026-10-26/SHA256SUMS"
+      }
+    }
+  ]
 }

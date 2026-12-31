@@ -38,6 +38,10 @@ def line_info(L):
         if fields and r['left'] <= fields[-1][-1]['left']+fields[-1][-1]['w']+4.0:
             fields[-1].append(r)
         else: fields.append([r])
+    # v2.0.0：424B4 原文中个别行在同一句内留有 4–6pt 的空隙（如“as of”与“September”之间、脚注号前），
+    # 若各段间距都小于 6pt 则视为同一字段（v1 原文中无此情况，切分结果不变）
+    if len(fields)>1 and not MARKER.match(''.join(r['text'] for r in fields[0])) and all(b[0]['left']-(a[-1]['left']+a[-1]['w'])<6.0 for a,b in zip(fields,fields[1:])):
+        fields=[[r for f in fields for r in f]]
     Ld=sty(L.get('style'))
     return dict(el=L,runs=runs,fields=fields,top=pt(Ld.get('top','0')) or 0.0,lh=pt(Ld.get('line-height','')) ,justify='justify' in Ld.get('text-align',''),cw=pt(Ld.get('width','')) )
 infos={}

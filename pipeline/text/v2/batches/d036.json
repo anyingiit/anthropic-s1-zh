@@ -1,0 +1,327 @@
+[
+ {
+  "id": 3866,
+  "page": 412,
+  "src": "In 2026, the Company entered into cost reimbursement arrangements with developers to support their data center capacity development, including their procurement of long-lead-time equipment and materials. The Company may be required to make payments to or on behalf of the counterparties if specified trigger events occur, including the non-execution of the definitive lease agreement or the developers’ failure to obtain construction financing. These arrangements generally have remaining terms of less than one year. As of <s1>September 30, 2026</s1>, maximum potential payments under these arrangements were up to <s1>$4.2 billion</s1>, and amounts accrued under these arrangements were <s1>not material</s1>.",
+  "mode": "update",
+  "old_src": "In 2026, the Company entered into guaranty and cost reimbursement arrangements with developers to support data center capacity development, including procuring long-lead time equipment and materials. The Company may be required to make payments to or on behalf of the counterparties if specified trigger events occur. As of <s1>June 30, 2026</s1>, maximum potential payments under these arrangements were up to <s1>$0.8 billion</s1>, and amounts accrued under these arrangements were <s1>not material</s1>.",
+  "old_zh": "2026年，本公司与开发商订立了担保及成本偿付安排，以支持数据中心容量开发，包括采购长交付周期的设备及材料。如果发生特定触发事件，本公司可能须向交易对手方或代表交易对手方支付款项。截至<s1>2026年6月30日</s1>，该等安排项下的潜在付款额最高可达<s1>8亿美元</s1>，该等安排项下的应计金额<s1>并不重大</s1>。",
+  "ratio": 0.788,
+  "diff": [
+   "[guaranty and] → []",
+   "[] → [their]",
+   "[procuring long-lead time] → [their procurement of long-lead-time]",
+   "[occur.] → [occur, including the non-execution of the definitive lease agreement or the developers’ failure to obtain construction financing. These arrangements generally have remaining terms of less than one year.]",
+   "[<s1>June] → [<s1>September]",
+   "[<s1>$0.8] → [<s1>$4.2]"
+  ]
+ },
+ {
+  "id": 3867,
+  "page": 412,
+  "src": "In 2026, the Company also guaranteed the payment obligations of a data center provider under a power purchase contract. The Company would be required to pay upon a written demand from the contract counterparty following the provider’s failure to pay. The guaranty expires no later than December 31, 2038. As of September 30, 2026, maximum potential payments under the guaranty were <s1>$500 million</s1>.",
+  "mode": "new",
+  "similar_old_src": "In 2026, the Company entered into guaranty and cost reimbursement arrangements with developers to support data center capacity development, including procuring long-lead time equipment and materials. The Company may be required to make payments to or on behalf of the counterparties if specified trigger events occur. As of <s1>June 30, 2026</s1>, maximum potential payments under these arrangements were up to <s1>$0.8 billion</s1>, and amounts accrued under these arrangements were <s1>not material</s1>.",
+  "similar_old_zh": "2026年，本公司与开发商订立了担保及成本偿付安排，以支持数据中心容量开发，包括采购长交付周期的设备及材料。如果发生特定触发事件，本公司可能须向交易对手方或代表交易对手方支付款项。截至<s1>2026年6月30日</s1>，该等安排项下的潜在付款额最高可达<s1>8亿美元</s1>，该等安排项下的应计金额<s1>并不重大</s1>。"
+ },
+ {
+  "id": 3869,
+  "page": 412,
+  "src": "In August 2024, various authors filed suit against the Company alleging infringement of copyrighted books in the case of <s1>Bartz, et al. v. Anthropic</s1> in the U.S. District Court for the Northern District of California (“Bartz”). The complaint alleged, among other things, copyright infringement related to the use of literary works used in the training of the Company’s large language models. The complaint sought certification as a class action, unspecified amounts of damages, injunctive relief, attorneys’ fees, costs, and interest. The Company reached a settlement in the amount of $1.5 billion and the interest earned thereon, <s2>which was approved by the district court in July 2026</s2>. The Company paid $300 million during the year ended December 31, 2025 and recorded liabilities of $750 million in accounts payable, accrued expenses, and other current liabilities and $450 million in other noncurrent liabilities on the consolidated balance sheets as of December 31, 2025, and $450 million in accounts payable, accrued expenses, and other current liabilities as of September 30, 2026 (unaudited).",
+  "mode": "update",
+  "old_src": "In August 2024, various authors filed suit against the Company alleging infringement of copyrighted books in the case of Bartz, et al. v. Anthropic in the U.S. District Court for the Northern District of California (“Bartz”). The complaint alleged, among other things, copyright infringement related to the use of literary works used in the training of the Company’s large language models. The complaint sought certification as a class action, unspecified amounts of damages, injunctive relief, attorneys’ fees, costs, and interest. The Company reached a settlement in the amount of $1.5 billion and the interest earned thereon, which was approved by the district court in July 2026. The Company paid $300 million during the year ended December 31, 2025 and recorded liabilities of $750 million in accounts payable, accrued expenses, and other current liabilities and $450 million in other noncurrent liabilities on the consolidated balance sheets as of December 31, 2025, and $1.2 billion in accounts payable, accrued expenses, and other current liabilities as of June 30, 2026 (unaudited).",
+  "old_zh": "2024年8月，多名作者在美国加利福尼亚州北区联邦地区法院对本公司提起诉讼，即Bartz, et al. v. Anthropic案（“Bartz案”），指控本公司侵犯受版权保护书籍的版权。除其他外，起诉书指控本公司在训练其大语言模型时使用文学作品，构成版权侵权。起诉书请求认证为集体诉讼，并寻求未具体说明金额的损害赔偿、禁令救济、律师费、诉讼费用及利息。本公司达成了金额为15亿美元及其所产生利息的和解，该和解已于2026年7月获得地区法院批准。本公司于截至2025年12月31日止年度支付了3亿美元；截至2025年12月31日，本公司在合并资产负债表中计入应付账款、应计费用及其他流动负债7.5亿美元以及其他非流动负债4.5亿美元；截至2026年6月30日（未经审计），本公司计入应付账款、应计费用及其他流动负债12亿美元。",
+  "ratio": 0.991,
+  "diff": [
+   "[Bartz,] → [<s1>Bartz,]",
+   "[Anthropic] → [Anthropic</s1>]",
+   "[which] → [<s2>which]",
+   "[2026.] → [2026</s2>.]",
+   "[$1.2 billion] → [$450 million]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3870,
+  "page": 412,
+  "src": "In October 2023, Concord Music Group et al. filed a complaint against the Company in the U.S. District Court for the Middle District of Tennessee (“Concord I”). The complaint alleges, among other things, that in the process of building and operating the Company models, the Company unlawfully copied and disseminated copyrighted lyrics controlled by the publishers. It also asserts a claim for unlawful removal of copyright management information. The complaint seeks unspecified amounts of damages, injunctive relief, attorneys’ ⟪P⟫ Anthropic, PBC",
+  "mode": "update",
+  "old_src": "In October 2023, Concord Music Group et al. filed a complaint against the Company in the U.S. District Court for the Middle District of Tennessee (“Concord I”). The complaint alleges, among other things, that in the process of building and operating the Company models, the Company unlawfully copied and disseminated copyrighted lyrics controlled by the publishers. It also asserts a claim for unlawful removal of copyright management information. The complaint seeks unspecified amounts of damages, injunctive relief, attorneys’ fees, costs, and interest. The case was later transferred to the Northern District of California. Both parties filed motions for summary judgment and the court held a hearing on October 21, 2026. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in this matter.",
+  "old_zh": "2023年10月，Concord Music Group等在美国田纳西州中区联邦地区法院对本公司提起诉讼（“Concord I案”）。除其他外，起诉书指控本公司在构建和运营本公司模型的过程中，非法复制和传播由上述出版商控制的受版权保护歌词。起诉书还就非法删除版权管理信息提出索赔。起诉书寻求未具体说明金额的损害赔偿、禁令救济、律师费、诉讼费用及利息。该案后被移送至加利福尼亚州北区联邦地区法院。双方均已提出简易判决动议，法院已于2026年10月21日举行听证。本公司否认有关不当行为的指控，并拟就该事项积极抗辩。",
+  "ratio": 0.781,
+  "diff": [
+   "[fees, costs, and interest. The case was later transferred to the Northern District of California. Both parties filed motions for summary judgment and the court held a hearing on October 21, 2026. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in this matter.] → [⟪P⟫ Anthropic, PBC]"
+  ]
+ },
+ {
+  "id": 3873,
+  "page": 413,
+  "src": "fees, costs, and interest. The case was later transferred to the Northern District of California. Both parties filed motions for summary judgment and the court held a hearing on October 21, 2026. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in this matter.",
+  "mode": "new",
+  "similar_old_src": "In October 2023, Concord Music Group et al. filed a complaint against the Company in the U.S. District Court for the Middle District of Tennessee (“Concord I”). The complaint alleges, among other things, that in the process of building and operating the Company models, the Company unlawfully copied and disseminated copyrighted lyrics controlled by the publishers. It also asserts a claim for unlawful removal of copyright management information. The complaint seeks unspecified amounts of damages, injunctive relief, attorneys’ fees, costs, and interest. The case was later transferred to the Northern District of California. Both parties filed motions for summary judgment and the court held a hearing on October 21, 2026. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in this matter.",
+  "similar_old_zh": "2023年10月，Concord Music Group等在美国田纳西州中区联邦地区法院对本公司提起诉讼（“Concord I案”）。除其他外，起诉书指控本公司在构建和运营本公司模型的过程中，非法复制和传播由上述出版商控制的受版权保护歌词。起诉书还就非法删除版权管理信息提出索赔。起诉书寻求未具体说明金额的损害赔偿、禁令救济、律师费、诉讼费用及利息。该案后被移送至加利福尼亚州北区联邦地区法院。双方均已提出简易判决动议，法院已于2026年10月21日举行听证。本公司否认有关不当行为的指控，并拟就该事项积极抗辩。"
+ },
+ {
+  "id": 3876,
+  "page": 413,
+  "src": "Between January and October 2026, several complaints were filed against the Company in the U.S. District Court for the Northern District of California by various music publishers and their affiliated entities, including Concord Music Group, Universal Music Publishing Group, ABKCO Music, BMG Rights Management (US) LLC, Round Hill Music LP, Sony Music Publishing (US) LLC, Warner Chappell Music, Inc., and others (collectively, the “Music Publisher Matters”). The complaints allege, among other things, that the Company unlawfully copied the plaintiffs’ copyrighted song lyrics and musical compositions, and assert claims for direct and indirect copyright infringement based on both the acquisition and use of copyrighted materials to train the Company’s large language models and the outputs of those models, as well as claims for removal of copyright management information. Certain of the complaints also assert claims for unauthorized downloading and distribution of copyrighted works, circumvention of technological protection measures, and violations of the Digital Millennium Copyright Act, and certain of the complaints also name two Company executives as defendants. The complaints seek unspecified amounts of damages, injunctive relief, attorneys’ fees, costs, and interest. These matters are in preliminary stages. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in these matters.",
+  "mode": "update",
+  "old_src": "Between January and October 2026, several complaints were filed against the Company in the U.S. District Court for the Northern District of California by various music publishers and their affiliated entities, including Concord Music Group, Universal Music Publishing Group, ABKCO Music, BMG Rights Management (US) LLC, Round Hill Music LP, Sony Music Publishing (US) LLC, Warner Chappell Music, Inc., and others (collectively, the “Music Publisher Matters”). The complaints allege, among other things, that the Company unlawfully copied the plaintiffs’ copyrighted song lyrics and musical compositions, and assert claims for direct and indirect copyright infringement based on both the acquisition and use of copyrighted materials to train the Company’s ⟪P⟫ Anthropic, PBC",
+  "old_zh": "2026年1月至10月期间，多家音乐出版商及其关联实体在美国加利福尼亚州北区联邦地区法院对本公司提起了数起诉讼，包括Concord Music Group、Universal Music Publishing Group、ABKCO Music、BMG Rights Management (US) LLC、Round Hill Music LP、Sony Music Publishing (US) LLC、Warner Chappell Music, Inc.等（统称“音乐出版商诉讼事项”）。除其他外，起诉书指控本公司非法复制原告受版权保护的歌词及音乐作品，并基于为训练本公司⟪P⟫ Anthropic, PBC",
+  "ratio": 0.693,
+  "diff": [
+   "[⟪P⟫ Anthropic, PBC] → [large language models and the outputs of those models, as well as claims for removal of copyright management information. Certain of the complaints also assert claims for unauthorized downloading and distribution of copyrighted works, circumvention of technological protection measures, and violations of the Digital Millennium Copyright Act, and certain of the complaints also name two Company executives as defendants. The complaints seek unspecified amounts of damages, injunctive relief, attorneys’ fees, costs, and interest. These matters are in preliminary stages. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in these matters.]"
+  ]
+ },
+ {
+  "id": 3879,
+  "page": 413,
+  "src": "The Company has received notices, demands, and other communications from several authors and individual rights-holders, publishers (including, but not limited to, book, news, and music publishers), platforms and website operators, and trade associations, in the United States and other jurisdictions (collectively, “Rights-Holders”) alleging unauthorized acquisition or use of content, removal of copyright management information, violation of terms of service, and violation of copyrights. Some Rights-Holders have also sought to have their content removed from the Company’s training corpus or sought more information on how their content was used in the development of the Company’s models. Other Rights-Holders have argued that the mere crawling of their sites has harmed them. The Company expects to continue to receive similar notices from Rights-Holders, ⟪P⟫ Anthropic, PBC",
+  "mode": "update",
+  "old_src": "The Company has received notices, demands, and other communications from several authors and individual rights-holders, publishers (including, but not limited to, book, news, and music publishers), platforms and website operators, and trade associations, in the United States and other jurisdictions (collectively, “Rights-Holders”) alleging unauthorized acquisition or use of content, removal of copyright management information, violation of terms of service, and violation of copyrights. Some Rights-Holders have also sought to have their content removed from the Company’s training corpus or sought more information on how their content was used in the development of the Company’s models. Other Rights-Holders have argued that the mere crawling of their sites has harmed them. The Company expects to continue to receive similar notices from Rights-Holders, which may ultimately result in litigation against the Company. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in these matters.",
+  "old_zh": "本公司已收到来自美国及其他司法管辖区的若干作者及个人权利人、出版商（包括但不限于图书、新闻及音乐出版商）、平台及网站运营商以及行业协会（统称“权利人”）的通知、要求及其他函件，指控本公司未经授权获取或使用内容、删除版权管理信息、违反服务条款以及侵犯版权。部分权利人还要求将其内容从本公司的训练语料库中删除，或要求提供有关其内容如何被用于开发本公司模型的更多信息。其他权利人则主张，仅对其网站进行爬取即已对其造成损害。本公司预计将继续收到权利人发出的类似通知，该等通知最终可能导致针对本公司的诉讼。本公司否认有关不当行为的指控，并拟就该等事项积极抗辩。",
+  "ratio": 0.909,
+  "diff": [
+   "[which may ultimately result in litigation against the Company. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in these matters.] → [⟪P⟫ Anthropic, PBC]"
+  ]
+ },
+ {
+  "id": 3881,
+  "page": 414,
+  "src": "which may ultimately result in litigation against the Company. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in these matters.",
+  "mode": "new",
+  "similar_old_src": "The Company is subject to several putative class action complaints alleging that it markets and sells subscription plans for Claude through false, misleading, and deceptive advertising practices. These matters are generally in the early stages. The Company disputes the allegations of wrongdoing and intends to defend itself vigorously in these actions.",
+  "similar_old_zh": "本公司面临数起拟议集体诉讼，指控其通过虚假、误导性及欺骗性的广告行为营销和销售Claude订阅方案。该等事项总体上处于早期阶段。本公司否认有关不当行为的指控，并拟就该等诉讼积极抗辩。"
+ },
+ {
+  "id": 3885,
+  "page": 414,
+  "src": "The Company enters into standard indemnification agreements in the ordinary course of business. Pursuant to these arrangements, the Company indemnifies, holds harmless, and agrees to reimburse the indemnified parties for losses suffered or incurred by the indemnified party, in connection with any trade secret, copyright, patent, independent testing and evaluation of the Company’s models, or other intellectual property infringement claim by any third party with respect to its technology. These indemnification obligations are not subject to a cap in certain instances. The term of these indemnification agreements is generally perpetual after the execution of the agreement. The maximum potential amount of future payments the Company could be required to make under these agreements is not determinable because it involves claims that may be made against the Company in the future but have not yet been made. The Company has not incurred costs to defend lawsuits or settle claims related to these indemnification agreements.",
+  "mode": "update",
+  "old_src": "infringement claim by any third party with respect to its technology. These indemnification obligations are not subject to a cap in certain instances. The term of these indemnification agreements is generally perpetual after the execution of the agreement. The maximum potential amount of future payments the Company could be required to make under these agreements is not determinable because it involves claims that may be made against the Company in the future but have not yet been made. The Company has not incurred costs to defend lawsuits or settle claims related to these indemnification agreements.",
+  "old_zh": "侵权索赔而致使受偿方遭受或产生的损失，本公司向受偿方作出赔偿、使其免受损害，并同意向其作出补偿。在某些情况下，该等赔偿义务不设上限。该等赔偿协议的期限在协议签署后通常为永久。由于涉及未来可能对本公司提出但尚未提出的索赔，本公司根据该等协议未来可能须支付的最高潜在金额无法确定。本公司尚未产生与该等赔偿协议相关的诉讼抗辩或索赔和解费用。",
+  "ratio": 0.742,
+  "diff": [
+   "[] → [The Company enters into standard indemnification agreements in the ordinary course of business. Pursuant to these arrangements, the Company indemnifies, holds harmless, and agrees to reimburse the indemnified parties for losses suffered or incurred by the indemnified party, in connection with any trade secret, copyright, patent, independent testing and evaluation of the Company’s models, or other intellectual property]"
+  ]
+ },
+ {
+  "id": 3887,
+  "page": 414,
+  "src": "The Company has a qualified defined contribution plan under Section 401(k) of the Internal Revenue Code covering eligible employees. A portion of employee contributions are matched up to a fixed maximum dollar amount per year per eligible employee. During the years ended December 31, 2023, 2024, and 2025, matching contributions related to the plan were $2 million, $7 million, and $15 million, respectively, <s1>and during the nine months ended September 30, 2025 and 2026 (unaudited), matching contributions were</s1> $11 million <s1>and</s1> $35 million<s1>, respectively</s1>.",
+  "mode": "update",
+  "old_src": "The Company has a qualified defined contribution plan under Section 401(k) of the Internal Revenue Code covering eligible employees. A portion of employee contributions are matched up to a fixed maximum dollar amount per year per eligible employee. During the years ended December 31, 2023, 2024, and 2025, matching contributions related to the plan were $2 million, $7 million, and $15 million, respectively, <s1>and during the six months ended June 30, 2025 and 2026 (unaudited), matching contributions were</s1> $7 million and $20 million<s1>, respectively</s1>.",
+  "old_zh": "本公司设有一项符合《国内税收法典》第401(k)条的合格设定提存计划，覆盖符合条件的雇员。雇员供款的一部分可获得匹配，每名符合条件的雇员每年的匹配金额以固定的最高美元金额为限。截至2023年、2024年及2025年12月31日止年度，与该计划相关的匹配供款分别为200万美元、700万美元及1,500万美元，<s1>截至2025年及2026年6月30日止六个月（未经审计），匹配供款</s1><s1>分别</s1>为700万美元及2,000万美元。",
+  "ratio": 0.979,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[$7] → [$11]",
+   "[and $20] → [<s1>and</s1> $35]"
+  ]
+ },
+ {
+  "id": 3890,
+  "page": 414,
+  "src": "The CODM uses consolidated net loss as the measure of segment profit or loss. The CODM uses consolidated net loss to evaluate overall financial performance, monitor budget-to-actual results, assess the return on the Company’s investments in compute and infrastructure, personnel, and other operating activities to inform decisions regarding the allocation of capital and personnel resources across the Company’s operations. There ⟪P⟫ Anthropic, PBC",
+  "mode": "new",
+  "similar_old_src": "The CODM uses consolidated net loss as the measure of segment profit or loss. The CODM uses consolidated net loss to evaluate overall financial performance, monitor budget-to-actual results, assess the return on the Company’s investments in compute and infrastructure, personnel, and other operating activities to inform decisions regarding the allocation of capital and personnel resources across the Company’s operations. There are no other expense categories regularly provided to the CODM that are not already included in the primary consolidated financial statements, except that stock-based compensation expense is separately provided to the CODM as a discrete component within the Personnel line item. Stock-based compensation expense was $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, and $286 million and $2.2 billion for the six months ended June 30, 2025 and 2026 (unaudited), respectively. The CODM does not evaluate operating segments using asset information.",
+  "similar_old_zh": "CODM将合并净亏损作为分部损益计量指标。CODM使用合并净亏损评估整体财务业绩、监控预算与实际结果的对比情况、评估本公司在算力及基础设施、人员及其他经营活动方面的投资回报，以为在本公司各项业务之间分配资本和人员资源的决策提供依据。除股权激励费用作为人员项目中的一个单独组成部分另行提供给CODM外，不存在定期提供给CODM但未包含在主要合并财务报表中的其他费用类别。截至2023年、2024年及2025年12月31日止年度，股权激励费用分别为2,900万美元、1.92亿美元及12亿美元；截至2025年及2026年6月30日止六个月（未经审计），股权激励费用分别为2.86亿美元及22亿美元。CODM不使用资产信息评估经营分部。"
+ },
+ {
+  "id": 3892,
+  "page": 415,
+  "src": "are no other expense categories regularly provided to the CODM that are not already included in the primary consolidated financial statements, except that stock-based compensation expense is separately provided to the CODM as a discrete component within the Personnel line item. Stock-based compensation expense was $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, and $591 million and $3.3 billion for the nine months ended September 30, 2025 and 2026 (unaudited), respectively. The CODM does not evaluate operating segments using asset information.",
+  "mode": "update",
+  "old_src": "The CODM uses consolidated net loss as the measure of segment profit or loss. The CODM uses consolidated net loss to evaluate overall financial performance, monitor budget-to-actual results, assess the return on the Company’s investments in compute and infrastructure, personnel, and other operating activities to inform decisions regarding the allocation of capital and personnel resources across the Company’s operations. There are no other expense categories regularly provided to the CODM that are not already included in the primary consolidated financial statements, except that stock-based compensation expense is separately provided to the CODM as a discrete component within the Personnel line item. Stock-based compensation expense was $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, and $286 million and $2.2 billion for the six months ended June 30, 2025 and 2026 (unaudited), respectively. The CODM does not evaluate operating segments using asset information.",
+  "old_zh": "CODM将合并净亏损作为分部损益计量指标。CODM使用合并净亏损评估整体财务业绩、监控预算与实际结果的对比情况、评估本公司在算力及基础设施、人员及其他经营活动方面的投资回报，以为在本公司各项业务之间分配资本和人员资源的决策提供依据。除股权激励费用作为人员项目中的一个单独组成部分另行提供给CODM外，不存在定期提供给CODM但未包含在主要合并财务报表中的其他费用类别。截至2023年、2024年及2025年12月31日止年度，股权激励费用分别为2,900万美元、1.92亿美元及12亿美元；截至2025年及2026年6月30日止六个月（未经审计），股权激励费用分别为2.86亿美元及22亿美元。CODM不使用资产信息评估经营分部。",
+  "ratio": 0.719,
+  "diff": [
+   "[The CODM uses consolidated net loss as the measure of segment profit or loss. The CODM uses consolidated net loss to evaluate overall financial performance, monitor budget-to-actual results, assess the return on the Company’s investments in compute and infrastructure, personnel, and other operating activities to inform decisions regarding the allocation of capital and personnel resources across the Company’s operations. There] → []",
+   "[$286] → [$591]",
+   "[$2.2] → [$3.3]",
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3893,
+  "page": 415,
+  "src": "Long-lived assets, which consist of property and equipment, net, and operating lease right-of-use assets, by geographic location are based on the physical location of the assets. As of December 31, 2024, December 31, 2025, and September 30, 2026 (unaudited), approximately 94%, 95%, and 98%, respectively, of the Company’s long-lived assets were located in the United States.",
+  "mode": "update",
+  "old_src": "Long-lived assets, which consist of property and equipment, net, and operating lease right-of-use assets, by geographic location are based on the physical location of the assets. As of December 31, 2024, December 31, 2025, and June 30, 2026 (unaudited), approximately 94%, 95%, and 95%, respectively, of the Company’s long-lived assets were located in the United States.",
+  "old_zh": "长期资产包括物业及设备净额以及经营租赁使用权资产，按地区划分的依据为资产的实际所在地。截至2024年12月31日、2025年12月31日及2026年6月30日（未经审计），本公司分别约有94%、95%及95%的长期资产位于美国。",
+  "ratio": 0.983,
+  "diff": [
+   "[June] → [September]",
+   "[95%,] → [98%,]"
+  ]
+ },
+ {
+  "id": 3896,
+  "page": 415,
+  "src": "On May 18, 2026, the Company acquired Stainless Software, Inc., to advance developer experience and agent connectivity. This acquisition was primarily funded by shares of the Company’s Class A common stock with fair value of <s1>$295 million</s1>. The total purchase price of <s1>$306 million</s1> consisted of <s1>$12 million</s1> cash and cash equivalents, <s1>$65 million</s1> of intangible assets, <s1>$24 million</s1> of other net liabilities, and <s1>$253 million</s1> of goodwill. Goodwill primarily relates to expected synergies and assembled workforce and is not expected to be deductible for U.S. federal income tax purposes.",
+  "mode": "update",
+  "old_src": "On May 18, 2026, the Company acquired Stainless Software, Inc., to advance developer experience and agent connectivity. This acquisition was primarily funded by shares of the Company’s Class A common stock with fair value of <s1>$295 million</s1>. The total purchase price of <s1>$306 million</s1> consisted of <s1>$12 million</s1> cash and cash equivalents, <s1>$65 million</s1> of intangible assets, <s1>$24 million</s1> of other net liabilities, and <s1>$253 million</s1> of <s1>goodwill. Goodwill primarily relates to expected synergies and assembled workforce and is not expected to be deductible for U.S. federal income tax purposes.</s1>",
+  "old_zh": "2026年5月18日，本公司收购了Stainless Software, Inc.，以提升开发者体验及智能体连接能力。本次收购主要以公允价值为<s1>2.95亿美元</s1>的本公司A类普通股支付。总购买价格<s1>3.06亿美元</s1>包括<s1>1,200万美元</s1>现金及现金等价物、<s1>6,500万美元</s1>无形资产、<s1>2,400万美元</s1>其他负债净额及<s1>2.53亿美元</s1><s1>商誉。商誉主要与预期协同效应及集合劳动力相关，预计不可用于美国联邦所得税扣除。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>goodwill.] → [goodwill.]",
+   "[purposes.</s1>] → [purposes.]"
+  ]
+ },
+ {
+  "id": 3897,
+  "page": 415,
+  "src": "During the nine months ended September 30, 2026, the Company completed other acquisition activity for aggregate consideration of $283 million.",
+  "mode": "update",
+  "old_src": "During the first half of 2026, the Company completed other acquisition activity for aggregate consideration of $260 million.",
+  "old_zh": "2026年上半年，本公司完成了其他收购活动，总对价为2.6亿美元。",
+  "ratio": 0.842,
+  "diff": [
+   "[first half of] → [nine months ended September 30,]",
+   "[$260] → [$283]"
+  ]
+ },
+ {
+  "id": 3899,
+  "page": 415,
+  "src": "On December 2, 2025, the Company acquired 100% of the issued and outstanding equity interests of Bun. The acquisition primarily provides additional workforce to support the Company’s developer ecosystem initiatives and has been accounted for as a business combination. The total consideration transferred of approximately $171 million consisted of: $136 million in equity issued, including replacement of equity awards attributable to pre-combination services; a $25 million holdback liability to be settled in shares of the Company’s Class A common stock; and $10 million in cash.",
+  "mode": "update",
+  "old_src": "and has been accounted for as a business combination. The total consideration transferred of approximately $171 million consisted of: $136 million in equity issued, including replacement of equity awards attributable to pre-combination services; a $25 million holdback liability to be settled in shares of the Company’s Class A common stock; and $10 million in cash.",
+  "old_zh": "并已作为企业合并进行会计处理。转让的总对价约为1.71亿美元，包括：发行的股权1.36亿美元（包括归属于合并前服务的替代股权奖励）；将以本公司A类普通股结算的暂扣负债2,500万美元；以及现金1,000万美元。",
+  "ratio": 0.773,
+  "diff": [
+   "[] → [On December 2, 2025, the Company acquired 100% of the issued and outstanding equity interests of Bun. The acquisition primarily provides additional workforce to support the Company’s developer ecosystem initiatives]"
+  ]
+ },
+ {
+  "id": 3912,
+  "page": 416,
+  "src": "In March 2026, the Company entered into a financing arrangement, including a note purchase agreement (“Google 2026 NPA”) with Google under which Google purchased 38.6 million shares of the Company’s Series G-2 non-voting redeemable convertible preferred stock for approximately $10.0 billion and will provide up to $30.0 billion of debt and/or equity financing through December 31, 2030, subject to certain conditions.",
+  "mode": "update",
+  "old_src": "In March 2026, the Company entered into a financing arrangement, including a note purchase agreement (“Google 2026 NPA”) with Google under which Google purchased 38.6 million shares of the Company’s Series G-2 non-voting redeemable convertible preferred stock for approximately $10.0 ⟪P⟫ Anthropic, PBC",
+  "old_zh": "2026年3月，本公司订立了一项融资安排，其中包括与Google订立的一份票据购买协议（“Google 2026 NPA”）；根据该协议，Google以约100⟪P⟫ Anthropic, PBC",
+  "ratio": 0.816,
+  "diff": [
+   "[⟪P⟫ Anthropic, PBC] → [billion and will provide up to $30.0 billion of debt and/or equity financing through December 31, 2030, subject to certain conditions.]"
+  ]
+ },
+ {
+  "id": 3928,
+  "page": 417,
+  "src": "A portion of the Company’s revenue is derived from contracts with various agencies of the United States Government (“USG”). On February 27, 2026, the President of the United States ordered the USG to stop using the Company’s models and the U.S. Department of War designated the Company as a Supply-Chain Risk to National Security (the “Risk Designation”). The Company may experience material revenue losses or business disruptions attributable to these events. On March 9, 2026, the Company filed a complaint in the U.S. District Court for the Northern District of California challenging the Risk Designation as unlawful and simultaneously filed a petition for review in the U.S. Court of Appeals for the D.C. Circuit. The U.S. District Court for the Northern District of California has largely granted summary judgment in the Company’s favor, ruling that the Department of War’s actions were retaliatory acts meant to punish the Company for speech protected under the First Amendment to the United States Constitution and violated the Company’s rights under the Due Process Clause of the Fifth Amendment to the United States Constitution, and that the Secretary of War’s Risk Designation, ⟪P⟫ Anthropic, PBC",
+  "mode": "update",
+  "old_src": "A portion of the Company’s revenue is derived from contracts with various agencies of the United States Government (“USG”). On February 27, 2026, the President of the United States ordered the USG to stop using the Company’s models and the U.S. Department of War designated the Company as a Supply-Chain Risk to National Security (the “Risk Designation”). The Company may experience material revenue losses or business disruptions attributable to these events. On March 9, 2026, the Company filed a complaint in the U.S. District Court for the Northern District of California challenging the Risk Designation as unlawful and simultaneously filed a petition for review in the U.S. Court of Appeals for the D.C. Circuit. The U.S. District Court for the Northern District of California has largely granted summary judgment in the Company’s favor, ruling that the Department of War’s actions were retaliatory acts meant to punish the Company for speech protected under the First Amendment to the United States Constitution and violated the Company’s rights under the Due Process Clause under the Fifth Amendment to the United States Constitution, and that the Secretary of War’s Risk Designation, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The defendants have filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, in a 2-1 split decision, has denied the Company’s petition for review, ruling that the Department of War’s Risk Designation was proper under <s1>Federal Acquisition Supply Chain Security Act (“FASCSA”)</s1> Section 4713, and that the Company’s rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. The Company is evaluating its next steps with respect to the D.C. Circuit’s decision.",
+  "old_zh": "本公司的部分收入来自与美国政府（“USG”）多个机构订立的合同。2026年2月27日，美国总统命令USG停止使用本公司的模型，美国战争部将本公司认定为“对国家安全构成的供应链风险”（“风险认定”）。本公司可能因上述事件而遭受重大收入损失或业务中断。2026年3月9日，本公司向美国加利福尼亚州北区联邦地区法院提起诉讼，以风险认定违法为由提出质疑，并同时向美国哥伦比亚特区巡回上诉法院提交了复审申请。美国加利福尼亚州北区联邦地区法院已在很大程度上作出了有利于本公司的简易判决，裁定美国战争部的行动是旨在惩罚本公司受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了本公司根据《美国宪法第五修正案》正当程序条款享有的权利，且战争部长的风险认定（特别是涉及《美国法典》第10编第3252条的部分）违反了《行政程序法》，因为其超出法定权限、违反法律，并且武断且反复无常。被告已就初步禁令提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了本公司的复审申请，裁定美国战争部的风险认定依据<s1>《联邦采购供应链安全法》（“FASCSA”）</s1>第4713条是适当的，且本公司根据《第一修正案》和《第五修正案》正当程序条款享有的权利未受侵犯。本公司正在评估针对美国哥伦比亚特区巡回上诉法院判决的后续步骤。",
+  "ratio": 0.769,
+  "diff": [
+   "[under] → [of]",
+   "[particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The defendants have filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, in a 2-1 split decision, has denied the Company’s petition for review, ruling that the Department of War’s Risk Designation was proper under <s1>Federal Acquisition Supply Chain Security Act (“FASCSA”)</s1> Section 4713, and that the Company’s rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. The Company is evaluating its next steps with respect to the D.C. Circuit’s decision.] → [⟪P⟫ Anthropic, PBC]"
+  ]
+ },
+ {
+  "id": 3929,
+  "page": 418,
+  "src": "F-66",
+  "mode": "new"
+ },
+ {
+  "id": 3930,
+  "page": 418,
+  "src": "particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The defendants have filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, in a 2-1 split decision, has denied the Company’s petition for review, ruling that the Department of War’s Risk Designation was proper under Federal Acquisition Supply Chain Security Act (“FASCSA”) Section 4713, and that the Company’s rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. The Company is evaluating its next steps with respect to the D.C. Circuit’s decision.",
+  "mode": "new",
+  "similar_old_src": "A portion of the Company’s revenue is derived from contracts with various agencies of the United States Government (“USG”). On February 27, 2026, the President of the United States ordered the USG to stop using the Company’s models and the U.S. Department of War designated the Company as a Supply-Chain Risk to National Security (the “Risk Designation”). The Company may experience material revenue losses or business disruptions attributable to these events. On March 9, 2026, the Company filed a complaint in the U.S. District Court for the Northern District of California challenging the Risk Designation as unlawful and simultaneously filed a petition for review in the U.S. Court of Appeals for the D.C. Circuit. The U.S. District Court for the Northern District of California has largely granted summary judgment in the Company’s favor, ruling that the Department of War’s actions were retaliatory acts meant to punish the Company for speech protected under the First Amendment to the United States Constitution and violated the Company’s rights under the Due Process Clause under the Fifth Amendment to the United States Constitution, and that the Secretary of War’s Risk Designation, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The defendants have filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, in a 2-1 split decision, has denied the Company’s petition for review, ruling that the Department of War’s Risk Designation was proper under <s1>Federal Acquisition Supply Chain Security Act (“FASCSA”)</s1> Section 4713, and that the Company’s rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. The Company is evaluating its next steps with respect to the D.C. Circuit’s decision.",
+  "similar_old_zh": "本公司的部分收入来自与美国政府（“USG”）多个机构订立的合同。2026年2月27日，美国总统命令USG停止使用本公司的模型，美国战争部将本公司认定为“对国家安全构成的供应链风险”（“风险认定”）。本公司可能因上述事件而遭受重大收入损失或业务中断。2026年3月9日，本公司向美国加利福尼亚州北区联邦地区法院提起诉讼，以风险认定违法为由提出质疑，并同时向美国哥伦比亚特区巡回上诉法院提交了复审申请。美国加利福尼亚州北区联邦地区法院已在很大程度上作出了有利于本公司的简易判决，裁定美国战争部的行动是旨在惩罚本公司受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了本公司根据《美国宪法第五修正案》正当程序条款享有的权利，且战争部长的风险认定（特别是涉及《美国法典》第10编第3252条的部分）违反了《行政程序法》，因为其超出法定权限、违反法律，并且武断且反复无常。被告已就初步禁令提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了本公司的复审申请，裁定美国战争部的风险认定依据<s1>《联邦采购供应链安全法》（“FASCSA”）</s1>第4713条是适当的，且本公司根据《第一修正案》和《第五修正案》正当程序条款享有的权利未受侵犯。本公司正在评估针对美国哥伦比亚特区巡回上诉法院判决的后续步骤。"
+ },
+ {
+  "id": 3932,
+  "page": 418,
+  "src": "The Company has evaluated subsequent events for recognition and measurement purposes through November 18, 2026, the date the unaudited interim consolidated financial statements were available to be issued.",
+  "mode": "update",
+  "old_src": "The Company has evaluated subsequent events for recognition and measurement purposes through October 26, 2026, the date the unaudited interim consolidated financial statements were available to be issued.",
+  "old_zh": "本公司已评估截至2026年10月26日（即未经审计的中期合并财务报表可供发布之日）的期后事项，以确定其确认和计量。",
+  "ratio": 0.973,
+  "diff": [
+   "[October 26,] → [November 18,]"
+  ]
+ },
+ {
+  "id": 3933,
+  "page": 418,
+  "src": "The estimates disclosed below are preliminary, and the amounts ultimately recognized may differ based on final fair value determinations.",
+  "mode": "new"
+ },
+ {
+  "id": 3934,
+  "page": 418,
+  "src": "Subsequent to September 30, 2026, the Company’s board of directors approved grants of approximately 47 million RSUs that vest based on a service-based condition only, generally over four years. Based on the initial public offering price of $83.00 per share, the Company expects to recognize $3.7 billion of stock-based compensation expense for these RSUs, over a weighted-average period of approximately 3.8 years, commencing in the period in which this offering is completed.",
+  "mode": "new",
+  "similar_old_src": "Subsequent to June 30, 2026, the Company’s board of directors approved grants of approximately 91 million RSUs with an aggregate grant date fair value of $5.8 billion. The RSUs are subject to both service-based and performance-based vesting conditions. The service-based condition is generally satisfied quarterly over a period of four years, with a cliff vesting period of six months applicable to grants made to new hires, subject to the employee’s continuous service with the Company through each service-based vesting date. The performance-based vesting condition of the RSUs will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part.",
+  "similar_old_zh": "2026年6月30日之后，本公司董事会批准授予约9,100万份RSU，授予日公允价值合计为58亿美元。该等RSU须同时满足基于服务的归属条件和基于业绩的归属条件。基于服务的条件一般在四年内按季度满足，向新入职员工作出的授予适用六个月的悬崖式归属期，前提是员工持续为本公司服务直至每个基于服务的归属日。RSU的基于业绩的归属条件将在本招股说明书构成其一部分的注册声明生效时满足。"
+ },
+ {
+  "id": 3935,
+  "page": 418,
+  "src": "In October 2026, the Company issued 28.0 million shares of Class N common stock upon settlement of its donation matching obligation accrued as of September 30, 2026. The liability will be remeasured to fair value through the settlement date in the fourth quarter of 2026.",
+  "mode": "new",
+  "similar_old_src": "In the third quarter of 2026, the Company recognized $2.0 billion within other operating and administrative expense on the consolidated statement of operations for the initial recognition and change in fair value of its obligation to match employee donations made in August 2026 under the Donation Matching Plan. In October 2026, the Company issued approximately 28.0 million shares of Class N common stock upon settlement of this donation matching obligation. The liability will be remeasured to fair value through the settlement date in the fourth quarter of 2026.",
+  "similar_old_zh": "2026年第三季度，本公司就根据捐赠匹配计划对员工于2026年8月作出的捐赠进行匹配的义务的初始确认及公允价值变动，在合并经营报表的其他经营及行政费用中确认了20亿美元。2026年10月，本公司在结算该捐赠匹配义务时发行了约2,800万股N类普通股。该负债将按公允价值重新计量直至2026年第四季度的结算日。"
+ },
+ {
+  "id": 3936,
+  "page": 418,
+  "src": "In October 2026, the Company entered into amendments to the employment agreements of certain executive officers that provide for cash severance, continued health coverage and accelerated vesting of a number of outstanding equity awards upon certain conditions, modifying the executive officers’ outstanding stock options and RSUs. Because the performance-based vesting condition of the RSUs was not probable of being satisfied as of the modification date, the RSUs outstanding are expected to be remeasured at their modification-date fair value. The incremental unrecognized stock-based compensation expense from this modification is not expected to be material.",
+  "mode": "update",
+  "old_src": "In October 2026, the Company entered into amendments to the employment agreements of certain executive officers that provide for cash severance, continued health coverage and accelerated vesting of a number of outstanding equity awards upon certain conditions, modifying the executive officers’ outstanding stock options and RSUs. Because the performance-based vesting condition of the RSUs was not probable of being satisfied as of the modification date, the RSUs outstanding are expected to be remeasured at their modification-date fair value.",
+  "old_zh": "2026年10月，本公司订立了若干高级管理人员雇佣协议的修订协议，规定在满足若干条件时提供现金离职补偿、持续医疗保险以及若干尚未行使/尚未归属股权奖励的加速归属，从而修改了该等高级管理人员尚未行使的股票期权和RSU。由于截至修改日RSU的基于业绩的归属条件并非很可能得到满足，尚未归属的RSU预计将按其修改日公允价值重新计量。",
+  "ratio": 0.903,
+  "diff": [
+   "[] → [The incremental unrecognized stock-based compensation expense from this modification is not expected to be material.]"
+  ]
+ },
+ {
+  "id": 3939,
+  "page": 418,
+  "src": "On November 9, 2026, the Company’s board of directors modified the service-based vesting condition applicable to approximately 67 million RSUs that would otherwise have satisfied such condition on November 20, 2026, pursuant to their terms, such that the condition will instead be satisfied as of November 19, 2026. Because the performance-based vesting condition of the affected RSUs that have such a condition was not probable of being satisfied as of the modification date, those RSUs are expected to be remeasured at their modification-date fair value. Based on the initial public offering price of $83.00 per share, the Company expects the incremental unrecognized stock-based compensation expense from this modification to be approximately $3.4 billion. The Company will record the full impact of this modification and the related stock-based compensation expense when the performance condition is probable of occurring, which is expected upon the completion of this offering.",
+  "mode": "new",
+  "similar_old_src": "requisite service period using the accelerated attribution method, if it is probable that the performance-based vesting condition will be satisfied. The performance-based vesting condition will be deemed probable of being satisfied upon either the consummation of an acquisition or change in control or the Company’s initial public <s1>offering. As of</s1> <s2>December 31, 2025</s2> <s1>and June 30, 2026 (unaudited),</s1> <s3>no</s3> <s1>stock-based compensation expense had</s1> been recognized for the RSUs because management determined that it is not probable that the performance condition will be achieved.",
+  "similar_old_zh": "在必要服务期内采用加速归属法确认。基于业绩的归属条件在以下情况下将被视为很可能得到满足：完成收购或控制权变更，或本公司首次公开<s1>发行。截至</s1><s2>2025年12月31日</s2><s1>及2026年6月30日（未经审计），</s1>由于管理层确定业绩条件的达成并非很可能，<s3>未</s3>就RSU<s1>确认任何股权激励费用</s1>。"
+ },
+ {
+  "id": 3940,
+  "page": 419,
+  "src": "F-67",
+  "mode": "new"
+ },
+ {
+  "id": 3941,
+  "page": 419,
+  "src": "In November 2026, the Company entered into purchase agreements with certain strategic partners, including Google and AMD, to purchase an aggregate of $26.0 billion of the Company’s Class N common stock in a private placement at a price per share equal to the initial public offering price. The purchases are contingent upon, and will occur immediately subsequent to, the closing of the Company’s initial public offering. Google’s $10.0 billion purchase will reduce the amount available under the Google 2026 NPA to $10.0 billion. AMD’s $2.5 billion purchase will reduce its equity commitment under the Hardware Supply Agreement to $2.5 billion upon closing.",
+  "mode": "new",
+  "similar_old_src": "In connection with the Google 2026 NPA, we granted Google an option to purchase up to $10.0 billion of our Class N common stock in a private placement concurrent with this offering at the public offering price, which would reduce the amount of notes available for issuance under the Google 2026 NPA by a corresponding amount if exercised. We also entered into a registration rights agreement with Google. See “Description of Capital Stock—Registration Rights.”",
+  "similar_old_zh": "就Google 2026 NPA而言，我们授予Google一项选择权，可在与本次发行同时进行的私募配售中按公开发行价格购买最多100亿美元的我们的N类普通股，如果该选择权获行使，Google 2026 NPA项下可发行的票据金额将会相应减少。我们还与Google订立了一份注册权协议。参见“股本说明—注册权”一节。"
+ },
+ {
+  "id": 3942,
+  "page": 419,
+  "src": "Subsequent to September 30, 2026, the Company entered into new, and amended existing, lease and commercial arrangements primarily to secure additional compute and infrastructure capacity, with aggregate future minimum payment obligations of approximately $106 billion, some of which are subject to contingent conditions prior to commencement, such as the counterparty’s ability to secure financing, facilities, or regulatory approvals, as applicable. If those conditions are not met, the arrangement may be terminated. These arrangements generally will commence between 2026 and 2027 with terms greater than one year and up to 20 years. The Company also entered into certain agreements that are short term in nature with minimum non-cancelable payments under such contracts of approximately $7 billion.",
+  "mode": "update",
+  "old_src": "In addition to the transactions above, subsequent to June 30, 2026, the Company entered into new, and amended existing, lease and commercial agreements primarily to secure additional compute and infrastructure capacity, with aggregate future minimum payment obligations of approximately $245 billion, with some arrangements subject to certain contractual conditions being met. These primarily consist of compute and infrastructure agreements, commencing between 2026 and 2036 with terms greater than one year and up to 20 years. The Company also entered into certain agreements that are short term in nature with minimum non-cancelable payments under such contracts of approximately $21 billion.",
+  "old_zh": "除上述交易外，2026年6月30日之后，本公司订立了新的租赁及商业协议并修订了现有的租赁及商业协议，主要用于获得额外的算力及基础设施容量，未来最低付款义务合计约为2,450亿美元，其中部分安排须满足若干合同条件。该等协议主要包括算力及基础设施协议，于2026年至2036年间开始，期限超过一年且最长为20年。本公司还订立了若干短期性质的协议，该等合同项下的最低不可撤销付款约为210亿美元。",
+  "ratio": 0.703,
+  "diff": [
+   "[In addition] → [Subsequent]",
+   "[the transactions above, subsequent to June] → [September]",
+   "[agreements] → [arrangements]",
+   "[$245] → [$106]",
+   "[with] → []",
+   "[arrangements] → [of which are]",
+   "[certain contractual] → [contingent]",
+   "[being met.] → [prior to commencement, such as the counterparty’s ability to secure financing, facilities, or regulatory approvals, as applicable. If those conditions are not met, the arrangement may be terminated.]",
+   "[primarily consist of compute and infrastructure agreements, commencing] → [arrangements generally will commence]",
+   "[2036] → [2027]",
+   "[$21] → [$7]"
+  ]
+ }
+]

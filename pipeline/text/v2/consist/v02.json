@@ -1,0 +1,702 @@
+[
+ {
+  "en": "issued and outstanding",
+  "zh": "已发行在外",
+  "v1_examples": [
+   {
+    "id": 3670,
+    "src": "Shares Issued and Outstanding",
+    "zh": "已发行及发行在外股份"
+   },
+   {
+    "id": 1151,
+    "src": "Class T common stock, par value $0.00001 per share: 1 share authorized, 1 share issued and outstanding, actual, pro forma, and pro forma as adjusted",
+    "zh": "T类普通股，每股面值0.00001美元：实际、备考及经调整备考——法定股份1股，已发行及发行在外股份1股"
+   },
+   {
+    "id": 1152,
+    "src": "Class F common stock, par value $0.00001 per share: no shares authorized, issued, and outstanding, actual; 1 share authorized, 1 share issued and outstanding, pro forma and pro forma as adjusted",
+    "zh": "F类普通股，每股面值0.00001美元：实际——无法定、已发行及发行在外股份；备考及经调整备考——法定股份1股，已发行及发行在外股份1股"
+   }
+  ],
+  "items": [
+   {
+    "id": 3156,
+    "batch": "d033",
+    "src": "Redeemable convertible preferred stock, $0.00001 par value; 360,995, 728,289, and 1,040,441 shares authorized as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; 220,219, 544,322, and 853,394 shares issued and outstanding as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; aggregate liquidation preference of $2,874, $24,646, and $136,286 as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively",
+    "zh": "可赎回可转换优先股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年9月30日（未经审计），法定股份分别为360,995股、728,289股及1,040,441股；截至2024年12月31日、2025年12月31日及2026年9月30日（未经审计），已发行及发行在外股份分别为220,219股、544,322股及853,394股；截至2024年12月31日、2025年12月31日及2026年9月30日（未经审计），清算优先权总额分别为2,874美元、24,646美元及136,286美元"
+   },
+   {
+    "id": 3160,
+    "batch": "d033",
+    "src": "Class A common stock, $0.00001 par value; 6,319,705, 8,162,757, and 10,906,112 shares authorized as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; 1,779,060, 1,901,267, and 2,168,788 shares issued and outstanding as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively",
+    "zh": "A类普通股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年9月30日（未经审计），法定股份分别为6,319,705股、8,162,757股及10,906,112股；截至2024年12月31日、2025年12月31日及2026年9月30日（未经审计），已发行及发行在外股份分别为1,779,060股、1,901,267股及2,168,788股"
+   },
+   {
+    "id": 3161,
+    "batch": "d033",
+    "src": "Class N common stock, $0.00001 par value; 2,148,900, 5,547,243, and 7,128,888 shares authorized as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively; no shares issued and outstanding as of December 31, 2024 and 2025, and 30,643 shares issued and outstanding as of September 30, 2026 (unaudited)",
+    "zh": "N类普通股，每股面值0.00001美元；截至2024年12月31日、2025年12月31日及2026年9月30日（未经审计），法定股份分别为2,148,900股、5,547,243股及7,128,888股；截至2024年12月31日及2025年12月31日，无已发行及发行在外股份；截至2026年9月30日（未经审计），已发行及发行在外股份为30,643股"
+   },
+   {
+    "id": 1146,
+    "batch": "d016",
+    "src": "Redeemable convertible preferred stock, par value $0.00001 per share: 1,040,440,652 shares authorized, 853,394,043 issued and outstanding, actual; no shares authorized, issued, and outstanding, pro forma and pro forma as adjusted",
+    "zh": "可赎回可转换优先股，每股面值0.00001美元：实际——法定股份1,040,440,652股，已发行及发行在外853,394,043股；备考及经调整备考——无法定、已发行及发行在外股份"
+   },
+   {
+    "id": 1149,
+    "batch": "d016",
+    "src": "Class A common stock, par value $0.00001 per share: 10,906,111,730 shares authorized, 2,168,788,227 shares issued and outstanding, actual; 300,000,000,000 shares authorized, 6,626,752,642 shares issued and outstanding, pro forma; and 300,000,000,000 shares authorized, 7,583,103,996 shares issued and outstanding, pro forma as adjusted",
+    "zh": "A类普通股，每股面值0.00001美元：实际——法定股份10,906,111,730股，已发行及发行在外股份2,168,788,227股；备考——法定股份300,000,000,000股，已发行及发行在外股份6,626,752,642股；经调整备考——法定股份300,000,000,000股，已发行及发行在外股份7,583,103,996股"
+   },
+   {
+    "id": 1150,
+    "batch": "d016",
+    "src": "Class N common stock, par value $0.00001 per share: 7,128,888,270 shares authorized, 30,643,060 shares issued and outstanding, actual; 100,000,000,000 shares authorized, 5,323,285,271 shares issued, and 4,476,444,311 shares outstanding, pro forma; and 100,000,000,000 shares authorized, 5,636,538,278 shares issued, and 4,789,697,318 shares outstanding, pro forma as adjusted<s1>(1)</s1>",
+    "zh": "N类普通股，每股面值0.00001美元：实际——法定股份7,128,888,270股，已发行及发行在外股份30,643,060股；备考——法定股份100,000,000,000股，已发行股份5,323,285,271股，发行在外股份4,476,444,311股；经调整备考——法定股份100,000,000,000股，已发行股份5,636,538,278股，发行在外股份4,789,697,318股<s1>(1)</s1>"
+   }
+  ]
+ },
+ {
+  "en": "percentage of revenue",
+  "zh": "占收入百分比",
+  "v1_examples": [
+   {
+    "id": 1335,
+    "src": "Percentage of revenue",
+    "zh": "占收入百分比"
+   },
+   {
+    "id": 1326,
+    "src": "Note: Totals of percentage of revenue may not foot due to rounding.",
+    "zh": "注：占收入百分比的合计数因四舍五入可能无法加总。"
+   },
+   {
+    "id": 1399,
+    "src": "Quarterly Consolidated Statements of Operations, as a Percentage of Revenue",
+    "zh": "季度合并经营报表（占收入百分比）"
+   }
+  ],
+  "items": [
+   {
+    "id": 683,
+    "batch": "d009",
+    "src": "Our revenue in any period has also included, and we expect will continue to include, amounts from customers that we subsequently determine are using our models, platform, and applications in violation of our usage policy or commercial terms, and whose revenue would not be expected to recur following restriction or termination of their access. We believe this dynamic is common in our industry. Detection, investigation, and enforcement take time, and we cannot assure you that we will identify such usage, or restrict or terminate a customer’s access, on a timely basis or at all. Customers may evade our controls, and customers whose access is restricted or terminated may re-register under new accounts. As a result, revenue from such customers may continue or recur notwithstanding our enforcement efforts. Our continued detection and enforcement efforts, ⟪P⟫ and in particular, the enhancement of such efforts in August and September 2026, and the timing of any resulting restrictions or terminations, are expected to reduce the percentage of revenue from customers using our models, platform, and applications in violation of our usage policy or commercial terms, and may reduce our overall revenue and growth rates in future periods and contribute to variability in our results from period to period.",
+    "zh": "我们在任何期间的收入亦曾包含并且我们预计将继续包含来自以下客户的款项：我们其后认定其使用我们的模型、平台及应用违反了我们的使用政策或商业条款，且在其访问权限受到限制或被终止后，预计其收入将不会再次产生。我们认为这种情况在我们所处行业中很常见。发现、调查和执行均需要时间，我们无法向您保证我们将能及时或完全识别此类使用，或及时或完全限制或终止客户的访问权限。客户可能规避我们的管控措施，而访问权限受到限制或被终止的客户可能以新账户重新注册。因此，尽管我们采取了执行措施，来自此类客户的收入仍可能持续或再次产生。我们持续开展的发现和执行工作，⟪P⟫尤其是2026年8月和9月对该等工作的加强，以及由此产生的任何限制或终止的时间，预计将降低来自违反我们使用政策或商业条款使用我们的模型、平台及应用的客户的收入占比，并可能减少我们未来期间的整体收入及增长率，并促使我们各期间业绩出现波动。"
+   },
+   {
+    "id": 1297,
+    "batch": "d018",
+    "src": "In addition, our revenue has included, and we expect will continue to include, amounts from customers that we subsequently determine are using our models, platform, and applications in violation of our usage policy or commercial terms. We believe this dynamic is common in our industry. Because detection, investigation, and enforcement take time, we recognize revenue from such customers when the related services are provided, before restricting or terminating their access. Based on our detection and review process, we estimate that revenue from such customers represented approximately <s1>5%</s1> to <s1>7%</s1> of our revenue for the <s1>nine months ended September 30, 2026</s1>. This estimate requires judgment and may change as our detection methodologies evolve and we identify previously undetected usage. We expect the percentage of revenue from customers using our models, platform, and applications in violation of our usage policy or commercial terms to decline in future periods as we have enhanced our detection and enforcement efforts, in particular in August and September 2026; however, the timing and magnitude of any resulting adverse effect on our revenue and revenue growth are uncertain.",
+    "zh": "此外，我们的收入已经包括、且我们预计将继续包括来自我们事后认定违反我们的使用政策或商业条款使用我们的模型、平台及应用的客户的款项。我们认为这一情况在我们的行业中较为普遍。由于检测、调查和执行需要时间，我们在提供相关服务时即确认来自此类客户的收入，然后才限制或终止其访问权限。根据我们的检测和审查流程，我们估计来自此类客户的收入约占我们<s1>截至2026年9月30日止九个月</s1>收入的<s1>5%</s1>至<s1>7%</s1>。这一估计需要作出判断，并可能随着我们检测方法的演进以及我们识别出此前未被检测到的使用而发生变化。由于我们已加强检测和执行工作（尤其是在2026年8月和9月），我们预计来自违反我们的使用政策或商业条款使用我们的模型、平台及应用的客户的收入占比在未来期间将会下降；然而，由此对我们的收入和收入增长造成的任何不利影响的时间和程度尚不确定。"
+   },
+   {
+    "id": 1302,
+    "batch": "d018",
+    "src": "We expect compute and infrastructure expenses to increase in absolute dollars and remain our largest operating expense for the foreseeable future as additional committed compute becomes available to us under multi-year arrangements with CSPs, and as we continue to invest in additional compute. These expenses are paid and recognized as compute becomes available to us, rather than when committed, and are generally fixed in the near term given the majority of our compute is contracted under multi-year commitments that we typically procure 12 to 18 months in advance of availability. When customer demand or research needs exceed this long-term capacity, we procure short-term compute that currently costs significantly more than comparable compute procured under our multi-year commitments. We deploy this committed compute as a single, shared resource across all workloads, and thus plan, incur, and assess it on a total basis rather than by individual workload. As a result, compute and infrastructure expenses as a percentage of revenue will depend primarily on how our revenue scales relative to our total committed compute cost base. In addition, as part of our public benefit initiatives, we intend to direct a meaningful portion of our resources, which may include compute, toward ensuring that the benefits of frontier intelligence are broadly accessible, and we expect to significantly scale these efforts over time.",
+    "zh": "我们预计，随着更多已承诺算力根据与CSP的多年期安排可供我们使用，以及我们继续投资于额外算力，算力及基础设施费用按绝对金额计将增加，并在可预见的未来仍将是我们最大的经营费用。这些费用在算力可供我们使用时（而非在作出承诺时）支付和确认，并且在短期内一般是固定的，因为我们大部分算力是根据多年期承诺签约的，而我们通常在算力可供使用前12至18个月采购该等算力。当客户需求或研究需要超过该长期容量时，我们会采购短期算力，而短期算力目前的成本显著高于根据我们多年期承诺采购的可比算力。我们将这些已承诺算力作为在所有工作负载之间共享的单一资源进行部署，因此按总体而非按单个工作负载对其进行规划、承担和评估。因此，算力及基础设施费用占收入的百分比将主要取决于我们的收入相对于已承诺算力总成本基础的增长情况。此外，作为我们公益举措的一部分，我们拟将相当一部分资源（可能包括算力）用于确保前沿智能的惠益可被广泛获取，并且我们预计将随着时间推移大幅扩大这些工作的规模。"
+   },
+   {
+    "id": 1305,
+    "batch": "d018",
+    "src": "We expect personnel expenses to increase in absolute dollars as we continue to expand our headcount to support the growth of our business. We also expect to incur additional stock-based compensation expense in connection with this offering, including for certain RSUs for which the performance condition was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part. We expect that personnel expenses may fluctuate as a percentage of revenue depending on the timing and magnitude of stock-based compensation expense, and the pace of hiring across our organization.",
+    "zh": "我们预计，随着我们继续扩大员工人数以支持业务增长，人员费用按绝对金额计将增加。我们还预计将因本次发行产生额外的股权激励费用，包括与某些限制性股票单位相关的费用，该等限制性股票单位的业绩条件已于本招股说明书构成其一部分的注册声明生效时达成。我们预计，人员费用占收入的百分比可能因股权激励费用的时间和规模以及我们整个组织的招聘节奏而波动。"
+   },
+   {
+    "id": 1403,
+    "batch": "d019",
+    "src": "Compute and infrastructure expenses increased sequentially in each of the quarters presented, from <s1>$944 million</s1> for the <s1>three months ended March 31, 2025</s1> to <s1>$9.9 billion</s1> for the <s1>three months ended September 30, 2026</s1>, driven by the delivery of committed compute under our multi-year arrangements. Because we typically procure compute 12 to 18 months in advance of availability, these expenses are generally fixed in the near term and increase as committed compute becomes available to us. Compute and infrastructure expenses as a percentage of revenue decreased from <s1>251%</s1> for the <s1>three months ended March 31, 2025</s1> to <s1>48%</s1> for the <s1>three months ended June 30, 2026</s1>, as revenue growth outpaced the growth of our committed compute cost base, and increased to <s1>58%</s1> for the <s1>three months ended September 30, 2026</s1>, reflecting the delivery of additional compute. This includes <s1>$5.0 billion</s1> of compute under short-term commitments, which currently costs significantly more than comparable compute procured under our multi-year commitments.",
+    "zh": "在所列报的各个季度中，算力及基础设施费用逐季环比增长，从<s1>截至2025年3月31日止三个月</s1>的<s1>9.44亿美元</s1>增长至<s1>截至2026年9月30日止三个月</s1>的<s1>99亿美元</s1>，这是由于根据我们的多年期安排交付已承诺算力所致。由于我们通常在算力可用前12至18个月进行采购，这些费用在短期内通常是固定的，并随着已承诺算力可供我们使用而增加。算力及基础设施费用占收入的百分比从<s1>截至2025年3月31日止三个月</s1>的<s1>251%</s1>降至<s1>截至2026年6月30日止三个月</s1>的<s1>48%</s1>，原因是收入增长超过了我们已承诺算力成本基础的增长；其后在<s1>截至2026年9月30日止三个月</s1>升至<s1>58%</s1>，反映了额外算力的交付。其中包括短期承诺项下<s1>50亿美元</s1>的算力，该等算力目前的成本显著高于根据我们的多年期承诺采购的同类算力。"
+   },
+   {
+    "id": 1407,
+    "batch": "d019",
+    "src": "Sales, marketing, and partnerships expenses as a percentage of revenue decreased from <s1>22%</s1> for the three months ended March 31, 2026 to <s1>14%</s1> for the <s1>three months ended September 30, 2026</s1>, primarily driven by a decrease in revenue generated from sales through channel partners as a percentage of total revenue and changes in the terms of our channel partner distribution arrangements.",
+    "zh": "销售、营销及合作伙伴费用占收入的百分比从截至2026年3月31日止三个月的<s1>22%</s1>降至<s1>截至2026年9月30日止三个月</s1>的<s1>14%</s1>，主要是由于通过渠道合作伙伴销售产生的收入占总收入的百分比下降，以及我们渠道合作伙伴分销安排的条款发生变化。"
+   }
+  ]
+ },
+ {
+  "en": "The Offering",
+  "zh": "本次发行",
+  "v1_examples": [
+   {
+    "id": 270,
+    "src": "The Offering",
+    "zh": "本次发行"
+   },
+   {
+    "id": 2560,
+    "src": "Shares Beneficially Owned After the Offering",
+    "zh": "本次发行后实益拥有的股份"
+   },
+   {
+    "id": 2565,
+    "src": "% of Total Voting Power After the Offering †",
+    "zh": "本次发行后占总投票权的百分比†"
+   }
+  ],
+  "items": [
+   {
+    "id": 2461,
+    "batch": "d028",
+    "src": "<s1>Dissolution or Liquidation.</s1> In the event of a dissolution or liquidation of the company, any offering then in progress will be shortened by setting a new purchase date prior to the consummation of such proposed dissolution or liquidation. Our board of directors will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+    "zh": "<s1>解散或清算。</s1>如本公司解散或清算，任何当时正在进行的认购期将通过在该拟议解散或清算完成前设定新的购买日而予以缩短。我们的董事会将通知每位参与者购买日已变更，且参与者的购买权将于新的购买日自动行使，除非参与者在该日期之前已退出该认购期。"
+   },
+   {
+    "id": 2462,
+    "batch": "d028",
+    "src": "<s1>Corporate Transactions.</s1> Our ESPP provides that in the event of certain significant corporate transactions, including: (1) a transfer of all or substantially all of our assets; (2) a merger, consolidation, or other capital, reorganization or business combination transaction of the company with or into another corporation, entity, or person; or (3) the consummation of a transaction, or series of related transactions, in which any person becomes the beneficial owner, directly or indirectly, of more than 50% of our then-outstanding capital stock, a successor corporation may assume, continue, or substitute each outstanding purchase right. If the successor corporation does not assume, continue, or substitute the purchase right, the participants’ accumulated contributions will be used to purchase shares prior to the corporate transaction and the purchase rights will terminate immediately after such purchase. The administrator will notify each participant that the purchase date has been changed and that the participant’s purchase right will be exercised automatically on the new purchase date unless prior to such date the participant has withdrawn from the offering.",
+    "zh": "<s1>公司交易。</s1>我们的ESPP规定，如发生若干重大公司交易，包括：(1)转让我们的全部或几乎全部资产；(2)本公司与另一公司、实体或个人进行合并、整合或其他资本重组或企业合并交易，或本公司并入另一公司、实体或个人；或(3)完成一项交易或一系列相关交易，而任何人士因此直接或间接成为我们当时发行在外的股本50%以上的实益拥有人，则继承公司可承继、继续维持或替代每项尚未行使的购买权。如继承公司未承继、继续维持或替代购买权，参与者的累计缴款将用于在公司交易前购买股份，且购买权将在该次购买后立即终止。管理人将通知每位参与者购买日已变更，且参与者的购买权将于新的购买日自动行使，除非参与者在该日期之前已退出该认购期。"
+   },
+   {
+    "id": 2889,
+    "batch": "d031",
+    "src": "We have granted to the underwriters an option, exercisable for 30 days from the date of this prospectus, to purchase up to an additional <s1>147,000,000</s1> shares of Class A common stock at the initial public offering price set forth on the cover page of this prospectus. The underwriters may exercise this option solely for the purpose of covering over-allotments, if any, made in connection with the offering of the shares of Class A common stock offered by this prospectus. If any shares are purchased pursuant to this option, the underwriters will severally purchase shares in approximately the same proportion as set forth in the table above. The underwriters do not expect sales to discretionary accounts to exceed five percent of the total number of shares of Class A common stock offered.",
+    "zh": "我们已向承销商授予一项选择权，该选择权可自本招股说明书日期起30天内行使，据此承销商可按本招股说明书封面所载的首次公开发行价格，额外购买最多<s1>147,000,000</s1>股A类普通股。承销商仅可为补足与本招股说明书所发售A类普通股股份的发售有关的超额配售（如有）之目的而行使该选择权。如果根据该选择权购买了任何股份，承销商将按与上表所列大致相同的比例各自购买股份。承销商预计向全权委托账户的销售不会超过所发售A类普通股股份总数的百分之五。"
+   },
+   {
+    "id": 2918,
+    "batch": "d031",
+    "src": "Shares of Class A common stock sold by the underwriters to the public will <s1>initially</s1> be offered at the initial public offering price set forth on the cover of this prospectus. Any shares sold by the underwriters to securities dealers may be sold at a discount of up to <s1>$0.3320</s1> per share from the initial public offering price. After the initial offering of the shares, the representatives may change the offering price and the other selling terms. The offering of the shares by the underwriters is subject to receipt and acceptance and subject to the underwriters’ right to reject any order in whole or in part.",
+    "zh": "承销商向公众出售的A类普通股股份<s1>最初</s1>将按本招股说明书封面所载的首次公开发行价格发售。承销商向证券交易商出售的任何股份，可按较首次公开发行价格最多每股<s1>0.3320美元</s1>的折扣出售。在股份首次发售后，承销商代表可更改发行价格及其他销售条款。承销商发售股份须以收到并接受为前提，并受限于承销商全部或部分拒绝任何订单的权利。"
+   },
+   {
+    "id": 2998,
+    "batch": "d033",
+    "src": "This prospectus has not been and will not be registered as a prospectus with any registrar of companies in India. This prospectus has not been and will not be reviewed or approved by any regulatory authority in India, including the Securities and Exchange Board of India, any registrar of companies in India or any stock exchange in India. This prospectus and this offering of the shares of Class A common stock are not and should not be construed as an invitation, offer or sale of any securities to the public in India. Other than in compliance with the private placement exemptions under applicable laws and regulations in India, including the Companies Act, 2013, as amended, the shares of Class A common stock have not been, and will not be, offered or sold to the public or any member of the public in India. This prospectus is strictly personal to the recipient and neither this prospectus nor the offering of the shares of Class A common stock is calculated to result, directly or indirectly, in the shares of Class A common stock becoming available for subscription or purchase by persons other than those receiving the invitation or offer. Each investor is deemed to have acknowledged, represented and agreed that it is eligible to invest in the shares of Class A common stock under applicable laws, rules and regulations in India, without the requirement to obtain any prior approval, and that it is not prohibited or prevented under any law, rule or regulation in India from acquiring, owning or selling the shares of Class A common stock.",
+    "zh": "本招股说明书未曾且将不会作为招股说明书在印度的任何公司注册处注册。本招股说明书未曾且将不会经印度任何监管机构（包括印度证券交易委员会、印度任何公司注册处或印度任何证券交易所）审查或批准。本招股说明书及本次A类普通股股份发行不是且不应被解释为向印度公众发出的任何证券的邀请、要约或出售。除遵守印度适用法律法规（包括经修订的《2013年公司法》）项下的私募配售豁免外，A类普通股股份未曾且将不会向印度公众或任何公众成员发售或出售。本招股说明书严格仅供收件人个人使用，本招股说明书及A类普通股股份的发行均无意直接或间接导致A类普通股股份可供接收邀请或要约的人士以外的人士认购或购买。每名投资者均被视为已确认、声明并同意，其根据印度适用法律、规则和法规有资格投资A类普通股股份，无需取得任何事先批准，且其不受印度任何法律、规则或法规禁止或阻止购入、拥有或出售A类普通股股份。"
+   },
+   {
+    "id": 3045,
+    "batch": "d033",
+    "src": "The shares of Class A common stock have not been and will not be registered with the Financial Supervisory Commission of Taiwan pursuant to relevant securities laws and regulations and may not be sold, issued or offered within Taiwan through a public offering or in circumstances which constitute an offer within the meaning of the Securities and Exchange Act of Taiwan that requires a registration or approval of the Financial ⟪P⟫ Supervisory Commission of Taiwan. No person or entity in Taiwan has been authorized to offer, sell, give advice regarding or otherwise intermediate the offering and sale of the shares of Class A common stock in Taiwan.",
+    "zh": "A类普通股股份未曾且将不会根据相关证券法律法规在台湾金融监督管理委员会注册，且不得在台湾境内通过公开发售或在构成台湾《证券交易法》所指的须经台湾金融监督管理委员会注册或批准的要约的情况下出售、发行或要约。⟪P⟫台湾境内的任何人士或实体均未获授权在台湾境内要约、出售A类普通股股份、就A类普通股股份的发售和出售提供建议或以其他方式担任中介。"
+   }
+  ]
+ },
+ {
+  "en": "offering expenses payable by us",
+  "zh": "由我们支付的发行费用",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 292,
+    "batch": "d003",
+    "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering and the sale of shares of our Class N common stock by us in the concurrent private placement will be approximately $104.8 billion (or approximately $117.0 billion if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the initial public offering price of $83.00 per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "按照每股83.00美元的首次公开发行价格计算，并扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的我们的N类普通股股份）以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份以及同步私募配售中我们出售N类普通股股份的所得款项净额约为1,048亿美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为1,170亿美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1130,
+    "batch": "d016",
+    "src": "We estimate that the net proceeds to us from the sale of shares of our Class A common stock in this offering and shares of our Class N common stock in the concurrent private placement will be approximately <s1>$104.8 billion</s1>, based upon the initial public offering price of <s1>$83.00</s1> per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us, or approximately <s1>$117.0 billion</s1> if the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+    "zh": "基于首次公开发行价格每股<s1>83.00美元</s1>，并在扣除承销折扣及佣金（仅适用于本次发行中出售的A类普通股股份，而不适用于同步私募配售中出售的N类普通股股份）以及由我们支付的估计发行费用后，我们估计本次发行中出售A类普通股股份及同步私募配售中出售N类普通股股份给我们带来的所得款项净额约为<s1>1,048亿美元</s1>；如承销商向我们购买额外A类普通股股份的选择权获全额行使，则约为<s1>1,170亿美元</s1>。我们将不会从出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1141,
+    "batch": "d016",
+    "src": "on a pro forma as adjusted basis, giving effect to (i) the pro forma adjustments set forth above, (ii) the sale and issuance by us of 956,351,354 shares of our Class A common stock in this offering, based upon the initial public offering price of $83.00 per share and after deducting underwriting discounts and commissions and estimated offering expenses payable by us, (iii) the sale and issuance by us of 313,253,007 shares of our Class N common stock in the concurrent private placement, based upon the initial public offering price of $83.00 per share, and (iv) the use of net proceeds from this offering and the concurrent private placement, together with existing cash and cash equivalents, if necessary, to satisfy the estimated tax withholding and remittance obligations related to the RSU Settlement. We will not receive any proceeds from the sale of shares of our Class A common stock by any of the selling stockholders.",
+    "zh": "按经调整备考基准，使以下事项生效：(i)上述备考调整；(ii)基于首次公开发行价格每股83.00美元，并在扣除承销折扣及佣金以及由我们支付的估计发行费用后，我们在本次发行中出售和发行956,351,354股A类普通股；(iii)基于首次公开发行价格每股83.00美元，我们在同步私募配售中出售和发行313,253,007股N类普通股；及(iv)使用本次发行及同步私募配售的所得款项净额，连同现有现金及现金等价物（如有必要），履行与RSU结算相关的估计预扣及代缴税款义务。我们将不会从任何出售股东出售A类普通股股份中获得任何所得款项。"
+   },
+   {
+    "id": 1167,
+    "batch": "d016",
+    "src": "<s1>After giving effect to (i) the pro forma adjustments set forth above, (ii) the sale by us of 956,351,354 shares of our Class A common stock in this offering at the initial public offering price of $83.00 per share, after deducting underwriting discounts and commissions and estimated offering expenses payable by us</s1>, (iii) the sale by us of <s1>313,253,007</s1> shares of our Class N common stock in the concurrent private placement at the initial public offering price of <s1>$83.00</s1> per share, and (iv) the use of net proceeds from this offering and the concurrent private placement<s1>, together with existing cash and cash equivalents, if necessary, to satisfy the estimated tax withholding and remittance obligations related to the RSU Settlement, our pro forma as adjusted net tangible book value as of September 30, 202</s1>6 would have been <s1>$128.2</s1> billion, or <s1>$9.70</s1> per share. This represents an immediate increase in pro forma as adjusted net tangible book value of <s1>$7.74</s1> per share to our existing stockholders and an immediate dilution in pro forma as adjusted net tangible book value of <s1>$73.30</s1> per share to investors purchasing shares of our Class A common stock in this offering at the initial public offering price. The following table illustrates this dilution on a per share basis:",
+    "zh": "<s1>在使(i)上述备考调整，(ii)我们按首次公开发行价格每股83.00美元在本次发行中出售956,351,354股A类普通股（并扣除承销折扣及佣金以及由我们支付的估计发行费用）</s1>，(iii)我们按首次公开发行价格每股<s1>83.00美元</s1>在同步私募配售中出售<s1>313,253,007</s1>股N类普通股，以及(iv)使用本次发行及同步私募配售的所得款项净额<s1>连同现有现金及现金等价物（如有必要）履行与RSU结算相关的估计预扣及代缴税款义务生效后，截至2026年9月30日，</s1>我们的经调整备考有形账面净值将为<s1>1,282亿美元</s1>，即每股<s1>9.70美元</s1>。这意味着现有股东的经调整备考有形账面净值立即增加每股<s1>7.74美元</s1>，而按首次公开发行价格在本次发行中购买A类普通股股份的投资者的经调整备考有形账面净值立即摊薄每股<s1>73.30美元</s1>。下表按每股基准说明该摊薄情况："
+   },
+   {
+    "id": 1169,
+    "batch": "d016",
+    "src": "The following table presents, as of September 30, 2026, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement, the differences between the ⟪P⟫ existing stockholders and the new investors purchasing shares of our Class A common stock in this offering and Class N common stock in the concurrent private placement with respect to the number of shares purchased from us, the total consideration paid or to be paid to us, which includes net proceeds received from the issuance of our capital stock, and the average price per share paid or to be paid to us at the initial public offering price of <s1>$83.00</s1> per share, before deducting underwriting discounts and commissions and estimated offering expenses payable by us:",
+    "zh": "下表列示了截至2026年9月30日，在使优先股转换、可转换票据转换、首次公益发行及RSU结算生效后，⟪P⟫现有股东与在本次发行中购买我们A类普通股及在同步私募配售中购买N类普通股的新投资者之间在以下方面的差异：向我们购买的股份数量、已向或将向我们支付的总对价（包括发行我们股本所收到的所得款项净额），以及按首次公开发行价格每股<s1>83.00美元</s1>计算、已向或将向我们支付的每股平均价格，均未扣除承销折扣及佣金以及由我们支付的估计发行费用："
+   }
+  ]
+ },
+ {
+  "en": "Other income (expense), net",
+  "zh": "其他收入（费用）净额",
+  "v1_examples": [
+   {
+    "id": 385,
+    "src": "Other income (expense), net",
+    "zh": "其他收入（费用）净额"
+   },
+   {
+    "id": 1318,
+    "src": "Other Income (Expense), Net",
+    "zh": "其他收入（费用）净额"
+   },
+   {
+    "id": 386,
+    "src": "Total other income (expense), net",
+    "zh": "其他收入（费用）净额合计"
+   }
+  ],
+  "items": [
+   {
+    "id": 1341,
+    "batch": "d018",
+    "src": "Other income (expense), net for the <s1>nine months ended September 30, 2026</s1> decreased by <s1>$10.4 billion</s1>, compared to the <s1>nine months ended September 30, 2025</s1>. The decrease was primarily driven by the initial fair value recognition and change in fair value of the assets and liabilities recognized under the partner financing ⟪P⟫ arrangements described in Note <s1>4</s1> to our consolidated financial statements included elsewhere in this prospectus.",
+    "zh": "<s1>截至2026年9月30日止九个月</s1>的其他收入（费用）净额较<s1>截至2025年9月30日止九个月</s1>减少<s1>104亿美元</s1>。该减少主要是由于根据合作伙伴融资安排确认的资产和负债的初始公允价值确认及公允价值变动，⟪P⟫该等安排如载于本招股说明书其他部分的我们合并财务报表附注<s1>4</s1>所述。"
+   },
+   {
+    "id": 3430,
+    "batch": "d034",
+    "src": "The Company holds investments accounted for under the equity method of accounting where the Company can exercise significant influence, but not control, over an investee. Equity method investments are included within other assets, noncurrent, on the Company’s consolidated balance sheets, and the Company’s share of the income or losses of the equity method investees are recognized in other income (expense), net, in the Company’s consolidated statements of operations. As of <s1>September 30, 2026</s1> (unaudited), the Company’s carrying value of such investments was <s1>not material</s1>. The Company has made additional funding commitments of up to <s1>$325 million</s1>, of which <s1>$265 million</s1> remained unfunded as of <s1>September 30, 2026</s1> (unaudited).",
+    "zh": "本公司持有按权益法核算的投资，本公司可对该等被投资方施加重大影响，但不能控制。权益法投资计入本公司合并资产负债表的其他非流动资产，本公司应享有的权益法被投资方收益或亏损份额计入本公司合并经营报表的其他收入（费用）净额。截至<s1>2026年9月30日</s1>（未经审计），本公司该等投资的账面价值<s1>并不重大</s1>。本公司已作出最多<s1>3.25亿美元</s1>的额外出资承诺，其中截至<s1>2026年9月30日</s1>（未经审计），<s1>2.65亿美元</s1>尚未出资。"
+   },
+   {
+    "id": 3462,
+    "batch": "d034",
+    "src": "In March 2026 (unaudited), the Company entered into a note purchase agreement (the “Google 2026 NPA”) with Google LLC (“Google”), which included a commitment to sell <s1>38.6 million</s1> shares of the Company’s Series G-2 redeemable convertible preferred stock at <s1>$259.1364</s1> per share. In April 2026 (unaudited), the Company entered into a note purchase agreement (the “Amazon 2026 NPA”) with Amazon Web Services, Inc. (“Amazon”), which included a commitment to sell <s1>19.3 million</s1> shares of the Company’s Series G-2 redeemable convertible preferred stock at <s1>$259.1364</s1> per share. Refer to Note 9 and Note 16 for further information. These agreements are marked-to-market each period. Changes in fair value are recognized in other income (expense), net on the consolidated statements of operations. Assets under these note purchase agreements are recorded at fair value within other assets, noncurrent on the consolidated balance sheet.",
+    "zh": "2026年3月（未经审计），本公司与Google LLC（“Google”）订立一项票据购买协议（“Google 2026 NPA”），其中包括以每股<s1>259.1364美元</s1>的价格出售<s1>3,860万</s1>股本公司G-2轮可赎回可转换优先股的承诺。2026年4月（未经审计），本公司与Amazon Web Services, Inc.（“Amazon”）订立一项票据购买协议（“Amazon 2026 NPA”），其中包括以每股<s1>259.1364美元</s1>的价格出售<s1>1,930万</s1>股本公司G-2轮可赎回可转换优先股的承诺。详见附注9及附注16。该等协议于每个期间按市值计价。公允价值变动在合并经营报表中确认为其他收入（费用）净额。该等票据购买协议项下的资产按公允价值入账，在合并资产负债表中列入其他非流动资产。"
+   },
+   {
+    "id": 3463,
+    "batch": "d035",
+    "src": "In July 2026 (unaudited), the Company entered into a hardware supply framework agreement (the “Hardware Supply Agreement”) with Advanced Micro Devices, Inc. (“AMD”) to secure AMD-based compute and infrastructure capacity. Pursuant to the terms of the Hardware Supply Agreement, AMD committed to purchase, at the Company’s election, up to <s1>$5.0 billion</s1> of the Company’s Class N common stock, if certain conditions are achieved (the “purchased put option”). The purchased put option is recorded at fair value within other assets, noncurrent. Changes in fair value are recognized in other income (expense), net.",
+    "zh": "2026年7月（未经审计），本公司与Advanced Micro Devices, Inc.（“AMD”）订立了一份硬件供应框架协议（“硬件供应协议”），以确保获得基于AMD的算力及基础设施容量。根据硬件供应协议的条款，如若干条件达成，AMD承诺按本公司的选择购买最多<s1>50亿美元</s1>的本公司N类普通股（“买入看跌期权”）。该买入看跌期权按公允价值计入其他非流动资产。公允价值变动计入其他收入（费用）净额。"
+   },
+   {
+    "id": 1413,
+    "batch": "d019",
+    "src": "Other income (expense), net was not material for the quarters presented prior to 2026. Other income (expense), net of <s1>$(309) million</s1>, <s1>$(8.4) billion</s1>, and <s1>$(1.6) billion</s1> for the <s1>three months ended March 31, 2026</s1>, <s1>June 30, 2026</s1>, and <s1>September 30, 2026</s1>, respectively, was primarily driven by the initial fair value recognition and subsequent change in fair value of the assets and liabilities recognized under the partner financing arrangements. See Note 4 to our consolidated financial statements included elsewhere in this prospectus.",
+    "zh": "在2026年之前所列报的各个季度中，其他收入（费用）净额并不重大。<s1>截至2026年3月31日</s1>、<s1>2026年6月30日</s1>和<s1>2026年9月30日</s1>止三个月的其他收入（费用）净额分别为<s1>-3.09亿美元</s1>、<s1>-84亿美元</s1>和<s1>-16亿美元</s1>，主要是由于根据合作伙伴融资安排确认的资产和负债的初始公允价值确认及其后的公允价值变动。参见载于本招股说明书其他部分的我们合并财务报表附注4。"
+   }
+  ]
+ },
+ {
+  "en": "President",
+  "zh": "总裁",
+  "v1_examples": [
+   {
+    "id": 2343,
+    "src": "President, Co-Founder, and Director",
+    "zh": "总裁、联合创始人兼董事"
+   },
+   {
+    "id": 2111,
+    "src": "President, Co-Founder, Chairperson, and Director",
+    "zh": "总裁、联合创始人、董事会主席兼董事"
+   },
+   {
+    "id": 2244,
+    "src": "Daniela Amodei, our President, Co-Founder, and Director; and",
+    "zh": "Daniela Amodei，我们的总裁、联合创始人兼董事；及"
+   }
+  ],
+  "items": [
+   {
+    "id": 116,
+    "batch": "d001",
+    "src": "“<s1>super intelligence</s1>” or “<s1>SI</s1>” refers to a machine-based system that learns or is trained from data and, for explicit or implicit objectives and with varying levels of autonomy, processes that data to infer patterns, generate outputs—such as predictions, content, recommendations, and decisions—and act upon physical or virtual environments. For purposes of this prospectus, to avoid confusion, we use the terms “super intelligence,” “SI,” “artificial intelligence,” and “AI” interchangeably. On September 29, 2026, the President of the United States issued Executive Order 14434, which directs federal executive departments and agencies to use the terms “Super Intelligence” and “SI” in place of “Artificial Intelligence” and “AI.”",
+    "zh": "“<s1>超级智能</s1>”或“<s1>SI</s1>”指一种基于机器的系统，其从数据中学习或通过数据进行训练，并为实现明确或隐含的目标、以不同程度的自主性处理该等数据，以推断模式、生成输出（例如预测、内容、建议及决策），并作用于物理或虚拟环境。就本招股说明书而言，为避免混淆，我们交替使用“超级智能”“SI”“人工智能”和“AI”这几个术语。2026年9月29日，美国总统发布第14434号行政令，指示联邦行政部门及机构使用“超级智能”（“Super Intelligence”）和“SI”替代“人工智能”（“Artificial Intelligence”）和“AI”。"
+   },
+   {
+    "id": 750,
+    "batch": "d010",
+    "src": "For example, in February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate us as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the Federal Acquisition Supply Chain Security Act (“FASCSA”)—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged these Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and <s1>Anthropic PBC v. Department of War, et al.</s1> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. The defendants filed a notice of appeal of the preliminary injunction. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing en banc asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits. While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and in turn adversely affect our business, financial condition, and results of operations.",
+    "zh": "例如，2026年2月，针对我们公开表明的立场，即我们的技术不应被用于大规模国内监控或完全自主武器，美国总统表示他已指示所有联邦行政机构停止使用我们的技术。与此同时，战争部长指示美国战争部将我们认定为“对国家安全构成的供应链风险”，并表示“即刻起，任何与美国军方有业务往来的承包商、供应商或合作伙伴均不得与”我们“开展任何商业活动”。2026年3月4日，美国战争部向我们发出两封信函（一封依据《美国法典》第10编第3252条，另一封依据《联邦采购供应链安全法》（“FASCSA”）第4713条），声称我们的模型、平台及应用构成供应链风险。上述行动在本招股说明书中定义为“受质疑行动”。我们在<s1>Anthropic PBC v. Department of War, et al.</s1>（Anthropic PBC诉美国战争部等）（N.D. Cal.）及<s1>Anthropic PBC v. Department of War, et al.</s1>（D.C. Cir.）案中对该等受质疑行动进行了大力质疑。我们首先从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令初步禁止了美国战争部的指令以及依据第3252条对我们作出的供应链风险认定，并初步禁止其他被告机构在该诉讼最终解决之前执行总统指令；随后，我们于2026年8月27日从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令在很大程度上作出了有利于我们的简易判决。法院裁定，受质疑行动是旨在惩罚我们受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了我们根据《美国宪法第五修正案》正当程序条款享有的权利。法院还认定，战争部长的行动（特别是涉及《美国法典》第10编第3252条的行动）违反了《行政程序法》，因为该等行动超出法定权限、违反法律，并且武断且反复无常。法院作出了在很大程度上有利于我们的最终判决。被告已就初步禁令提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院驳回了我们在实体问题审查期间暂缓执行战争部长依据第4713条将我们认定为供应链风险的动议。2026年9月25日，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了我们的复审申请，裁定美国战争部依据第4713条作出的供应链风险认定是适当的，且我们根据《第一修正案》和《第五修正案》正当程序条款享有的权利未受侵犯。我们已提出全院庭审重审申请，请求哥伦比亚特区巡回上诉法院全体法官审查该合议庭的判决。我们无法预测该等诉讼的最终结果。尽管我们继续与政府机构合作，但我们无法确定该等诉讼的解决不会对我们向政府机构以及向美国政府销售产品和服务的其他客户进行销售的能力产生不利影响，并进而对我们的业务、财务状况及经营业绩产生不利影响。"
+   },
+   {
+    "id": 3928,
+    "batch": "d036",
+    "src": "A portion of the Company’s revenue is derived from contracts with various agencies of the United States Government (“USG”). On February 27, 2026, the President of the United States ordered the USG to stop using the Company’s models and the U.S. Department of War designated the Company as a Supply-Chain Risk to National Security (the “Risk Designation”). The Company may experience material revenue losses or business disruptions attributable to these events. On March 9, 2026, the Company filed a complaint in the U.S. District Court for the Northern District of California challenging the Risk Designation as unlawful and simultaneously filed a petition for review in the U.S. Court of Appeals for the D.C. Circuit. The U.S. District Court for the Northern District of California has largely granted summary judgment in the Company’s favor, ruling that the Department of War’s actions were retaliatory acts meant to punish the Company for speech protected under the First Amendment to the United States Constitution and violated the Company’s rights under the Due Process Clause of the Fifth Amendment to the United States Constitution, and that the Secretary of War’s Risk Designation, ⟪P⟫ Anthropic, PBC",
+    "zh": "本公司的部分收入来自与美国政府（“USG”）多个机构订立的合同。2026年2月27日，美国总统命令USG停止使用本公司的模型，美国战争部将本公司认定为“对国家安全构成的供应链风险”（“风险认定”）。本公司可能因上述事件而遭受重大收入损失或业务中断。2026年3月9日，本公司向美国加利福尼亚州北区联邦地区法院提起诉讼，以风险认定违法为由提出质疑，并同时向美国哥伦比亚特区巡回上诉法院提交了复审申请。美国加利福尼亚州北区联邦地区法院已在很大程度上作出了有利于本公司的简易判决，裁定美国战争部的行动是旨在惩罚本公司受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了本公司根据《美国宪法第五修正案》正当程序条款享有的权利，且战争部长的风险认定⟪P⟫ Anthropic, PBC"
+   },
+   {
+    "id": 1992,
+    "batch": "d025",
+    "src": "In February 2026, in response to our publicly stated position that our technology should not be used for mass domestic surveillance or fully autonomous weapons, the President of the United States stated that he had directed that all federal executive agencies cease using our technology. At the same time, the Secretary of War directed the Department of War to designate Anthropic as a “supply-chain risk to national security” and stated that “effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity” with us. On March 4, 2026, the Department of War sent us two letters—one pursuant to 10 U.S.C. § 3252 and the other pursuant to Section 4713 of the FASCSA—asserting that our models, platform, and applications present a supply-chain risk. These actions referenced above are defined herein as “Challenged Actions.” We vigorously challenged the Challenged Actions in <s1>Anthropic PBC v. Department of War, et al.</s1> (N.D. Cal.) and <s1>Anthropic PBC v. Department of War, et al.</s1> (D.C. Cir.). After first obtaining an order from the United States District Court for the Northern District of California that preliminarily enjoined the Department of War’s directive and Section 3252 supply-chain risk designation of us and preliminarily enjoined the other defendant agencies from implementing the Presidential directive until final resolution of the lawsuit, we subsequently, on August 27, 2026, obtained an order from the United States District Court for the Northern District of California that largely granted summary judgment in our favor. The court ruled that the Challenged Actions were retaliatory acts meant to punish us for speech protected under the First Amendment to the United States Constitution and violated our rights under the Due Process Clause of the Fifth Amendment to the United States Constitution. The court also held that the Secretary of War’s actions, particularly with respect to 10 U.S.C. § 3252, violated the Administrative Procedure Act because they were in excess of statutory authority, contrary to law, and arbitrary and capricious. The court entered final judgment largely in our favor. The defendants filed notices of appeal of the preliminary injunction order and of the court’s final judgment. The D.C. Circuit Court of Appeals, however, denied our motion to stay the Secretary of War’s Section 4713 designation of us as a supply-chain risk pending review on the merits. On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper, and that our rights under the First Amendment and Due Process Clause of the Fifth Amendment were not violated. We filed a petition for rehearing and rehearing en banc, asking the full D.C. Circuit to review the panel’s decision. We cannot predict the ultimate outcome of these lawsuits. While we continue to work with government agencies, we cannot be certain that the resolution of these lawsuits will not adversely affect our ability to sell to government agencies and other customers that sell products and services to the U.S. government, and thus on our business, financial condition, and results of operations.",
+    "zh": "2026年2月，针对我们公开表明的立场，即我们的技术不应被用于大规模国内监控或完全自主武器，美国总统表示他已指示所有联邦行政机构停止使用我们的技术。与此同时，战争部长指示美国战争部将Anthropic认定为“对国家安全构成的供应链风险”，并表示“即刻起，任何与美国军方有业务往来的承包商、供应商或合作伙伴均不得与”我们“开展任何商业活动”。2026年3月4日，美国战争部向我们发出两封信函（一封依据《美国法典》第10编第3252条，另一封依据《联邦采购供应链安全法》（FASCSA）第4713条），声称我们的模型、平台及应用构成供应链风险。上述行动在本招股说明书中定义为“受质疑行动”。我们在<s1>Anthropic PBC v. Department of War, et al.</s1>（N.D. Cal.）及<s1>Anthropic PBC v. Department of War, et al.</s1>（D.C. Cir.）案中对该等受质疑行动进行了大力质疑。我们首先从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令初步禁止了美国战争部的指令以及依据第3252条对我们作出的供应链风险认定，并初步禁止其他被告机构在该诉讼最终解决之前执行总统指令；随后，我们于2026年8月27日从美国加利福尼亚州北区联邦地区法院获得了一项命令，该命令在很大程度上作出了有利于我们的简易判决。法院裁定，受质疑行动是旨在惩罚我们受《美国宪法第一修正案》保护之言论的报复行为，并侵犯了我们根据《美国宪法第五修正案》正当程序条款享有的权利。法院还认定，战争部长的行动（特别是涉及《美国法典》第10编第3252条的行动）违反了《行政程序法》，因为该等行动超出法定权限、违反法律，并且武断且反复无常。法院作出了在很大程度上有利于我们的最终判决。被告已就初步禁令命令及法院的最终判决提出上诉通知。然而，美国哥伦比亚特区巡回上诉法院驳回了我们在实体问题审查期间暂缓执行战争部长依据第4713条将我们认定为供应链风险的动议。2026年9月25日，美国哥伦比亚特区巡回上诉法院以2比1的分歧判决驳回了我们的复审申请，裁定美国战争部依据第4713条作出的供应链风险认定是适当的，且我们根据第一修正案和《第五修正案》正当程序条款享有的权利未受侵犯。我们已提出合议庭重审及全院庭审重审申请，请求哥伦比亚特区巡回上诉法院全体法官审查该合议庭的判决。我们无法预测该等诉讼的最终结果。尽管我们继续与政府机构合作，但我们无法确定该等诉讼的解决不会对我们向政府机构以及向美国政府销售产品和服务的其他客户进行销售的能力产生不利影响，并进而对我们的业务、财务状况及经营业绩产生不利影响。"
+   },
+   {
+    "id": 2021,
+    "batch": "d026",
+    "src": "<s1>Dr. Ben S. Bernanke</s1> has served as a Trustee since June 2026. Since 2014, Dr. Bernanke has been a Distinguished Fellow in Economic Studies at the Brookings Institution, a public policy research organization. Dr. Bernanke served as Chairman of the Board of Governors of the Federal Reserve System from February 2006 to January 2014, having been appointed to that position by Presidents George W. Bush and Barack Obama. Prior to serving as Federal Reserve Chairman, Dr. Bernanke served as chairman of the President’s Council of Economic Advisers and as a member of the Board of Governors of the Federal Reserve System. Before his government service, Dr. Bernanke was a professor of economics and public affairs at Princeton University, where he also chaired the Economics Department. Subsequent to his government service, Dr. Bernanke served as chair of the Global Advisory Board of and senior advisor to Pacific Investment Management Company, a global fixed income investment management firm. Dr. Bernanke holds an A.B. in Economics from Harvard University and a Ph.D. in Economics from the Massachusetts Institute of Technology. Dr. Bernanke was awarded the Nobel Prize in Economics in 2022.",
+    "zh": "<s1>Ben S. Bernanke博士</s1>自2026年6月起担任受托人。自2014年起，Bernanke博士一直担任Brookings Institution经济研究项目杰出研究员，Brookings Institution是一家公共政策研究机构。Bernanke博士曾于2006年2月至2014年1月担任美国联邦储备委员会主席，先后获George W. Bush总统和Barack Obama总统任命担任该职务。在担任美联储主席之前，Bernanke博士曾担任总统经济顾问委员会主席以及美国联邦储备委员会理事。在进入政府任职之前，Bernanke博士曾任普林斯顿大学经济学与公共事务教授，并曾担任该校经济系主任。卸任政府职务后，Bernanke博士曾担任全球固定收益投资管理公司Pacific Investment Management Company的全球顾问委员会主席及高级顾问。Bernanke博士持有哈佛大学经济学文学学士学位以及麻省理工学院经济学博士学位。Bernanke博士于2022年获得诺贝尔经济学奖。"
+   }
+  ]
+ },
+ {
+  "en": "then-outstanding",
+  "zh": "当时发行在外的",
+  "v1_examples": [
+   {
+    "id": 2058,
+    "src": "Following an employee’s separation from employment with us other than for cause, one-half of such employee’s then-outstanding shares of Class E common stock will be automatically redeemed by us annually, and all of such employee’s shares will be automatically redeemed upon such employee’s death, incapacity, termination for cause, or commencement of service with a direct competitor. All shares of C",
+    "zh": "员工因故以外的原因与我们解除雇佣关系后，我们将每年自动赎回该员工当时发行在外的E类普通股股份的二分之一，且在该员工死亡、丧失行为能力、因故被解雇或开始为直接竞争对手服务时，我们将自动赎回该员工的全部股份。在不再有任何F类普通股发行在外之时，所有E类普通股股份亦将被自动赎回。E类普通股的任何赎回均将无偿进行。"
+   },
+   {
+    "id": 1492,
+    "src": "Upon an early buy-out of leased equipment at our election or if Broadcom or a designated financial partner demands a stipulated loss payment under the 2026 Lease Arrangement, Broadcom or a designated financial partner may require us to settle a portion of the notes in cash or in shares of our Class N common stock at the conversion price described above. If we experience a change of control or simi",
+    "zh": "如果我们选择提前买断租赁设备，或者如果Broadcom或指定财务合作伙伴要求根据2026年租赁安排支付约定损失赔付，则Broadcom或指定财务合作伙伴可要求我们以现金或按上述转换价格以我们的N类普通股股份结算部分票据。如果我们发生控制权变更或类似清算事件，Broadcom或指定财务合作伙伴可选择收取相当于票据当时未偿本金额及应计利息150%的现金，或在该清算交易交割前即刻转换该等票据。"
+   },
+   {
+    "id": 3629,
+    "src": "Any conversion of the notes issued under an Amazon NPA is subject to Amazon’s aggregate ownership cap, which is waivable at Amazon’s option. If any portion of the notes issued under an Amazon NPA cannot be converted without exceeding the ownership cap, the portion that could not be so converted will be re-issued as a non-interest bearing convertible rollover note, with a maturity date that is 10 y",
+    "zh": "根据Amazon NPA发行的票据的任何转换均受Amazon总持股上限的限制，Amazon可选择豁免该上限。如根据Amazon NPA发行的票据的任何部分在不超过持股上限的情况下无法转换，则无法如此转换的部分将重新发行为一张不计息的可转换展期票据，到期日为该展期票据发行日期起10年。如发生适用Amazon NPA中规定的若干违约事件，视违约事件的性质而定，本公司可能须以现金偿还当时尚未转换的未偿付本金额，偿还方式为(i)应持有人要求一次性全额偿还，或(ii)在四年期间内等额分期偿还。"
+   }
+  ],
+  "items": [
+   {
+    "id": 193,
+    "batch": "d002",
+    "src": "As part of these initiatives, we contributed 846,840,960 shares of our Class N common stock, representing 5% of our fully diluted shares as of June 30, 2026 (assuming full conversion of the Amazon Notes, as defined below), to Anthropic Public Benefit Fund, LLC (the “Anthropic Public Benefit Fund”), our wholly owned subsidiary dedicated to the Company Purpose (as defined below) (such issuance, the “Initial Public Benefit Issuance”). Our board of directors has also approved a framework under which it may, in its discretion, issue shares of our Class N common stock to the Anthropic Public Benefit Fund (or other designee) representing up to an additional 2% of our then-outstanding <s1>shares</s1> (plus any shares subject to options, restricted stock units (“RSUs”), and other convertible securities and any shares held by the Anthropic Public Benefit Fund) each time our share price appreciates 50% above the <s1>prior share price milestone</s1>, beginning with our initial public offering price (the “Public Benefit Issuances”). In addition, our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to philanthropic causes. For additional information regarding these pledges, including related risks, see the section titled “Risk Factors—Risks Related to Ownership of our Class A Common Stock.” Separate from the co-founders’ pledges, we also maintain a donation matching program through which employees can pledge a meaningful portion of their equity awards toward charitable giving, which we match with shares of our Class N common stock.",
+    "zh": "作为这些举措的一部分，我们已向Anthropic Public Benefit Fund, LLC（“Anthropic Public Benefit Fund”）——我们致力于公司宗旨（定义见下文）的全资子公司——出资846,840,960股N类普通股，占我们截至2026年6月30日完全摊薄股份的5%（假设Amazon票据（定义见下文）全部转换）（该次发行称为“首次公益发行”）。我们的董事会还批准了一项框架，据此，自我们的首次公开发行价格起，每当我们的股价较<s1>前一股价里程碑</s1>上涨50%时，董事会可酌情决定向Anthropic Public Benefit Fund（或其他指定方）发行N类普通股，数量最多为我们当时发行在外<s1>股份</s1>（加上受期权、限制性股票单位（“RSU”）及其他可转换证券约束的任何股份以及Anthropic Public Benefit Fund持有的任何股份）的额外2%（“公益发行”）。此外，我们的联合创始人均已承诺将其在Anthropic所持个人股权的80%用于慈善事业。有关这些承诺的更多信息（包括相关风险），参见“风险因素—与持有我们A类普通股相关的风险”一节。除联合创始人的承诺外，我们还设有一项捐赠匹配计划，员工可据此承诺将其股权奖励的相当一部分用于慈善捐赠，我们以N类普通股进行匹配。"
+   },
+   {
+    "id": 2319,
+    "batch": "d027",
+    "src": "The Rao Offer Letter further provided that if, within 30 days prior to, upon, or at any time following a “change of control” (as defined in <s1>our</s1> 2021 Plan), his employment was terminated by the company without cause or he resigned for good reason, then, subject to his execution of a release of claims in favor of the company and other conditions, 100% of any then-unvested shares subject to his then-outstanding equity awards, including the Rao Options, would accelerate and vest. If, in the change of control, his then-outstanding equity awards would otherwise have been terminated for no consideration at the closing of the change of control event, then those awards would instead have become fully vested as of immediately prior to such closing. <s1>Upon the termination of the Rao Offer Letter in October 2026, we entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit described herein on the same terms, without alteration.</s1>",
+    "zh": "Rao录用函进一步规定，如在“控制权变更”（定义见<s1>我们的</s1>2021年计划）之前30天内、发生之时或之后任何时候，本公司无故终止其雇佣或其因正当理由辞职，则在其签署以公司为受益方的放弃索赔声明并满足其他条件的前提下，其当时尚未行使/尚未归属的股权奖励（包括Rao期权）所涉及的当时任何未归属股份将会100%加速归属。如在控制权变更中，其当时尚未行使/尚未归属的股权奖励原本将于控制权变更事件交割时被无偿终止，则该等奖励将会改为于紧接该交割前全部归属。<s1>Rao录用函于2026年10月终止时，我们与Rao先生订立了一份函件协议，按相同条款、不作任何修改地延续本文所述的控制权变更加速归属福利。</s1>"
+   },
+   {
+    "id": 2397,
+    "batch": "d027",
+    "src": "The Rao Offer Letter further provided that if, within 30 days prior to, upon or at any time following a “change of control” (as defined in <s1>our</s1> 2021 Plan), his employment was terminated by the company without cause or he resigned for good reason, then, subject to his execution of a release of claims in favor of the company and his return of company property, 100% of any then-unvested shares subject to his then-outstanding equity awards, including the Rao Options, would accelerate and vest. If, in the change of control, his then-outstanding equity awards would otherwise have been terminated for no consideration at the closing of the change of control event, then those awards would instead become fully vested as of immediately prior to such closing. <s1>Upon the termination of the Rao Offer Letter in October 2026, we entered into a letter agreement with Mr. Rao continuing the change of control vesting acceleration benefit described herein on the same terms, without alteration.</s1>",
+    "zh": "Rao录用函进一步规定，如果在“控制权变更”（定义见<s1>我们的</s1>2021年计划）之前30日内、发生时或之后的任何时间，其雇佣被本公司无故终止或其因正当理由辞职，则在其签署以公司为受益方的放弃索赔声明并归还公司财产的前提下，其当时尚未行使/尚未归属的股权奖励（包括Rao期权）所涉的当时任何未归属股份将会100%加速归属。如果在控制权变更中，其当时尚未行使/尚未归属的股权奖励原本将在控制权变更事件交割时被无偿终止，则该等奖励将会改为自紧接该交割之前起完全归属。<s1>Rao录用函于2026年10月终止时，我们与Rao先生订立了一份函件协议，按相同条款、不作任何修改地延续本文所述的控制权变更加速归属福利。</s1>"
+   },
+   {
+    "id": 1289,
+    "batch": "d018",
+    "src": "As part of these initiatives, we contributed <s1>846,840,960</s1> shares of our Class N common stock, representing <s1>5</s1>% of our fully diluted shares as of <s1>June 30, 2026 (assuming full conversion of the Amazon Notes)</s1>, to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose, which we refer to as the Initial Public Benefit Issuance. As the value we create grows, we intend for the public benefit to share meaningfully in that growth as well. To that end, our board of directors has approved a framework for additional contributions tied to future increases in our share price. Following this offering <s1>and the concurrent private placement</s1>, our board of directors, in its discretion, may issue shares of our Class N common stock to the Anthropic Public Benefit Fund (or other designee) representing up to an additional <s1>2</s1>% of our then-outstanding shares (plus any shares subject to options, RSUs, and other convertible securities and any shares held by the Anthropic Public Benefit Fund) each time our share price appreciates <s1>50</s1>% above the prior share price milestone, beginning with our initial public offering price. A share price milestone is reached only when our closing share price has exceeded the applicable threshold on at least 90 of the trailing 120 consecutive trading days, and our average closing share price over the 10 trading days prior to such issuance also exceeds that threshold. Although our board of directors has approved this framework, any future contributions will be made at the discretion of our board of directors. The shares that are contributed to the Anthropic Public Benefit Fund, including the Initial Public Benefit Issuance, may be transferred or donated to a third party, or otherwise sold in a registered public offering or private placement transaction in furtherance of our public benefit initiatives. Our board of directors will determine the allocations and distributions from the Anthropic Public Benefit Fund until it approves a specific governance structure for the entity, at which point decision-making authority is expected to transition to designated managers of the Anthropic Public Benefit Fund operating under that structure. The initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah. The Initial Public Benefit Issuance and the additional share contribution framework represent one of the ways in which we intend to pursue the Company Purpose, but they are not the exclusive means of doing so. We expect to dedicate additional resources, and to make other business and operational decisions, in furtherance of the Company Purpose outside of, and in addition to, these equity contributions.",
+    "zh": "作为这些举措的一部分，我们向Anthropic Public Benefit Fund（我们专门致力于公司宗旨的全资子公司）捐赠了<s1>846,840,960</s1>股N类普通股，占我们截至<s1>2026年6月30日（假设Amazon票据全部转换）</s1>完全摊薄股份的<s1>5</s1>%，我们将此称为首次公益发行。随着我们所创造价值的增长，我们拟使公共利益也实质性地分享这一增长。为此，我们的董事会已批准一项与未来股价上涨挂钩的额外捐赠框架。本次发行<s1>及同步私募配售</s1>后，每当我们的股价较前一股价里程碑（以我们的首次公开发行价格为起点）上涨<s1>50</s1>%时，我们的董事会可酌情向Anthropic Public Benefit Fund（或其他指定方）发行N类普通股，数量最多为我们届时发行在外股份（另加受期权、限制性股票单位及其他可转换证券约束的任何股份，以及Anthropic Public Benefit Fund持有的任何股份）的额外<s1>2</s1>%。只有当我们的收盘股价在过去连续120个交易日中至少90个交易日超过适用门槛，且我们在该次发行前10个交易日的平均收盘股价亦超过该门槛时，方达到股价里程碑。尽管我们的董事会已批准该框架，任何未来捐赠均将由我们的董事会酌情决定。捐赠予Anthropic Public Benefit Fund的股份（包括首次公益发行的股份）可为推进我们的公益举措而转让或捐赠予第三方，或以其他方式通过注册公开发售或私募配售交易出售。在董事会批准该实体的具体治理架构之前，由Anthropic Public Benefit Fund作出的配置及分配将由我们的董事会决定；该架构获批后，决策权预计将移交给在该架构下运作的Anthropic Public Benefit Fund的指定管理人。首任管理人为Dario Amodei、Daniela Amodei、Jack Clark及Dr. Neil “Buddy” Shah。首次公益发行及额外股份捐赠框架是我们拟用于追求公司宗旨的方式之一，但并非唯一方式。我们预计，在这些股权捐赠之外并作为补充，我们将投入更多资源，并作出其他业务和运营决策，以推进公司宗旨。"
+   },
+   {
+    "id": 1934,
+    "batch": "d024",
+    "src": "As part of these initiatives, we contributed <s1>846,840,960 shares</s1> of our Class N common stock, representing 5% of our fully diluted shares as of <s1>June 30, 2026</s1> <s1>(assuming full conversion of the Amazon Notes)</s1>, to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose, which we refer to as the Initial Public Benefit Issuance. As the value we create grows, we intend for the public benefit to share meaningfully in that growth as well. To that end, our board of directors has approved a framework for additional contributions tied to future increases in our share price. Following this offering <s1>and the concurrent private placement</s1>, our board of directors, in its discretion, may issue shares of our Class N common stock to the Anthropic Public Benefit Fund (or other designee) representing up to an additional <s1>2</s1>% of our then-outstanding shares (plus any shares subject to options, RSUs, and other convertible securities and any shares held by the Anthropic Public Benefit Fund) each time our share price appreciates 5<s1>0</s1>% above the prior share price milestone, beginning with our initial public offering price. A share price milestone is reached only when our closing share price has exceeded the applicable threshold on at least 90 of the trailing 120 consecutive trading days, and our average closing share price over the 10 trading days prior to such issuance also exceeds that threshold. Although our board of directors has approved this framework, any future contributions will be made at the discretion of our board of directors. The shares that are contributed to the Anthropic Public Benefit Fund, including the Initial Public Benefit Issuance, may be transferred or donated to a third party, or otherwise sold in a registered public offering or private placement transaction in furtherance of our public benefit initiatives. Our board of directors will determine the allocations and distributions from the Anthropic Public Benefit Fund until it approves a specific governance structure for the entity, at which point decision-making authority is expected to transition to designated managers of the Anthropic Public Benefit Fund operating under that structure. The initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah<s1>.</s1> The Initial Public Benefit Issuance and the additional share contribution framework represent one of the ways in which we intend to pursue the Company Purpose, but they are not the exclusive means of doing so. We expect to dedicate additional resources, and to make other business and operational decisions, in furtherance of the Company Purpose outside of, and in addition to, these equity contributions.",
+    "zh": "作为这些举措的一部分，我们向Anthropic Public Benefit Fund（我们专门致力于公司宗旨的全资子公司）捐赠了<s1>846,840,960股</s1>N类普通股，占我们截至<s1>2026年6月30日</s1>完全摊薄股份的5%<s1>（假设Amazon票据全部转换）</s1>，我们将此称为首次公益发行。随着我们所创造价值的增长，我们拟使公共利益也实质性地分享这一增长。为此，我们的董事会已批准一项与未来股价上涨挂钩的额外捐赠框架。本次发行<s1>及同步私募配售</s1>后，每当我们的股价较前一股价里程碑（以我们的首次公开发行价格为起点）上涨5<s1>0</s1>%时，我们的董事会可酌情向Anthropic Public Benefit Fund（或其他指定方）发行N类普通股，数量最多为我们当时发行在外股份（另加受期权、限制性股票单位及其他可转换证券约束的任何股份，以及Anthropic Public Benefit Fund持有的任何股份）的额外<s1>2</s1>%。只有当我们的收盘股价在过去连续120个交易日中至少90个交易日超过适用门槛，且我们在该次发行前10个交易日的平均收盘股价亦超过该门槛时，方达到股价里程碑。尽管我们的董事会已批准该框架，任何未来捐赠均将由我们的董事会酌情决定。捐赠予Anthropic Public Benefit Fund的股份（包括首次公益发行的股份）可为推进我们的公益举措而转让或捐赠予第三方，或以其他方式通过注册公开发售或私募配售交易出售。在董事会批准该实体的具体治理架构之前，由Anthropic Public Benefit Fund作出的配置及分配将由我们的董事会决定；该架构获批后，决策权预计将移交给在该架构下运作的Anthropic Public Benefit Fund的指定管理人。首任管理人为Dario Amodei、Daniela Amodei、Jack Clark及Dr. Neil “Buddy” Shah<s1>。</s1>首次公益发行及额外股份捐赠框架是我们拟用于追求公司宗旨的方式之一，但并非唯一方式。我们预计，在这些股权捐赠之外并作为补充，我们将投入更多资源，并作出其他业务和运营决策，以推进公司宗旨。"
+   }
+  ]
+ },
+ {
+  "en": "Capitalization",
+  "zh": "资本总额",
+  "v1_examples": [
+   {
+    "id": 1137,
+    "src": "Capitalization",
+    "zh": "资本总额"
+   },
+   {
+    "id": 1155,
+    "src": "Total capitalization",
+    "zh": "资本总额"
+   },
+   {
+    "id": 57,
+    "src": "<a1>CAPITALIZATION</a1>",
+    "zh": "<a1>资本总额</a1>"
+   }
+  ],
+  "items": [
+   {
+    "id": 293,
+    "batch": "d003",
+    "src": "The principal purposes of this offering and the concurrent private placement are to increase our capitalization and financial flexibility, create a public market for our Class A common stock, facilitate an orderly distribution of shares for the selling stockholders, and enable access to the public equity markets for us and our stockholders. We intend to use the net proceeds from this offering and the concurrent private placement for general corporate purposes, including working capital, operating expenses, and capital expenditures, including investments in compute and infrastructure, as well as hiring and retention of highly skilled personnel. Additionally, we may use a portion of the net proceeds to acquire or invest in businesses, products, services, or technologies. However, we do not have agreements or commitments for any material acquisitions or investments at this time. We also intend to use a portion of the net proceeds to satisfy our anticipated tax withholding and remittance obligations related to the settlement of certain of our outstanding RSUs. See the section titled “Use of Proceeds” for more information.",
+    "zh": "本次发行及同步私募配售的主要目的是增强我们的资本实力和财务灵活性、为我们的A类普通股创建公开市场、便利出售股东有序分销股份，以及使我们和我们的股东能够进入公开股权市场。我们拟将本次发行及同步私募配售的所得款项净额用于一般公司用途，包括营运资金、经营费用及资本支出（包括对算力及基础设施的投资），以及招聘和留用高技能人才。此外，我们可能将部分所得款项净额用于收购或投资业务、产品、服务或技术。然而，我们目前并无任何重大收购或投资的协议或承诺。我们亦拟将部分所得款项净额用于履行与结算若干尚未归属的RSU相关的预期预扣及代缴税款义务。更多信息参见“所得款项用途”一节。"
+   },
+   {
+    "id": 1131,
+    "batch": "d016",
+    "src": "The principal purposes of this offering and the concurrent private placement are to increase our capitalization and financial flexibility, create a public market for our Class A common stock, facilitate an orderly distribution of shares for the selling stockholders, and enable access to the public equity markets for us and our stockholders.",
+    "zh": "本次发行及同步私募配售的主要目的是增强我们的资本实力和财务灵活性，为我们的A类普通股建立公开市场，为出售股东有序分销股份提供便利，并使我们及我们的股东能够进入公开股票市场。"
+   },
+   {
+    "id": 3311,
+    "batch": "d034",
+    "src": "The Company capitalizes qualifying software development costs when (i) management, with relevant authority, has authorized and committed to fund the software project and (ii) it is probable that the project will be completed and the software will be used to perform its intended function. Capitalization ceases when the software is substantially complete and ready for its intended use, including the completion of all significant testing. Software development costs capitalized <s1>were not significant</s1> for the periods presented.",
+    "zh": "本公司在以下情况下将符合条件的软件开发成本资本化：(i) 具有相关权限的管理层已批准并承诺为该软件项目提供资金；以及(ii) 该项目很可能完成且该软件将被用于实现其预定功能。当软件已基本完成并可供预定用途使用（包括完成所有重要测试）时，资本化即停止。所列报期间内资本化的软件开发成本<s1>并不重大</s1>。"
+   },
+   {
+    "id": 1643,
+    "batch": "d022",
+    "src": "History suggests that transformative technologies expand the markets they enter. For example, information technology spend grew from approximately $1.2 trillion in 2006 to $4.3 trillion in 2025, a CAGR of approximately 7%, as cloud computing spend grew from zero to $1.9 trillion over the same period and expanded information technology budgets.<s1>13</s1> We have seen other technologies, including the personal computer, the internet, and the smartphone, grow their markets as well. The companies that built these technologies grew at a far faster rate than the economy as a whole. Global GDP grew from approximately $34 trillion in 2000 to more than $118 trillion in 2025 according to the World Bank, more than tripling. Over that same period, the 10 largest publicly traded technology companies by market capitalization as of September 30, 2026 grew their aggregate revenue from $68 billion to more than $2.5 trillion, an increase of approximately 38 times, or approximately 11 times the rate of global GDP growth.",
+    "zh": "历史表明，变革性技术会扩大其所进入的市场。例如，信息技术支出从2006年的约1.2万亿美元增长至2025年的4.3万亿美元，复合年增长率约为7%，同期云计算支出从零增长至1.9万亿美元，并扩大了信息技术预算。<s1>13</s1>我们也看到其他技术，包括个人电脑、互联网和智能手机，同样扩大了其市场。打造这些技术的公司的增长速度远超整体经济。根据世界银行的数据，全球GDP从2000年的约34万亿美元增长至2025年的超过118万亿美元，增至原来的三倍以上。在同一期间，按截至2026年9月30日的市值计算的10家最大的上市科技公司，其合计收入从680亿美元增长至超过2.5万亿美元，增至原来的约38倍，约为全球GDP增速的11倍。"
+   }
+  ]
+ },
+ {
+  "en": "Cash Equivalents and Short-Term Investments",
+  "zh": "现金等价物及短期投资",
+  "v1_examples": [
+   {
+    "id": 3403,
+    "src": "Cash Equivalents and Short-Term Investments",
+    "zh": "现金等价物及短期投资"
+   },
+   {
+    "id": 3421,
+    "src": "The contractual maturities of cash equivalents and short-term investments are as follows (in millions):",
+    "zh": "现金等价物及短期投资的合同到期日如下（单位：百万美元）："
+   },
+   {
+    "id": 3458,
+    "src": "The Company measures cash equivalents and <s1>short-term investments</s1> at fair value. Level 1 instrument valuations are based on quoted market prices of the identical underlying security. Level 2 instrument valuations are obtained from readily available pricing sources for comparable instruments, identical instruments in less active markets, or models using market observable inputs.",
+    "zh": "本公司按公允价值计量现金等价物及<s1>短期投资</s1>。第一层级工具的估值基于相同标的证券的市场报价。第二层级工具的估值取自针对可比工具或活跃程度较低市场中相同工具的现成定价来源，或取自采用市场可观察输入值的模型。"
+   }
+  ],
+  "items": [
+   {
+    "id": 1315,
+    "batch": "d018",
+    "src": "Interest income consists of interest earned on our cash and cash equivalents and short-term investments, which primarily consist of debt securities, including U.S. Treasury and agency securities, corporate debt, and commercial paper.",
+    "zh": "利息收入包括我们的现金及现金等价物和短期投资所赚取的利息，短期投资主要由债务证券构成，包括美国国债及政府机构证券、公司债务和商业票据。"
+   },
+   {
+    "id": 1338,
+    "batch": "d018",
+    "src": "Interest income for the <s1>nine months ended September 30, 2026</s1> <s1>increased</s1> by <s1>$2.1 billion</s1>, or <s1>887%</s1>, compared to the <s1>nine months ended September 30, 2025</s1>. The <s1>increase</s1> was primarily driven by an increase in investment income due to higher average cash and cash equivalents and short-term investments balances in the first nine months of 2026.",
+    "zh": "<s1>截至2026年9月30日止九个月</s1>的利息收入较<s1>截至2025年9月30日止九个月</s1><s1>增加</s1><s1>21亿美元</s1>，增幅为<s1>887%</s1>。该<s1>增长</s1>主要是由于2026年前九个月现金及现金等价物和短期投资的平均余额增加，带动投资收益增加。"
+   },
+   {
+    "id": 1411,
+    "batch": "d019",
+    "src": "Interest income increased sequentially in each of the quarters presented, from <s1>$51 million</s1> for the three months ended March 31, 2025 to <s1>$1.2 billion</s1> for the <s1>three months ended September 30, 2026</s1>, primarily driven by higher average cash and cash equivalents and short-term investments balances.",
+    "zh": "在所列报的各个季度中，利息收入逐季环比增长，从截至2025年3月31日止三个月的<s1>5,100万美元</s1>增长至<s1>截至2026年9月30日止三个月</s1>的<s1>12亿美元</s1>，主要是由于现金及现金等价物和短期投资平均余额增加。"
+   },
+   {
+    "id": 1421,
+    "batch": "d019",
+    "src": "We believe our existing available cash and cash equivalents and short-term investments, together with cash generated from sales and amounts available under our A&R Credit Facility, will be sufficient to support working capital, operating and finance lease payments, and capital expenditure requirements for at least the next 12 months from the date of this prospectus. However, our future capital requirements will depend on many factors, including our revenue growth, the timing and extent of our investments in compute and infrastructure capacity, including additional or expanded CSP, equipment lease, and data center arrangements, the success and expansion of our sales, marketing, and business development strategies, any potential future investment in complementary businesses, products, technologies, assets, and talent, risks associated with the AI industry, and other factors described under “—Key Factors Affecting Our Performance.” As a result of these and other factors, we may be required to seek additional financing sooner than we currently anticipate. If we determine that additional financing is required, we may not be able to raise it on terms acceptable to us or at all. Any such financing, if completed, may be costly, dilutive, or lead to restrictions on how we operate our business. If we are unable to raise additional capital when required, or if we cannot expand our operations or otherwise capitalize on our business opportunities because we lack sufficient capital, our business, financial condition, results of operations, and cash flows would be adversely affected.",
+    "zh": "我们认为，我们现有的可用现金及现金等价物和短期投资，连同销售产生的现金以及A&R信贷融资项下的可用金额，将足以满足自本招股说明书日期起至少未来12个月的营运资金、经营租赁及融资租赁付款以及资本支出需求。然而，我们未来的资本需求将取决于诸多因素，包括我们的收入增长、我们对算力及基础设施产能投资（包括新增或扩大的CSP、设备租赁及数据中心安排）的时间和规模、我们的销售、营销及业务拓展战略的成效和扩展、未来对互补性业务、产品、技术、资产和人才的任何潜在投资、与AI行业相关的风险，以及“—影响我们业绩的关键因素”一节中所述的其他因素。由于上述因素及其他因素，我们可能需要比目前预期更早地寻求额外融资。如果我们确定需要额外融资，我们可能无法以我们可接受的条款筹集资金，或根本无法筹集资金。任何此类融资如得以完成，可能成本高昂、造成摊薄，或导致对我们业务经营方式的限制。如果我们无法在需要时筹集额外资本，或者如果我们因缺乏足够资本而无法扩大经营或以其他方式把握业务机会，我们的业务、财务状况、经营业绩和现金流将会受到不利影响。"
+   }
+  ]
+ },
+ {
+  "en": "net tangible book value per share",
+  "zh": "每股有形账面净值",
+  "v1_examples": [
+   {
+    "id": 1173,
+    "src": "Pro forma net tangible book value per share as of September 30, 2026",
+    "zh": "截至2026年9月30日每股备考有形账面净值"
+   },
+   {
+    "id": 1171,
+    "src": "Historical net tangible book value per share as of September 30, 2026",
+    "zh": "截至2026年9月30日每股历史有形账面净值"
+   }
+  ],
+  "items": [
+   {
+    "id": 1168,
+    "batch": "d016",
+    "src": "If the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full, the pro forma as adjusted net tangible book value per share of our Class A common stock would be <s1>$10.50</s1> per share, and the dilution in pro forma net tangible book value per share to new investors purchasing shares of Class A common stock in this offering and Class N common stock in the concurrent private placement would be <s1>$72.50</s1> per share.",
+    "zh": "如承销商向我们购买额外A类普通股股份的选择权获全额行使，则A类普通股每股经调整备考有形账面净值将为每股<s1>10.50美元</s1>，而在本次发行中购买A类普通股股份及在同步私募配售中购买N类普通股股份的新投资者的每股备考有形账面净值摊薄将为每股<s1>72.50美元</s1>。"
+   },
+   {
+    "id": 1174,
+    "batch": "d016",
+    "src": "Increase in pro forma net tangible book value per share attributable to new investors purchasing shares of Class A common stock in this offering and Class N common stock in the concurrent private placement",
+    "zh": "在本次发行中购买A类普通股股份及在同步私募配售中购买N类普通股股份的新投资者导致的每股备考有形账面净值增加额"
+   },
+   {
+    "id": 1175,
+    "batch": "d016",
+    "src": "Pro forma as adjusted net tangible book value per share immediately after this offering and the concurrent private placement",
+    "zh": "紧接本次发行及同步私募配售后每股经调整备考有形账面净值"
+   },
+   {
+    "id": 1176,
+    "batch": "d016",
+    "src": "Dilution in pro forma as adjusted net tangible book value per share to new investors in this offering and the concurrent private placement",
+    "zh": "本次发行及同步私募配售中新投资者的每股经调整备考有形账面净值摊薄"
+   }
+  ]
+ },
+ {
+  "en": "Our Infrastructure",
+  "zh": "我们的基础设施",
+  "v1_examples": [
+   {
+    "id": 1816,
+    "src": "Our Infrastructure",
+    "zh": "我们的基础设施"
+   },
+   {
+    "id": 1817,
+    "src": "Our infrastructure underpins our ability to train frontier models, serve inference at scale, manage internal usage of Claude, and deliver Claude to our customers with the performance and reliability that enterprise deployments require. We have built a differentiated infrastructure layer that allows us to train and deploy frontier models more efficiently across multiple hardware platforms. This inf",
+    "zh": "我们的基础设施支撑着我们训练前沿模型、规模化地提供推理服务、管理Claude的内部使用，以及以企业部署所需的性能和可靠性向客户交付Claude的能力。我们已构建起一个差异化的基础设施层，使我们能够在多个硬件平台上更高效地训练和部署前沿模型。这一基础设施优势会随时间推移不断累积：随着我们对每个芯片家族进行优化，我们系统的每一层都会相应受益。"
+   },
+   {
+    "id": 866,
+    "src": "Failures in our internal systems or controls, security breaches, failures to comply with our privacy or data protection commitments, or other incidents, whether resulting from malicious activity, human error, or system limitations, could adversely affect our reputation, brand, and business and impair our ability to attract and retain customers. Our offices and the data centers that host our infras",
+    "zh": "我们的内部系统或控制失效、安全漏洞事件、未能履行我们的隐私或数据保护承诺，或其他事件，无论是由恶意活动、人为错误还是系统局限所导致，均可能对我们的声誉、品牌和业务产生不利影响，并削弱我们吸引和留住客户的能力。我们的办公场所以及托管我们基础设施的数据中心（其中许多由第三方运营）还面临物理威胁以及该等设施运营方的失误。物理入侵可能损坏设备、中断我们的服务，或提供一条绕过我们网络防御、通往我们的系统和数据（包括我们的模型权重）的途径。"
+   }
+  ],
+  "items": [
+   {
+    "id": 499,
+    "batch": "d006",
+    "src": "Our collective data center infrastructure is currently concentrated primarily in the United States, which exposes us to risks associated with regional regulatory changes, power grid constraints or failures, disruptions to network connectivity between facilities, natural disasters, physical attacks—including those motivated by geopolitical events, opposition to AI, and opposition to data center development—and other disruptions that could affect multiple facilities. Certain state, local, and municipal jurisdictions in the United States are also considering or have approved moratoriums on new data center construction, citing public health, safety, and environmental concerns. Such jurisdictions and other regulators, grid operators, or utilities may also adopt other measures that subject users of large electricity loads, including data centers, to curtailment, interruptions, forced reductions, disconnection, or other restrictions during periods of grid stress, whether through changes in law or policy, market or reliability constraints, limits on transmission and distribution infrastructure, or a preference for protecting other utility customers and the broader grid. New large loads on the electric grid may be increasingly subject to mandatory curtailment in regions where there is insufficient grid-connected power generation to reliably supply existing and new electricity loads. For example, states such as New York and Texas have recently moved to regulate large-scale data centers, whether by pausing state permitting for new large facilities, as New York has, or by subjecting large electricity loads to curtailment or disconnection during grid emergencies, as Texas has. Such moratoriums, or similar actions, could delay or prevent the construction or expansion of facilities on which we depend for compute. Opposition to data center development has also become more organized and coordinated across jurisdictions, and our public profile may draw particular attention to projects associated with us. The loss of, or a significant disruption at, any major facility may not be readily absorbed by our remaining or future infrastructure. We are expanding our data center capacity internationally as part of our efforts to diversify our infrastructure footprint and reduce concentration risks associated with operating a significant portion of our compute infrastructure in the United States and to support our international growth strategy, including by entering into letters of intent and negotiating lease and related agreements for data center facilities in multiple non-U.S. jurisdictions, which exposes us to additional risks related to foreign regulatory requirements and approvals, data sovereignty and localization laws, governmental access or assistance requirements, cross-border data transfer restrictions, foreign tax regimes, and increased operational complexity. Our ability to enter into definitive agreements for data center capacity and operations in non-U.S. jurisdictions depends on the timely formation, registration, and receipt of governmental approval of local subsidiaries, as well as the establishment of local banking arrangements, and any delay or failure in completing these steps could delay or prevent us from mitigating our infrastructure concentration risks, executing our international growth strategy, securing planned compute capacity, or could result in substantial additional taxes, penalties, or other liabilities. In addition, regulatory, legal, and other constraints in many jurisdictions may limit the locations in which we can practically site or contract for data center capacity, which could constrain our ability to diversify our infrastructure footprint as quickly or as broadly as we currently intend.",
+    "zh": "我们的整体数据中心基础设施目前主要集中于美国，这使我们面临与以下事项相关的风险：区域性监管变化、电网限制或故障、设施之间网络连接中断、自然灾害、物理攻击（包括出于地缘政治事件、反对AI以及反对数据中心开发等动机的攻击），以及其他可能影响多个设施的中断事件。美国的若干州、地方及市级司法管辖区亦正在考虑或已批准对新建数据中心实施暂停令，理由是公共健康、安全和环境方面的担忧。该等司法管辖区以及其他监管机构、电网运营商或公用事业公司亦可能采取其他措施，在电网紧张期间使大型电力负荷用户（包括数据中心）受到限电、供电中断、强制削减、断电或其他限制，无论是通过修改法律或政策、基于市场或可靠性约束、输配电基础设施的限制，还是出于保护其他公用事业客户及更广泛电网的优先考虑。在并网发电量不足以可靠地满足现有及新增电力负荷的地区，电网上新增的大型负荷可能日益受到强制限电的约束。例如，纽约州和得克萨斯州等州近期已着手对大型数据中心进行监管，或如纽约州那样暂停州层面对新建大型设施的许可审批，或如得克萨斯州那样规定大型电力负荷在电网紧急状态期间须接受限电或断电。该等暂停令或类似行动可能延迟或阻止我们赖以获取算力的设施的建设或扩建。反对数据中心开发的行动亦已在各司法管辖区之间变得更有组织、更加协调，而我们的公众知名度可能使与我们相关的项目受到特别关注。任何主要设施的丧失或重大中断，可能无法被我们剩余的或未来的基础设施迅速吸收。我们正在国际范围内扩大数据中心容量，作为我们努力使基础设施布局多元化、降低因在美国运营我们很大一部分算力基础设施而产生的集中风险，以及支持我们国际增长战略的一部分，包括就多个美国境外司法管辖区的数据中心设施签订意向书并协商租赁及相关协议，这使我们面临与以下事项相关的额外风险：外国监管要求和审批、数据主权和本地化法律、政府访问或协助要求、跨境数据传输限制、外国税收制度以及运营复杂性的增加。我们能否就美国境外司法管辖区的数据中心容量和运营订立最终协议，取决于能否及时设立、注册当地子公司并就其取得政府批准，以及能否建立当地银行安排；完成这些步骤的任何延误或失败，均可能延迟或阻碍我们降低基础设施集中风险、执行国际增长战略、确保计划中的算力容量，或可能导致大量额外税款、罚款或其他负债。此外，许多司法管辖区的监管、法律及其他限制可能限制我们实际可选址或可签约获取数据中心容量的地点，这可能制约我们按目前计划的速度或广度使基础设施布局多元化的能力。"
+   },
+   {
+    "id": 509,
+    "batch": "d006",
+    "src": "We may not be able to obtain additional financing on terms favorable to us, if at all. We evaluate financing opportunities from time to time, and our ability to obtain financing will depend, among other things, on our development efforts, business plans, and operating performance and the condition of the capital markets at the time we seek financing. The equity and debt markets may experience extreme volatility and disruption from time to time, which could result in higher credit spreads in such markets and higher funding costs for us. If we are unable to generate sufficient revenue growth or obtain adequate financing or financing on terms satisfactory to us when we require it, our ability to continue to support our business growth, scale our infrastructure, develop new models, platform, and applications, enhance our existing models, platform, and applications, and respond to business challenges may be impaired, and our business, financial condition, and results of operations may be adversely affected.",
+    "zh": "我们可能无法以对我们有利的条款获得额外融资（如能获得的话）。我们不时评估融资机会，而我们获得融资的能力将取决于（除其他外）我们的开发工作、业务计划和经营业绩，以及我们寻求融资时资本市场的状况。股票和债务市场可能不时出现极端波动和混乱，这可能导致该等市场的信用利差扩大以及我们的融资成本上升。如果我们无法实现足够的收入增长，或无法在需要时获得充足融资或以令我们满意的条款获得融资，我们继续支持业务增长、扩展基础设施、开发新的模型、平台及应用、增强我们现有的模型、平台及应用以及应对业务挑战的能力可能受损，我们的业务、财务状况及经营业绩可能受到不利影响。"
+   },
+   {
+    "id": 802,
+    "batch": "d011",
+    "src": "Any transition of the services and infrastructure currently provided by Amazon, Google, and Microsoft to another CSP would require significant time and expense and could further disrupt or degrade delivery of our models, platform, and applications. Such a transition could require us to re-architect portions of our infrastructure, retrain or migrate models and large datasets, incur data transfer and duplication costs, and adapt our systems to new tools and configurations, which could result in operational delays and reduced performance during the transition period. If Amazon, Google, or Microsoft increases pricing terms, terminates or seeks to terminate our contractual relationship, whether for competitive reasons or otherwise, establishes more favorable relationships with our competitors, or changes or interprets its terms of service or policies in a manner that is unfavorable with respect to us, our business, financial condition, and results of operations could be adversely affected.",
+    "zh": "将Amazon、Google和Microsoft目前提供的服务和基础设施转移至其他CSP，将会需要大量时间和费用，并可能进一步干扰我们的模型、平台及应用的交付或降低其交付质量。此类转移可能要求我们重新架构部分基础设施、重新训练或迁移模型和大型数据集、承担数据传输和复制成本，并使我们的系统适应新的工具和配置，这可能在过渡期间导致运营延迟和性能下降。如果Amazon、Google或Microsoft提高定价条款、终止或寻求终止与我们的合同关系（无论是出于竞争原因或其他原因）、与我们的竞争对手建立更有利的关系，或以对我们不利的方式更改或解释其服务条款或政策，我们的业务、财务状况及经营业绩可能受到不利影响。"
+   },
+   {
+    "id": 860,
+    "batch": "d012",
+    "src": "We have faced and expect to face insider threat risks and vulnerabilities related to hiring processes, identity verification, remote work environments, and compromised devices that could enable unauthorized access to sensitive systems or information. We have been and expect that we will continue to be targeted by individuals seeking employment under false identities, or with ulterior or malicious motives for seeking employment with us and the third parties on which we rely. We also face the risk that employees, contractors, or other personnel with authorized access to our systems, model weights, or other sensitive information may be compromised after joining us, including due to efforts by state-sponsored actors, competitors, or others to recruit, bribe, coerce, or otherwise induce such personnel, or to compromise their credentials or devices, in order to misappropriate sensitive information, enable unauthorized access, or introduce vulnerabilities into our systems, models, or products. Because personnel with authorized access to our model weights and other core intellectual property are particularly attractive targets, and because our remote and distributed work environment and our reliance on third-party vendors for certain key processes may limit our visibility into such conduct, we may be unable to prevent or timely detect these insider threats. In addition, in certain jurisdictions in which we operate or in which our vendors or the operators of facilities hosting our infrastructure are located, such personnel, vendors, or operators may be legally compelled to cooperate with government authorities, including intelligence and security agencies, in ways contrary to our interests, such as by providing access to our systems, data, or model weights. The laws of those jurisdictions may prohibit the affected parties from notifying us of such demands and may afford us limited or no ability to challenge them, and because such cooperation may be lawful where it occurs and involves personnel acting within their authorized access, our insider-threat and other security controls may not detect it.",
+    "zh": "我们曾经面临且预计将面临与招聘流程、身份验证、远程工作环境及设备遭入侵相关的内部威胁风险和漏洞，这些风险和漏洞可能使他人得以未经授权访问敏感系统或信息。我们曾经且预计将继续成为以下个人的目标：以虚假身份求职的个人，或怀有不可告人或恶意动机而寻求受雇于我们及我们所依赖的第三方的个人。我们还面临以下风险：有权访问我们的系统、模型权重或其他敏感信息的员工、承包商或其他人员在加入我们后可能遭到收买或控制，包括由于国家支持的行为者、竞争对手或其他人试图招募、贿赂、胁迫或以其他方式诱使该等人员，或试图入侵其凭证或设备，以盗用敏感信息、实现未经授权的访问，或在我们的系统、模型或产品中植入漏洞。由于有权访问我们的模型权重及其他核心知识产权的人员是特别具有吸引力的目标，且由于我们的远程和分布式工作环境以及我们在某些关键流程上对第三方供应商的依赖可能限制我们对此类行为的了解，我们可能无法防止或及时发现该等内部威胁。此外，在我们运营所在的、或我们的供应商或托管我们基础设施的设施运营方所在的某些司法管辖区，该等人员、供应商或运营方可能依法被强制以违背我们利益的方式与政府机关（包括情报和安全机构）合作，例如向其提供对我们的系统、数据或模型权重的访问权限。该等司法管辖区的法律可能禁止受影响方将该等要求通知我们，且可能使我们仅有有限的能力或完全没有能力对其提出质疑；并且，由于该等合作在其发生地可能是合法的，且涉及人员在其授权访问范围内行事，我们的内部威胁防范措施及其他安全控制措施可能无法发现此类合作。"
+   }
+  ]
+ },
+ {
+  "en": "unrecognized stock-based compensation expense",
+  "zh": "未确认的股权激励费用",
+  "v1_examples": [],
+  "items": [
+   {
+    "id": 394,
+    "batch": "d003",
+    "src": "As of September 30, 2026, unrecognized stock-based compensation expense not reflected in pro forma net loss per share was $24.1 billion related to RSUs for which the service-based vesting condition was not satisfied, and which is expected to be recognized over a weighted-average period of approximately 2.0 years, and $2.1 billion related to our other outstanding equity awards, which is expected to be recognized over a weighted-average period of approximately 1.4 years.",
+    "zh": "截至2026年9月30日，未反映在备考每股净亏损中的未确认股权激励费用为：与尚未满足基于服务的归属条件的RSU相关的241亿美元，预计将在约2.0年的加权平均期间内确认；以及与我们其他尚未行使/尚未归属的股权奖励相关的21亿美元，预计将在约1.4年的加权平均期间内确认。"
+   },
+   {
+    "id": 679,
+    "batch": "d009",
+    "src": "In addition, before September 30, 2026, we granted RSUs to our employees and other service providers, which vest upon the satisfaction of both a service-based condition and a performance-based condition. The service-based condition for a majority of such RSUs is satisfied over a period of four years. The performance-based condition for such RSUs was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part. We account for award forfeitures as they occur. As of September 30, 2026, no stock-based compensation expense had been recognized for such RSUs because the achievement of the performance-based condition described above was not probable. In the quarter in which this offering is completed, we will begin recording stock-based compensation expense based on the grant-date fair value of the RSUs (or, for RSUs modified as part of the RSU Modification, their modification-date fair value) using the accelerated attribution method. If this offering had been completed on September 30, 2026, we would have recorded <s1>$8.2 billion</s1> of cumulative stock-based compensation expense related to the RSUs on that date, and an additional <s1>$24.1 billion</s1> of unrecognized stock-based compensation expense related to the RSUs, would be recognized over a weighted-average period of approximately <s1>2.0 years</s1>. In addition to stock-based compensation expense associated with the RSUs, as of September 30, 2026, we had unrecognized stock-based compensation expense of approximately <s1>$2.1 billion</s1> related to other outstanding equity awards, which we expect to recognize over a weighted-average period of approximately <s1>1.4 years</s1>. Subsequent to September 30, 2026, our board of directors approved the grant of <s1>47,041,287</s1> RSUs to our employees and other service providers. These RSUs will vest upon the satisfaction of a service-based condition only, generally over four years. Based on <s1>the initial public offering price of $83.00 per share,</s1> we expect to record stock-based compensation expense of approximately <s1>$3.7 billion</s1> related to such RSUs, over a weighted-average period of approximately <s1>3.8</s1> years, commencing in the quarter in which this offering is completed. Following the completion of this offering, the stock-based compensation expense related to RSUs and other outstanding equity awards will result in increases in our expenses in future periods, in particular, in the quarter in which this offering is completed.",
+    "zh": "此外，我们在2026年9月30日之前已向员工及其他服务提供商授予RSU，该等RSU在同时满足基于服务的条件和基于业绩的条件时归属。该等RSU中大多数的基于服务的条件在四年期间内满足。该等RSU的基于业绩的条件已于本招股说明书构成其一部分的注册声明生效时满足。我们于奖励没收发生时进行会计处理。截至2026年9月30日，由于上述基于业绩的条件的达成并非很可能发生，因此并未就该等RSU确认任何股权激励费用。在本次发行完成的季度，我们将开始采用加速归属法，基于RSU的授予日公允价值（或就作为RSU修改的一部分而被修改的RSU而言，基于其修改日公允价值）记录股权激励费用。如果本次发行已于2026年9月30日完成，我们将会于该日记录与RSU相关的累计股权激励费用<s1>82亿美元</s1>，另有与RSU相关的未确认股权激励费用<s1>241亿美元</s1>将在约<s1>2.0年</s1>的加权平均期间内确认。除与RSU相关的股权激励费用外，截至2026年9月30日，我们与其他尚未行使/尚未归属的股权奖励相关的未确认股权激励费用约为<s1>21亿美元</s1>，我们预计将在约<s1>1.4年</s1>的加权平均期间内确认。2026年9月30日之后，我们的董事会批准向员工及其他服务提供商授予<s1>47,041,287</s1>份RSU。该等RSU将仅在满足基于服务的条件时归属，归属期一般为四年。基于<s1>每股83.00美元的首次公开发行价格，</s1>我们预计将自本次发行完成的季度起，在约<s1>3.8</s1>年的加权平均期间内记录与该等RSU相关的股权激励费用约<s1>37亿美元</s1>。本次发行完成后，与RSU及其他尚未行使/尚未归属的股权奖励相关的股权激励费用将导致我们未来期间的费用增加，尤其是在本次发行完成的季度。"
+   },
+   {
+    "id": 3936,
+    "batch": "d036",
+    "src": "In October 2026, the Company entered into amendments to the employment agreements of certain executive officers that provide for cash severance, continued health coverage and accelerated vesting of a number of outstanding equity awards upon certain conditions, modifying the executive officers’ outstanding stock options and RSUs. Because the performance-based vesting condition of the RSUs was not probable of being satisfied as of the modification date, the RSUs outstanding are expected to be remeasured at their modification-date fair value. The incremental unrecognized stock-based compensation expense from this modification is not expected to be material.",
+    "zh": "2026年10月，本公司订立了若干高级管理人员雇佣协议的修订协议，规定在满足若干条件时提供现金离职补偿、持续医疗保险以及若干尚未行使/尚未归属股权奖励的加速归属，从而修改了该等高级管理人员尚未行使的股票期权和RSU。由于截至修改日RSU的基于业绩的归属条件并非很可能得到满足，尚未归属的RSU预计将按其修改日公允价值重新计量。该修改产生的增量未确认股权激励费用预计不重大。"
+   },
+   {
+    "id": 3939,
+    "batch": "d036",
+    "src": "On November 9, 2026, the Company’s board of directors modified the service-based vesting condition applicable to approximately 67 million RSUs that would otherwise have satisfied such condition on November 20, 2026, pursuant to their terms, such that the condition will instead be satisfied as of November 19, 2026. Because the performance-based vesting condition of the affected RSUs that have such a condition was not probable of being satisfied as of the modification date, those RSUs are expected to be remeasured at their modification-date fair value. Based on the initial public offering price of $83.00 per share, the Company expects the incremental unrecognized stock-based compensation expense from this modification to be approximately $3.4 billion. The Company will record the full impact of this modification and the related stock-based compensation expense when the performance condition is probable of occurring, which is expected upon the completion of this offering.",
+    "zh": "2026年11月9日，本公司董事会修改了适用于约6,700万份RSU的基于服务的归属条件；根据其条款，该等RSU原本将于2026年11月20日满足该条件，经修改后，该条件将改为于2026年11月19日满足。由于截至修改日，受影响RSU中设有基于业绩的归属条件的部分，其基于业绩的归属条件并非很可能得到满足，因此该部分RSU预计将按其修改日公允价值重新计量。按每股83.00美元的首次公开发行价格计算，本公司预计该修改产生的增量未确认股权激励费用约为34亿美元。本公司将在业绩条件很可能达成时（预计为本次发行完成时）记录该修改的全部影响及相关股权激励费用。"
+   }
+  ]
+ },
+ {
+  "en": "Equity Compensation",
+  "zh": "股权薪酬",
+  "v1_examples": [
+   {
+    "id": 2230,
+    "src": "Equity Compensation",
+    "zh": "股权薪酬"
+   },
+   {
+    "id": 3722,
+    "src": "Equity Compensation Plan",
+    "zh": "股权激励计划"
+   },
+   {
+    "id": 2215,
+    "src": "Following the effectiveness of our Director Compensation Policy, each non-employee director will receive cash and equity compensation for board services as described below. We also will reimburse our non-employee directors for reasonable, customary, and properly documented expenses for travel to board and committee meetings.",
+    "zh": "董事薪酬政策生效后，每位非雇员董事将因其提供的董事会服务获得下述现金和股权薪酬。我们还将为非雇员董事报销出席董事会和委员会会议所产生的合理、惯常且有适当凭证的差旅费用。"
+   }
+  ],
+  "items": [
+   {
+    "id": 2839,
+    "batch": "d031",
+    "src": "We intend to file one or more registration statements on Form S-8 under the Securities Act promptly after the effectiveness of the registration statement of which this prospectus forms a part to register shares of our Class A common stock subject to RSUs and options outstanding, as well as reserved for future issuance, under our 2021 Plan, 2026 Plan, and ESPP, as well as the resale of certain shares of our Class A common stock previously issued under our 2021 Plan. Such registration statements on Form S-8 are expected to become effective ⟪P⟫ immediately upon filing, and shares of our Class A common stock covered by such registration statements will then become eligible for sale in the public market, subject to applicable limitations under Rule 144, vesting restrictions, and any applicable lock-up and market standoff agreements. See the section titled “Executive Compensation—Equity Plans” for a description of our equity compensation plans.",
+    "zh": "我们拟在本招股说明书构成其一部分的注册声明生效后尽快根据《证券法》提交一份或多份表格S-8注册声明，以注册我们2021年计划、2026年计划及ESPP项下受尚未行使的RSU及期权约束以及预留供未来发行的A类普通股股份，以及先前根据我们2021年计划发行的若干A类普通股股份的转售。该等表格S-8注册声明预计将在提交后立即生效，⟪P⟫届时该等注册声明所涵盖的我们A类普通股股份将可在公开市场出售，但须遵守第144条规则项下的适用限制、归属限制以及任何适用的锁定及市场限售协议。有关我们股权激励计划的说明，参见“高管薪酬—股权计划”一节。"
+   },
+   {
+    "id": 1078,
+    "batch": "d015",
+    "src": "Upon completion of this offering, stockholders owning an aggregate of up to <s1>8,408,618,301</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled, under our IRA, to demand registration rights. In addition, Google will be entitled to demand and Form S-3 registration rights under the registration rights agreement with Google (the “Google RRA”), including with respect to the Class A common stock underlying the shares it purchases in the concurrent private placement. See the section titled “Description of Capital Stock—Registration Rights.” In addition, we intend to file a registration statement to register shares reserved for future issuance under our equity compensation plans. Upon effectiveness of that registration statement, subject to the satisfaction of applicable vesting periods and the expiration or waiver of the lock-up and market standoff agreements referred to above, the shares issued upon exercise of outstanding stock options or settlement of RSUs will be available for immediate resale in the United States in the open market.",
+    "zh": "本次发行完成后，合计持有最多<s1>8,408,618,301</s1>股A类普通股（包括N类普通股转换后可发行的股份）的股东将有权根据IRA享有要求注册权。此外，根据与Google订立的注册权协议（“Google注册权协议”），Google将有权享有要求注册权及表格S-3注册权，包括就其在同步私募配售中认购的股份所对应的A类普通股享有该等权利。参见“股本说明—注册权”一节。此外，我们拟提交一份注册声明，以注册根据我们的股权激励计划预留供未来发行的股份。该注册声明生效后，在满足适用归属期要求以及上述锁定协议及市场限售协议届满或获豁免的前提下，因行使尚未行使的股票期权或结算RSU而发行的股份将可立即在美国公开市场转售。"
+   },
+   {
+    "id": 1192,
+    "batch": "d016",
+    "src": "To the extent that any outstanding options to purchase our Class A common stock are exercised, RSUs are settled, or new awards are granted under our equity compensation plans, there will be further dilution to investors participating in this offering.",
+    "zh": "如果任何尚未行使的A类普通股购买期权获行使、RSU获结算或根据我们的股权激励计划授予新的奖励，参与本次发行的投资者将受到进一步摊薄。"
+   }
+  ]
+ },
+ {
+  "en": "IQVIA Institute for Human Data Science",
+  "zh": "原文照录",
+  "v1_examples": [
+   {
+    "id": 1124,
+    "src": "IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+    "zh": "IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026，2026年2月。"
+   }
+  ],
+  "items": [
+   {
+    "id": 141,
+    "batch": "d001",
+    "src": "<s1>4</s1> IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+    "zh": "<s1>4</s1> IQVIA Institute for Human Data Science，Global Medicine Use Trends 2026，2026年2月。"
+   },
+   {
+    "id": 1646,
+    "batch": "d022",
+    "src": "<s1>14</s1> IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+    "zh": "<s1>14</s1> IQVIA Institute for Human Data Science，《Global Medicine Use Trends 2026》，2026年2月。"
+   },
+   {
+    "id": 1748,
+    "batch": "d023",
+    "src": "<s1>17</s1> IQVIA Institute for Human Data Science, Global Medicine Use Trends 2026, February 2026.",
+    "zh": "<s1>17</s1> IQVIA Institute for Human Data Science，《Global Medicine Use Trends 2026》，2026年2月。"
+   }
+  ]
+ },
+ {
+  "en": "Lock-Up and Market Standoff Agreements",
+  "zh": "锁定及市场限售协议",
+  "v1_examples": [
+   {
+    "id": 2806,
+    "src": "Lock-Up and Market Standoff Agreements",
+    "zh": "锁定及市场限售协议"
+   },
+   {
+    "id": 2953,
+    "src": "See the section titled “Shares Eligible for Future Sale” for additional information regarding when shares of our Class A common stock will be available for sale in the public market as a result of the lock-up and market standoff agreements described above.",
+    "zh": "有关我们的A类普通股股份因上述锁定及市场限售协议而何时可在公开市场上出售的更多信息，参见“未来可供出售的股份”一节。"
+   },
+   {
+    "id": 2631,
+    "src": "<s1>Class A common stock</s1>. Our Class A common stock will not be convertible into any other class or series of capital stock. Subject to compliance with applicable law and the restrictions described in the section titled “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements,” our Class A common stock can be transferred.",
+    "zh": "<s1>A类普通股</s1>。A类普通股将不可转换为任何其他类别或系列的股本。在遵守适用法律以及“未来可供出售的股份—锁定协议及市场限售协议”一节所述限制的前提下，A类普通股可予转让。"
+   }
+  ],
+  "items": [
+   {
+    "id": 2660,
+    "batch": "d029",
+    "src": "After the completion of this offering, certain holders of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled to rights with respect to the registration of their shares under the Securities Act. These registration rights are contained in our IRA. We and certain holders of our stock are parties to our IRA. In addition, we are party to separate registration rights agreements with each of Google and Broadcom (the “Infrastructure Partner RRA”) that we entered into in connection with NPAs with those parties, which provide Google and Broadcom with registration rights separate from the registration rights under our IRA, as described below under “—Registration Rights of Google” and “—Registration Rights of Broadcom.” The registration rights set forth in our IRA will expire upon the earliest to occur of (i) the second anniversary of the date of completion of this offering, (ii) with respect to any particular holder, when such stockholder is able to sell all of its shares pursuant to Rule 144 under the Securities Act or any similar exemption during any three-month period, or (iii) the termination of our IRA. We will pay the registration expenses (other than underwriting discounts and commissions) of the holders of the shares registered pursuant to the registrations described below. In an underwritten offering, the managing underwriter, if any, has the right, subject to specified conditions, to limit the number of shares such holders may include. The registration rights described in this section do not entitle any holder to notice of, or to include shares in, this offering. The exercise of these registration rights is subject to the lock-up agreements described in the section titled “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements,” to the extent applicable to the shares being registered. The shares of Class N common stock to be sold in the concurrent private placement are not subject to those lock-up agreements.",
+    "zh": "本次发行完成后，A类普通股的若干持有人（包括N类普通股转换后可发行的A类普通股的持有人）将有权享有根据《证券法》注册其股份的相关权利。该等注册权载于我们的IRA。我们与我们股票的若干持有人均为IRA的订约方。此外，我们分别与Google及Broadcom订立了单独的注册权协议（“基础设施合作伙伴注册权协议”），该等协议系我们与该等各方订立NPA时一并订立，为Google和Broadcom提供独立于IRA项下注册权的注册权，详见下文“—Google的注册权”及“—Broadcom的注册权”。IRA所载的注册权将于以下最早发生者届满：(i)本次发行完成之日的第二个周年日，(ii)就任何特定持有人而言，该股东能够根据《证券法》第144条规则或任何类似豁免在任何三个月期间内出售其全部股份之时，或(iii) IRA终止之时。我们将支付根据下文所述注册而注册的股份持有人的注册费用（承销折扣及佣金除外）。在包销发行中，主承销商（如有）有权在符合特定条件的前提下，限制该等持有人可纳入的股份数量。本节所述注册权并不赋予任何持有人获得本次发行通知或将股份纳入本次发行的权利。在适用于所注册股份的范围内，该等注册权的行使受“未来可供出售的股份—锁定协议及市场限售协议”一节所述锁定协议的约束。将在同步私募配售中出售的N类普通股股份不受该等锁定协议的约束。"
+   },
+   {
+    "id": 1076,
+    "batch": "d015",
+    "src": "The market price of our Class A common stock may decline due to sales of a large number of shares of our Class A common stock in the market after this offering. The potential for such sales to occur may also depress the market price of our Class A common stock. Following the completion of this offering and the concurrent private placement, based on <s1>6,626,752,642</s1> shares of our Class A common stock outstanding and <s1>5,323,285,271</s1> shares of Class N common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement), we will have a total of <s1>7,583,103,996</s1> shares of Class A common stock outstanding and <s1>5,636,538,278</s1> shares of Class N ⟪P⟫ common stock outstanding. Our directors, executive officers, and the holders of substantially all of our capital stock and securities convertible into or exchangeable for our capital stock have entered into market standoff agreements with us or have entered into lock-up agreements with Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC, on behalf of the underwriters, under which they have agreed, subject to specific exceptions including specified early expiration provisions, to certain restrictions on their ability to transfer any shares of our Class A common stock or Class N common stock or securities directly or indirectly convertible into or exchangeable or exercisable for our Class A common stock or Class N common stock during the period ending (i) in the case of our co-founders and certain of our stockholders holding more than 0.5% of our fully diluted shares prior to this offering, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending September 30, 2027 and (B) immediately after the close of the trading day on the 365th day after the date of this prospectus, and (ii) in the case of all other such holders, on the earlier of (A) 6:00 AM Eastern Time on the second full trading day immediately following the public release of our quarterly financial results for the fiscal quarter ending March 31, 2027 and (B) immediately after the close of the trading day on the 180th day after the date of this prospectus. In addition, up to 315 million shares of our Class A common stock may become eligible for sale beginning on the first trading day following the date of this prospectus, and up to 3.4 billion additional shares may become eligible for sale prior to the expiration of the period described in clause (ii) above. Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC may release stockholders from the lock-up agreements, and we may, generally only with their consent, release stockholders from the market standoff agreements, in each case prior to the end of the applicable period. See the sections titled “Underwriting” and “Shares Eligible for Future Sale—Lock-Up and Market Standoff Agreements” for further information about these agreements, including the specified early expiration provisions. The shares of our Class N common stock to be sold in the concurrent private placement will not be subject to any market standoff agreement or lock-up agreement. These shares will be “restricted securities” under the Securities Act and may be resold only pursuant to an effective registration statement or an available exemption from registration, including Rule 144, and certain of the purchasers may have registration rights as described under “Description of Capital Stock—Registration Rights.” Because shares of our Class N common stock convert into shares of our Class A common stock upon a qualifying transfer, sales of these shares, or the perception that such sales may occur, could cause the market price of our Class A common stock to decline.",
+    "zh": "本次发行后，在市场上大量出售A类普通股股份可能导致A类普通股的市场价格下跌。该等出售发生的可能性亦可能压低A类普通股的市场价格。本次发行及同步私募配售完成后，基于截至2026年9月30日发行在外的<s1>6,626,752,642</s1>股A类普通股及<s1>5,323,285,271</s1>股N类普通股（在实施优先股转换、可转换票据转换、首次公益发行及RSU结算后），我们将共有<s1>7,583,103,996</s1>股A类普通股及<s1>5,636,538,278</s1>股N类普通股发行在外。⟪P⟫我们的董事、高级管理人员以及几乎全部股本及可转换为或可交换为股本的证券的持有人已与我们订立市场限售协议，或已与代表承销商的Goldman Sachs & Co. LLC和Morgan Stanley & Co. LLC订立锁定协议，据此，该等人士同意在以下期间内，就其转让任何A类普通股或N类普通股股份，或可直接或间接转换为、交换为或行权认购A类普通股或N类普通股的证券的能力接受若干限制（受特定例外情况（包括特定提前解除条款）的约束），该期间截至：(i)就我们的联合创始人及本次发行前持有我们完全摊薄股份0.5%以上的若干股东而言，以下两者中较早者：(A)紧随我们公开发布截至2027年9月30日止财政季度的季度财务业绩后第二个完整交易日的美国东部时间上午6:00，及(B)本招股说明书日期后第365日当日交易收盘后即时；及(ii)就所有其他该等持有人而言，以下两者中较早者：(A)紧随我们公开发布截至2027年3月31日止财政季度的季度财务业绩后第二个完整交易日的美国东部时间上午6:00，及(B)本招股说明书日期后第180日当日交易收盘后即时。此外，最多3.15亿股A类普通股可能自本招股说明书日期后的首个交易日起开始可供出售，另有最多34亿股股份可能在上文第(ii)项所述期间届满前可供出售。Goldman Sachs & Co. LLC和Morgan Stanley & Co. LLC可以在适用期间结束前解除股东的锁定协议，而我们一般仅在取得其同意后方可在适用期间结束前解除股东的市场限售协议。有关该等协议的进一步信息（包括特定提前解除条款），参见“承销”及“未来可供出售的股份—锁定协议及市场限售协议”各节。将在同步私募配售中出售的N类普通股股份将不受任何市场限售协议或锁定协议的约束。该等股份将为《证券法》项下的“受限制证券”，仅可根据有效的注册声明或可获得的注册豁免（包括第144条规则）转售，且若干购买方可能享有“股本说明—注册权”一节所述的注册权。由于N类普通股股份在合格转让时将转换为A类普通股股份，出售该等股份或市场认为可能发生该等出售，均可能导致A类普通股的市场价格下跌。"
+   },
+   {
+    "id": 1078,
+    "batch": "d015",
+    "src": "Upon completion of this offering, stockholders owning an aggregate of up to <s1>8,408,618,301</s1> shares of our Class A common stock (including those issuable upon conversion of our Class N common stock) will be entitled, under our IRA, to demand registration rights. In addition, Google will be entitled to demand and Form S-3 registration rights under the registration rights agreement with Google (the “Google RRA”), including with respect to the Class A common stock underlying the shares it purchases in the concurrent private placement. See the section titled “Description of Capital Stock—Registration Rights.” In addition, we intend to file a registration statement to register shares reserved for future issuance under our equity compensation plans. Upon effectiveness of that registration statement, subject to the satisfaction of applicable vesting periods and the expiration or waiver of the lock-up and market standoff agreements referred to above, the shares issued upon exercise of outstanding stock options or settlement of RSUs will be available for immediate resale in the United States in the open market.",
+    "zh": "本次发行完成后，合计持有最多<s1>8,408,618,301</s1>股A类普通股（包括N类普通股转换后可发行的股份）的股东将有权根据IRA享有要求注册权。此外，根据与Google订立的注册权协议（“Google注册权协议”），Google将有权享有要求注册权及表格S-3注册权，包括就其在同步私募配售中认购的股份所对应的A类普通股享有该等权利。参见“股本说明—注册权”一节。此外，我们拟提交一份注册声明，以注册根据我们的股权激励计划预留供未来发行的股份。该注册声明生效后，在满足适用归属期要求以及上述锁定协议及市场限售协议届满或获豁免的前提下，因行使尚未行使的股票期权或结算RSU而发行的股份将可立即在美国公开市场转售。"
+   }
+  ]
+ }
+]

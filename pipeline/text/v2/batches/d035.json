@@ -1,0 +1,728 @@
+[
+ {
+  "id": 3463,
+  "page": 383,
+  "src": "In July 2026 (unaudited), the Company entered into a hardware supply framework agreement (the “Hardware Supply Agreement”) with Advanced Micro Devices, Inc. (“AMD”) to secure AMD-based compute and infrastructure capacity. Pursuant to the terms of the Hardware Supply Agreement, AMD committed to purchase, at the Company’s election, up to <s1>$5.0 billion</s1> of the Company’s Class N common stock, if certain conditions are achieved (the “purchased put option”). The purchased put option is recorded at fair value within other assets, noncurrent. Changes in fair value are recognized in other income (expense), net.",
+  "mode": "update",
+  "old_src": "In July 2026, the Company entered into a hardware supply framework agreement (the “Hardware Supply Agreement”) with Advanced Micro Devices, Inc. (“AMD”) to purchase, lease, or access AMD Helios rack-scale systems featuring AMD Instinct MI450 series GPUs. Pursuant to the terms of the Hardware Supply Agreement, AMD committed to purchase up to $5.0 billion of the Company’s Class N common stock, if certain conditions are achieved.",
+  "old_zh": "2026年7月，本公司与Advanced Micro Devices, Inc.（“AMD”）订立了一份硬件供应框架协议（“硬件供应协议”），以购买、租赁或使用搭载AMD Instinct MI450系列GPU的AMD Helios机架级系统。根据硬件供应协议的条款，如若干条件达成，AMD承诺购买最多50亿美元的本公司N类普通股。",
+  "ratio": 0.681,
+  "diff": [
+   "[2026,] → [2026 (unaudited),]",
+   "[purchase, lease, or access AMD Helios rack-scale systems featuring AMD Instinct MI450 series GPUs.] → [secure AMD-based compute and infrastructure capacity.]",
+   "[purchase] → [purchase, at the Company’s election,]",
+   "[$5.0 billion] → [<s1>$5.0 billion</s1>]",
+   "[achieved.] → [achieved (the “purchased put option”). The purchased put option is recorded at fair value within other assets, noncurrent. Changes in fair value are recognized in other income (expense), net.]"
+  ]
+ },
+ {
+  "id": 3464,
+  "page": 383,
+  "src": "The estimated fair value of the note purchase agreements and the purchased put option (collectively, the “partner financing arrangements”) was determined by using a probability-weighted expected return method. The fair value of the underlying equity securities was determined by using a hybrid approach comprising a contingent claims analysis (“CCA”) and a common stock equivalent (“CSE”) method. Assumptions included assumed future liquidity and financing events, the terms and features of the partner financing arrangements, weights applied to each scenario, discount rates, applicable risk free rates, the fair value of the underlying equity securities, and a discount for lack of marketability.",
+  "mode": "update",
+  "old_src": "The estimated fair value of the note purchase agreements was determined by using a probability-weighted expected return method. The fair value of the <s1>Series G-2 redeemable convertible preferred stock</s1> was determined by using a hybrid approach comprising a contingent claims analysis (“CCA”) and a common stock equivalent (“CSE”) method. Assumptions included assumed future liquidity and financing events, the terms and features of the agreement, weights applied to each scenario, discount rates, applicable risk free rates, the fair value of the Series G-2 redeemable convertible preferred stock, and a discount for lack of marketability.",
+  "old_zh": "票据购买协议的估计公允价值采用概率加权预期回报法确定。<s1>G-2轮可赎回可转换优先股</s1>的公允价值采用由或有权益分析法（“CCA”）和普通股等价物法（“CSE法”）构成的混合法确定。所用假设包括假定的未来流动性及融资事件、协议的条款和特征、各情景的权重、折现率、适用的无风险利率、G-2轮可赎回可转换优先股的公允价值以及缺乏市场流通性折扣。",
+  "ratio": 0.821,
+  "diff": [
+   "[] → [and the purchased put option (collectively, the “partner financing arrangements”)]",
+   "[<s1>Series G-2 redeemable convertible preferred stock</s1>] → [underlying equity securities]",
+   "[agreement,] → [partner financing arrangements,]",
+   "[Series G-2 redeemable convertible preferred stock,] → [underlying equity securities,]"
+  ]
+ },
+ {
+  "id": 3465,
+  "page": 383,
+  "src": "Level 3 Liabilities",
+  "mode": "new"
+ },
+ {
+  "id": 3475,
+  "page": 384,
+  "src": "Partner Financing Arrangements",
+  "mode": "new"
+ },
+ {
+  "id": 3492,
+  "page": 384,
+  "src": "Balance, as of September 30, 2026 (unaudited)",
+  "mode": "update",
+  "old_src": "Balance, as of June 30, 2026 (unaudited)",
+  "old_zh": "截至2026年6月30日的余额（未经审计）",
+  "ratio": 0.871,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3496,
+  "page": 385,
+  "src": "The Company recognized amortization expense related to intangible assets of $0 million, $3 million, and $13 million for the years ended December 31, 2023, 2024, and 2025, respectively, and $8 million and $50 million for the nine months ended September 30, 2025 and 2026 (unaudited), respectively.",
+  "mode": "update",
+  "old_src": "The Company recognized amortization expense related to intangible assets of $0 million, $3 million, and $13 million for the years ended December 31, 2023, 2024, and 2025, and $4 million and $27 million for the six months ended June 30, 2025 and 2026 (unaudited), respectively.",
+  "old_zh": "截至2023年、2024年及2025年12月31日止年度，本公司确认的无形资产相关摊销费用分别为0美元、300万美元及1,300万美元；截至2025年及2026年6月30日止六个月（未经审计）分别为400万美元及2,700万美元。",
+  "ratio": 0.937,
+  "diff": [
+   "[] → [respectively,]",
+   "[$4] → [$8]",
+   "[$27] → [$50]",
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3509,
+  "page": 386,
+  "src": "Depreciation expense was $1 million, $3 million, and $10 million for the years ended December 31, 2023, 2024, and 2025, and $6 million and $121 million for the nine months ended September 30, 2025 and 2026 (unaudited), respectively.",
+  "mode": "update",
+  "old_src": "Depreciation expense was $1 million, $3 million, and $10 million for the years ended December 31, 2023, 2024, and 2025, and $4 million and $35 million for the six months ended June 30, 2025 and 2026 (unaudited), respectively.",
+  "old_zh": "截至2023年、2024年及2025年12月31日止年度，折旧费用分别为100万美元、300万美元及1,000万美元；截至2025年及2026年6月30日止六个月（未经审计）分别为400万美元及3,500万美元。",
+  "ratio": 0.95,
+  "diff": [
+   "[$4] → [$6]",
+   "[$35] → [$121]",
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3511,
+  "page": 386,
+  "src": "The Company has operating and finance leases for corporate offices and infrastructure equipment with various expiration dates. The leases have non-cancelable remaining terms of <s1>less than one year</s1> to <s1>20 years</s1>, some of which include options to extend for up to <s1>14 years</s1>.",
+  "mode": "update",
+  "old_src": "The Company has operating and finance leases for corporate offices and infrastructure equipment with various expiration dates. The leases have <s1>non-cancelable</s1> remaining terms of <s1>less than one year</s1> to <s1>20</s1> years, some of which include options to extend for up to <s1>14 years</s1>.",
+  "old_zh": "本公司就公司办公场所及基础设施设备拥有到期日各异的经营租赁及融资租赁。该等租赁的<s1>不可撤销</s1>剩余期限为<s1>不足一年</s1>至<s1>20</s1>年，其中部分租赁包含最长可续期<s1>14年</s1>的选择权。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>non-cancelable</s1>] → [non-cancelable]",
+   "[<s1>20</s1> years,] → [<s1>20 years</s1>,]"
+  ]
+ },
+ {
+  "id": 3533,
+  "page": 387,
+  "src": "Maturities of lease liabilities were as follows (in millions):",
+  "mode": "update",
+  "old_src": "Maturities of lease liabilities are as follows (in millions):",
+  "old_zh": "租赁负债到期情况如下（单位：百万美元）：",
+  "ratio": 0.976,
+  "diff": [
+   "[are] → [were]"
+  ]
+ },
+ {
+  "id": 3535,
+  "page": 387,
+  "src": "As of <s1>December 31, 2025</s1> and <s1>September 30, 2026</s1> (unaudited), the Company had entered into lease agreements primarily related to compute and infrastructure capacity that had not yet commenced, with total estimated ⟪P⟫ Anthropic, PBC",
+  "mode": "new",
+  "similar_old_src": "As of December 31, 2025 and June 30, 2026 (unaudited), the Company had entered into lease agreements primarily related to compute and infrastructure capacity that had not yet commenced, with total estimated future undiscounted lease obligations of approximately $50.2 billion and $321.4 billion<s1>, respectively,</s1> with some arrangements subject to certain contractual conditions being met. These lease obligations will commence between 2026 and 2028, with lease terms ranging from less than one year to 20 years. The Company may elect to satisfy a portion of its obligations by issuing convertible promissory notes. Refer to Note 9 for further information.",
+  "similar_old_zh": "截至2025年12月31日及2026年6月30日（未经审计），本公司已订立主要与算力及基础设施容量相关但尚未开始的租赁协议，预计未来未折现租赁义务总额<s1>分别</s1>约为502亿美元及3,214亿美元，其中部分安排须以满足若干合同条件为前提。该等租赁义务将于2026年至2028年间开始，租赁期限为不足一年至20年不等。本公司可能选择通过发行可转换本票履行其部分义务。详见附注9。"
+ },
+ {
+  "id": 3539,
+  "page": 387,
+  "src": "10.3 years",
+  "mode": "new"
+ },
+ {
+  "id": 3541,
+  "page": 387,
+  "src": "4.8 years",
+  "mode": "new"
+ },
+ {
+  "id": 3553,
+  "page": 388,
+  "src": "future undiscounted lease obligations of approximately <s1>$50.2 billion</s1> and <s1>$451.2 billion</s1>, respectively, some of which are subject to either exercisable termination rights or contingent conditions prior to commencement, such as the counterparty’s ability to secure financing, facilities, or regulatory approvals, as applicable. If those conditions are not met, the arrangement may be terminated. Generally, these lease obligations will commence between <s1>2026</s1> and <s1>2028</s1>, with lease terms ranging from less than <s1>one year</s1> to <s1>20 years</s1>. The Company may elect to satisfy a portion of its obligations by issuing convertible promissory notes. Refer to Note 9 for further information.",
+  "mode": "new",
+  "similar_old_src": "As of December 31, 2025 and June 30, 2026 (unaudited), the Company had entered into lease agreements primarily related to compute and infrastructure capacity that had not yet commenced, with total estimated future undiscounted lease obligations of approximately $50.2 billion and $321.4 billion<s1>, respectively,</s1> with some arrangements subject to certain contractual conditions being met. These lease obligations will commence between 2026 and 2028, with lease terms ranging from less than one year to 20 years. The Company may elect to satisfy a portion of its obligations by issuing convertible promissory notes. Refer to Note 9 for further information.",
+  "similar_old_zh": "截至2025年12月31日及2026年6月30日（未经审计），本公司已订立主要与算力及基础设施容量相关但尚未开始的租赁协议，预计未来未折现租赁义务总额<s1>分别</s1>约为502亿美元及3,214亿美元，其中部分安排须以满足若干合同条件为前提。该等租赁义务将于2026年至2028年间开始，租赁期限为不足一年至20年不等。本公司可能选择通过发行可转换本票履行其部分义务。详见附注9。"
+ },
+ {
+  "id": 3554,
+  "page": 388,
+  "src": "The Company consolidates certain VIEs formed to finance and deploy compute and infrastructure capacity. As of <s1>September 30, 2026</s1> (unaudited), assets that are not, except as may be expressly provided in any contract or instrument entered into by these VIEs, generally available to satisfy the obligations of any person other than these VIEs were <s1>$2.7 billion</s1>, primarily included in property and equipment, net, and operating lease right-of-use assets.",
+  "mode": "update",
+  "old_src": "The Company consolidates certain VIEs formed to finance and deploy compute and infrastructure capacity. As of <s1>June 30, 2026</s1> (unaudited), assets that are not, except as may be expressly provided in any contract or instrument entered into by these VIEs, generally available to satisfy the obligations of any person other than these VIEs were <s1>$296 million</s1>, primarily included in operating lease right-of-use assets.",
+  "old_zh": "本公司合并若干为融资及部署算力及基础设施容量而设立的可变利益实体（VIE）。截至<s1>2026年6月30日</s1>（未经审计），除该等VIE订立的任何合同或文书中可能明确规定的情况外，一般不可用于清偿该等VIE以外任何人士之义务的资产为<s1>2.96亿美元</s1>，主要计入经营租赁使用权资产。",
+  "ratio": 0.942,
+  "diff": [
+   "[<s1>June] → [<s1>September]",
+   "[<s1>$296 million</s1>,] → [<s1>$2.7 billion</s1>,]",
+   "[] → [property and equipment, net, and]"
+  ]
+ },
+ {
+  "id": 3555,
+  "page": 388,
+  "src": "The Company guarantees certain consolidated VIE obligations; as a result, these VIEs’ creditors have recourse to the general credit of the Company. As of <s1>September 30, 2026</s1> (unaudited), liabilities related to these consolidated VIEs were <s1>$2.8 billion</s1>, which primarily included <s1>$1.3 billion</s1> and <s1>$178 million</s1> of noncurrent and current operating lease liabilities, respectively, and <s1>$989 million</s1> of finance lease liabilities included in other noncurrent liabilities. In certain instances, these consolidated VIEs have variable interests in the non-consolidated lessor VIEs described below. As of <s1>September 30, 2026 (unaudited)</s1>, this includes all of the operating lease liabilities within the consolidated VIEs and the related right-of-use assets, which approximates those liabilities. The Company may satisfy certain VIE rent obligations through the issuance of convertible promissory notes in lieu of cash. These VIEs guarantee the Company’s obligations under the convertible promissory note and grant the lessor a security interest in the leased assets to secure them, up to the amount of notes outstanding to the lessor. As of <s1>September 30, 2026</s1> (unaudited), no convertible promissory notes had been issued. Refer to Note 9 for further information. As of <s1>December 31, 2025</s1>, the assets and liabilities of these consolidated VIEs were not material.",
+  "mode": "new",
+  "similar_old_src": "issuance of convertible promissory notes in lieu of cash. These VIEs guarantee the <s1>Company’s</s1> obligations under the convertible promissory note and grant the lessor a security interest in the leased assets to secure them, up to the amount of notes outstanding to the lessor. As of <s1>June 30, 2026</s1> (unaudited), no convertible promissory notes had been issued. Refer to Note 9 <s1>for further information. As of December 31, 2025, the assets and liabilities of these consolidated VIEs were not material</s1>.",
+  "similar_old_zh": "以发行可转换本票代替现金的方式予以履行。该等VIE为<s1>本公司</s1>在可转换本票项下的义务提供担保，并向出租人授予租赁资产的担保权益以担保该等义务，担保金额以向出租人发行的未偿付票据金额为限。截至<s1>2026年6月30日</s1>（未经审计），尚未发行任何可转换本票。详见附注9<s1>。截至2025年12月31日，该等合并VIE的资产及负债并不重大</s1>。"
+ },
+ {
+  "id": 3556,
+  "page": 388,
+  "src": "Certain data center and power developers with which the Company has leases and cost reimbursement arrangements are VIEs. Judgment is required to identify the activities that most significantly impact the economic performance of these VIEs based on their purpose and design. This judgment includes, but is not limited to, consideration of the expected economic life of the leased assets relative to the term of the Company’s leases, estimated fair value of the facilities, and each entity’s ability to generate cash flows during and after the lease term. Decisions pertaining to the remarketing of the assets, including but not limited to, negotiating with future lessees and sales of the assets, were determined to have the most significant impact on the economic performance of the VIEs. Because the Company has determined that it does not have the power to direct the activities that most significantly impact the economic performance of these entities, it is not the primary beneficiary.",
+  "mode": "new"
+ },
+ {
+  "id": 3557,
+  "page": 388,
+  "src": "As of <s1>September 30, 2026</s1> (unaudited), the Company’s maximum exposure to loss primarily consisted of leases and cost reimbursement arrangements and guarantees described in <s1>Note 13</s1>. Exposure from leases is limited to the net carrying value of commenced operating lease liabilities described above plus the undiscounted future obligations for leases that have not yet commenced of <s1>$156.2 billion</s1>.",
+  "mode": "new",
+  "similar_old_src": "Goodwill represents the excess of the purchase price in a business combination over the fair value of net tangible and intangible assets acquired. Goodwill is not subject to amortization but is tested for impairment on an annual basis, performed in the fourth quarter of each year, or whenever events or changes in circumstances indicate the carrying value of the reporting unit may be in excess of the reporting unit’s fair value.",
+  "similar_old_zh": "商誉是指企业合并中的购买价格超过所收购有形及无形资产净额公允价值的部分。商誉无需摊销，但须每年（于每年第四季度）进行减值测试，或在有事件或情况变化表明报告单元的账面价值可能超过该报告单元的公允价值时进行减值测试。"
+ },
+ {
+  "id": 3562,
+  "page": 389,
+  "src": "The Company may be required to restrict up to an additional $10.0 billion for future amounts due, under certain arrangements. As of September 30, 2026, no such requirements were in effect.",
+  "mode": "update",
+  "old_src": "The Company may be required to restrict up to an additional $10.0 billion for future amounts due, under certain arrangements. As of June 30, 2026, no such requirements were in effect.",
+  "old_zh": "根据若干安排，本公司可能须就未来应付款项额外限制最多100亿美元的现金。截至2026年6月30日，该等要求均未生效。",
+  "ratio": 0.97,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3567,
+  "page": 389,
+  "src": "Restricted cash included in prepaid expenses and other current assets",
+  "mode": "update",
+  "old_src": "Prepaid expenses and other current assets",
+  "old_zh": "预付费用及其他流动资产",
+  "ratio": 0.727,
+  "diff": [
+   "[Prepaid] → [Restricted cash included in prepaid]"
+  ]
+ },
+ {
+  "id": 3573,
+  "page": 390,
+  "src": "Of the total accounts payable, accrued expenses, and other current liabilities presented above, accounts payable consisted of $313 million, $284 million, and $1.5 billion as of December 31, 2024 and 2025 and September 30, 2026 (unaudited), respectively.",
+  "mode": "update",
+  "old_src": "Of the total accounts payable, accrued expenses, and other current liabilities presented above, accounts payable consisted of $313 million, $284 million, and $766 million as of December 31, 2024 and 2025 and June 30, 2026 (unaudited), respectively.",
+  "old_zh": "在上述应付账款、应计费用及其他流动负债总额中，截至2024年及2025年12月31日以及2026年6月30日（未经审计），应付账款分别为3.13亿美元、2.84亿美元及7.66亿美元。",
+  "ratio": 0.962,
+  "diff": [
+   "[$766 million] → [$1.5 billion]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3578,
+  "page": 390,
+  "src": "Accrued taxes",
+  "mode": "new"
+ },
+ {
+  "id": 3579,
+  "page": 390,
+  "src": "Recognition and change in fair value of partner financing arrangements<s1>(1)</s1>",
+  "mode": "update",
+  "old_src": "Recognition and change in fair value of other financial instruments",
+  "old_zh": "其他金融工具的确认及公允价值变动",
+  "ratio": 0.829,
+  "diff": [
+   "[other financial instruments] → [partner financing arrangements<s1>(1)</s1>]"
+  ]
+ },
+ {
+  "id": 3591,
+  "page": 391,
+  "src": "Conversion of partner financing arrangements into Series G-2 redeemable convertible preferred stock",
+  "mode": "update",
+  "old_src": "Conversion of note purchase agreements into Series G-2 redeemable convertible preferred stock",
+  "old_zh": "票据购买协议转换为G-2轮可赎回可转换优先股",
+  "ratio": 0.844,
+  "diff": [
+   "[note purchase agreements] → [partner financing arrangements]"
+  ]
+ },
+ {
+  "id": 3599,
+  "page": 392,
+  "src": "Substantially all of cost of revenue consists of compute and infrastructure costs associated with customer-serving workloads. Additionally, cost of revenue includes certain personnel-related costs, and allocated overhead costs.",
+  "mode": "update",
+  "old_src": "Substantially all of cost of revenue consists of compute and infrastructure costs associated with customer-serving workloads. Additionally, cost of revenue includes certain personnel-related costs and allocated overhead costs.",
+  "old_zh": "收入成本几乎全部由与服务客户的工作负载相关的算力及基础设施成本构成。此外，收入成本还包括若干人员相关成本及分摊的间接费用。",
+  "ratio": 0.998,
+  "diff": [
+   "[costs] → [costs,]"
+  ]
+ },
+ {
+  "id": 3614,
+  "page": 393,
+  "src": "In January 2026, in connection with the initial closing of the Series G-1 financing, the third tranche of notes issued under Google 2023 NPA converted in full into 3.3 million shares of Series G-4 non-voting redeemable convertible preferred stock at a conversion price of $233.2228 per share. The conversion price reflects the contractual discounts to the Series G-1 price of $259.1364 per share. <s1>As of</s1> September 30, 2026 <s1>(unaudited), no amounts remain outstanding under Google 2023 NPA.</s1>",
+  "mode": "update",
+  "old_src": "In January 2026, in connection with the initial closing of the Series G-1 financing, the third tranche of notes issued under Google 2023 NPA converted in full into 3.3 million shares of Series G-4 non-voting redeemable convertible preferred stock at a conversion price of $233.2228 per share. The conversion price reflects the contractual discounts to the Series G-1 price of $259.1364 per share. <s1>As of June 30, 2026 (unaudited), no amounts remain outstanding under Google 2023 NPA.</s1>",
+  "old_zh": "2026年1月，在G-1轮融资首次交割时，根据Google 2023 NPA发行的第三批票据已按每股233.2228美元的转换价格全部转换为330万股G-4轮无表决权可赎回可转换优先股。该转换价格反映了相对于G-1轮价格每股259.1364美元的合同约定折扣。<s1>截至2026年6月30日（未经审计），Google 2023 NPA项下已无任何未偿付金额。</s1>",
+  "ratio": 0.989,
+  "diff": [
+   "[of June] → [of</s1> September]",
+   "[(unaudited),] → [<s1>(unaudited),]"
+  ]
+ },
+ {
+  "id": 3617,
+  "page": 393,
+  "src": "In connection with the Series E-1 redeemable convertible preferred stock financing in 2025, the note issued under Google 2024 NPA was converted in full into an aggregate of 24.2 million shares of Series E-5 non-voting redeemable convertible preferred stock at a conversion price of $53.2822 per share, reflecting a contractual discount to the Series E-1 original issuance price of $56.0865 per share. As of December 31, 2025 <s1>and</s1> September 30, 2026 <s1>(unaudited)</s1>, no amounts remain outstanding under Google 2024 NPA.",
+  "mode": "update",
+  "old_src": "In connection with the Series E-1 redeemable convertible preferred stock financing in 2025, the note issued under Google 2024 NPA was converted in full into an aggregate of 24.2 million shares of Series E-5 non-voting redeemable convertible preferred stock at a conversion price of $53.2822 per share, reflecting a contractual discount to the Series E-1 original issuance price of $56.0865 per share. As of December 31, 2025 <s1>and June 30, 2026 (unaudited)</s1>, no amounts remain outstanding under Google 2024 NPA.",
+  "old_zh": "在2025年E-1轮可赎回可转换优先股融资中，根据Google 2024 NPA发行的票据已按每股53.2822美元的转换价格全部转换为合计2,420万股E-5轮无表决权可赎回可转换优先股，该转换价格反映了相对于E-1轮原始发行价格每股56.0865美元的合同约定折扣。截至2025年12月31日<s1>及2026年6月30日（未经审计）</s1>，Google 2024 NPA项下已无任何未偿付金额。",
+  "ratio": 0.989,
+  "diff": [
+   "[<s1>and June] → [<s1>and</s1> September]",
+   "[(unaudited)</s1>,] → [<s1>(unaudited)</s1>,]"
+  ]
+ },
+ {
+  "id": 3620,
+  "page": 393,
+  "src": "In May 2026 (unaudited), Google invested $10.0 billion in the Company’s Series H redeemable convertible preferred stock financing, which reduced the amount available for issuance under the Google 2026 NPA to $20.0 billion. As of September 30, 2026, no non-voting common stock or notes had been issued under the Google 2026 NPA.",
+  "mode": "update",
+  "old_src": "In May 2026 (unaudited), Google invested $10.0 billion in the Company’s Series H redeemable convertible preferred stock financing, which reduced the amount available for issuance under the Google 2026 NPA to $20.0 billion. As of June 30, 2026, no non-voting common stock or notes had been issued under the Google 2026 NPA.",
+  "old_zh": "2026年5月（未经审计），Google在本公司H轮可赎回可转换优先股融资中投资100亿美元，使Google 2026 NPA项下可发行金额减少至200亿美元。截至2026年6月30日，尚未根据Google 2026 NPA发行任何无表决权普通股或票据。",
+  "ratio": 0.983,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3635,
+  "page": 395,
+  "src": "As of <s1>September 30, 2026</s1> (unaudited), the amended and restated rollover note issued under Amazon 2023 NPA remained outstanding with an aggregate principal amount of approximately <s1>$2.2 billion</s1>, and all notes issued under Amazon 2024 NPA remained outstanding with an aggregate principal balance of <s1>$4.0 billion</s1>.",
+  "mode": "update",
+  "old_src": "As of June 30, 2026 (unaudited), the amended and restated rollover note issued under Amazon 2023 NPA remained outstanding with an aggregate principal amount of approximately <s1>$2.2 billion</s1>, and all notes issued under Amazon 2024 NPA remained outstanding with an aggregate principal balance of <s1>$4.0 billion</s1>.",
+  "old_zh": "截至2026年6月30日（未经审计），根据Amazon 2023 NPA发行的经修订及重述的展期票据仍未偿还，本金总额约为<s1>22亿美元</s1>；根据Amazon 2024 NPA发行的全部票据均仍未偿还，本金余额合计为<s1>40亿美元</s1>。",
+  "ratio": 0.982,
+  "diff": [
+   "[June] → [<s1>September]",
+   "[2026] → [2026</s1>]"
+  ]
+ },
+ {
+  "id": 3638,
+  "page": 395,
+  "src": "In May 2026 (unaudited), Amazon invested $5.0 billion in the Company’s Series H redeemable convertible preferred stock financing, which reduced the amount available for issuance under the Amazon 2026 NPA to $15.0 billion. As of September 30, 2026, no non-voting common stock or notes had been issued under the Amazon 2026 NPA.",
+  "mode": "update",
+  "old_src": "In May 2026 (unaudited), Amazon invested $5.0 billion in the Company’s Series H redeemable convertible preferred stock financing, which reduced the amount available for issuance under the Amazon 2026 NPA to $15.0 billion. As of June 30, 2026, no non-voting common stock or notes had been issued under the Amazon 2026 NPA.",
+  "old_zh": "2026年5月（未经审计），Amazon在本公司的H轮可赎回可转换优先股融资中投资了50亿美元，这使Amazon 2026 NPA项下的可发行金额减少至150亿美元。截至2026年6月30日，Amazon 2026 NPA项下尚未发行任何无表决权普通股或票据。",
+  "ratio": 0.983,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3640,
+  "page": 395,
+  "src": "In August 2025, the Company entered into a note purchase agreement under which the Company may issue, subject to certain conditions, up to $10.0 billion of convertible promissory notes solely to finance rent obligations under a compute and infrastructure equipment lease agreement. Refer to Note 7 for further information. The Company’s ability to issue notes will end upon an initial public offering of its common stock. As of December 31, 2025 <s1>and</s1> September 30, 2026 <s1>(unaudited)</s1>, no amounts were outstanding under the note purchase agreement.",
+  "mode": "update",
+  "old_src": "In August 2025, the Company entered into a note purchase agreement under which the Company may issue, subject to certain conditions, up to $10.0 billion of convertible promissory notes solely to finance rent obligations under a compute and infrastructure equipment lease agreement. Refer to Note 7 for further information. The Company’s ability to issue notes will end upon an initial public offering of its common stock. As of December 31, 2025 <s1>and June 30, 2026 (unaudited)</s1>, no amounts were outstanding under the note purchase agreement.",
+  "old_zh": "2025年8月，本公司订立了一份票据购买协议，据此，本公司可在满足若干条件的前提下，发行最多100亿美元的可转换本票，所得款项仅用于支付一份算力及基础设施设备租赁协议项下的租金义务。更多信息请参阅附注7。本公司的票据发行权将于其普通股首次公开发行时终止。截至2025年12月31日<s1>及2026年6月30日（未经审计）</s1>，该票据购买协议项下并无未偿还金额。",
+  "ratio": 0.99,
+  "diff": [
+   "[<s1>and June] → [<s1>and</s1> September]",
+   "[(unaudited)</s1>,] → [<s1>(unaudited)</s1>,]"
+  ]
+ },
+ {
+  "id": 3642,
+  "page": 395,
+  "src": "In March 2026, the Company entered into a second note purchase agreement under which the Company may issue, subject to certain conditions, up to $42.0 billion of convertible promissory notes solely to finance rent obligations under a compute and infrastructure agreement. Refer to Note 7 for further information. The notes will bear interest at 9.0% per annum, payable in kind. The Company<s1>’</s1>s ability to issue notes will end upon the fifth anniversary of the commencement of the draw period (which has not yet commenced and which begins once the first infrastructure equipment is ready for service pursuant to the compute and infrastructure agreement), subject to earlier termination. As of September 30, 2026, no amounts were outstanding under the note purchase agreement.",
+  "mode": "update",
+  "old_src": "In March 2026, the Company entered into a second note purchase agreement under which the Company may issue, subject to certain conditions, up to $42.0 billion of convertible promissory notes solely to finance rent obligations under a compute and infrastructure agreement. Refer to Note 7 for further information. The notes will bear interest at 9.0% per annum, payable in kind. The Company<s1>’</s1>s ability to issue notes will end upon the fifth anniversary of the commencement of the draw period (which has not yet commenced and which begins once the first infrastructure equipment is ready for service pursuant to the compute and infrastructure agreement), subject to earlier termination. As of June 30, 2026, no amounts were outstanding under the note purchase agreement.",
+  "old_zh": "2026年3月，本公司订立了第二份票据购买协议，据此，本公司可在满足若干条件的前提下，发行最多420亿美元的可转换本票，所得款项仅用于支付一份算力及基础设施协议项下的租金义务。更多信息请参阅附注7。该等票据将按年利率9.0%计息，以实物支付（PIK）。本公司<s1>的</s1>票据发行权将于提款期开始之日（提款期尚未开始，将于首批基础设施设备根据该算力及基础设施协议可投入使用时开始）起满五周年时终止，但可能提前终止。截至2026年6月30日，该票据购买协议项下并无未偿还金额。",
+  "ratio": 0.993,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3648,
+  "page": 396,
+  "src": "As of December 31, 2024 and 2025, as well as September 30, 2026 (unaudited), the Company had no outstanding SAFEs.",
+  "mode": "update",
+  "old_src": "As of December 31, 2024 and 2025, as well as June 30, 2026 (unaudited), the Company had no outstanding SAFEs.",
+  "old_zh": "截至2024年及2025年12月31日以及2026年6月30日（未经审计），本公司并无未偿还的SAFE。",
+  "ratio": 0.951,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3652,
+  "page": 396,
+  "src": "There were no changes in fair value attributable to credit risk recognized as of December 31, 2023, 2024, and 2025, as well as September 30, 2026 <s1>(unaudited).</s1>",
+  "mode": "update",
+  "old_src": "There were no changes in fair value attributable to credit risk recognized as of December 31, 2023, 2024, and 2025, as well as <s1>June 30, 2026 (unaudited).</s1>",
+  "old_zh": "截至2023年、2024年及2025年12月31日以及<s1>2026年6月30日（未经审计），</s1>并无确认可归因于信用风险的公允价值变动。",
+  "ratio": 0.965,
+  "diff": [
+   "[<s1>June] → [September]",
+   "[(unaudited).</s1>] → [<s1>(unaudited).</s1>]"
+  ]
+ },
+ {
+  "id": 3661,
+  "page": 397,
+  "src": "In <s1>September 2026 (unaudited)</s1>, the Company amended and restated the Credit Agreement, increasing the letter of credit sublimit to <s1>$15.0 billion</s1>, and providing incremental revolving commitments of <s1>$11.7 billion (as amended and restated, the “A&R Credit Agreement”)</s1>. Following the amendment and restatement, the aggregate principal amount of revolving commitments totals <s1>$15.0 billion</s1>. The <s1>A&R Credit Agreement</s1> also extended the maturity to <s1>September 2031</s1>, subject to an earlier springing maturity date under certain conditions, and increased the minimum liquidity required under the financial covenant to <s1>$5.0 billion</s1>, beginning with the fiscal quarter ending December 31, 2026.",
+  "mode": "new",
+  "similar_old_src": "In September 2026, the Company amended and restated the Credit Agreement, increasing the revolving commitments from $3.3 billion to $15.0 billion and extending the maturity to September 2031. The amendment also increases the minimum liquidity covenant from $500 million to $5.0 billion.",
+  "similar_old_zh": "2026年9月，本公司对信贷协议进行了修订及重述，将循环承诺额从33亿美元增加至150亿美元，并将到期日延长至2031年9月。该修订还将最低流动性契诺从5亿美元提高至50亿美元。"
+ },
+ {
+  "id": 3662,
+  "page": 397,
+  "src": "As of December 31, 2025, the Company had no borrowings drawn under the revolving credit facility, and $4 million of standby letters of credit outstanding under the credit facility. The Company was in compliance with all covenants under the Credit Agreement as of December 31, 2025. The Company recognized $5 million in access fees during the year ended December 31, 2025, which are amortized as interest expense over the term of the credit facility. <s1>As of</s1> September 30, 2026 <s1>(unaudited), the Company had</s1> no <s1>borrowings drawn under the revolving credit facility and</s1> $205 million <s1>of standby letters of credit were outstanding under the credit facility. The Company</s1> was in compliance <s1>with all covenants under the</s1> A&R Credit Agreement <s1>as of</s1> September 30, 2026 <s1>(unaudited).</s1>",
+  "mode": "update",
+  "old_src": "As of December 31, 2025, the Company had no borrowings drawn under the revolving credit facility, and $4 million of standby letters of credit outstanding under the credit facility. The Company was in compliance with all covenants under the Credit Agreement as of December 31, 2025. The Company recognized $5 million in access fees during the year ended December 31, 2025, which are amortized as interest expense over the term of the credit facility. <s1>As of</s1> June 30, 2026 (unaudited)<s1>, the Company had</s1> no <s1>borrowings drawn under the revolving credit facility and</s1> $78 million <s1>of standby letters of credit were outstanding under the credit facility. The Company was in compliance with all covenants under the Credit Agreement as of June 30, 2026 (unaudited).</s1>",
+  "old_zh": "截至2025年12月31日，本公司在循环信贷融资项下并无已提取借款，信贷融资项下有400万美元的备用信用证未结清。截至2025年12月31日，本公司遵守了信贷协议项下的所有契诺。截至2025年12月31日止年度，本公司确认了500万美元的准入费，该等费用在信贷融资期限内作为利息费用摊销。<s1>截至</s1>2026年6月30日（未经审计）<s1>，本公司在循环信贷融资项下</s1>无<s1>已提取借款，且信贷融资项下有</s1>7,800万美元<s1>的备用信用证未结清。截至2026年6月30日（未经审计），本公司遵守了信贷协议项下的所有契诺。</s1>",
+  "ratio": 0.98,
+  "diff": [
+   "[June] → [September]",
+   "[(unaudited)<s1>,] → [<s1>(unaudited),]",
+   "[$78] → [$205]",
+   "[Company] → [Company</s1>]",
+   "[with] → [<s1>with]",
+   "[the] → [the</s1> A&R]",
+   "[as of June] → [<s1>as of</s1> September]",
+   "[(unaudited).</s1>] → [<s1>(unaudited).</s1>]"
+  ]
+ },
+ {
+  "id": 3691,
+  "page": 399,
+  "src": "As of September 30, 2026 (unaudited), the Company’s <s1>redeemable convertible preferred stock</s1> consisted of the following (in millions, except share amounts which are reflected in thousands, and per share data):",
+  "mode": "update",
+  "old_src": "As of June 30, 2026 (unaudited), the Company’s <s1>redeemable convertible preferred stock</s1> consisted of the following (in millions, except share amounts which are reflected in thousands, and per share data):",
+  "old_zh": "截至2026年6月30日（未经审计），本公司的<s1>可赎回可转换优先股</s1>构成如下（单位：百万美元，股份数量以千股列示，每股数据除外）：",
+  "ratio": 0.973,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3706,
+  "page": 400,
+  "src": "shall not be cumulative. After payment of such dividends, any additional dividends shall be distributed among the holders of common stock and redeemable convertible preferred stock in proportion to the number of shares of common stock that would be held by each such holder if all shares of redeemable convertible preferred stock were converted to common stock calculated on the record date for determination of holders entitled to such dividends. No dividends have been declared or paid through December 31, 2025 and September 30, 2026 (unaudited).",
+  "mode": "update",
+  "old_src": "shall not be cumulative. After payment of such dividends, any additional dividends shall be distributed among the holders of common stock and redeemable convertible preferred stock in proportion to the number of shares of common stock that would be held by each such holder if all shares of redeemable convertible preferred stock were converted to common stock calculated on the record date for determination of holders entitled to such dividends. No dividends have been declared or paid through December 31, 2025 and June 30, 2026 (unaudited).",
+  "old_zh": "不可累积。在支付该等股息后，任何额外股息应在普通股及可赎回可转换优先股持有人之间分配，分配比例为假设全部可赎回可转换优先股股份均已转换为普通股时各该持有人将会持有的普通股股数，该股数按确定有权获得该等股息的持有人的股权登记日计算。截至2025年12月31日及2026年6月30日（未经审计），本公司未宣派或支付任何股息。",
+  "ratio": 0.99,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3709,
+  "page": 400,
+  "src": "<s1>Optional conversion</s1> – Each share of redeemable convertible preferred stock is convertible into Class A common stock or Class N common stock, as applicable, at any time after the issuance of shares at the option of the holder. The conversion rate is determined by dividing the applicable original issue price by the conversion price. As of December 31, 2024, the conversion ratio for all series of redeemable convertible preferred stock was 10:1. In connection with the Series E redeemable convertible preferred stock financing during the year ended December 31, 2025, the issuance of Series E-2 non-voting redeemable convertible preferred stock at $20.9280 per share triggered weighted-average antidilution adjustments to the conversion prices of the Series D-1, D-2, and D-3 redeemable convertible preferred stock. As of December 31, 2025, the conversion ratio for all series of redeemable convertible preferred stock was 10:1, except for the Series D-1, Series D-2, and Series D-3 redeemable convertible preferred stock, which were approximately 10.5, 10.4, and 10.5, respectively. As of September 30, 2026 (unaudited), the conversion ratio for all series of redeemable convertible preferred stock was 10:1, except for the Series D-1, Series D-2, and Series D-3, which were approximately 10.6:1, 10.4:1, and 10.6:1, respectively. Upon conversion, no adjustments to the conversion price shall be made for any declared but unpaid dividends on the redeemable convertible preferred stock surrendered for conversion or on the common stock delivered upon conversion.",
+  "mode": "update",
+  "old_src": "<s1>Optional conversion</s1> – Each share of redeemable convertible preferred stock is convertible into Class A common stock or Class N common stock, as applicable, at any time after the issuance of shares at the option of the holder. The conversion rate is determined by dividing the applicable original issue price by the conversion price. As of December 31, 2024, the conversion ratio for all series of redeemable convertible preferred stock was 10:1. In connection with the Series E redeemable convertible preferred stock financing during the year ended December 31, 2025, the issuance of Series E-2 non-voting redeemable convertible preferred stock at $20.9280 per share triggered weighted-average antidilution adjustments to the conversion prices of the Series D-1, D-2, and D-3 redeemable convertible preferred stock. As of December 31, 2025, the conversion ratio for all series of redeemable convertible preferred stock was 10:1, except for the Series D-1, Series D-2, and Series D-3 redeemable convertible preferred stock, which were approximately 10.5, 10.4, and 10.5, respectively. As of June 30, 2026 (unaudited), the conversion ratio for all series of redeemable convertible preferred stock was 10:1, except for the Series D-1, Series D-2, and Series D-3, which were approximately 10.6:1, 10.4:1, and 10.6:1, respectively. Upon conversion, no adjustments to the conversion price shall be made for any declared but unpaid dividends on the redeemable convertible preferred stock surrendered for conversion or on the common stock delivered upon conversion.",
+  "old_zh": "<s1>自愿转换</s1>——每股可赎回可转换优先股可在股份发行后的任何时间，由持有人选择转换为A类普通股或N类普通股（如适用）。转换率以适用的原始发行价除以转换价格确定。截至2024年12月31日，所有系列可赎回可转换优先股的转换比率均为10:1。在截至2025年12月31日止年度的E轮可赎回可转换优先股融资中，以每股20.9280美元发行E-2轮无表决权可赎回可转换优先股触发了对D-1轮、D-2轮及D-3轮可赎回可转换优先股转换价格的加权平均反稀释调整。截至2025年12月31日，所有系列可赎回可转换优先股的转换比率均为10:1，但D-1轮、D-2轮及D-3轮可赎回可转换优先股除外，其转换比率分别约为10.5、10.4及10.5。截至2026年6月30日（未经审计），所有系列可赎回可转换优先股的转换比率均为10:1，但D-1轮、D-2轮及D-3轮除外，其转换比率分别约为10.6:1、10.4:1及10.6:1。转换时，不得就为转换而交回的可赎回可转换优先股或转换时交付的普通股上任何已宣派但未支付的股息对转换价格作出调整。",
+  "ratio": 0.996,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3719,
+  "page": 402,
+  "src": "The Company has one class of capital stock designated “participating common stock” and another class of capital stock designated “Class T common stock.” The class of capital stock designated “participating common stock” is divided into two series, designated “Class A common stock” and “Class N common stock.” The certificate of incorporation, as amended and restated August 27, 2025, authorized the Company to issue up to 8,162.8 million shares of Class A common stock, 5,547.2 million shares of Class N common stock, and 1 share of Class T common stock. <s1>The certificate of incorporation, as amended</s1> September 17, 2026 <s1>(unaudited), authorized the Company to issue up to</s1> 10,906.1 million <s1>shares of Class A common stock,</s1> 7,128.9 million <s1>shares of Class N common stock, and</s1> one <s1>share of Class T common stock.</s1> Holders of Class A common stock are entitled to one vote per share. The holders of Class N common stock shall have no right to vote, generally, except as required by law, including no right to vote in any election of the Board, except as required by law. The holders of Class T common stock have no right to vote generally, except as required by law or specifically set forth in the certificate of incorporation. The participating common stock is subordinate to the redeemable convertible preferred stock with respect to dividend rights and rights upon liquidation, winding up, and dissolution of the Company. The Class T common stock is not mandatorily redeemable and does not entitle the holder thereof to receive dividends or any distribution of assets upon the liquidation, winding up, or dissolution of the Company or the occurrence of a Liquidation Transaction (defined, generally, as any voluntary or involuntary liquidation, dissolution or winding up of the Company or deemed liquidation event).",
+  "mode": "update",
+  "old_src": "The Company has one class of capital stock designated “participating common stock” and another class of capital stock designated “Class T common stock.” The class of capital stock designated “participating common stock” is divided into two series, designated “Class A common stock” and “Class N common stock.” The certificate of incorporation, as amended and restated August 27, 2025, authorized the Company to issue up to 8,162.8 million shares of Class A common stock, 5,547.2 million shares of Class N common stock, and 1 share of Class T common stock. <s1>The certificate of incorporation, as amended and restated</s1> May 27, 2026 <s1>(unaudited), authorized the Company to issue up to</s1> 10,991.0 million <s1>shares of Class A common stock,</s1> 7,044.0 million <s1>shares of Class N common stock, and</s1> 1 <s1>share of Class T common stock.</s1> Holders of Class A common stock are entitled to one vote per share. The holders of Class N common stock shall have no right to vote, generally, except as required by law, including no right to vote in any election of the Board, except as required by law. The holders of Class T common stock have no right to vote generally, except as required by law or specifically set forth in the certificate of incorporation. The participating common stock is subordinate to the redeemable convertible preferred stock with respect to dividend rights and rights upon liquidation, winding up, and dissolution of the Company. The Class T common stock is not mandatorily redeemable and does not entitle the holder thereof to receive dividends or any distribution of assets upon the liquidation, winding up, or dissolution of the Company or the occurrence of a Liquidation Transaction (defined, generally, as any voluntary or involuntary liquidation, dissolution or winding up of the Company or deemed liquidation event).",
+  "old_zh": "本公司拥有一类指定为“参与型普通股”的股本以及另一类指定为“T类普通股”的股本。指定为“参与型普通股”的股本类别分为两个系列，分别指定为“A类普通股”和“N类普通股”。经于2025年8月27日修订及重述的公司注册证书授权本公司发行最多81.628亿股A类普通股、55.472亿股N类普通股及1股T类普通股。<s1>经于</s1>2026年5月27日<s1>修订及重述的公司注册证书（未经审计）授权本公司发行最多</s1>109.91亿<s1>股A类普通股、</s1>70.44亿<s1>股N类普通股及</s1>1<s1>股T类普通股。</s1>A类普通股持有人享有每股一票的投票权。除法律要求外，N类普通股持有人一般无权投票，包括除法律要求外无权在董事会的任何选举中投票。除法律要求或公司注册证书明确规定外，T类普通股持有人一般无权投票。在股息权以及本公司清算、清盘和解散时的权利方面，参与型普通股劣后于可赎回可转换优先股。T类普通股并非强制赎回，其持有人无权收取股息，亦无权在本公司清算、清盘或解散时或发生清算交易（一般定义为本公司的任何自愿或非自愿清算、解散或清盘，或视同清算事件）时获得任何资产分配。",
+  "ratio": 0.989,
+  "diff": [
+   "[amended and restated</s1> May 27,] → [amended</s1> September 17,]",
+   "[10,991.0] → [10,906.1]",
+   "[7,044.0] → [7,128.9]",
+   "[1] → [one]"
+  ]
+ },
+ {
+  "id": 3723,
+  "page": 403,
+  "src": "In January 2021, the Board approved the 2021 Stock Plan (the “Plan”). The Plan allows for the award of incentive stock options, non-statutory stock options, restricted stock awards, and RSUs to employees, non-employee directors, and consultants of the Company. As of <s1>December 31, 2025</s1> and September 30, 2026 (unaudited), there were <s1>3,112.4 million</s1> shares and <s1>3,864.8 million</s1> shares, respectively, of common stock reserved for issuance under the Plan, with <s1>287.6 million</s1> shares and <s1>502.4 million</s1> shares, respectively, available to be issued. Options issued under the Plan generally are exercisable for periods not to exceed <s1>10 years</s1> and generally vest over either <s1>four years</s1> with <s1>25%</s1> vesting after <s1>one year</s1> and with the remainder vesting monthly thereafter in equal installments, or over one year with 100% vesting after one year. Effective January 2026 <s1>(unaudited)</s1>, options issued under the Plan generally are exercisable for periods not to exceed <s1>10 years</s1> and generally vest over either <s1>four years</s1> with <s1>12.5%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments, or over <s1>one year</s1> with <s1>50%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments.",
+  "mode": "update",
+  "old_src": "In January 2021, the Board approved the 2021 Stock Plan (the “Plan”). The Plan allows for the award of incentive stock options, non-statutory stock options, restricted stock awards, and RSUs to employees, non-employee directors, and consultants of the Company. As of <s1>December 31, 2025</s1> and June 30, 2026 (unaudited), there were <s1>3,112.4 million</s1> shares and <s1>3,864.8 million</s1> shares, respectively, of common stock reserved for issuance under the Plan, with <s1>287.6 million</s1> shares and <s1>569.1 million</s1> shares, respectively, available to be issued. Options issued under the Plan generally are exercisable for periods not to exceed <s1>ten years</s1> and generally vest over either <s1>four years</s1> with <s1>25%</s1> vesting after <s1>one year</s1> and with the remainder vesting monthly thereafter in equal installments, or over one year with 100% vesting after one year. Effective January 2026 <s1>(unaudited)</s1>, options issued under the Plan generally are exercisable for periods not to exceed <s1>10 years</s1> and generally vest over either <s1>four years</s1> with <s1>12.5%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments, or over <s1>one year</s1> with <s1>50%</s1> vesting after <s1>six months</s1> and with the remainder vesting monthly thereafter in equal installments.",
+  "old_zh": "2021年1月，董事会批准了2021年股票计划（“该计划”）。该计划允许向本公司的员工、非雇员董事及顾问授予激励性股票期权、非法定股票期权、限制性股票奖励及RSU。截至<s1>2025年12月31日</s1>及2026年6月30日（未经审计），该计划项下预留发行的普通股分别为<s1>31.124亿</s1>股和<s1>38.648亿</s1>股，其中可供发行的股份分别为<s1>2.876亿</s1>股和<s1>5.691亿</s1>股。根据该计划发行的期权的可行权期限一般不超过<s1>十年</s1>，且一般在以下期间内归属：在<s1>四年</s1>内归属，其中<s1>25%</s1>于<s1>一年</s1>后归属，其余部分此后按月等额归属；或在一年内归属，其中100%于一年后归属。自2026年1月<s1>（未经审计）</s1>起，根据该计划发行的期权的可行权期限一般不超过<s1>10年</s1>，且一般在以下期间内归属：在<s1>四年</s1>内归属，其中<s1>12.5%</s1>于<s1>六个月</s1>后归属，其余部分此后按月等额归属；或在<s1>一年</s1>内归属，其中<s1>50%</s1>于<s1>六个月</s1>后归属，其余部分此后按月等额归属。",
+  "ratio": 0.991,
+  "diff": [
+   "[June] → [September]",
+   "[<s1>569.1] → [<s1>502.4]",
+   "[<s1>ten] → [<s1>10]"
+  ]
+ },
+ {
+  "id": 3730,
+  "page": 404,
+  "src": "The intrinsic value of a stock option is calculated as the difference between the per-share exercise price of the stock option and the estimated per-share fair value of the Company’s common stock at the measurement date. The total intrinsic value of stock options exercised during the years ended December 31, 2023, 2024, and 2025 and during the nine months ended September 30, 2026 (unaudited) was $7 million, $31 million, $1.1 billion, and $7.5 billion<s1>,</s1> respectively.",
+  "mode": "update",
+  "old_src": "The intrinsic value of a stock option is calculated as the difference between the per-share exercise price of the stock option and the estimated per-share fair value of the Company’s common stock at the measurement date. The total intrinsic value of stock options exercised during the years ended December 31, 2023, 2024, and 2025 and during the six months ended June 30, 2026 (unaudited) was $7 million, $31 million, $1.1 billion, and $6.8 billion<s1>,</s1> respectively.",
+  "old_zh": "股票期权的内在价值按股票期权的每股行权价格与本公司普通股于计量日的估计每股公允价值之间的差额计算。截至2023年、2024年及2025年12月31日止年度以及截至2026年6月30日止六个月（未经审计），已行使股票期权的内在价值总额分别为700万美元、3,100万美元、11亿美元及68亿美元<s1>。</s1>",
+  "ratio": 0.979,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[$6.8] → [$7.5]"
+  ]
+ },
+ {
+  "id": 3731,
+  "page": 404,
+  "src": "The weighted-average grant-date fair value of stock options granted during the years ended December 31, 2023, 2024, and 2025 and during the nine months ended September 30, 2026 (unaudited) was $0.51 per share, $1.07 per share, $5.76 per share, and $20.11 <s1>per share,</s1> respectively. The total grant-date fair value of options vested during the years ended December 31, 2023, 2024, and 2025 and during the nine months ended September 30, 2026 (unaudited) was $12 million, $83 million, $733 million, and $3.5 billion, respectively.",
+  "mode": "update",
+  "old_src": "The weighted-average grant-date fair value of stock options granted during the years ended December 31, 2023, 2024, and 2025 and during the six months ended June 30, 2026 (unaudited) was $0.51 per share, $1.07 per share, $5.76 per share, and $19.90 <s1>per share,</s1> respectively. The total grant-date fair value of options vested during the years ended December 31, 2023, 2024, and 2025 and during the six months ended June 30, 2026 (unaudited) was $12 million, $83 million, $733 million, and $2.0 billion, respectively.",
+  "old_zh": "截至2023年、2024年及2025年12月31日止年度以及截至2026年6月30日止六个月（未经审计），已授予股票期权的加权平均授予日公允价值分别为每股0.51美元、每股1.07美元、每股5.76美元及<s1>每股</s1>19.90美元。截至2023年、2024年及2025年12月31日止年度以及截至2026年6月30日止六个月（未经审计），已归属期权的授予日公允价值总额分别为1,200万美元、8,300万美元、7.33亿美元及20亿美元。",
+  "ratio": 0.958,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[$19.90] → [$20.11]",
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[$2.0] → [$3.5]"
+  ]
+ },
+ {
+  "id": 3732,
+  "page": 404,
+  "src": "As of December 31, 2025 and September 30, 2026 (unaudited), there was approximately $3.2 billion and $1.8 billion<s1>, respectively,</s1> of total unrecognized compensation cost related to unvested stock options, which is expected to be recognized over a weighted-average period of 1.5 years and 1.2 years<s1>, respectively</s1>.",
+  "mode": "update",
+  "old_src": "As of December 31, 2025 and June 30, 2026 (unaudited), there was approximately $3.2 billion and $2.8 billion<s1>, respectively,</s1> of total unrecognized compensation cost related to unvested stock options, which is expected to be recognized over a weighted-average period of 1.5 years and 1.2 years<s1>, respectively</s1>.",
+  "old_zh": "截至2025年12月31日及2026年6月30日（未经审计），与未归属股票期权相关的未确认的薪酬成本总额<s1>分别</s1>约为32亿美元及28亿美元，预计将<s1>分别</s1>在1.5年及1.2年的加权平均期间内确认。",
+  "ratio": 0.979,
+  "diff": [
+   "[June] → [September]",
+   "[$2.8] → [$1.8]"
+  ]
+ },
+ {
+  "id": 3745,
+  "page": 404,
+  "src": "Vested and exercisable as of September 30, 2026 (unaudited)",
+  "mode": "update",
+  "old_src": "Vested and exercisable as of June 30, 2026 (unaudited)",
+  "old_zh": "截至2026年6月30日已归属且可行使（未经审计）",
+  "ratio": 0.903,
+  "diff": [
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3753,
+  "page": 405,
+  "src": "As of December 31, 2025 and September 30, 2026 (unaudited), no stock-based compensation expense had been recognized for the RSUs because management determined that it is not probable that the performance condition will be achieved. If management had determined the performance condition was probable of achievement as of December 31, 2025 and September 30, 2026 (unaudited), the Company would have recognized $671 million and $8.2 billion<s1>, respectively,</s1> of cumulative stock-based compensation expense as of the respective dates and would have had $5.2 billion and $24.1 billion<s1>, respectively,</s1> of unrecognized compensation cost that represents the RSUs that have not satisfied the service condition for vesting. As of September 30, 2026 (unaudited), unrecognized compensation cost <s1>is expected to be recognized over a weighted-average period of</s1> 2.0 years<s1>.</s1>",
+  "mode": "update",
+  "old_src": "As of December 31, 2025 and June 30, 2026 (unaudited), no stock-based compensation expense had been recognized for the RSUs because management determined that it is not probable that the performance condition will be achieved. If management had determined the performance condition was probable of achievement as of December 31, 2025 and June 30, 2026 (unaudited), the Company would have recognized $671 million and $2.9 billion<s1>, respectively,</s1> of cumulative stock-based compensation expense as of the respective dates and would have had $5.2 billion and $23.7 billion<s1>, respectively,</s1> of unrecognized compensation cost that represents the RSUs that have not satisfied the service condition for vesting. As of June 30, 2026 (unaudited), unrecognized compensation cost <s1>is expected to be recognized over a weighted-average period of</s1> 2.1 years<s1>.</s1>",
+  "old_zh": "截至2025年12月31日及2026年6月30日（未经审计），由于管理层认定业绩条件并非很可能达成，本公司尚未就限制性股票单位确认任何股权激励费用。如果管理层截至2025年12月31日及2026年6月30日（未经审计）已认定业绩条件很可能达成，则本公司截至相应日期将会<s1>分别</s1>确认6.71亿美元及29亿美元的累计股权激励费用，并将会<s1>分别</s1>有52亿美元及237亿美元的未确认的薪酬成本，该等成本代表尚未满足归属服务条件的限制性股票单位。截至2026年6月30日（未经审计），未确认的薪酬成本<s1>预计将在以下加权平均期间内确认：</s1>2.1年<s1>。</s1>",
+  "ratio": 0.975,
+  "diff": [
+   "[June] → [September]",
+   "[June] → [September]",
+   "[$2.9] → [$8.2]",
+   "[$23.7] → [$24.1]",
+   "[June] → [September]",
+   "[2.1] → [2.0]"
+  ]
+ },
+ {
+  "id": 3754,
+  "page": 405,
+  "src": "The following table summarizes RSU activity under the Plan during the year ended December 31, 2025 and nine months ended September 30, 2026 (unaudited):",
+  "mode": "update",
+  "old_src": "The following table summarizes RSU activity under the Plan during the year ended December 31, 2025 and six months ended June 30, 2026 (unaudited):",
+  "old_zh": "下表汇总了截至2025年12月31日止年度及截至2026年6月30日止六个月（未经审计）该计划项下的限制性股票单位变动情况：",
+  "ratio": 0.946,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3755,
+  "page": 405,
+  "src": "The total intrinsic value and fair value of RSUs vested during the year ended December 31, 2025 and nine months ended September 30, 2026 (unaudited) was zero.",
+  "mode": "update",
+  "old_src": "The total intrinsic value and fair value of RSUs vested during the year ended December 31, 2025 and six months ended June 30, 2026 (unaudited) was zero.",
+  "old_zh": "截至2025年12月31日止年度及截至2026年6月30日止六个月（未经审计），已归属限制性股票单位的内在价值总额及公允价值均为零。",
+  "ratio": 0.948,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3759,
+  "page": 405,
+  "src": "During the <s1>nine months ended September 30, 2026 (unaudited)</s1>, the Company granted <s1>10.6 million</s1> RSAs in connection with acquisitions, substantially all of which remain unvested as of <s1>September 30, 2026</s1>. As of ⟪P⟫ Anthropic, PBC",
+  "mode": "update",
+  "old_src": "During the <s1>six months ended June 30, 2026 (unaudited)</s1>, the Company granted <s1>10.4 million</s1> RSAs in connection with acquisitions, which remain unvested as of <s1>June 30, 2026</s1>. As of <s1>June 30, 2026</s1> (unaudited), ⟪P⟫ Anthropic, PBC",
+  "old_zh": "<s1>截至2026年6月30日止六个月（未经审计）</s1>，本公司就收购事项授予了<s1>1,040万股</s1>RSA，截至<s1>2026年6月30日</s1>该等RSA仍未归属。截至<s1>2026年6月30日</s1>（未经审计），⟪P⟫ Anthropic, PBC",
+  "ratio": 0.824,
+  "diff": [
+   "[<s1>six] → [<s1>nine]",
+   "[June] → [September]",
+   "[<s1>10.4] → [<s1>10.6]",
+   "[] → [substantially all of]",
+   "[<s1>June] → [<s1>September]",
+   "[<s1>June 30, 2026</s1> (unaudited),] → []"
+  ]
+ },
+ {
+  "id": 3766,
+  "page": 406,
+  "src": "<s1>September 30, 2026</s1> (unaudited), there was approximately <s1>$304 million</s1> of total unrecognized compensation cost related to unvested RSAs, which is expected to be recognized over a weighted-average period of <s1>2.5 years</s1>.",
+  "mode": "update",
+  "old_src": "there was approximately <s1>$325 million</s1> of total unrecognized compensation cost related to unvested RSAs, which is expected to be recognized over a weighted-average period of <s1>2.7 years</s1>.",
+  "old_zh": "与未归属RSA相关的未确认的薪酬成本总额约为<s1>3.25亿美元</s1>，预计将在<s1>2.7年</s1>的加权平均期间内确认。",
+  "ratio": 0.904,
+  "diff": [
+   "[] → [<s1>September 30, 2026</s1> (unaudited),]",
+   "[<s1>$325] → [<s1>$304]",
+   "[<s1>2.7] → [<s1>2.5]"
+  ]
+ },
+ {
+  "id": 3769,
+  "page": 406,
+  "src": "In February 2026 (unaudited), the Company’s Board of Directors approved an offer by a group of third-party buyers to purchase shares of the Company’s Class A common stock at a price of <s1>$25.9136</s1> per share from sellers that included current and former employees, non-employee service providers, and donor advised funds. The tender offer closed in April 2026, and an aggregate of <s1>179.9 million</s1> shares were sold. Shares sold in the tender offer were sold at fair value, and accordingly, no stock-based compensation expense was recognized in connection with the transaction.",
+  "mode": "update",
+  "old_src": "In February 2026 (unaudited), the Company’s Board of Directors approved an offer by a group of third-party buyers to purchase shares of the <s1>Company’s</s1> Class A common stock at a price of <s1>$25.9136</s1> per share from sellers that included current and former employees, non-employee service providers, and donor advised funds. The tender offer closed in April 2026, and an aggregate of <s1>179.9 million</s1> shares were sold. Shares sold in the tender offer were sold at fair value, and accordingly, no stock-based compensation expense was recognized in connection with the transaction.",
+  "old_zh": "2026年2月（未经审计），本公司董事会批准了一组第三方买方提出的要约，以每股<s1>25.9136</s1>美元的价格向卖方购买<s1>本公司的</s1>A类普通股股份，卖方包括现任及前任员工、非员工服务提供者以及捐赠人建议基金。该要约收购于2026年4月完成，合计出售了<s1>1.799亿</s1>股股份。要约收购中出售的股份按公允价值出售，因此，本公司未就该交易确认任何股权激励费用。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>Company’s</s1>] → [Company’s]"
+  ]
+ },
+ {
+  "id": 3771,
+  "page": 406,
+  "src": "In November 2021, the Company adopted its donation matching plan (“Donation Matching Plan”) whereby eligible employees of the Company can pledge to donate to eligible nonprofit organizations, including 501(c)(3) tax exempt organizations, and have the Company match such donation on the terms set forth in the Donation Matching Plan. The Company may elect, at its sole discretion and per the terms of the Donation Matching Plan, to match the donation in shares of Class N common stock or in cash in an equivalent value. As of <s1>December 31, 2024</s1> and <s1>2025</s1>, <s1>964.3 million</s1> shares of common stock were reserved for issuance under the Donation Matching Plan, and <s1>no</s1> shares are issued or outstanding. As of September 30, 2026 (unaudited), <s1>933.7 million</s1> shares of common stock were reserved for issuance under the Donation Matching Plan. During the nine months ended September 30, 2026 (unaudited), the Company recognized <s1>$2.1 billion</s1> within other operating and administrative expense in the consolidated statements of operations for the initial recognition and change in fair value of the donation matching program liability and issued <s1>30.6 million</s1> shares of Class N common stock upon settlement of its donation matching obligation in the first quarter of 2026 (unaudited). As of <s1>December 31, 2024</s1> and <s1>2025</s1> and September 30, 2026 (unaudited), the Company accrued <s1>zero</s1>, <s1>$541 million</s1>, and <s1>$2.0 billion</s1>, respectively, within accounts payable, accrued expenses, and other current liabilities on the consolidated balance sheets, representing the estimated fair value of the current obligations to match employee donations under the donation matching program based on observable and unobservable inputs, specifically considering the price of the Company’s common stock.",
+  "mode": "update",
+  "old_src": "In November 2021, the Company adopted its donation matching plan (“<s1>Donation Matching Plan</s1>”) whereby eligible employees of the Company can pledge to donate <s1>to</s1> eligible nonprofit organizations, including 501(c)(3) tax exempt organizations, and have the Company match such donation on the terms set forth in the Donation Matching Plan. The Company may elect, at its sole discretion and per the terms of the Donation Matching Plan, to match the donation in shares of Class N common stock or in cash in an equivalent value. As of <s1>December 31, 2024</s1> and <s1>2025</s1>, <s1>964.3 million</s1> shares of common stock were reserved for issuance under the Donation Matching Plan, and <s1>no</s1> shares are issued or outstanding. As of June 30, 2026 (unaudited), <s1>933.7 million</s1> shares of common stock were reserved for issuance under the Donation Matching Plan. During the six months ended June 30, 2026 (unaudited), the Company recognized a change in fair value of <s1>$126 million</s1> of the donation matching program liability within other operating and administrative expense in the consolidated statements of operations and issued <s1>30.6 million shares of Class N common stock</s1> upon settlement of its donation matching obligation in the first quarter of 2026 (unaudited). As of <s1>December 31, 2024</s1> and <s1>2025</s1> and June 30, 2026 <s1>(unaudited)</s1>, the Company accrued <s1>zero</s1>, <s1>$541 million</s1>, and <s1>zero</s1>, respectively, within accounts payable, accrued expenses, and other current liabilities on the consolidated balance sheets, representing the estimated fair value of the current obligations to match employee donations under the donation matching program based on observable and unobservable inputs, specifically considering the price of the Company’s common stock. Donation matching expense is included within other operating and administrative expenses in the consolidated statements of operations.",
+  "old_zh": "2021年11月，本公司采纳了捐赠匹配计划（“<s1>捐赠匹配计划</s1>”），据此，本公司的合资格员工可承诺<s1>向</s1>合资格的非营利组织（包括501(c)(3)免税组织）捐款，并由本公司按捐赠匹配计划规定的条款对该等捐款进行匹配。本公司可自行全权酌情决定并根据捐赠匹配计划的条款，选择以N类普通股股份或等值现金进行匹配捐赠。截至<s1>2024年</s1>及<s1>2025年12月31日</s1>，已根据捐赠匹配计划预留<s1>9.643亿</s1>股普通股供发行，且<s1>没有</s1>已发行或发行在外的股份。截至2026年6月30日（未经审计），已根据捐赠匹配计划预留<s1>9.337亿</s1>股普通股供发行。截至2026年6月30日止六个月（未经审计），本公司在合并经营报表的其他经营及行政费用中确认了捐赠匹配计划负债的公允价值变动<s1>1.26亿美元</s1>，并于2026年第一季度（未经审计）在结算其捐赠匹配义务时发行了<s1>3,060万股N类普通股</s1>。截至<s1>2024年</s1>及<s1>2025年12月31日</s1>以及2026年6月30日<s1>（未经审计）</s1>，本公司在合并资产负债表的应付账款、应计费用及其他流动负债中分别计提了<s1>零</s1>、<s1>5.41亿美元</s1>及<s1>零</s1>，即根据捐赠匹配计划匹配员工捐款的当期义务的估计公允价值，该估计基于可观察输入值和不可观察输入值，并特别考虑了本公司普通股的价格。捐赠匹配费用计入合并经营报表的其他经营及行政费用。",
+  "ratio": 0.9,
+  "diff": [
+   "[(“<s1>Donation] → [(“Donation]",
+   "[Plan</s1>”)] → [Plan”)]",
+   "[<s1>to</s1>] → [to]",
+   "[June] → [September]",
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[a change in fair value of <s1>$126 million</s1> of the donation matching program liability] → [<s1>$2.1 billion</s1>]",
+   "[] → [for the initial recognition and change in fair value of the donation matching program liability]",
+   "[million] → [million</s1>]",
+   "[stock</s1>] → [stock]",
+   "[June] → [September]",
+   "[<s1>(unaudited)</s1>,] → [(unaudited),]",
+   "[<s1>zero</s1>,] → [<s1>$2.0 billion</s1>,]",
+   "[Donation matching expense is included within other operating and administrative expenses in the consolidated statements of operations.] → []"
+  ]
+ },
+ {
+  "id": 3841,
+  "page": 410,
+  "src": "For the Nine Months Ended September 30, 2025 and 2026 (Unaudited)",
+  "mode": "update",
+  "old_src": "For the Six Months Ended June 30, 2025 and 2026 (Unaudited)",
+  "old_zh": "截至2025年及2026年6月30日止六个月（未经审计）",
+  "ratio": 0.871,
+  "diff": [
+   "[Six] → [Nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3842,
+  "page": 410,
+  "src": "A summary of the Company’s provision for income taxes, loss before provision for income taxes, and effective tax rates is as follows (in millions, except percentages):",
+  "mode": "update",
+  "old_src": "A summary of the <s1>Company’s</s1> provision for income taxes, loss before provision for income taxes, and effective tax rates is as follows (in millions, except percentages):",
+  "old_zh": "<s1>本公司的</s1>所得税费用、所得税前亏损及实际税率概述如下（单位：百万美元，百分比除外）：",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>Company’s</s1>] → [Company’s]"
+  ]
+ },
+ {
+  "id": 3843,
+  "page": 410,
+  "src": "The Company’s provision for income taxes consists primarily of state taxes in the United States and foreign taxes in jurisdictions in which the Company conducts business. The Company recorded income tax expense of <s1>$12 million</s1> and <s1>$417 million</s1> for the <s1>nine months ended</s1> <s1>September 30,</s1> <s1>2025</s1> and <s1>2026</s1>, respectively. The Company’s effective tax rate differs from the federal statutory rate primarily as a result of the valuation allowance against its deferred tax assets.",
+  "mode": "update",
+  "old_src": "The <s1>Company’s</s1> provision for income taxes consists primarily of state taxes in the United States and foreign taxes in jurisdictions in which the Company conducts business. The Company recorded income tax expense of <s1>$7 million</s1> and <s1>$21 million</s1> for the six months ended June 30, <s1>2025</s1> and <s1>2026</s1>, respectively. The Company maintains a full valuation allowance against its net deferred tax assets as it is more likely than not that these assets will not be realized.",
+  "old_zh": "<s1>本公司的</s1>所得税费用主要包括美国的州税以及本公司开展业务所在司法管辖区的境外税款。截至<s1>2025年</s1>及<s1>2026年</s1>6月30日止六个月，本公司分别录得所得税费用<s1>700万美元</s1>及<s1>2,100万美元</s1>。由于该等资产很可能（可能性大于50%）无法实现，本公司对其递延所得税资产净额维持全额估值备抵。",
+  "ratio": 0.805,
+  "diff": [
+   "[<s1>Company’s</s1>] → [Company’s]",
+   "[<s1>$7] → [<s1>$12]",
+   "[<s1>$21] → [<s1>$417]",
+   "[six] → [<s1>nine]",
+   "[ended June 30,] → [ended</s1> <s1>September 30,</s1>]",
+   "[Company maintains] → [Company’s effective tax rate differs from the federal statutory rate primarily as]",
+   "[full] → [result of the]",
+   "[net] → []",
+   "[assets as it is more likely than not that these assets will not be realized.] → [assets.]"
+  ]
+ },
+ {
+  "id": 3844,
+  "page": 410,
+  "src": "The Company regularly assesses the need for a valuation allowance on its deferred tax assets. In making this assessment, the Company considers all available evidence, both positive and negative, in determining whether its deferred tax assets are more-likely-than-not realizable in the future. The Company maintains a full valuation allowance against its net deferred tax assets in all jurisdictions other than Ireland, as it is more likely than not that these assets will not be realized.",
+  "mode": "new",
+  "similar_old_src": "The <s1>Company’s</s1> provision for income taxes consists primarily of state taxes in the United States and foreign taxes in jurisdictions in which the Company conducts business. The Company recorded income tax expense of <s1>$7 million</s1> and <s1>$21 million</s1> for the six months ended June 30, <s1>2025</s1> and <s1>2026</s1>, respectively. The Company maintains a full valuation allowance against its net deferred tax assets as it is more likely than not that these assets will not be realized.",
+  "similar_old_zh": "<s1>本公司的</s1>所得税费用主要包括美国的州税以及本公司开展业务所在司法管辖区的境外税款。截至<s1>2025年</s1>及<s1>2026年</s1>6月30日止六个月，本公司分别录得所得税费用<s1>700万美元</s1>及<s1>2,100万美元</s1>。由于该等资产很可能（可能性大于50%）无法实现，本公司对其递延所得税资产净额维持全额估值备抵。"
+ },
+ {
+  "id": 3850,
+  "page": 411,
+  "src": "For the years ended December 31, 2023, 2024, and 2025 and the nine months ended September 30, 2025 and 2026 (unaudited), basic net loss per share is the same as diluted net loss per share as the inclusion of all potential shares of common stock outstanding would have been anti-dilutive.",
+  "mode": "update",
+  "old_src": "For the years ended December 31, 2023, 2024, and 2025 and the six months ended June 30, 2025 and 2026 (unaudited), basic net loss per share is the same as diluted net loss per share as the inclusion of all potential shares of common stock outstanding would have been anti-dilutive.",
+  "old_zh": "截至2023年、2024年及2025年12月31日止年度以及截至2025年及2026年6月30日止六个月（未经审计），由于纳入所有发行在外的潜在普通股股份将会产生反摊薄效应，基本每股净亏损与摊薄每股净亏损相同。",
+  "ratio": 0.972,
+  "diff": [
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3852,
+  "page": 411,
+  "src": "The SAFEs and certain convertible notes were excluded from the anti-dilutive securities as the potential common stock are contingently issuable and the number of shares issuable is contingent on the price at which future financing transactions occur. The table above does not include 621.0 million, 318.9 million<s1>, and</s1> 1,128.0 million RSUs outstanding as these awards are subject to a performance condition that was not considered probable for the year ended December 31, 2025 and nine months ended September 30, 2025 and 2026 (unaudited), respectively.",
+  "mode": "update",
+  "old_src": "The SAFEs and certain convertible notes were excluded from the anti-dilutive securities as the potential common stock are contingently issuable and the number of shares issuable is contingent on the price at which future financing transactions occur. The table above does not include 621.0 million, 173.7 million<s1>, and</s1> 1,049.6 million RSUs outstanding as these awards are subject to a performance condition that was not considered probable for the year ended December 31, 2025 and six months ended June 30, 2025 and 2026 (unaudited), respectively.",
+  "old_zh": "SAFE及若干可转换票据未计入反摊薄证券，原因是潜在普通股为或有可发行，且可发行股数取决于未来融资交易的价格。上表不包括截至2025年12月31日止年度以及截至2025年及2026年6月30日止六个月（未经审计）分别为6.210亿、1.737亿<s1>及</s1>10.496亿个尚未归属的限制性股票单位，原因是该等奖励受业绩条件约束，而该业绩条件在相应期间并未被视为很可能达成。",
+  "ratio": 0.973,
+  "diff": [
+   "[173.7] → [318.9]",
+   "[1,049.6] → [1,128.0]",
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 3863,
+  "page": 412,
+  "src": "As of September 30, 2026 (unaudited), expected future fixed or minimum guaranteed commitments under these agreements were approximately $313.8 billion with terms ranging from one to 20 years.",
+  "mode": "update",
+  "old_src": "As of June 30, 2026 (unaudited), expected future fixed or minimum guaranteed commitments under these agreements were approximately $265.6 billion with terms ranging from one to 20 years.",
+  "old_zh": "截至2026年6月30日（未经审计），该等协议项下的预期未来固定或最低保证承诺约为2,656亿美元，期限为一年至20年不等。",
+  "ratio": 0.95,
+  "diff": [
+   "[June] → [September]",
+   "[$265.6] → [$313.8]"
+  ]
+ },
+ {
+  "id": 3865,
+  "page": 412,
+  "src": "Cost Reimbursement Arrangements and Guarantees (unaudited)",
+  "mode": "new"
+ }
+]

@@ -1,0 +1,11934 @@
+{
+"coverart2c.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 124,
+"y0": 133,
+"x1": 711,
+"y1": 161,
+"text": "It is Anthropic's thesis that the exponential in",
+"score": 0.882
+},
+{
+"x0": 918,
+"y0": 133,
+"x1": 1564,
+"y1": 162,
+"text": "discovery challenges to cutting the time it takes to",
+"score": 0.934
+},
+{
+"x0": 126,
+"y0": 174,
+"x1": 823,
+"y1": 204,
+"text": "cognition is likely to continue, eventually reaching the",
+"score": 0.906
+},
+{
+"x0": 919,
+"y0": 175,
+"x1": 1565,
+"y1": 201,
+"text": "write clinical trial reports from months to minutes.",
+"score": 0.926
+},
+{
+"x0": 123,
+"y0": 216,
+"x1": 807,
+"y1": 245,
+"text": "level of what we have called “a country of geniuses in",
+"score": 0.895
+},
+{
+"x0": 916,
+"y0": 215,
+"x1": 1560,
+"y1": 243,
+"text": "To build the best tools for science, our teams need",
+"score": 0.918
+},
+{
+"x0": 123,
+"y0": 256,
+"x1": 766,
+"y1": 287,
+"text": "a data center\"-millions of virtual agents with the",
+"score": 0.89
+},
+{
+"x0": 916,
+"y0": 256,
+"x1": 1566,
+"y1": 286,
+"text": "firsthand experience doing scientific research and",
+"score": 0.918
+},
+{
+"x0": 125,
+"y0": 299,
+"x1": 823,
+"y1": 329,
+"text": "ability to revolutionize every area of human endeavor:",
+"score": 0.891
+},
+{
+"x0": 918,
+"y0": 300,
+"x1": 1545,
+"y1": 329,
+"text": "drug discovery. We have started to directly make",
+"score": 0.905
+},
+{
+"x0": 124,
+"y0": 342,
+"x1": 784,
+"y1": 372,
+"text": "software, physics, math, biology, medicine, finance,",
+"score": 0.914
+},
+{
+"x0": 918,
+"y0": 341,
+"x1": 1564,
+"y1": 370,
+"text": "biological discoveries with Claude: among them is",
+"score": 0.924
+},
+{
+"x0": 124,
+"y0": 383,
+"x1": 705,
+"y1": 412,
+"text": "economics, commerce, robotics, military and",
+"score": 0.913
+},
+{
+"x0": 916,
+"y0": 382,
+"x1": 1541,
+"y1": 413,
+"text": "the discovery of a molecular machine that might",
+"score": 0.891
+},
+{
+"x0": 124,
+"y0": 424,
+"x1": 792,
+"y1": 454,
+"text": "intelligence capabilities, and much more. Anthropic",
+"score": 0.946
+},
+{
+"x0": 915,
+"y0": 422,
+"x1": 1519,
+"y1": 453,
+"text": "have the potential to be developed into a novel",
+"score": 0.897
+},
+{
+"x0": 122,
+"y0": 462,
+"x1": 764,
+"y1": 497,
+"text": "has always focused first and foremost on working",
+"score": 0.938
+},
+{
+"x0": 125,
+"y0": 507,
+"x1": 785,
+"y1": 536,
+"text": "with other businesses, because we understand that",
+"score": 0.945
+},
+{
+"x0": 917,
+"y0": 506,
+"x1": 1461,
+"y1": 538,
+"text": "expect Claude to enable many more novel",
+"score": 0.878
+},
+{
+"x0": 124,
+"y0": 548,
+"x1": 768,
+"y1": 579,
+"text": "the extraordinary benefits of AI will mostly derive",
+"score": 0.897
+},
+{
+"x0": 917,
+"y0": 549,
+"x1": 1531,
+"y1": 579,
+"text": "biological discoveries in the near future, and we",
+"score": 0.933
+},
+{
+"x0": 124,
+"y0": 590,
+"x1": 808,
+"y1": 621,
+"text": "from the way our models are deployed by enterprises",
+"score": 0.884
+},
+{
+"x0": 918,
+"y0": 591,
+"x1": 1492,
+"y1": 621,
+"text": "will work with our partners to validate them,",
+"score": 0.941
+},
+{
+"x0": 126,
+"y0": 633,
+"x1": 659,
+"y1": 663,
+"text": "and other organizations across the world.",
+"score": 0.882
+},
+{
+"x0": 917,
+"y0": 630,
+"x1": 1510,
+"y1": 665,
+"text": "working together to raise the rate of discovery",
+"score": 0.92
+},
+{
+"x0": 918,
+"y0": 675,
+"x1": 1200,
+"y1": 701,
+"text": "across theentirefield.",
+"score": 0.875
+},
+{
+"x0": 122,
+"y0": 699,
+"x1": 727,
+"y1": 733,
+"text": "It is worth highlighting a few applications with",
+"score": 0.909
+},
+{
+"x0": 124,
+"y0": 742,
+"x1": 799,
+"y1": 774,
+"text": "particularly great potential to improve the quality of",
+"score": 0.898
+},
+{
+"x0": 890,
+"y0": 742,
+"x1": 1514,
+"y1": 771,
+"text": "· Second, AI can be a powerful lever for economic",
+"score": 0.897
+},
+{
+"x0": 123,
+"y0": 782,
+"x1": 275,
+"y1": 814,
+"text": "human life:",
+"score": 0.775
+},
+{
+"x0": 916,
+"y0": 784,
+"x1": 1552,
+"y1": 817,
+"text": "growth. As a general-purpose technology, it has the",
+"score": 0.933
+},
+{
+"x0": 915,
+"y0": 824,
+"x1": 1559,
+"y1": 860,
+"text": "potential to raise productivity across every sector of",
+"score": 0.929
+},
+{
+"x0": 138,
+"y0": 853,
+"x1": 816,
+"y1": 885,
+"text": ": First, we believe that AI will profoundly accelerate",
+"score": 0.918
+},
+{
+"x0": 917,
+"y0": 869,
+"x1": 1500,
+"y1": 899,
+"text": "the economy. Productivity growth in advanced",
+"score": 0.916
+},
+{
+"x0": 165,
+"y0": 896,
+"x1": 738,
+"y1": 927,
+"text": "the rate of progress in biology and medicine,",
+"score": 0.914
+},
+{
+"x0": 916,
+"y0": 909,
+"x1": 1536,
+"y1": 941,
+"text": "economies has stagnated in recent decades, partly",
+"score": 0.937
+},
+{
+"x0": 164,
+"y0": 937,
+"x1": 752,
+"y1": 970,
+"text": "potentially curing diseases that have plagued",
+"score": 0.915
+},
+{
+"x0": 916,
+"y0": 952,
+"x1": 1555,
+"y1": 981,
+"text": "for structural reasons and partly because new ideas",
+"score": 0.93
+},
+{
+"x0": 164,
+"y0": 978,
+"x1": 705,
+"y1": 1009,
+"text": "humanity for millennia, including cancer,",
+"score": 0.945
+},
+{
+"x0": 916,
+"y0": 992,
+"x1": 1571,
+"y1": 1022,
+"text": "seem to be harder to find. AI could reverse this trend.",
+"score": 0.917
+},
+{
+"x0": 165,
+"y0": 1020,
+"x1": 774,
+"y1": 1051,
+"text": "Alzheimer's disease, heart disease, rare genetic",
+"score": 0.902
+},
+{
+"x0": 918,
+"y0": 1035,
+"x1": 1479,
+"y1": 1064,
+"text": "AI can directly make workers and firms more",
+"score": 0.894
+},
+{
+"x0": 166,
+"y0": 1063,
+"x1": 764,
+"y1": 1092,
+"text": "diseases, and the major infectious diseases. AI",
+"score": 0.921
+},
+{
+"x0": 915,
+"y0": 1075,
+"x1": 1510,
+"y1": 1109,
+"text": "productive in tasks that were previously hard to",
+"score": 0.908
+},
+{
+"x0": 166,
+"y0": 1105,
+"x1": 743,
+"y1": 1134,
+"text": "enables entirely new ways of doing scientific",
+"score": 0.942
+},
+{
+"x0": 914,
+"y0": 1116,
+"x1": 1539,
+"y1": 1150,
+"text": "automate (some analyses suggest this alone could",
+"score": 0.935
+},
+{
+"x0": 165,
+"y0": 1147,
+"x1": 785,
+"y1": 1177,
+"text": "research and drug development, and we hope to",
+"score": 0.909
+},
+{
+"x0": 919,
+"y0": 1160,
+"x1": 1537,
+"y1": 1190,
+"text": "undo the recent productivity slowdown). But AI is",
+"score": 0.902
+},
+{
+"x0": 164,
+"y0": 1186,
+"x1": 784,
+"y1": 1221,
+"text": "play a leading role in developing tools to benefit",
+"score": 0.903
+},
+{
+"x0": 918,
+"y0": 1203,
+"x1": 1564,
+"y1": 1229,
+"text": "also an \"innovation in the method of innovation\"it",
+"score": 0.895
+},
+{
+"x0": 165,
+"y0": 1227,
+"x1": 742,
+"y1": 1260,
+"text": "the broader scientific community. Anthropic",
+"score": 0.896
+},
+{
+"x0": 917,
+"y0": 1244,
+"x1": 1545,
+"y1": 1274,
+"text": "can improve the very process by which businesses",
+"score": 0.925
+},
+{
+"x0": 166,
+"y0": 1271,
+"x1": 743,
+"y1": 1301,
+"text": "already works with many biotechnology and",
+"score": 0.898
+},
+{
+"x0": 166,
+"y0": 1313,
+"x1": 805,
+"y1": 1343,
+"text": "pharmaceutical companies to improve both basic",
+"score": 0.919
+},
+{
+"x0": 917,
+"y0": 1325,
+"x1": 1466,
+"y1": 1356,
+"text": "working. That could bring about a sustained",
+"score": 0.935
+},
+{
+"x0": 164,
+"y0": 1351,
+"x1": 703,
+"y1": 1388,
+"text": "discovery and clinical trials, from helping",
+"score": 0.946
+},
+{
+"x0": 917,
+"y0": 1369,
+"x1": 1474,
+"y1": 1399,
+"text": "acceleration in economic growth, with all the",
+"score": 0.939
+},
+{
+"x0": 915,
+"y0": 1407,
+"x1": 1574,
+"y1": 1442,
+"text": "benefits for human well-being that growth can bring.",
+"score": 0.929
+},
+{
+"x0": 893,
+"y0": 1480,
+"x1": 1573,
+"y1": 1510,
+"text": "· Third, AI can diffuse these benefits throughout the",
+"score": 0.905
+},
+{
+"x0": 916,
+"y0": 1520,
+"x1": 1520,
+"y1": 1551,
+"text": "world, helping to raise global economic growth",
+"score": 0.921
+},
+{
+"x0": 915,
+"y0": 1561,
+"x1": 1510,
+"y1": 1592,
+"text": "rates. Today, even when medicines for terrible",
+"score": 0.933
+},
+{
+"x0": 917,
+"y0": 1605,
+"x1": 1546,
+"y1": 1635,
+"text": "diseases are developed, they do not always reach",
+"score": 0.928
+},
+{
+"x0": 916,
+"y0": 1645,
+"x1": 1491,
+"y1": 1677,
+"text": "everyone who needs them, due to failures of",
+"score": 0.902
+},
+{
+"x0": 917,
+"y0": 1689,
+"x1": 1543,
+"y1": 1719,
+"text": "logistics, staffing, or access in poorer parts of the",
+"score": 0.917
+},
+{
+"x0": 916,
+"y0": 1729,
+"x1": 1553,
+"y1": 1760,
+"text": "world. An estimated 4.6 billion people, more than",
+"score": 0.932
+},
+{
+"x0": 916,
+"y0": 1772,
+"x1": 1506,
+"y1": 1801,
+"text": "half the world's population, still lack access to",
+"score": 0.899
+},
+{
+"x0": 916,
+"y0": 1813,
+"x1": 1540,
+"y1": 1842,
+"text": "essential health services, according to the World",
+"score": 0.93
+},
+{
+"x0": 915,
+"y0": 1852,
+"x1": 1499,
+"y1": 1884,
+"text": "Health Organization (\"WHO\") and the World",
+"score": 0.918
+},
+{
+"x0": 915,
+"y0": 1894,
+"x1": 1493,
+"y1": 1927,
+"text": "Bank. We believe AI can help here as well, by",
+"score": 0.914
+},
+{
+"x0": 917,
+"y0": 1939,
+"x1": 1573,
+"y1": 1968,
+"text": "extending scarce expertise, strengthening the data",
+"score": 0.892
+},
+{
+"x0": 917,
+"y0": 1979,
+"x1": 1478,
+"y1": 2011,
+"text": "that health systems run on, and helping get",
+"score": 0.914
+},
+{
+"x0": 915,
+"y0": 2021,
+"x1": 1469,
+"y1": 2051,
+"text": "treatments to where they are most needed.",
+"score": 0.895
+}
+]
+},
+"coverart6c.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 125,
+"y0": 130,
+"x1": 804,
+"y1": 158,
+"text": "The LTBT elects four of our seven directors, with one",
+"score": 0.923
+},
+{
+"x0": 876,
+"y0": 130,
+"x1": 1552,
+"y1": 159,
+"text": "Our theory of change has always been what we call a",
+"score": 0.905
+},
+{
+"x0": 125,
+"y0": 172,
+"x1": 775,
+"y1": 202,
+"text": "of those seats subject to safeguards on nomination",
+"score": 0.92
+},
+{
+"x0": 875,
+"y0": 173,
+"x1": 1468,
+"y1": 202,
+"text": "race to the top: by showing that it is possible to",
+"score": 0.936
+},
+{
+"x0": 123,
+"y0": 213,
+"x1": 734,
+"y1": 244,
+"text": "and removal (including an employee vote if the",
+"score": 0.899
+},
+{
+"x0": 873,
+"y0": 213,
+"x1": 1498,
+"y1": 244,
+"text": "succeed commercially while acting in the public",
+"score": 0.923
+},
+{
+"x0": 124,
+"y0": 257,
+"x1": 708,
+"y1": 286,
+"text": "company and the LTBT disagree). We, the co-",
+"score": 0.884
+},
+{
+"x0": 874,
+"y0": 256,
+"x1": 1548,
+"y1": 286,
+"text": "interest, we hope to persuade other companies to do",
+"score": 0.929
+},
+{
+"x0": 123,
+"y0": 298,
+"x1": 752,
+"y1": 327,
+"text": "founders, have the power to elect the other three",
+"score": 0.896
+},
+{
+"x0": 874,
+"y0": 297,
+"x1": 1531,
+"y1": 327,
+"text": "the same. We will make mistakes, and we expect to",
+"score": 0.921
+},
+{
+"x0": 123,
+"y0": 338,
+"x1": 691,
+"y1": 369,
+"text": "directors. Our increased voting power is not",
+"score": 0.93
+},
+{
+"x0": 873,
+"y0": 338,
+"x1": 1571,
+"y1": 369,
+"text": "learn from others as much as they learn from us. If our",
+"score": 0.905
+},
+{
+"x0": 121,
+"y0": 379,
+"x1": 798,
+"y1": 414,
+"text": "permanent and voting power passes to our common",
+"score": 0.943
+},
+{
+"x0": 874,
+"y0": 381,
+"x1": 1496,
+"y1": 412,
+"text": "competitors adopt our practices and improve on",
+"score": 0.917
+},
+{
+"x0": 122,
+"y0": 421,
+"x1": 779,
+"y1": 451,
+"text": "stockholders once fewer than three of us remain in",
+"score": 0.92
+},
+{
+"x0": 874,
+"y0": 421,
+"x1": 1303,
+"y1": 452,
+"text": "them, we consider that a success.",
+"score": 0.901
+},
+{
+"x0": 123,
+"y0": 463,
+"x1": 736,
+"y1": 494,
+"text": "the voting entity. This prospectus describes the",
+"score": 0.934
+},
+{
+"x0": 122,
+"y0": 505,
+"x1": 460,
+"y1": 534,
+"text": "structure in greater detail.",
+"score": 0.921
+},
+{
+"x0": 876,
+"y0": 504,
+"x1": 1291,
+"y1": 540,
+"text": "On investor expectations",
+"score": 0.862
+},
+{
+"x0": 122,
+"y0": 573,
+"x1": 710,
+"y1": 607,
+"text": "In addition to individual philanthropy, we are",
+"score": 0.946
+},
+{
+"x0": 874,
+"y0": 577,
+"x1": 1520,
+"y1": 610,
+"text": "Before starting the IPO process, we spoke to many",
+"score": 0.914
+},
+{
+"x0": 123,
+"y0": 614,
+"x1": 820,
+"y1": 647,
+"text": "earmarking a measurable fraction of our resources for",
+"score": 0.901
+},
+{
+"x0": 874,
+"y0": 619,
+"x1": 1507,
+"y1": 650,
+"text": "business leaders who had gone through a similar",
+"score": 0.915
+},
+{
+"x0": 123,
+"y0": 658,
+"x1": 803,
+"y1": 689,
+"text": "advancing AI's non-market benefits and reducing its",
+"score": 0.924
+},
+{
+"x0": 873,
+"y0": 658,
+"x1": 1517,
+"y1": 695,
+"text": "process in the past. One piece of advice, which we",
+"score": 0.906
+},
+{
+"x0": 123,
+"y0": 700,
+"x1": 795,
+"y1": 730,
+"text": "risks, beyond what is incentivized by the logic of the",
+"score": 0.9
+},
+{
+"x0": 872,
+"y0": 701,
+"x1": 1571,
+"y1": 735,
+"text": "heard in slightly different forms from multiple people,",
+"score": 0.93
+},
+{
+"x0": 123,
+"y0": 740,
+"x1": 754,
+"y1": 772,
+"text": "market. Prior to our initial public offering, we are",
+"score": 0.938
+},
+{
+"x0": 874,
+"y0": 745,
+"x1": 1574,
+"y1": 775,
+"text": "stuck with us: never let your company be worth a dollar",
+"score": 0.914
+},
+{
+"x0": 123,
+"y0": 783,
+"x1": 782,
+"y1": 814,
+"text": "setting aside 5% of the company's equity for a fund",
+"score": 0.921
+},
+{
+"x0": 876,
+"y0": 787,
+"x1": 1565,
+"y1": 816,
+"text": "more than it is actually worth. What they meant is that",
+"score": 0.912
+},
+{
+"x0": 123,
+"y0": 824,
+"x1": 733,
+"y1": 855,
+"text": "devoted to the public good. We will set aside an",
+"score": 0.921
+},
+{
+"x0": 875,
+"y0": 829,
+"x1": 1567,
+"y1": 859,
+"text": "it is very dangerous when people buy your company's",
+"score": 0.901
+},
+{
+"x0": 123,
+"y0": 867,
+"x1": 768,
+"y1": 897,
+"text": "additional 2% for every sustained 50% increase in",
+"score": 0.904
+},
+{
+"x0": 874,
+"y0": 871,
+"x1": 1539,
+"y1": 900,
+"text": "stock based on expectations you cannot fulfill or on",
+"score": 0.92
+},
+{
+"x0": 123,
+"y0": 908,
+"x1": 806,
+"y1": 939,
+"text": "share price from the prior contribution (starting with",
+"score": 0.934
+},
+{
+"x0": 874,
+"y0": 912,
+"x1": 1567,
+"y1": 941,
+"text": "incorrect predictions about how you will behave. This",
+"score": 0.922
+},
+{
+"x0": 124,
+"y0": 951,
+"x1": 719,
+"y1": 980,
+"text": "our initial public offering price), at our board's",
+"score": 0.904
+},
+{
+"x0": 871,
+"y0": 949,
+"x1": 1522,
+"y1": 986,
+"text": "is in fact very similar to one of Anthropic's guiding",
+"score": 0.931
+},
+{
+"x0": 124,
+"y0": 992,
+"x1": 802,
+"y1": 1021,
+"text": "discretion. This 5% (or larger) commitment could be",
+"score": 0.896
+},
+{
+"x0": 874,
+"y0": 993,
+"x1": 1520,
+"y1": 1026,
+"text": "principles: underpromise and overdeliver. It is also",
+"score": 0.927
+},
+{
+"x0": 124,
+"y0": 1034,
+"x1": 776,
+"y1": 1063,
+"text": "devoted to a wide range of initiatives, from science",
+"score": 0.927
+},
+{
+"x0": 873,
+"y0": 1035,
+"x1": 1548,
+"y1": 1067,
+"text": "similar to something we do when recruiting: we give",
+"score": 0.949
+},
+{
+"x0": 122,
+"y0": 1074,
+"x1": 740,
+"y1": 1105,
+"text": "and medicine, to biosecurity, to global health, to",
+"score": 0.926
+},
+{
+"x0": 874,
+"y0": 1077,
+"x1": 1548,
+"y1": 1108,
+"text": "candidates an anti-sell, a pitch deliberately designed",
+"score": 0.891
+},
+{
+"x0": 123,
+"y0": 1118,
+"x1": 746,
+"y1": 1147,
+"text": "economic research programs, to distributing the",
+"score": 0.924
+},
+{
+"x0": 874,
+"y0": 1119,
+"x1": 1491,
+"y1": 1150,
+"text": "to be unappealing to those who are a poor fit for",
+"score": 0.914
+},
+{
+"x0": 122,
+"y0": 1157,
+"x1": 734,
+"y1": 1190,
+"text": "economic value from Anthropic's equity widely",
+"score": 0.925
+},
+{
+"x0": 873,
+"y0": 1160,
+"x1": 1574,
+"y1": 1194,
+"text": "Anthropic while being appealing to the type of person",
+"score": 0.935
+},
+{
+"x0": 125,
+"y0": 1199,
+"x1": 771,
+"y1": 1229,
+"text": "within the United States or throughout the world.3",
+"score": 0.919
+},
+{
+"x0": 875,
+"y0": 1205,
+"x1": 1081,
+"y1": 1232,
+"text": "we want to hire.",
+"score": 0.898
+},
+{
+"x0": 125,
+"y0": 1270,
+"x1": 798,
+"y1": 1296,
+"text": "For investors concerned about dilution, we note that",
+"score": 0.908
+},
+{
+"x0": 873,
+"y0": 1271,
+"x1": 1513,
+"y1": 1302,
+"text": "In this spirit, although we believe that AI as a field",
+"score": 0.931
+},
+{
+"x0": 124,
+"y0": 1310,
+"x1": 800,
+"y1": 1340,
+"text": "the size and structure of this plan are not outside the",
+"score": 0.889
+},
+{
+"x0": 877,
+"y0": 1314,
+"x1": 1523,
+"y1": 1344,
+"text": "(and Anthropic in particular) represents one of the",
+"score": 0.922
+},
+{
+"x0": 122,
+"y0": 1351,
+"x1": 690,
+"y1": 1383,
+"text": "range of what has been offered as executive",
+"score": 0.928
+},
+{
+"x0": 872,
+"y0": 1353,
+"x1": 1526,
+"y1": 1389,
+"text": "greatest economic opportunities in history, we also",
+"score": 0.914
+},
+{
+"x0": 124,
+"y0": 1396,
+"x1": 809,
+"y1": 1425,
+"text": "compensation packages at some public companies in",
+"score": 0.901
+},
+{
+"x0": 873,
+"y0": 1397,
+"x1": 1551,
+"y1": 1428,
+"text": "believe that it is important to state clearly the ways in",
+"score": 0.904
+},
+{
+"x0": 124,
+"y0": 1437,
+"x1": 804,
+"y1": 1467,
+"text": "the past. We expect Anthropic's leadership team and",
+"score": 0.939
+},
+{
+"x0": 875,
+"y0": 1438,
+"x1": 1479,
+"y1": 1471,
+"text": "which our decision-making may run counter to",
+"score": 0.912
+},
+{
+"x0": 124,
+"y0": 1478,
+"x1": 760,
+"y1": 1509,
+"text": "employees to be as motivated by this structure as",
+"score": 0.914
+},
+{
+"x0": 875,
+"y0": 1481,
+"x1": 1560,
+"y1": 1510,
+"text": "investors' expectations. These fall into two categories:",
+"score": 0.913
+},
+{
+"x0": 121,
+"y0": 1515,
+"x1": 697,
+"y1": 1552,
+"text": "leaders of other companies are motivated by",
+"score": 0.93
+},
+{
+"x0": 874,
+"y0": 1522,
+"x1": 1538,
+"y1": 1550,
+"text": "business bets that derive from AI's wild exponential",
+"score": 0.925
+},
+{
+"x0": 125,
+"y0": 1563,
+"x1": 449,
+"y1": 1590,
+"text": "executive compensation.",
+"score": 0.85
+},
+{
+"x0": 874,
+"y0": 1562,
+"x1": 1574,
+"y1": 1596,
+"text": "trajectory but seem strange or unorthodox in isolation,",
+"score": 0.936
+},
+{
+"x0": 876,
+"y0": 1606,
+"x1": 1561,
+"y1": 1635,
+"text": "and decisions that depart from profit maximization in",
+"score": 0.901
+},
+{
+"x0": 124,
+"y0": 1630,
+"x1": 741,
+"y1": 1661,
+"text": "With all of that said, Anthropic's employees and",
+"score": 0.905
+},
+{
+"x0": 875,
+"y0": 1647,
+"x1": 1473,
+"y1": 1678,
+"text": "order to appropriately balance the public good.",
+"score": 0.916
+},
+{
+"x0": 123,
+"y0": 1673,
+"x1": 791,
+"y1": 1702,
+"text": "leaders understand that our public benefit goals are",
+"score": 0.894
+},
+{
+"x0": 124,
+"y0": 1715,
+"x1": 797,
+"y1": 1744,
+"text": "fueled by commercial success, and by the success of",
+"score": 0.931
+},
+{
+"x0": 123,
+"y0": 1757,
+"x1": 800,
+"y1": 1786,
+"text": "our customers. Achieving both business growth and",
+"score": 0.92
+},
+{
+"x0": 122,
+"y0": 1792,
+"x1": 752,
+"y1": 1830,
+"text": "public impact has been the balance that we have",
+"score": 0.936
+},
+{
+"x0": 123,
+"y0": 1840,
+"x1": 810,
+"y1": 1869,
+"text": "navigated since the founding of the company, and we",
+"score": 0.953
+},
+{
+"x0": 122,
+"y0": 1881,
+"x1": 718,
+"y1": 1911,
+"text": "have a strong track record of showing that it is",
+"score": 0.938
+},
+{
+"x0": 872,
+"y0": 1896,
+"x1": 1483,
+"y1": 1923,
+"text": "3 This pledge is in addition to the aforementioned pledges of all of",
+"score": 0.935
+},
+{
+"x0": 123,
+"y0": 1920,
+"x1": 751,
+"y1": 1955,
+"text": "possible to do both. Our ability to have a positive",
+"score": 0.933
+},
+{
+"x0": 889,
+"y0": 1928,
+"x1": 1558,
+"y1": 1951,
+"text": "Anthropic'sco-founderstogiveaway80%ofourpersonalequity and the",
+"score": 0.936
+},
+{
+"x0": 124,
+"y0": 1963,
+"x1": 821,
+"y1": 1994,
+"text": "impact on the world scales in relation to our reach and",
+"score": 0.928
+},
+{
+"x0": 886,
+"y0": 1953,
+"x1": 1560,
+"y1": 1981,
+"text": "pledges of employees who took up our offer of donation matching, which",
+"score": 0.923
+},
+{
+"x0": 887,
+"y0": 1983,
+"x1": 1479,
+"y1": 2006,
+"text": "amount to 9% and 8% of fully diluted shares as of June 30,2026,",
+"score": 0.898
+},
+{
+"x0": 120,
+"y0": 2002,
+"x1": 543,
+"y1": 2039,
+"text": "stature as a successful company.",
+"score": 0.921
+},
+{
+"x0": 885,
+"y0": 2008,
+"x1": 1009,
+"y1": 2038,
+"text": "respectively.",
+"score": 0.898
+}
+]
+},
+"coverart7c.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 143,
+"y0": 131,
+"x1": 752,
+"y1": 160,
+"text": " In the first category, Anthropic will often make",
+"score": 0.925
+},
+{
+"x0": 892,
+"y0": 131,
+"x1": 1502,
+"y1": 160,
+"text": "• In the second category (departure from profit",
+"score": 0.913
+},
+{
+"x0": 165,
+"y0": 171,
+"x1": 787,
+"y1": 201,
+"text": "forward investments (especially in compute) that",
+"score": 0.939
+},
+{
+"x0": 914,
+"y0": 167,
+"x1": 1545,
+"y1": 206,
+"text": "maximization), we are committed to standing up",
+"score": 0.923
+},
+{
+"x0": 165,
+"y0": 215,
+"x1": 779,
+"y1": 244,
+"text": "may seem irresponsibly large at first glance. This",
+"score": 0.883
+},
+{
+"x0": 914,
+"y0": 213,
+"x1": 1543,
+"y1": 244,
+"text": "for our values at critical points, even when this is",
+"score": 0.939
+},
+{
+"x0": 165,
+"y0": 254,
+"x1": 784,
+"y1": 286,
+"text": "derives from our belief, based on the scaling laws,",
+"score": 0.9
+},
+{
+"x0": 916,
+"y0": 256,
+"x1": 1260,
+"y1": 286,
+"text": "costly for us commercially.",
+"score": 0.898
+},
+{
+"x0": 165,
+"y0": 296,
+"x1": 811,
+"y1": 327,
+"text": "that AI's economic value is on an exponential curve",
+"score": 0.939
+},
+{
+"x0": 915,
+"y0": 326,
+"x1": 1505,
+"y1": 355,
+"text": "For example, when we trained Claude Mythos",
+"score": 0.917
+},
+{
+"x0": 166,
+"y0": 340,
+"x1": 828,
+"y1": 369,
+"text": "and that the expected near-future economic value of",
+"score": 0.949
+},
+{
+"x0": 916,
+"y0": 368,
+"x1": 1532,
+"y1": 397,
+"text": "Preview, the most capable model we had built at",
+"score": 0.905
+},
+{
+"x0": 166,
+"y0": 382,
+"x1": 810,
+"y1": 411,
+"text": "our products will therefore be much larger than the",
+"score": 0.915
+},
+{
+"x0": 917,
+"y0": 410,
+"x1": 1561,
+"y1": 439,
+"text": "the time, we judged that its abilities, particularly in",
+"score": 0.925
+},
+{
+"x0": 164,
+"y0": 423,
+"x1": 691,
+"y1": 452,
+"text": "current value. In order to fully capture the",
+"score": 0.925
+},
+{
+"x0": 917,
+"y0": 449,
+"x1": 1496,
+"y1": 481,
+"text": "cybersecurity, had advanced to a point where",
+"score": 0.939
+},
+{
+"x0": 164,
+"y0": 461,
+"x1": 786,
+"y1": 497,
+"text": "opportunity in front of us, we need to invest more",
+"score": 0.938
+},
+{
+"x0": 915,
+"y0": 491,
+"x1": 1551,
+"y1": 522,
+"text": "releasing it widely without new safeguards would",
+"score": 0.919
+},
+{
+"x0": 165,
+"y0": 502,
+"x1": 812,
+"y1": 539,
+"text": "aggressively than would a business that operates in",
+"score": 0.924
+},
+{
+"x0": 915,
+"y0": 534,
+"x1": 1531,
+"y1": 563,
+"text": "have carried significant risk. We therefore chose",
+"score": 0.915
+},
+{
+"x0": 163,
+"y0": 546,
+"x1": 771,
+"y1": 580,
+"text": "a more slowly changing technological regime. A",
+"score": 0.933
+},
+{
+"x0": 163,
+"y0": 585,
+"x1": 826,
+"y1": 624,
+"text": "useful analogy is to pharmaceutical companies: very",
+"score": 0.933
+},
+{
+"x0": 914,
+"y0": 574,
+"x1": 1529,
+"y1": 606,
+"text": "not to make it generally available and offered its",
+"score": 0.923
+},
+{
+"x0": 916,
+"y0": 615,
+"x1": 1541,
+"y1": 649,
+"text": "capabilities to the public (as Claude Fable 5) only",
+"score": 0.948
+},
+{
+"x0": 165,
+"y0": 632,
+"x1": 767,
+"y1": 661,
+"text": "large upfront investments are often required for",
+"score": 0.917
+},
+{
+"x0": 914,
+"y0": 655,
+"x1": 1560,
+"y1": 692,
+"text": "after we had built additional safeguards. The delay",
+"score": 0.907
+},
+{
+"x0": 164,
+"y0": 672,
+"x1": 801,
+"y1": 702,
+"text": "research and development, and those investments",
+"score": 0.937
+},
+{
+"x0": 914,
+"y0": 698,
+"x1": 1523,
+"y1": 732,
+"text": "meant forgoing substantial revenue and ceding",
+"score": 0.953
+},
+{
+"x0": 166,
+"y0": 713,
+"x1": 775,
+"y1": 744,
+"text": "only make sense later in light of the returns from",
+"score": 0.916
+},
+{
+"x0": 915,
+"y0": 740,
+"x1": 1551,
+"y1": 774,
+"text": "ground to competitors (we also gave away around",
+"score": 0.937
+},
+{
+"x0": 164,
+"y0": 755,
+"x1": 800,
+"y1": 786,
+"text": "successful drugs. At Anthropic, a similar process is",
+"score": 0.93
+},
+{
+"x0": 915,
+"y0": 782,
+"x1": 1561,
+"y1": 813,
+"text": "$100 million in Claude credits to cyber defenders),",
+"score": 0.908
+},
+{
+"x0": 166,
+"y0": 798,
+"x1": 788,
+"y1": 827,
+"text": "occurring much faster and on a much larger scale.",
+"score": 0.894
+},
+{
+"x0": 914,
+"y0": 824,
+"x1": 1514,
+"y1": 855,
+"text": "but we believe it was the right decision, and we",
+"score": 0.92
+},
+{
+"x0": 167,
+"y0": 868,
+"x1": 793,
+"y1": 897,
+"text": "We will always be willing to forgo some upside in",
+"score": 0.916
+},
+{
+"x0": 916,
+"y0": 866,
+"x1": 1575,
+"y1": 898,
+"text": "expect to face similar decisions again as our models",
+"score": 0.926
+},
+{
+"x0": 164,
+"y0": 906,
+"x1": 810,
+"y1": 942,
+"text": "exchange for downside protection, for example by",
+"score": 0.936
+},
+{
+"x0": 914,
+"y0": 908,
+"x1": 1166,
+"y1": 942,
+"text": "grow more capable.",
+"score": 0.885
+},
+{
+"x0": 165,
+"y0": 951,
+"x1": 785,
+"y1": 980,
+"text": "looking for ways to offload excess compute if we",
+"score": 0.911
+},
+{
+"x0": 917,
+"y0": 978,
+"x1": 1565,
+"y1": 1008,
+"text": "We have also committed to keeping Claude free of",
+"score": 0.909
+},
+{
+"x0": 164,
+"y0": 991,
+"x1": 760,
+"y1": 1022,
+"text": "overestimate demand, seeking to improve our",
+"score": 0.895
+},
+{
+"x0": 916,
+"y0": 1020,
+"x1": 1471,
+"y1": 1049,
+"text": "advertising. Advertising funds much of the",
+"score": 0.922
+},
+{
+"x0": 165,
+"y0": 1033,
+"x1": 742,
+"y1": 1065,
+"text": "compute and operating eficiency in order to",
+"score": 0.921
+},
+{
+"x0": 914,
+"y0": 1057,
+"x1": 1512,
+"y1": 1094,
+"text": "modern internet, and it would likely be a large",
+"score": 0.887
+},
+{
+"x0": 164,
+"y0": 1076,
+"x1": 793,
+"y1": 1106,
+"text": "increase our tolerance for error, or raising capital",
+"score": 0.916
+},
+{
+"x0": 914,
+"y0": 1102,
+"x1": 1562,
+"y1": 1133,
+"text": "source of revenue for us. But people bring some of",
+"score": 0.921
+},
+{
+"x0": 166,
+"y0": 1118,
+"x1": 717,
+"y1": 1147,
+"text": "when necessary to insulate ourselves from",
+"score": 0.898
+},
+{
+"x0": 917,
+"y0": 1146,
+"x1": 1505,
+"y1": 1172,
+"text": "their most important work and most personal",
+"score": 0.914
+},
+{
+"x0": 165,
+"y0": 1156,
+"x1": 805,
+"y1": 1189,
+"text": "temporary slowdowns in demand. But some level",
+"score": 0.925
+},
+{
+"x0": 916,
+"y0": 1186,
+"x1": 1528,
+"y1": 1219,
+"text": "questions to Claude, and we want Claude's only",
+"score": 0.909
+},
+{
+"x0": 165,
+"y0": 1201,
+"x1": 680,
+"y1": 1231,
+"text": "of risk is inherent to the extreme upside",
+"score": 0.906
+},
+{
+"x0": 915,
+"y0": 1229,
+"x1": 1570,
+"y1": 1258,
+"text": "incentive to be giving them a helpful answer. Once",
+"score": 0.918
+},
+{
+"x0": 163,
+"y0": 1239,
+"x1": 746,
+"y1": 1274,
+"text": "possibilities offered by the AI exponential. In",
+"score": 0.933
+},
+{
+"x0": 916,
+"y0": 1270,
+"x1": 1554,
+"y1": 1300,
+"text": "advertising becomes part of a company's revenue",
+"score": 0.93
+},
+{
+"x0": 164,
+"y0": 1280,
+"x1": 815,
+"y1": 1316,
+"text": "general, we will aim to be bold but sane, and to win",
+"score": 0.934
+},
+{
+"x0": 916,
+"y0": 1312,
+"x1": 1547,
+"y1": 1342,
+"text": "targets, the pressure to optimize for engagement",
+"score": 0.922
+},
+{
+"x0": 166,
+"y0": 1326,
+"x1": 715,
+"y1": 1352,
+"text": "trust with a track record of successful bets.",
+"score": 0.936
+},
+{
+"x0": 917,
+"y0": 1355,
+"x1": 1524,
+"y1": 1381,
+"text": "tends to grow. We have chosen not to introduce",
+"score": 0.889
+},
+{
+"x0": 164,
+"y0": 1392,
+"x1": 774,
+"y1": 1426,
+"text": "Related to this, we will be constantly seeking to",
+"score": 0.929
+},
+{
+"x0": 916,
+"y0": 1396,
+"x1": 1250,
+"y1": 1425,
+"text": "that pressure into Claude.",
+"score": 0.865
+},
+{
+"x0": 164,
+"y0": 1436,
+"x1": 768,
+"y1": 1465,
+"text": "reinvent our business, releasing new classes of",
+"score": 0.941
+},
+{
+"x0": 876,
+"y0": 1465,
+"x1": 1519,
+"y1": 1495,
+"text": "A particularly important place to weigh the public",
+"score": 0.922
+},
+{
+"x0": 165,
+"y0": 1476,
+"x1": 825,
+"y1": 1509,
+"text": "products whose aim is to dwarf the economic value",
+"score": 0.906
+},
+{
+"x0": 872,
+"y0": 1506,
+"x1": 1515,
+"y1": 1536,
+"text": "interest is the pace of AI progress. Moving quickly",
+"score": 0.879
+},
+{
+"x0": 166,
+"y0": 1520,
+"x1": 773,
+"y1": 1549,
+"text": "of our existing ones. Advances in AI's cognitive",
+"score": 0.902
+},
+{
+"x0": 874,
+"y0": 1545,
+"x1": 1527,
+"y1": 1580,
+"text": "brings AI's benefits sooner, but moving too quickly",
+"score": 0.907
+},
+{
+"x0": 167,
+"y0": 1562,
+"x1": 817,
+"y1": 1592,
+"text": "capabilities are constantly opening up new classes",
+"score": 0.923
+},
+{
+"x0": 874,
+"y0": 1587,
+"x1": 1538,
+"y1": 1619,
+"text": "could outrun the world's ability to make AI systems",
+"score": 0.919
+},
+{
+"x0": 166,
+"y0": 1601,
+"x1": 810,
+"y1": 1633,
+"text": "of products that were not viable with models from",
+"score": 0.913
+},
+{
+"x0": 872,
+"y0": 1630,
+"x1": 1541,
+"y1": 1661,
+"text": "safe. Building AI safely may require Anthropic (and",
+"score": 0.902
+},
+{
+"x0": 166,
+"y0": 1646,
+"x1": 792,
+"y1": 1675,
+"text": "even the preceding few months. For example, AI",
+"score": 0.881
+},
+{
+"x0": 874,
+"y0": 1673,
+"x1": 1484,
+"y1": 1702,
+"text": "ideally the rest of the industry) to modulate the",
+"score": 0.901
+},
+{
+"x0": 165,
+"y0": 1685,
+"x1": 740,
+"y1": 1715,
+"text": "chatbots became viable around 2022, and AI",
+"score": 0.88
+},
+{
+"x0": 874,
+"y0": 1714,
+"x1": 1484,
+"y1": 1745,
+"text": "extremely fast pace at which AI capabilities are",
+"score": 0.877
+},
+{
+"x0": 166,
+"y0": 1729,
+"x1": 800,
+"y1": 1759,
+"text": "coding agents around 2025; AI agents for general",
+"score": 0.918
+},
+{
+"x0": 873,
+"y0": 1754,
+"x1": 1527,
+"y1": 1789,
+"text": "compounding, especially when this is driven by AI",
+"score": 0.906
+},
+{
+"x0": 164,
+"y0": 1770,
+"x1": 742,
+"y1": 1800,
+"text": "knowledge work and scientific discovery are",
+"score": 0.894
+},
+{
+"x0": 874,
+"y0": 1796,
+"x1": 1567,
+"y1": 1828,
+"text": "systems building themselves. While progress will still",
+"score": 0.894
+},
+{
+"x0": 164,
+"y0": 1808,
+"x1": 784,
+"y1": 1844,
+"text": "gradually becoming viable in 2026. Relative to a",
+"score": 0.916
+},
+{
+"x0": 874,
+"y0": 1840,
+"x1": 1505,
+"y1": 1870,
+"text": "be very fast in absolute terms-potentially much",
+"score": 0.9
+},
+{
+"x0": 165,
+"y0": 1850,
+"x1": 756,
+"y1": 1886,
+"text": "typical business, we will generally devote less",
+"score": 0.906
+},
+{
+"x0": 873,
+"y0": 1881,
+"x1": 1493,
+"y1": 1911,
+"text": "faster than todaythere may be times when we",
+"score": 0.905
+},
+{
+"x0": 165,
+"y0": 1895,
+"x1": 765,
+"y1": 1925,
+"text": "effort to entrenching our current products and",
+"score": 0.911
+},
+{
+"x0": 874,
+"y0": 1923,
+"x1": 1571,
+"y1": 1952,
+"text": "choose to advance more slowly than we could in order",
+"score": 0.899
+},
+{
+"x0": 165,
+"y0": 1937,
+"x1": 801,
+"y1": 1965,
+"text": "business models, and more effort to defining new",
+"score": 0.91
+},
+{
+"x0": 875,
+"y0": 1967,
+"x1": 1517,
+"y1": 1993,
+"text": "to make our systems safer, even if that puts us at a",
+"score": 0.878
+},
+{
+"x0": 166,
+"y0": 1979,
+"x1": 737,
+"y1": 2009,
+"text": "ones, because that is where the technology's",
+"score": 0.902
+},
+{
+"x0": 874,
+"y0": 2006,
+"x1": 1214,
+"y1": 2038,
+"text": "competitive disadvantage.",
+"score": 0.903
+},
+{
+"x0": 165,
+"y0": 2018,
+"x1": 476,
+"y1": 2052,
+"text": "greatest possibilities lie.",
+"score": 0.912
+}
+]
+},
+"coverart8c.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 127,
+"y0": 132,
+"x1": 707,
+"y1": 157,
+"text": "All of us have a sincere conviction that the Al",
+"score": 0.798
+},
+{
+"x0": 876,
+"y0": 131,
+"x1": 1502,
+"y1": 159,
+"text": "As one of the companies at the very center of that",
+"score": 0.883
+},
+{
+"x0": 126,
+"y0": 170,
+"x1": 790,
+"y1": 203,
+"text": "exponential will generate so much value that, in the",
+"score": 0.92
+},
+{
+"x0": 873,
+"y0": 173,
+"x1": 1562,
+"y1": 202,
+"text": "moment, we have a rare opportunity to shape it for the",
+"score": 0.92
+},
+{
+"x0": 122,
+"y0": 213,
+"x1": 716,
+"y1": 244,
+"text": "long run, it will far outweigh any shorter-term",
+"score": 0.928
+},
+{
+"x0": 874,
+"y0": 214,
+"x1": 1496,
+"y1": 243,
+"text": "better. Our aim is to help humankind chart a safe",
+"score": 0.927
+},
+{
+"x0": 123,
+"y0": 256,
+"x1": 789,
+"y1": 286,
+"text": "economic sacrifices we make as part of our mission.",
+"score": 0.927
+},
+{
+"x0": 873,
+"y0": 255,
+"x1": 1567,
+"y1": 286,
+"text": "course through this technological evolution, open new",
+"score": 0.923
+},
+{
+"x0": 125,
+"y0": 298,
+"x1": 795,
+"y1": 327,
+"text": "We also think that some of our public benefit-driven",
+"score": 0.9
+},
+{
+"x0": 874,
+"y0": 297,
+"x1": 1471,
+"y1": 327,
+"text": "frontiers of discovery, and bring forth an age of",
+"score": 0.905
+},
+{
+"x0": 123,
+"y0": 338,
+"x1": 807,
+"y1": 370,
+"text": "decisions may be good for the business long-term, by",
+"score": 0.95
+},
+{
+"x0": 874,
+"y0": 339,
+"x1": 1534,
+"y1": 368,
+"text": "miracles. Everyone who owns our stock, whether an",
+"score": 0.888
+},
+{
+"x0": 121,
+"y0": 380,
+"x1": 761,
+"y1": 415,
+"text": "generating increased trust and credibility among",
+"score": 0.934
+},
+{
+"x0": 874,
+"y0": 382,
+"x1": 1571,
+"y1": 411,
+"text": "institution or an individual, becomes part of that effort.",
+"score": 0.934
+},
+{
+"x0": 122,
+"y0": 422,
+"x1": 826,
+"y1": 453,
+"text": "customers, governments, employees, and the public at",
+"score": 0.91
+},
+{
+"x0": 875,
+"y0": 422,
+"x1": 1556,
+"y1": 452,
+"text": "We hope you will share our ambition to see it through.",
+"score": 0.912
+},
+{
+"x0": 122,
+"y0": 463,
+"x1": 775,
+"y1": 494,
+"text": "large-although that is not the ultimate reason we",
+"score": 0.884
+},
+{
+"x0": 126,
+"y0": 507,
+"x1": 807,
+"y1": 533,
+"text": "choose to make them. Nevertheless, we feel the need",
+"score": 0.872
+},
+{
+"x0": 903,
+"y0": 520,
+"x1": 1089,
+"y1": 547,
+"text": "Dario Amodei",
+"score": 0.888
+},
+{
+"x0": 1252,
+"y0": 520,
+"x1": 1467,
+"y1": 547,
+"text": "Daniela Amodei",
+"score": 0.853
+},
+{
+"x0": 124,
+"y0": 547,
+"x1": 809,
+"y1": 576,
+"text": "to be forthright about our decision-making and to set",
+"score": 0.906
+},
+{
+"x0": 124,
+"y0": 588,
+"x1": 810,
+"y1": 620,
+"text": "expectations appropriately. We and our investors will",
+"score": 0.91
+},
+{
+"x0": 902,
+"y0": 590,
+"x1": 1052,
+"y1": 617,
+"text": "TomBrown",
+"score": 0.881
+},
+{
+"x0": 1251,
+"y0": 588,
+"x1": 1399,
+"y1": 618,
+"text": "JackClark",
+"score": 0.886
+},
+{
+"x0": 121,
+"y0": 630,
+"x1": 779,
+"y1": 661,
+"text": "have a smoother journey if everyone involved is on",
+"score": 0.929
+},
+{
+"x0": 900,
+"y0": 658,
+"x1": 1084,
+"y1": 690,
+"text": "Jared Kaplan",
+"score": 0.885
+},
+{
+"x0": 1252,
+"y0": 660,
+"x1": 1479,
+"y1": 686,
+"text": "SamMcCandlish",
+"score": 0.873
+},
+{
+"x0": 123,
+"y0": 672,
+"x1": 733,
+"y1": 702,
+"text": "the same page about how we operate and is not",
+"score": 0.911
+},
+{
+"x0": 124,
+"y0": 713,
+"x1": 444,
+"y1": 744,
+"text": "surprised by our choices.",
+"score": 0.878
+},
+{
+"x0": 902,
+"y0": 727,
+"x1": 1048,
+"y1": 757,
+"text": "Chris Olah",
+"score": 0.847
+},
+{
+"x0": 123,
+"y0": 796,
+"x1": 400,
+"y1": 832,
+"text": "Parting thoughts",
+"score": 0.899
+},
+{
+"x0": 122,
+"y0": 869,
+"x1": 721,
+"y1": 901,
+"text": "More broadly, however, we encourage you, as a",
+"score": 0.933
+},
+{
+"x0": 122,
+"y0": 908,
+"x1": 773,
+"y1": 945,
+"text": "prospective owner of our stock, not to think of your",
+"score": 0.908
+},
+{
+"x0": 122,
+"y0": 952,
+"x1": 795,
+"y1": 985,
+"text": "purchase in purely transactional terms. We hope you",
+"score": 0.91
+},
+{
+"x0": 123,
+"y0": 992,
+"x1": 737,
+"y1": 1026,
+"text": "will see it instead as an opportunity to be part of",
+"score": 0.912
+},
+{
+"x0": 124,
+"y0": 1037,
+"x1": 818,
+"y1": 1066,
+"text": "something greater. The advent of machine intelligence",
+"score": 0.932
+},
+{
+"x0": 122,
+"y0": 1075,
+"x1": 741,
+"y1": 1109,
+"text": "is one of the seminal moments in human history.",
+"score": 0.897
+}
+]
+},
+"coverart9h.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 125,
+"y0": 132,
+"x1": 656,
+"y1": 178,
+"text": "Financial highlights Q3'26",
+"score": 0.898
+},
+{
+"x0": 121,
+"y0": 266,
+"x1": 592,
+"y1": 413,
+"text": "$17.0B",
+"score": 0.853
+},
+{
+"x0": 964,
+"y0": 269,
+"x1": 1234,
+"y1": 418,
+"text": "12x",
+"score": 0.572
+},
+{
+"x0": 125,
+"y0": 459,
+"x1": 257,
+"y1": 492,
+"text": "Revenue",
+"score": 0.805
+},
+{
+"x0": 879,
+"y0": 458,
+"x1": 1066,
+"y1": 492,
+"text": "YoY revenue",
+"score": 0.898
+},
+{
+"x0": 202,
+"y0": 666,
+"x1": 662,
+"y1": 822,
+"text": "11,900",
+"score": 0.853
+},
+{
+"x0": 976,
+"y0": 678,
+"x1": 1145,
+"y1": 799,
+"text": "12",
+"score": 0.664
+},
+{
+"x0": 126,
+"y0": 856,
+"x1": 623,
+"y1": 887,
+"text": "Customers ≥ $100K TTM revenue4",
+"score": 0.889
+},
+{
+"x0": 881,
+"y0": 858,
+"x1": 1432,
+"y1": 887,
+"text": "YoYcustomers≥$100KTTMrevenue4",
+"score": 0.872
+},
+{
+"x0": 879,
+"y0": 1073,
+"x1": 1175,
+"y1": 1202,
+"text": "15%",
+"score": 0.632
+},
+{
+"x0": 126,
+"y0": 1251,
+"x1": 672,
+"y1": 1288,
+"text": "Compute efficiency gain since Q1'255",
+"score": 0.926
+},
+{
+"x0": 881,
+"y0": 1254,
+"x1": 1288,
+"y1": 1287,
+"text": "Adjusted OperatingMargin",
+"score": 0.909
+},
+{
+"x0": 122,
+"y0": 1458,
+"x1": 623,
+"y1": 1605,
+"text": "$23.3B",
+"score": 0.764
+},
+{
+"x0": 878,
+"y0": 1454,
+"x1": 1236,
+"y1": 1626,
+"text": "(3)%",
+"score": 0.799
+},
+{
+"x0": 125,
+"y0": 1650,
+"x1": 258,
+"y1": 1682,
+"text": "Net Loss",
+"score": 0.781
+},
+{
+"x0": 881,
+"y0": 1651,
+"x1": 1138,
+"y1": 1687,
+"text": "Operating Margin",
+"score": 0.854
+},
+{
+"x0": 127,
+"y0": 1693,
+"x1": 751,
+"y1": 1724,
+"text": "(due to an increase in our valuation, net loss",
+"score": 0.881
+},
+{
+"x0": 124,
+"y0": 1733,
+"x1": 792,
+"y1": 1768,
+"text": "includes a $21.9 billion non-cash charge related",
+"score": 0.915
+},
+{
+"x0": 125,
+"y0": 1777,
+"x1": 723,
+"y1": 1807,
+"text": "to a change in the fair value of convertible",
+"score": 0.911
+},
+{
+"x0": 127,
+"y0": 1819,
+"x1": 678,
+"y1": 1849,
+"text": "notes, derivative liabilities, and SAFEs)",
+"score": 0.913
+},
+{
+"x0": 125,
+"y0": 2002,
+"x1": 373,
+"y1": 2022,
+"text": "4AsofSeptember30,2026.",
+"score": 0.883
+},
+{
+"x0": 122,
+"y0": 2031,
+"x1": 1168,
+"y1": 2058,
+"text": "s Measured as revenue divided by compute and infrastructure expenses in Q3'26 divided by the same ratio in Q1'25.",
+"score": 0.933
+},
+{
+"x0": 125,
+"y0": 2066,
+"x1": 1457,
+"y1": 2089,
+"text": "6See the section titled\"Management'sDiscussion and Analysis of Financial Condition and Results of Operations-Non-GAAPFinancial Measures\"",
+"score": 0.927
+},
+{
+"x0": 135,
+"y0": 2092,
+"x1": 779,
+"y1": 2120,
+"text": "for a reconciliation of Adjusted Operating Margin to Operating Margin.",
+"score": 0.951
+}
+]
+},
+"coverart10e.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 121,
+"y0": 127,
+"x1": 1345,
+"y1": 181,
+"text": "Fastest enterprise adoption of any technology in history",
+"score": 0.914
+},
+{
+"x0": 1502,
+"y0": 119,
+"x1": 1579,
+"y1": 178,
+"text": "Al",
+"score": 0.524
+},
+{
+"x0": 1108,
+"y0": 271,
+"x1": 1390,
+"y1": 298,
+"text": "Mythos5.2/Fable5.2",
+"score": 0.901
+},
+{
+"x0": 1222,
+"y0": 313,
+"x1": 1382,
+"y1": 340,
+"text": "Claude Duet",
+"score": 0.808
+},
+{
+"x0": 1209,
+"y0": 355,
+"x1": 1375,
+"y1": 385,
+"text": "Oss Scanner",
+"score": 0.808
+},
+{
+"x0": 1243,
+"y0": 400,
+"x1": 1366,
+"y1": 426,
+"text": "Haiku 5.5",
+"score": 0.794
+},
+{
+"x0": 125,
+"y0": 415,
+"x1": 398,
+"y1": 442,
+"text": "Revenue overtime",
+"score": 0.889
+},
+{
+"x0": 1062,
+"y0": 441,
+"x1": 1360,
+"y1": 469,
+"text": "Claude for Government",
+"score": 0.941
+},
+{
+"x0": 1413,
+"y0": 459,
+"x1": 1571,
+"y1": 504,
+"text": "$17.0B",
+"score": 0.799
+},
+{
+"x0": 1212,
+"y0": 487,
+"x1": 1351,
+"y1": 511,
+"text": "Sonnet5.5",
+"score": 0.84
+},
+{
+"x0": 1090,
+"y0": 529,
+"x1": 1346,
+"y1": 558,
+"text": "Claude Marketplace",
+"score": 0.898
+},
+{
+"x0": 1415,
+"y0": 520,
+"x1": 1529,
+"y1": 544,
+"text": "Revenue",
+"score": 0.86
+},
+{
+"x0": 1414,
+"y0": 551,
+"x1": 1495,
+"y1": 586,
+"text": "Q3'26",
+"score": 0.783
+},
+{
+"x0": 1222,
+"y0": 571,
+"x1": 1339,
+"y1": 602,
+"text": "Opus5.5",
+"score": 0.804
+},
+{
+"x0": 963,
+"y0": 616,
+"x1": 1329,
+"y1": 641,
+"text": "ClaudeforFinancialAdvisors",
+"score": 0.939
+},
+{
+"x0": 1049,
+"y0": 658,
+"x1": 1324,
+"y1": 687,
+"text": "Mythos5.1/Fable5.1",
+"score": 0.913
+},
+{
+"x0": 981,
+"y0": 703,
+"x1": 1311,
+"y1": 726,
+"text": "ModelHardware Standard",
+"score": 0.86
+},
+{
+"x0": 1214,
+"y0": 743,
+"x1": 1310,
+"y1": 775,
+"text": "Opus5",
+"score": 0.736
+},
+{
+"x0": 1047,
+"y0": 787,
+"x1": 1299,
+"y1": 815,
+"text": "Claude for Teachers",
+"score": 0.899
+},
+{
+"x0": 1096,
+"y0": 829,
+"x1": 1293,
+"y1": 859,
+"text": "Claude Science",
+"score": 0.903
+},
+{
+"x0": 1167,
+"y0": 874,
+"x1": 1286,
+"y1": 901,
+"text": "Sonnet5",
+"score": 0.806
+},
+{
+"x0": 1044,
+"y0": 917,
+"x1": 1280,
+"y1": 944,
+"text": "Mythos5/Fable5",
+"score": 0.905
+},
+{
+"x0": 1154,
+"y0": 959,
+"x1": 1273,
+"y1": 989,
+"text": "Opus 4.8",
+"score": 0.856
+},
+{
+"x0": 1059,
+"y0": 999,
+"x1": 1264,
+"y1": 1033,
+"text": "Claude for Legal",
+"score": 0.827
+},
+{
+"x0": 1074,
+"y0": 1045,
+"x1": 1259,
+"y1": 1075,
+"text": "Claude Design",
+"score": 0.8
+},
+{
+"x0": 1137,
+"y0": 1087,
+"x1": 1255,
+"y1": 1118,
+"text": "Opus 4.7",
+"score": 0.773
+},
+{
+"x0": 938,
+"y0": 1131,
+"x1": 1249,
+"y1": 1163,
+"text": "Claude Managed Agents",
+"score": 0.907
+},
+{
+"x0": 1029,
+"y0": 1176,
+"x1": 1242,
+"y1": 1203,
+"text": "MythosPreview",
+"score": 0.892
+},
+{
+"x0": 1033,
+"y0": 1214,
+"x1": 1237,
+"y1": 1249,
+"text": "Claude Security",
+"score": 0.888
+},
+{
+"x0": 1090,
+"y0": 1261,
+"x1": 1231,
+"y1": 1285,
+"text": "Sonnet 4.6",
+"score": 0.768
+},
+{
+"x0": 1110,
+"y0": 1303,
+"x1": 1229,
+"y1": 1334,
+"text": "Opus 4.6",
+"score": 0.783
+},
+{
+"x0": 1025,
+"y0": 1346,
+"x1": 1221,
+"y1": 1375,
+"text": "Claude Cowork",
+"score": 0.915
+},
+{
+"x0": 938,
+"y0": 1390,
+"x1": 1215,
+"y1": 1418,
+"text": "ClaudeforHealthcare",
+"score": 0.856
+},
+{
+"x0": 929,
+"y0": 1431,
+"x1": 1206,
+"y1": 1463,
+"text": "Claude for Nonprofits",
+"score": 0.933
+},
+{
+"x0": 1086,
+"y0": 1474,
+"x1": 1206,
+"y1": 1508,
+"text": "Opus 4.5",
+"score": 0.808
+},
+{
+"x0": 890,
+"y0": 1517,
+"x1": 1197,
+"y1": 1546,
+"text": "Claude for Life Sciences",
+"score": 0.874
+},
+{
+"x0": 1042,
+"y0": 1562,
+"x1": 1185,
+"y1": 1589,
+"text": "Sonnet 4.5",
+"score": 0.862
+},
+{
+"x0": 809,
+"y0": 1605,
+"x1": 1175,
+"y1": 1632,
+"text": "Claudefor Financial Services",
+"score": 0.891
+},
+{
+"x0": 948,
+"y0": 1647,
+"x1": 1160,
+"y1": 1676,
+"text": "Claude Code GA",
+"score": 0.869
+},
+{
+"x0": 1028,
+"y0": 1691,
+"x1": 1147,
+"y1": 1718,
+"text": "Claude 4",
+"score": 0.752
+},
+{
+"x0": 864,
+"y0": 1735,
+"x1": 1129,
+"y1": 1761,
+"text": "ClaudeforEducation",
+"score": 0.908
+},
+{
+"x0": 882,
+"y0": 1782,
+"x1": 1071,
+"y1": 1804,
+"text": "ModelContext",
+"score": 0.877
+},
+{
+"x0": 782,
+"y0": 1815,
+"x1": 875,
+"y1": 1843,
+"text": "Claude",
+"score": 0.846
+},
+{
+"x0": 922,
+"y0": 1813,
+"x1": 1033,
+"y1": 1843,
+"text": "Protocol",
+"score": 0.853
+},
+{
+"x0": 279,
+"y0": 1850,
+"x1": 716,
+"y1": 1876,
+"text": "Claude2Claude3Claude3.5",
+"score": 0.94
+},
+{
+"x0": 120,
+"y0": 1851,
+"x1": 286,
+"y1": 1876,
+"text": "Commercial",
+"score": 0.858
+},
+{
+"x0": 721,
+"y0": 1849,
+"x1": 926,
+"y1": 1878,
+"text": "Enterprise plan",
+"score": 0.838
+},
+{
+"x0": 300,
+"y0": 1880,
+"x1": 419,
+"y1": 1907,
+"text": "Claude.ai",
+"score": 0.891
+},
+{
+"x0": 117,
+"y0": 1883,
+"x1": 210,
+"y1": 1910,
+"text": "launch",
+"score": 0.752
+},
+{
+"x0": 592,
+"y0": 1882,
+"x1": 694,
+"y1": 1912,
+"text": "Sonnet",
+"score": 0.852
+},
+{
+"x0": 122,
+"y0": 1996,
+"x1": 276,
+"y1": 2025,
+"text": "March2023",
+"score": 0.844
+},
+{
+"x0": 123,
+"y0": 2066,
+"x1": 1525,
+"y1": 2089,
+"text": "Note:fastest enterprise adoption of any technology in history is demonstrated by revenue growing from soat commercial launch in the first quarter of 2o23",
+"score": 0.898
+},
+{
+"x0": 124,
+"y0": 2094,
+"x1": 696,
+"y1": 2117,
+"text": "to$17.0billionforthethreemonthsended September30,2026.",
+"score": 0.948
+}
+]
+},
+"mda1i.jpg": {
+"w": 1872,
+"h": 1212,
+"lines": [
+{
+"x0": 1,
+"y0": 4,
+"x1": 1204,
+"y1": 47,
+"text": "Fastest enterprise adoption of any technology in history",
+"score": 0.914
+},
+{
+"x0": 1334,
+"y0": 10,
+"x1": 1591,
+"y1": 36,
+"text": "Mythos5.2/Fable5.2",
+"score": 0.863
+},
+{
+"x0": 1435,
+"y0": 42,
+"x1": 1580,
+"y1": 66,
+"text": "Claude Duet",
+"score": 0.84
+},
+{
+"x0": 1418,
+"y0": 69,
+"x1": 1571,
+"y1": 98,
+"text": "Oss Scanner",
+"score": 0.885
+},
+{
+"x0": 3,
+"y0": 92,
+"x1": 322,
+"y1": 125,
+"text": "Revenue overtime",
+"score": 0.791
+},
+{
+"x0": 1444,
+"y0": 101,
+"x1": 1555,
+"y1": 125,
+"text": "Haiku 5.5",
+"score": 0.828
+},
+{
+"x0": 1281,
+"y0": 129,
+"x1": 1547,
+"y1": 156,
+"text": "Claude forGovernment",
+"score": 0.857
+},
+{
+"x0": 1625,
+"y0": 134,
+"x1": 1826,
+"y1": 188,
+"text": "$17.0B",
+"score": 0.732
+},
+{
+"x0": 1408,
+"y0": 160,
+"x1": 1537,
+"y1": 184,
+"text": "Sonnet 5.5",
+"score": 0.819
+},
+{
+"x0": 1298,
+"y0": 188,
+"x1": 1528,
+"y1": 217,
+"text": "Claude Marketplace",
+"score": 0.912
+},
+{
+"x0": 1623,
+"y0": 202,
+"x1": 1829,
+"y1": 229,
+"text": "Q3'26Revenue",
+"score": 0.836
+},
+{
+"x0": 1411,
+"y0": 219,
+"x1": 1519,
+"y1": 247,
+"text": "Opus 5.5",
+"score": 0.866
+},
+{
+"x0": 1179,
+"y0": 248,
+"x1": 1509,
+"y1": 275,
+"text": "ClaudeforFinancialAdvisors",
+"score": 0.918
+},
+{
+"x0": 1256,
+"y0": 279,
+"x1": 1503,
+"y1": 305,
+"text": "Mythos5.1/Fable5.1",
+"score": 0.9
+},
+{
+"x0": 1186,
+"y0": 309,
+"x1": 1486,
+"y1": 335,
+"text": "Model Hardware Standard",
+"score": 0.872
+},
+{
+"x0": 1391,
+"y0": 339,
+"x1": 1478,
+"y1": 367,
+"text": "Opus 5",
+"score": 0.77
+},
+{
+"x0": 1240,
+"y0": 369,
+"x1": 1466,
+"y1": 395,
+"text": "ClaudeforTeachers",
+"score": 0.934
+},
+{
+"x0": 1279,
+"y0": 399,
+"x1": 1455,
+"y1": 425,
+"text": "Claude Science",
+"score": 0.85
+},
+{
+"x0": 1340,
+"y0": 426,
+"x1": 1452,
+"y1": 456,
+"text": "Sonnet 5",
+"score": 0.78
+},
+{
+"x0": 1222,
+"y0": 457,
+"x1": 1435,
+"y1": 484,
+"text": "Mythos5/Fable5",
+"score": 0.883
+},
+{
+"x0": 1324,
+"y0": 487,
+"x1": 1432,
+"y1": 515,
+"text": "Opus 4.8",
+"score": 0.875
+},
+{
+"x0": 1237,
+"y0": 516,
+"x1": 1422,
+"y1": 545,
+"text": "Claude for Legal",
+"score": 0.872
+},
+{
+"x0": 1245,
+"y0": 544,
+"x1": 1415,
+"y1": 577,
+"text": "Claude Design",
+"score": 0.916
+},
+{
+"x0": 1301,
+"y0": 577,
+"x1": 1406,
+"y1": 605,
+"text": "Opus 4.7",
+"score": 0.782
+},
+{
+"x0": 1120,
+"y0": 607,
+"x1": 1397,
+"y1": 633,
+"text": "ClaudeManaged Agents",
+"score": 0.854
+},
+{
+"x0": 1197,
+"y0": 636,
+"x1": 1391,
+"y1": 665,
+"text": "MythosPreview",
+"score": 0.901
+},
+{
+"x0": 1198,
+"y0": 667,
+"x1": 1381,
+"y1": 694,
+"text": "Claude Security",
+"score": 0.904
+},
+{
+"x0": 1246,
+"y0": 696,
+"x1": 1378,
+"y1": 723,
+"text": "Sonnet 4.6",
+"score": 0.855
+},
+{
+"x0": 1265,
+"y0": 726,
+"x1": 1373,
+"y1": 754,
+"text": "Opus 4.6",
+"score": 0.769
+},
+{
+"x0": 1186,
+"y0": 757,
+"x1": 1365,
+"y1": 782,
+"text": "ClaudeCowork",
+"score": 0.879
+},
+{
+"x0": 1102,
+"y0": 785,
+"x1": 1353,
+"y1": 812,
+"text": "Claude for Healthcare",
+"score": 0.933
+},
+{
+"x0": 1093,
+"y0": 816,
+"x1": 1341,
+"y1": 842,
+"text": "ClaudeforNonprofits",
+"score": 0.902
+},
+{
+"x0": 1225,
+"y0": 844,
+"x1": 1335,
+"y1": 874,
+"text": "Opus 4.5",
+"score": 0.819
+},
+{
+"x0": 1041,
+"y0": 873,
+"x1": 1317,
+"y1": 902,
+"text": "Claude for Life Sciences",
+"score": 0.9
+},
+{
+"x0": 1173,
+"y0": 906,
+"x1": 1300,
+"y1": 930,
+"text": "Sonnet4.5",
+"score": 0.873
+},
+{
+"x0": 956,
+"y0": 934,
+"x1": 1284,
+"y1": 962,
+"text": "ClaudeforFinancialServices",
+"score": 0.946
+},
+{
+"x0": 1078,
+"y0": 965,
+"x1": 1268,
+"y1": 991,
+"text": "Claude Code GA",
+"score": 0.861
+},
+{
+"x0": 1141,
+"y0": 996,
+"x1": 1248,
+"y1": 1020,
+"text": "Claude 4",
+"score": 0.849
+},
+{
+"x0": 964,
+"y0": 1023,
+"x1": 1202,
+"y1": 1051,
+"text": "Claude for Education",
+"score": 0.872
+},
+{
+"x0": 1,
+"y0": 1055,
+"x1": 147,
+"y1": 1081,
+"text": "Commercial",
+"score": 0.808
+},
+{
+"x0": 172,
+"y0": 1055,
+"x1": 281,
+"y1": 1081,
+"text": "Claude 2",
+"score": 0.822
+},
+{
+"x0": 309,
+"y0": 1055,
+"x1": 417,
+"y1": 1081,
+"text": "Claude 3",
+"score": 0.819
+},
+{
+"x0": 642,
+"y0": 1055,
+"x1": 728,
+"y1": 1082,
+"text": "Claude",
+"score": 0.85
+},
+{
+"x0": 446,
+"y0": 1057,
+"x1": 571,
+"y1": 1080,
+"text": "Claude3.5",
+"score": 0.851
+},
+{
+"x0": 802,
+"y0": 1056,
+"x1": 974,
+"y1": 1081,
+"text": "Model Context",
+"score": 0.763
+},
+{
+"x0": 0,
+"y0": 1085,
+"x1": 82,
+"y1": 1113,
+"text": "launch",
+"score": 0.8
+},
+{
+"x0": 172,
+"y0": 1086,
+"x1": 280,
+"y1": 1113,
+"text": "Claude.ai",
+"score": 0.894
+},
+{
+"x0": 463,
+"y0": 1087,
+"x1": 555,
+"y1": 1114,
+"text": "Sonnet",
+"score": 0.856
+},
+{
+"x0": 595,
+"y0": 1087,
+"x1": 772,
+"y1": 1114,
+"text": "Enterpriseplan",
+"score": 0.907
+},
+{
+"x0": 838,
+"y0": 1087,
+"x1": 939,
+"y1": 1114,
+"text": "Protocol",
+"score": 0.851
+},
+{
+"x0": 3,
+"y0": 1188,
+"x1": 158,
+"y1": 1211,
+"text": "March2023",
+"score": 0.883
+}
+]
+},
+"a2026-10x29xgraphicsxcompu.jpg": {
+"w": 1872,
+"h": 1044,
+"lines": [
+{
+"x0": 366,
+"y0": 52,
+"x1": 1507,
+"y1": 103,
+"text": "Significant increase in revenue per dollar of compute",
+"score": 0.931
+},
+{
+"x0": 1433,
+"y0": 155,
+"x1": 1527,
+"y1": 189,
+"text": "2.08x",
+"score": 0.681
+},
+{
+"x0": 38,
+"y0": 184,
+"x1": 189,
+"y1": 214,
+"text": "$ in billions",
+"score": 0.846
+},
+{
+"x0": 618,
+"y0": 224,
+"x1": 823,
+"y1": 310,
+"text": "4.3x",
+"score": 0.791
+},
+{
+"x0": 861,
+"y0": 234,
+"x1": 1121,
+"y1": 269,
+"text": "compute efficiency",
+"score": 0.915
+},
+{
+"x0": 123,
+"y0": 245,
+"x1": 360,
+"y1": 275,
+"text": "In-period revenue",
+"score": 0.919
+},
+{
+"x0": 862,
+"y0": 268,
+"x1": 1073,
+"y1": 300,
+"text": "gainsinceQ125",
+"score": 0.916
+},
+{
+"x0": 1706,
+"y0": 279,
+"x1": 1796,
+"y1": 313,
+"text": "1.72x",
+"score": 0.759
+},
+{
+"x0": 124,
+"y0": 297,
+"x1": 306,
+"y1": 326,
+"text": "Compute and",
+"score": 0.902
+},
+{
+"x0": 122,
+"y0": 331,
+"x1": 443,
+"y1": 365,
+"text": "infrastructureexpenses",
+"score": 0.881
+},
+{
+"x0": 123,
+"y0": 391,
+"x1": 358,
+"y1": 417,
+"text": "In-period revenue",
+"score": 0.861
+},
+{
+"x0": 1139,
+"y0": 391,
+"x1": 1228,
+"y1": 422,
+"text": "1.40x",
+"score": 0.762
+},
+{
+"x0": 1662,
+"y0": 384,
+"x1": 1747,
+"y1": 418,
+"text": "$17.0",
+"score": 0.757
+},
+{
+"x0": 123,
+"y0": 424,
+"x1": 260,
+"y1": 455,
+"text": "/ compute",
+"score": 0.83
+},
+{
+"x0": 1393,
+"y0": 545,
+"x1": 1473,
+"y1": 580,
+"text": "$11.6",
+"score": 0.75
+},
+{
+"x0": 1765,
+"y0": 595,
+"x1": 1836,
+"y1": 631,
+"text": "$9.9",
+"score": 0.778
+},
+{
+"x0": 618,
+"y0": 635,
+"x1": 711,
+"y1": 670,
+"text": "0.68x",
+"score": 0.752
+},
+{
+"x0": 867,
+"y0": 634,
+"x1": 957,
+"y1": 665,
+"text": "0.69x",
+"score": 0.792
+},
+{
+"x0": 347,
+"y0": 675,
+"x1": 439,
+"y1": 707,
+"text": "0.57x",
+"score": 0.776
+},
+{
+"x0": 72,
+"y0": 731,
+"x1": 168,
+"y1": 765,
+"text": "0.40x",
+"score": 0.769
+},
+{
+"x0": 1493,
+"y0": 723,
+"x1": 1564,
+"y1": 759,
+"text": "$5.6",
+"score": 0.772
+},
+{
+"x0": 1125,
+"y0": 750,
+"x1": 1196,
+"y1": 786,
+"text": "$4.7",
+"score": 0.734
+},
+{
+"x0": 1220,
+"y0": 790,
+"x1": 1293,
+"y1": 826,
+"text": "$3.4",
+"score": 0.688
+},
+{
+"x0": 948,
+"y0": 804,
+"x1": 1021,
+"y1": 839,
+"text": "$2.9",
+"score": 0.799
+},
+{
+"x0": 676,
+"y0": 831,
+"x1": 749,
+"y1": 868,
+"text": "$2.0",
+"score": 0.757
+},
+{
+"x0": 852,
+"y0": 831,
+"x1": 924,
+"y1": 867,
+"text": "$2.0",
+"score": 0.662
+},
+{
+"x0": 406,
+"y0": 849,
+"x1": 475,
+"y1": 885,
+"text": "$1.4",
+"score": 0.682
+},
+{
+"x0": 581,
+"y0": 847,
+"x1": 652,
+"y1": 886,
+"text": "$1.4",
+"score": 0.798
+},
+{
+"x0": 131,
+"y0": 862,
+"x1": 205,
+"y1": 901,
+"text": "$0.9",
+"score": 0.707
+},
+{
+"x0": 307,
+"y0": 865,
+"x1": 382,
+"y1": 904,
+"text": "$0.8",
+"score": 0.754
+},
+{
+"x0": 34,
+"y0": 877,
+"x1": 111,
+"y1": 916,
+"text": "$0.4",
+"score": 0.707
+},
+{
+"x0": 82,
+"y0": 948,
+"x1": 161,
+"y1": 983,
+"text": "Q1'25",
+"score": 0.761
+},
+{
+"x0": 1169,
+"y0": 948,
+"x1": 1248,
+"y1": 985,
+"text": "Q1'26",
+"score": 0.778
+},
+{
+"x0": 1440,
+"y0": 950,
+"x1": 1523,
+"y1": 982,
+"text": "Q2'26",
+"score": 0.797
+},
+{
+"x0": 350,
+"y0": 949,
+"x1": 435,
+"y1": 984,
+"text": "Q2'25",
+"score": 0.791
+},
+{
+"x0": 621,
+"y0": 947,
+"x1": 709,
+"y1": 985,
+"text": "Q3'25",
+"score": 0.715
+},
+{
+"x0": 892,
+"y0": 947,
+"x1": 981,
+"y1": 985,
+"text": "Q4'25",
+"score": 0.794
+},
+{
+"x0": 1710,
+"y0": 947,
+"x1": 1795,
+"y1": 983,
+"text": "Q3'26",
+"score": 0.815
+}
+]
+},
+"mda4c.jpg": {
+"w": 1872,
+"h": 892,
+"lines": [
+{
+"x0": 445,
+"y0": 51,
+"x1": 1428,
+"y1": 100,
+"text": "Operating efficiency drives margin expansion",
+"score": 0.904
+},
+{
+"x0": 700,
+"y0": 169,
+"x1": 1171,
+"y1": 211,
+"text": "Adjusted Operating Margin",
+"score": 0.889
+},
+{
+"x0": 1430,
+"y0": 277,
+"x1": 1513,
+"y1": 317,
+"text": "19%",
+"score": 0.624
+},
+{
+"x0": 1699,
+"y0": 283,
+"x1": 1780,
+"y1": 322,
+"text": "15%",
+"score": 0.677
+},
+{
+"x0": 1150,
+"y0": 392,
+"x1": 1260,
+"y1": 438,
+"text": "(13)%",
+"score": 0.777
+},
+{
+"x0": 1621,
+"y0": 423,
+"x1": 1855,
+"y1": 478,
+"text": "+236 ppts",
+"score": 0.894
+},
+{
+"x0": 879,
+"y0": 494,
+"x1": 993,
+"y1": 540,
+"text": "(84)%",
+"score": 0.783
+},
+{
+"x0": 611,
+"y0": 507,
+"x1": 726,
+"y1": 552,
+"text": "(93)%",
+"score": 0.718
+},
+{
+"x0": 337,
+"y0": 558,
+"x1": 465,
+"y1": 603,
+"text": "(129)%",
+"score": 0.788
+},
+{
+"x0": 68,
+"y0": 690,
+"x1": 198,
+"y1": 735,
+"text": "(221)%",
+"score": 0.78
+},
+{
+"x0": 91,
+"y0": 803,
+"x1": 174,
+"y1": 843,
+"text": "Q1'25",
+"score": 0.75
+},
+{
+"x0": 358,
+"y0": 806,
+"x1": 445,
+"y1": 841,
+"text": "Q2'25",
+"score": 0.815
+},
+{
+"x0": 894,
+"y0": 806,
+"x1": 980,
+"y1": 841,
+"text": "Q4'25",
+"score": 0.784
+},
+{
+"x0": 1165,
+"y0": 806,
+"x1": 1246,
+"y1": 841,
+"text": "Q1'26",
+"score": 0.766
+},
+{
+"x0": 1430,
+"y0": 806,
+"x1": 1516,
+"y1": 841,
+"text": "Q2'26",
+"score": 0.822
+},
+{
+"x0": 625,
+"y0": 804,
+"x1": 712,
+"y1": 842,
+"text": "Q3'25",
+"score": 0.787
+},
+{
+"x0": 1699,
+"y0": 806,
+"x1": 1783,
+"y1": 841,
+"text": "Q3'26",
+"score": 0.819
+}
+]
+},
+"business5c.jpg": {
+"w": 1872,
+"h": 1100,
+"lines": [
+{
+"x0": 41,
+"y0": 110,
+"x1": 123,
+"y1": 142,
+"text": "Value",
+"score": 0.695
+},
+{
+"x0": 288,
+"y0": 115,
+"x1": 759,
+"y1": 154,
+"text": "More productive employees",
+"score": 0.916
+},
+{
+"x0": 817,
+"y0": 117,
+"x1": 1101,
+"y1": 151,
+"text": "Faster processes",
+"score": 0.877
+},
+{
+"x0": 1350,
+"y0": 114,
+"x1": 1749,
+"y1": 150,
+"text": "Embedded intelligence",
+"score": 0.917
+},
+{
+"x0": 42,
+"y0": 145,
+"x1": 207,
+"y1": 172,
+"text": "delivered to",
+"score": 0.873
+},
+{
+"x0": 43,
+"y0": 179,
+"x1": 190,
+"y1": 203,
+"text": "customers",
+"score": 0.842
+},
+{
+"x0": 288,
+"y0": 177,
+"x1": 454,
+"y1": 214,
+"text": "* Claude",
+"score": 0.799
+},
+{
+"x0": 816,
+"y0": 179,
+"x1": 1011,
+"y1": 214,
+"text": "Do-it-yourself",
+"score": 0.819
+},
+{
+"x0": 1092,
+"y0": 182,
+"x1": 1271,
+"y1": 209,
+"text": "Work with us",
+"score": 0.805
+},
+{
+"x0": 1351,
+"y0": 181,
+"x1": 1817,
+"y1": 210,
+"text": "Create Claude-fueled experiences",
+"score": 0.902
+},
+{
+"x0": 815,
+"y0": 220,
+"x1": 994,
+"y1": 249,
+"text": "with our developer",
+"score": 0.893
+},
+{
+"x0": 1091,
+"y0": 222,
+"x1": 1270,
+"y1": 249,
+"text": "by building custom",
+"score": 0.898
+},
+{
+"x0": 364,
+"y0": 234,
+"x1": 433,
+"y1": 263,
+"text": "Chat",
+"score": 0.799
+},
+{
+"x0": 488,
+"y0": 239,
+"x1": 716,
+"y1": 262,
+"text": "CollaboratewithClaude",
+"score": 0.88
+},
+{
+"x0": 817,
+"y0": 248,
+"x1": 959,
+"y1": 272,
+"text": "building blocks",
+"score": 0.903
+},
+{
+"x0": 1090,
+"y0": 245,
+"x1": 1245,
+"y1": 275,
+"text": "agents together",
+"score": 0.818
+},
+{
+"x0": 364,
+"y0": 269,
+"x1": 438,
+"y1": 298,
+"text": "Code",
+"score": 0.769
+},
+{
+"x0": 487,
+"y0": 274,
+"x1": 742,
+"y1": 297,
+"text": "Build softwarewithClaude",
+"score": 0.887
+},
+{
+"x0": 364,
+"y0": 304,
+"x1": 469,
+"y1": 335,
+"text": "Cowork",
+"score": 0.855
+},
+{
+"x0": 482,
+"y0": 308,
+"x1": 723,
+"y1": 337,
+"text": "Delegate tasks to Claude",
+"score": 0.913
+},
+{
+"x0": 358,
+"y0": 336,
+"x1": 417,
+"y1": 378,
+"text": "Tag",
+"score": 0.75
+},
+{
+"x0": 485,
+"y0": 346,
+"x1": 705,
+"y1": 372,
+"text": "Works alongside teams",
+"score": 0.907
+},
+{
+"x0": 288,
+"y0": 395,
+"x1": 508,
+"y1": 416,
+"text": "SPECIALIZEDPRODUCTS",
+"score": 0.928
+},
+{
+"x0": 816,
+"y0": 395,
+"x1": 917,
+"y1": 416,
+"text": "EXAMPLES",
+"score": 0.885
+},
+{
+"x0": 1351,
+"y0": 395,
+"x1": 1450,
+"y1": 416,
+"text": "EXAMPLES",
+"score": 0.83
+},
+{
+"x0": 816,
+"y0": 427,
+"x1": 969,
+"y1": 455,
+"text": "Accelerate drug",
+"score": 0.894
+},
+{
+"x0": 1133,
+"y0": 430,
+"x1": 1240,
+"y1": 453,
+"text": "Streamline",
+"score": 0.905
+},
+{
+"x0": 1349,
+"y0": 430,
+"x1": 1404,
+"y1": 455,
+"text": "Legal",
+"score": 0.78
+},
+{
+"x0": 1001,
+"y0": 431,
+"x1": 1106,
+"y1": 454,
+"text": "Know your",
+"score": 0.83
+},
+{
+"x0": 1534,
+"y0": 431,
+"x1": 1622,
+"y1": 452,
+"text": "Financial",
+"score": 0.891
+},
+{
+"x0": 1710,
+"y0": 426,
+"x1": 1817,
+"y1": 457,
+"text": "Recruiting",
+"score": 0.891
+},
+{
+"x0": 302,
+"y0": 439,
+"x1": 388,
+"y1": 469,
+"text": "Security",
+"score": 0.835
+},
+{
+"x0": 426,
+"y0": 439,
+"x1": 500,
+"y1": 470,
+"text": "Design",
+"score": 0.835
+},
+{
+"x0": 815,
+"y0": 452,
+"x1": 913,
+"y1": 481,
+"text": "discovery",
+"score": 0.895
+},
+{
+"x0": 1348,
+"y0": 453,
+"x1": 1506,
+"y1": 479,
+"text": "casework agent",
+"score": 0.906
+},
+{
+"x0": 1001,
+"y0": 456,
+"x1": 1095,
+"y1": 477,
+"text": "customer",
+"score": 0.826
+},
+{
+"x0": 1133,
+"y0": 456,
+"x1": 1283,
+"y1": 476,
+"text": "contractreview",
+"score": 0.871
+},
+{
+"x0": 1530,
+"y0": 455,
+"x1": 1673,
+"y1": 479,
+"text": "analysis agent",
+"score": 0.899
+},
+{
+"x0": 1710,
+"y0": 452,
+"x1": 1773,
+"y1": 483,
+"text": "agent",
+"score": 0.832
+},
+{
+"x0": 41,
+"y0": 550,
+"x1": 165,
+"y1": 584,
+"text": "Platform",
+"score": 0.775
+},
+{
+"x0": 917,
+"y0": 553,
+"x1": 1214,
+"y1": 585,
+"text": "Context management",
+"score": 0.897
+},
+{
+"x0": 289,
+"y0": 554,
+"x1": 528,
+"y1": 581,
+"text": "Platformfeatures",
+"score": 0.901
+},
+{
+"x0": 1269,
+"y0": 554,
+"x1": 1461,
+"y1": 581,
+"text": "Infrastructure",
+"score": 0.89
+},
+{
+"x0": 1570,
+"y0": 553,
+"x1": 1719,
+"y1": 584,
+"text": "Harnesses",
+"score": 0.775
+},
+{
+"x0": 300,
+"y0": 629,
+"x1": 484,
+"y1": 656,
+"text": "Extended thinking",
+"score": 0.879
+},
+{
+"x0": 501,
+"y0": 630,
+"x1": 682,
+"y1": 656,
+"text": "Adaptive thinking",
+"score": 0.921
+},
+{
+"x0": 1280,
+"y0": 626,
+"x1": 1433,
+"y1": 658,
+"text": "Prompt caching",
+"score": 0.855
+},
+{
+"x0": 708,
+"y0": 631,
+"x1": 850,
+"y1": 654,
+"text": "Effortcontrols",
+"score": 0.901
+},
+{
+"x0": 928,
+"y0": 631,
+"x1": 1155,
+"y1": 654,
+"text": "ModelContextProtocol",
+"score": 0.887
+},
+{
+"x0": 1583,
+"y0": 628,
+"x1": 1694,
+"y1": 657,
+"text": "Agent SDK",
+"score": 0.869
+},
+{
+"x0": 1280,
+"y0": 674,
+"x1": 1447,
+"y1": 706,
+"text": "Batch processing",
+"score": 0.901
+},
+{
+"x0": 301,
+"y0": 678,
+"x1": 382,
+"y1": 703,
+"text": "Tool use",
+"score": 0.772
+},
+{
+"x0": 563,
+"y0": 678,
+"x1": 749,
+"y1": 702,
+"text": "Structured outputs",
+"score": 0.888
+},
+{
+"x0": 405,
+"y0": 679,
+"x1": 539,
+"y1": 704,
+"text": "Long context",
+"score": 0.856
+},
+{
+"x0": 930,
+"y0": 680,
+"x1": 1178,
+"y1": 701,
+"text": "ModelHardwareStandard",
+"score": 0.899
+},
+{
+"x0": 1585,
+"y0": 677,
+"x1": 1818,
+"y1": 704,
+"text": "Claude Managed Agents",
+"score": 0.859
+},
+{
+"x0": 623,
+"y0": 726,
+"x1": 711,
+"y1": 750,
+"text": "Files API",
+"score": 0.841
+},
+{
+"x0": 926,
+"y0": 724,
+"x1": 1042,
+"y1": 753,
+"text": "Agent skills",
+"score": 0.85
+},
+{
+"x0": 301,
+"y0": 727,
+"x1": 454,
+"y1": 750,
+"text": "Codeexecution",
+"score": 0.874
+},
+{
+"x0": 479,
+"y0": 727,
+"x1": 597,
+"y1": 750,
+"text": "Web search",
+"score": 0.845
+},
+{
+"x0": 1280,
+"y0": 726,
+"x1": 1382,
+"y1": 750,
+"text": "Fastmode",
+"score": 0.887
+},
+{
+"x0": 288,
+"y0": 836,
+"x1": 617,
+"y1": 885,
+"text": "米 Claude Mythos",
+"score": 0.843
+},
+{
+"x0": 685,
+"y0": 838,
+"x1": 974,
+"y1": 883,
+"text": "* Claude Opus",
+"score": 0.815
+},
+{
+"x0": 1085,
+"y0": 839,
+"x1": 1403,
+"y1": 881,
+"text": " Claude Sonnet",
+"score": 0.836
+},
+{
+"x0": 43,
+"y0": 843,
+"x1": 146,
+"y1": 872,
+"text": "Models",
+"score": 0.825
+},
+{
+"x0": 1480,
+"y0": 837,
+"x1": 1783,
+"y1": 882,
+"text": "* Claude Haiku",
+"score": 0.839
+},
+{
+"x0": 294,
+"y0": 956,
+"x1": 484,
+"y1": 980,
+"text": "Frontierintelligence",
+"score": 0.89
+},
+{
+"x0": 690,
+"y0": 956,
+"x1": 888,
+"y1": 980,
+"text": "Powerful intelligence",
+"score": 0.894
+},
+{
+"x0": 1088,
+"y0": 956,
+"x1": 1362,
+"y1": 980,
+"text": "General-purpose intelligence",
+"score": 0.893
+},
+{
+"x0": 1486,
+"y0": 956,
+"x1": 1737,
+"y1": 980,
+"text": "Cost-effective intelligence",
+"score": 0.893
+}
+]
+},
+"accenturecasestudy1c.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 125,
+"y0": 138,
+"x1": 423,
+"y1": 180,
+"text": "accenture",
+"score": 0.87
+},
+{
+"x0": 1322,
+"y0": 139,
+"x1": 1551,
+"y1": 167,
+"text": "Customersince2025",
+"score": 0.836
+},
+{
+"x0": 120,
+"y0": 279,
+"x1": 949,
+"y1": 364,
+"text": "Catalyzing the future",
+"score": 0.903
+},
+{
+"x0": 123,
+"y0": 376,
+"x1": 1037,
+"y1": 458,
+"text": "of professional services",
+"score": 0.896
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.864
+},
+{
+"x0": 122,
+"y0": 609,
+"x1": 277,
+"y1": 657,
+"text": "45,000",
+"score": 0.846
+},
+{
+"x0": 436,
+"y0": 606,
+"x1": 816,
+"y1": 635,
+"text": "Accenture professionals trained",
+"score": 0.886
+},
+{
+"x0": 435,
+"y0": 639,
+"x1": 591,
+"y1": 669,
+"text": "on Anthropic",
+"score": 0.883
+},
+{
+"x0": 937,
+"y0": 656,
+"x1": 1459,
+"y1": 699,
+"text": "\"This exciting expansion of our",
+"score": 0.921
+},
+{
+"x0": 950,
+"y0": 705,
+"x1": 1488,
+"y1": 750,
+"text": "partnership with Anthropic will",
+"score": 0.903
+},
+{
+"x0": 124,
+"y0": 728,
+"x1": 369,
+"y1": 768,
+"text": "10% > 80%",
+"score": 0.652
+},
+{
+"x0": 436,
+"y0": 723,
+"x1": 784,
+"y1": 749,
+"text": "improvement in security scan",
+"score": 0.872
+},
+{
+"x0": 434,
+"y0": 756,
+"x1": 801,
+"y1": 784,
+"text": "test coverage with Accenture's",
+"score": 0.929
+},
+{
+"x0": 950,
+"y0": 758,
+"x1": 1534,
+"y1": 796,
+"text": "help our clients accelerate the shift",
+"score": 0.913
+},
+{
+"x0": 436,
+"y0": 790,
+"x1": 779,
+"y1": 819,
+"text": "Cyber.Al, powered by Claude",
+"score": 0.898
+},
+{
+"x0": 950,
+"y0": 809,
+"x1": 1564,
+"y1": 847,
+"text": "from experimenting with AI to using",
+"score": 0.931
+},
+{
+"x0": 949,
+"y0": 859,
+"x1": 1555,
+"y1": 896,
+"text": "it as a catalyst for reinvention across",
+"score": 0.917
+},
+{
+"x0": 119,
+"y0": 876,
+"x1": 184,
+"y1": 923,
+"text": "7x",
+"score": 0.656
+},
+{
+"x0": 436,
+"y0": 874,
+"x1": 824,
+"y1": 900,
+"text": "returnon Alinvestment reported",
+"score": 0.898
+},
+{
+"x0": 438,
+"y0": 908,
+"x1": 804,
+"y1": 934,
+"text": "by a broadband provider that is",
+"score": 0.89
+},
+{
+"x0": 953,
+"y0": 911,
+"x1": 1205,
+"y1": 948,
+"text": "the enterprise.\"",
+"score": 0.898
+},
+{
+"x0": 437,
+"y0": 942,
+"x1": 809,
+"y1": 967,
+"text": "a joint Accenture and Anthropic",
+"score": 0.848
+},
+{
+"x0": 436,
+"y0": 975,
+"x1": 551,
+"y1": 999,
+"text": "customer",
+"score": 0.809
+},
+{
+"x0": 957,
+"y0": 987,
+"x1": 1448,
+"y1": 1013,
+"text": "JulieSweet,ChairandCEOatAccenture",
+"score": 0.923
+},
+{
+"x0": 124,
+"y0": 1053,
+"x1": 276,
+"y1": 1083,
+"text": "Background",
+"score": 0.842
+},
+{
+"x0": 122,
+"y0": 1087,
+"x1": 814,
+"y1": 1120,
+"text": "Accenture helps the world's leading enterprises reinvent by",
+"score": 0.922
+},
+{
+"x0": 123,
+"y0": 1126,
+"x1": 818,
+"y1": 1155,
+"text": "building their digital core and unleashing the power of AI to",
+"score": 0.914
+},
+{
+"x0": 873,
+"y0": 1143,
+"x1": 1571,
+"y1": 1175,
+"text": "Accenture and Anthropic are also building industry offerings",
+"score": 0.931
+},
+{
+"x0": 123,
+"y0": 1162,
+"x1": 777,
+"y1": 1190,
+"text": "create value at speed for organizations across industries.",
+"score": 0.926
+},
+{
+"x0": 872,
+"y0": 1180,
+"x1": 1523,
+"y1": 1211,
+"text": "for regulated industries-financial services, life sciences,",
+"score": 0.935
+},
+{
+"x0": 125,
+"y0": 1198,
+"x1": 787,
+"y1": 1226,
+"text": "The company brings together the talents of over 800,000",
+"score": 0.909
+},
+{
+"x0": 873,
+"y0": 1218,
+"x1": 1563,
+"y1": 1246,
+"text": "healthcare, and the public sector. In cybersecurity, that work",
+"score": 0.92
+},
+{
+"x0": 123,
+"y0": 1232,
+"x1": 811,
+"y1": 1264,
+"text": "people with proprietary assets and platforms, deep process",
+"score": 0.933
+},
+{
+"x0": 872,
+"y0": 1252,
+"x1": 1533,
+"y1": 1283,
+"text": "is already shipping with Cyber.AI, a security product with",
+"score": 0.904
+},
+{
+"x0": 122,
+"y0": 1269,
+"x1": 824,
+"y1": 1299,
+"text": "and industry expertise, and leading ecosystem relationships",
+"score": 0.906
+},
+{
+"x0": 874,
+"y0": 1287,
+"x1": 1498,
+"y1": 1320,
+"text": "Claude as its reasoning engine. Accenture is deploying",
+"score": 0.931
+},
+{
+"x0": 124,
+"y0": 1307,
+"x1": 796,
+"y1": 1333,
+"text": "to deliver end-to-end solutions and measurable outcomes",
+"score": 0.947
+},
+{
+"x0": 874,
+"y0": 1324,
+"x1": 1531,
+"y1": 1355,
+"text": "Cyber.AI in its own global IT infrastructure to help secure",
+"score": 0.928
+},
+{
+"x0": 122,
+"y0": 1342,
+"x1": 219,
+"y1": 1369,
+"text": "at scale.",
+"score": 0.805
+},
+{
+"x0": 873,
+"y0": 1362,
+"x1": 1457,
+"y1": 1391,
+"text": "1,600 applications and 500,000+ APIs, cutting scan",
+"score": 0.931
+},
+{
+"x0": 120,
+"y0": 1404,
+"x1": 216,
+"y1": 1438,
+"text": "Impact",
+"score": 0.784
+},
+{
+"x0": 873,
+"y0": 1398,
+"x1": 1494,
+"y1": 1427,
+"text": "turnaround from days to under an hour and lifting test",
+"score": 0.91
+},
+{
+"x0": 121,
+"y0": 1441,
+"x1": 789,
+"y1": 1471,
+"text": "In December 2025, Accenture and Anthropic announced a",
+"score": 0.915
+},
+{
+"x0": 875,
+"y0": 1436,
+"x1": 1313,
+"y1": 1462,
+"text": "coverage from about 10% to over 80%.",
+"score": 0.933
+},
+{
+"x0": 873,
+"y0": 1497,
+"x1": 1558,
+"y1": 1527,
+"text": "Accenture and Anthropic's partnership is already delivering",
+"score": 0.943
+},
+{
+"x0": 124,
+"y0": 1514,
+"x1": 794,
+"y1": 1543,
+"text": "Anthropic Business Group to help enterprises move to full-",
+"score": 0.932
+},
+{
+"x0": 874,
+"y0": 1535,
+"x1": 1528,
+"y1": 1561,
+"text": "results for clients. A large U.S. broadband provider rebuilt",
+"score": 0.945
+},
+{
+"x0": 123,
+"y0": 1550,
+"x1": 755,
+"y1": 1578,
+"text": "scale AI deployment. Accenture started with its own AI",
+"score": 0.936
+},
+{
+"x0": 873,
+"y0": 1571,
+"x1": 1533,
+"y1": 1597,
+"text": "how it markets and sells to business customers on Claude.",
+"score": 0.945
+},
+{
+"x0": 124,
+"y0": 1585,
+"x1": 812,
+"y1": 1616,
+"text": "deployment, rolling out Claude Code to tens of thousands of",
+"score": 0.926
+},
+{
+"x0": 873,
+"y0": 1606,
+"x1": 1489,
+"y1": 1635,
+"text": "In its first year, the client reported a 7x return on its AI",
+"score": 0.936
+},
+{
+"x0": 124,
+"y0": 1623,
+"x1": 786,
+"y1": 1651,
+"text": "developers and expanding Claude Enterprise users across",
+"score": 0.924
+},
+{
+"x0": 873,
+"y0": 1642,
+"x1": 1507,
+"y1": 1670,
+"text": "investment and 55% faster speed to market. The cost of",
+"score": 0.885
+},
+{
+"x0": 123,
+"y0": 1659,
+"x1": 755,
+"y1": 1688,
+"text": "the company. Accenture has more than 18,000 certified",
+"score": 0.858
+},
+{
+"x0": 875,
+"y0": 1680,
+"x1": 1516,
+"y1": 1706,
+"text": "validating a sales lead fell 86%, while accuracy rose from",
+"score": 0.907
+},
+{
+"x0": 125,
+"y0": 1697,
+"x1": 734,
+"y1": 1723,
+"text": "Claude practitioners across Anthropic's foundational,",
+"score": 0.927
+},
+{
+"x0": 874,
+"y0": 1716,
+"x1": 1014,
+"y1": 1740,
+"text": "13% to 97%.",
+"score": 0.816
+},
+{
+"x0": 124,
+"y0": 1733,
+"x1": 644,
+"y1": 1759,
+"text": "technical, and specialized certification tracks.",
+"score": 0.898
+},
+{
+"x0": 125,
+"y0": 1796,
+"x1": 718,
+"y1": 1822,
+"text": "Alongside Accenture's internal transformation, the",
+"score": 0.915
+},
+{
+"x0": 124,
+"y0": 1832,
+"x1": 759,
+"y1": 1858,
+"text": "Accenture Anthropic Business Group brings this same",
+"score": 0.915
+},
+{
+"x0": 122,
+"y0": 1864,
+"x1": 781,
+"y1": 1899,
+"text": "approach to clients and has forward-deployed engineers",
+"score": 0.896
+},
+{
+"x0": 125,
+"y0": 1904,
+"x1": 721,
+"y1": 1930,
+"text": "who embed Claude directly in client environments.",
+"score": 0.904
+},
+{
+"x0": 124,
+"y0": 1939,
+"x1": 822,
+"y1": 1966,
+"text": "Accenture has created a Claude Center of Excellence and an",
+"score": 0.897
+},
+{
+"x0": 120,
+"y0": 1971,
+"x1": 787,
+"y1": 2008,
+"text": "Innovation Hub where Global 2000 clients can prototype",
+"score": 0.94
+},
+{
+"x0": 122,
+"y0": 2011,
+"x1": 792,
+"y1": 2042,
+"text": "and validate use cases. The two companies are also jointly",
+"score": 0.935
+},
+{
+"x0": 125,
+"y0": 2050,
+"x1": 768,
+"y1": 2075,
+"text": "developing an offering that helps CIOs bring AI to their",
+"score": 0.938
+},
+{
+"x0": 126,
+"y0": 2086,
+"x1": 442,
+"y1": 2112,
+"text": "engineering organizations.",
+"score": 0.934
+}
+]
+},
+"bristolcasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 166,
+"y0": 109,
+"x1": 586,
+"y1": 173,
+"text": "Bristol Myers Squibb",
+"score": 0.934
+},
+{
+"x0": 1323,
+"y0": 141,
+"x1": 1550,
+"y1": 167,
+"text": "Customersince2023",
+"score": 0.915
+},
+{
+"x0": 118,
+"y0": 274,
+"x1": 1527,
+"y1": 371,
+"text": "Speeding up new medicine discovery",
+"score": 0.905
+},
+{
+"x0": 123,
+"y0": 419,
+"x1": 220,
+"y1": 447,
+"text": "Results",
+"score": 0.87
+},
+{
+"x0": 123,
+"y0": 481,
+"x1": 300,
+"y1": 528,
+"text": "30,000+",
+"score": 0.773
+},
+{
+"x0": 403,
+"y0": 479,
+"x1": 680,
+"y1": 506,
+"text": "EmployeeswithClaude",
+"score": 0.869
+},
+{
+"x0": 400,
+"y0": 511,
+"x1": 537,
+"y1": 541,
+"text": "access (all)",
+"score": 0.868
+},
+{
+"x0": 940,
+"y0": 530,
+"x1": 1569,
+"y1": 563,
+"text": "\"Most enterprise AI stops at the chatbot. The",
+"score": 0.867
+},
+{
+"x0": 949,
+"y0": 571,
+"x1": 1572,
+"y1": 605,
+"text": "real prize is the untapped value still trapped",
+"score": 0.903
+},
+{
+"x0": 123,
+"y0": 601,
+"x1": 287,
+"y1": 644,
+"text": "Dozens",
+"score": 0.825
+},
+{
+"x0": 402,
+"y0": 595,
+"x1": 789,
+"y1": 622,
+"text": "Internal data sources connected,",
+"score": 0.887
+},
+{
+"x0": 952,
+"y0": 615,
+"x1": 1543,
+"y1": 645,
+"text": "behind decades of data silos... Anthropic's",
+"score": 0.922
+},
+{
+"x0": 403,
+"y0": 630,
+"x1": 728,
+"y1": 656,
+"text": "with thousands more under",
+"score": 0.92
+},
+{
+"x0": 403,
+"y0": 664,
+"x1": 819,
+"y1": 689,
+"text": "consideration,via MCPintegrations",
+"score": 0.876
+},
+{
+"x0": 951,
+"y0": 655,
+"x1": 1588,
+"y1": 690,
+"text": "Claude gives us the agentic capabilities, pace",
+"score": 0.912
+},
+{
+"x0": 951,
+"y0": 694,
+"x1": 1515,
+"y1": 732,
+"text": "of innovation, and security necessary to",
+"score": 0.913
+},
+{
+"x0": 402,
+"y0": 745,
+"x1": 726,
+"y1": 772,
+"text": "Time to answer a real-world",
+"score": 0.903
+},
+{
+"x0": 126,
+"y0": 748,
+"x1": 300,
+"y1": 789,
+"text": "~2 mo >",
+"score": 0.797
+},
+{
+"x0": 949,
+"y0": 737,
+"x1": 1262,
+"y1": 774,
+"text": "connect our systems.\"",
+"score": 0.909
+},
+{
+"x0": 403,
+"y0": 779,
+"x1": 620,
+"y1": 806,
+"text": "evidence question",
+"score": 0.902
+},
+{
+"x0": 125,
+"y0": 809,
+"x1": 272,
+"y1": 850,
+"text": "~5 min",
+"score": 0.744
+},
+{
+"x0": 951,
+"y0": 809,
+"x1": 1571,
+"y1": 844,
+"text": "Greg Meyers, EVP and Chief Digital and Technology",
+"score": 0.91
+},
+{
+"x0": 951,
+"y0": 844,
+"x1": 1327,
+"y1": 875,
+"text": "Officer at Bristol Myers Squibb",
+"score": 0.88
+},
+{
+"x0": 123,
+"y0": 901,
+"x1": 277,
+"y1": 934,
+"text": "Background",
+"score": 0.872
+},
+{
+"x0": 124,
+"y0": 941,
+"x1": 689,
+"y1": 966,
+"text": "Bristol Myers Squibb is one of the world's largest",
+"score": 0.931
+},
+{
+"x0": 122,
+"y0": 974,
+"x1": 793,
+"y1": 1005,
+"text": "pharmaceutical companies. Over decades, it has amassed",
+"score": 0.928
+},
+{
+"x0": 122,
+"y0": 1010,
+"x1": 736,
+"y1": 1041,
+"text": "one of the deepest scientific archives in the industry,",
+"score": 0.895
+},
+{
+"x0": 873,
+"y0": 1000,
+"x1": 1576,
+"y1": 1033,
+"text": "goal is to make decades of siloed data instantly accessible and",
+"score": 0.943
+},
+{
+"x0": 122,
+"y0": 1046,
+"x1": 825,
+"y1": 1078,
+"text": "spanning research, clinical, manufacturing, and commercial",
+"score": 0.911
+},
+{
+"x0": 873,
+"y0": 1040,
+"x1": 1571,
+"y1": 1067,
+"text": "actionable, no matter where it lives or which function owns it.",
+"score": 0.92
+},
+{
+"x0": 123,
+"y0": 1084,
+"x1": 745,
+"y1": 1113,
+"text": "data. BMS wanted to connect its people, systems, and",
+"score": 0.908
+},
+{
+"x0": 874,
+"y0": 1076,
+"x1": 1564,
+"y1": 1104,
+"text": "Using Claude, researchers can query, work with, and analyze",
+"score": 0.906
+},
+{
+"x0": 121,
+"y0": 1118,
+"x1": 797,
+"y1": 1151,
+"text": "institutional knowledge to unlock data and expertise long",
+"score": 0.939
+},
+{
+"x0": 873,
+"y0": 1111,
+"x1": 1566,
+"y1": 1141,
+"text": "company data directly instead of relying on dashboards built",
+"score": 0.936
+},
+{
+"x0": 873,
+"y0": 1146,
+"x1": 1513,
+"y1": 1178,
+"text": "by internal teams. Claude now works across the 30 to 40",
+"score": 0.909
+},
+{
+"x0": 125,
+"y0": 1158,
+"x1": 819,
+"y1": 1184,
+"text": "trapped in the disconnected systems that define biopharma",
+"score": 0.926
+},
+{
+"x0": 122,
+"y0": 1192,
+"x1": 732,
+"y1": 1223,
+"text": "today-across its entire value chain, from early drug",
+"score": 0.923
+},
+{
+"x0": 873,
+"y0": 1184,
+"x1": 1467,
+"y1": 1212,
+"text": "external medical records and claims databases BMSs",
+"score": 0.893
+},
+{
+"x0": 123,
+"y0": 1228,
+"x1": 803,
+"y1": 1256,
+"text": "discovery through manufacturing quality and commercial",
+"score": 0.916
+},
+{
+"x0": 873,
+"y0": 1219,
+"x1": 1575,
+"y1": 1248,
+"text": "subscribes to, cutting the time to generate an answer to a real-",
+"score": 0.947
+},
+{
+"x0": 123,
+"y0": 1263,
+"x1": 755,
+"y1": 1295,
+"text": "operations. The company began using Claude in 2023,",
+"score": 0.924
+},
+{
+"x0": 875,
+"y0": 1256,
+"x1": 1571,
+"y1": 1285,
+"text": "world data question from up to two months to five minutes or",
+"score": 0.957
+},
+{
+"x0": 124,
+"y0": 1302,
+"x1": 722,
+"y1": 1328,
+"text": "selecting Anthropic's models for their large context",
+"score": 0.874
+},
+{
+"x0": 873,
+"y0": 1293,
+"x1": 1573,
+"y1": 1319,
+"text": "less. Scientists connect lab notebooks and past studies to find",
+"score": 0.947
+},
+{
+"x0": 123,
+"y0": 1334,
+"x1": 559,
+"y1": 1368,
+"text": "windows and high-quality reasoning.",
+"score": 0.922
+},
+{
+"x0": 874,
+"y0": 1329,
+"x1": 1510,
+"y1": 1358,
+"text": "drug discovery opportunities and pursue investigations",
+"score": 0.933
+},
+{
+"x0": 871,
+"y0": 1363,
+"x1": 1566,
+"y1": 1394,
+"text": "faster, across a broader span of data. BMS's teams are already",
+"score": 0.934
+},
+{
+"x0": 122,
+"y0": 1401,
+"x1": 214,
+"y1": 1429,
+"text": "Impact",
+"score": 0.795
+},
+{
+"x0": 876,
+"y0": 1400,
+"x1": 1569,
+"y1": 1429,
+"text": "exploring how Anthropic's newly announced Claude Science",
+"score": 0.934
+},
+{
+"x0": 122,
+"y0": 1437,
+"x1": 720,
+"y1": 1466,
+"text": "In May 2026, BMS selected Claude Enterprise as its",
+"score": 0.943
+},
+{
+"x0": 873,
+"y0": 1435,
+"x1": 1478,
+"y1": 1468,
+"text": "can help the company move faster across early-stage",
+"score": 0.898
+},
+{
+"x0": 124,
+"y0": 1473,
+"x1": 701,
+"y1": 1503,
+"text": "company-wide AI platform, chosen for its agentic",
+"score": 0.913
+},
+{
+"x0": 874,
+"y0": 1474,
+"x1": 1575,
+"y1": 1503,
+"text": "discovery. That same spirit of exploration extends beyond the",
+"score": 0.915
+},
+{
+"x0": 125,
+"y0": 1510,
+"x1": 792,
+"y1": 1538,
+"text": "capabilities, security posture for regulated environments,",
+"score": 0.936
+},
+{
+"x0": 872,
+"y0": 1510,
+"x1": 1532,
+"y1": 1538,
+"text": "lab: operations teams are beginning to query HR software",
+"score": 0.885
+},
+{
+"x0": 123,
+"y0": 1543,
+"x1": 785,
+"y1": 1574,
+"text": "and rapid pace of innovation. BMS first rolled out Claude",
+"score": 0.903
+},
+{
+"x0": 872,
+"y0": 1543,
+"x1": 1501,
+"y1": 1576,
+"text": "and IT service management systems in plain language,",
+"score": 0.895
+},
+{
+"x0": 123,
+"y0": 1580,
+"x1": 812,
+"y1": 1611,
+"text": "Code to its global developers and data scientists, now more",
+"score": 0.922
+},
+{
+"x0": 875,
+"y0": 1582,
+"x1": 1314,
+"y1": 1611,
+"text": "without relying on engineering teams.",
+"score": 0.91
+},
+{
+"x0": 124,
+"y0": 1619,
+"x1": 787,
+"y1": 1645,
+"text": "than 3,oo0 strong, freeing them from having to build and",
+"score": 0.904
+},
+{
+"x0": 122,
+"y0": 1654,
+"x1": 802,
+"y1": 1681,
+"text": "maintain their own orchestration and agent infrastructure",
+"score": 0.92
+},
+{
+"x0": 872,
+"y0": 1645,
+"x1": 1560,
+"y1": 1673,
+"text": "Each model generation widens the scope of work that BMS",
+"score": 0.912
+},
+{
+"x0": 123,
+"y0": 1690,
+"x1": 750,
+"y1": 1719,
+"text": "so they could focus on building new products instead.",
+"score": 0.926
+},
+{
+"x0": 873,
+"y0": 1682,
+"x1": 1496,
+"y1": 1711,
+"text": "entrusts to Claude. With Claude Opus, the company's",
+"score": 0.91
+},
+{
+"x0": 123,
+"y0": 1725,
+"x1": 732,
+"y1": 1756,
+"text": "Along the way, BMS codified its design patterns and",
+"score": 0.934
+},
+{
+"x0": 874,
+"y0": 1717,
+"x1": 1504,
+"y1": 1747,
+"text": "experts are treating Claude as a PhD-level advisor and",
+"score": 0.863
+},
+{
+"x0": 123,
+"y0": 1762,
+"x1": 790,
+"y1": 1790,
+"text": "technical stack into Claude Code through Skills and MCP",
+"score": 0.951
+},
+{
+"x0": 874,
+"y0": 1754,
+"x1": 1496,
+"y1": 1783,
+"text": "thought partner. There are also several new use cases",
+"score": 0.919
+},
+{
+"x0": 123,
+"y0": 1798,
+"x1": 681,
+"y1": 1827,
+"text": "integrations, improving output consistency and",
+"score": 0.921
+},
+{
+"x0": 874,
+"y0": 1788,
+"x1": 1466,
+"y1": 1818,
+"text": "currently under evaluation. Looking ahead, BMS is",
+"score": 0.923
+},
+{
+"x0": 123,
+"y0": 1834,
+"x1": 784,
+"y1": 1863,
+"text": "accelerating developer onboarding. The company is now",
+"score": 0.937
+},
+{
+"x0": 874,
+"y0": 1826,
+"x1": 1517,
+"y1": 1855,
+"text": "considering how it might apply Claude's most powerful",
+"score": 0.912
+},
+{
+"x0": 124,
+"y0": 1870,
+"x1": 745,
+"y1": 1899,
+"text": "exploring how to extend this model to help scientists,",
+"score": 0.94
+},
+{
+"x0": 874,
+"y0": 1863,
+"x1": 1539,
+"y1": 1889,
+"text": "available models to explore autonomous task work with a",
+"score": 0.916
+},
+{
+"x0": 122,
+"y0": 1905,
+"x1": 785,
+"y1": 1937,
+"text": "manufacturing teams, and sales representatives ramp up",
+"score": 0.922
+},
+{
+"x0": 873,
+"y0": 1898,
+"x1": 1539,
+"y1": 1928,
+"text": "human in the loop. For example, an employee could hand",
+"score": 0.916
+},
+{
+"x0": 874,
+"y0": 1934,
+"x1": 1522,
+"y1": 1962,
+"text": "Claude a task-resolving an HR or IT request that spans",
+"score": 0.93
+},
+{
+"x0": 124,
+"y0": 1944,
+"x1": 816,
+"y1": 1970,
+"text": "faster and focus on higher-value work. As Claude Code was",
+"score": 0.927
+},
+{
+"x0": 123,
+"y0": 1978,
+"x1": 800,
+"y1": 2009,
+"text": "adopted, BMS expanded its rollout and now plans to bring",
+"score": 0.934
+},
+{
+"x0": 874,
+"y0": 1972,
+"x1": 1506,
+"y1": 1998,
+"text": "several systems, or connecting lab notebooks and past",
+"score": 0.923
+},
+{
+"x0": 123,
+"y0": 2013,
+"x1": 612,
+"y1": 2045,
+"text": "Claude Cowork to all 30,000+ employees.",
+"score": 0.908
+},
+{
+"x0": 874,
+"y0": 2008,
+"x1": 1493,
+"y1": 2034,
+"text": "studies to find new avenues for drug discoverywith",
+"score": 0.882
+},
+{
+"x0": 874,
+"y0": 2043,
+"x1": 1534,
+"y1": 2071,
+"text": "Claude reasoning through which internal systems to use",
+"score": 0.962
+},
+{
+"x0": 122,
+"y0": 2076,
+"x1": 719,
+"y1": 2109,
+"text": "BMS is embedding Claude into the work of bringing",
+"score": 0.927
+},
+{
+"x0": 874,
+"y0": 2079,
+"x1": 1543,
+"y1": 2108,
+"text": "and how to structure the work, drawing on the company's",
+"score": 0.925
+},
+{
+"x0": 122,
+"y0": 2115,
+"x1": 824,
+"y1": 2144,
+"text": "medicines from research to patients. Across the company, the",
+"score": 0.924
+},
+{
+"x0": 872,
+"y0": 2113,
+"x1": 1201,
+"y1": 2145,
+"text": "library of MCP integrations.",
+"score": 0.911
+}
+]
+},
+"doordashcasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 231,
+"y0": 126,
+"x1": 538,
+"y1": 162,
+"text": "DOORDASH",
+"score": 0.88
+},
+{
+"x0": 1324,
+"y0": 141,
+"x1": 1551,
+"y1": 167,
+"text": "Customersince2023",
+"score": 0.881
+},
+{
+"x0": 121,
+"y0": 281,
+"x1": 1188,
+"y1": 367,
+"text": "Supporting every employee,",
+"score": 0.9
+},
+{
+"x0": 120,
+"y0": 376,
+"x1": 1327,
+"y1": 457,
+"text": "from coding to knowledge work",
+"score": 0.914
+},
+{
+"x0": 187,
+"y0": 659,
+"x1": 1434,
+"y1": 710,
+"text": "\"The outcome that matters to us isn't code merged, it's",
+"score": 0.888
+},
+{
+"x0": 199,
+"y0": 730,
+"x1": 1451,
+"y1": 782,
+"text": "customers seeing the product live faster. With Claude,",
+"score": 0.935
+},
+{
+"x0": 199,
+"y0": 800,
+"x1": 1573,
+"y1": 851,
+"text": "our teams get from an idea to something real for customers",
+"score": 0.921
+},
+{
+"x0": 200,
+"y0": 870,
+"x1": 565,
+"y1": 919,
+"text": "in far less time.\"",
+"score": 0.846
+},
+{
+"x0": 203,
+"y0": 957,
+"x1": 642,
+"y1": 989,
+"text": "Andy Fang, Co-Founder at DoorDash",
+"score": 0.852
+},
+{
+"x0": 123,
+"y0": 1117,
+"x1": 220,
+"y1": 1145,
+"text": "Results",
+"score": 0.868
+},
+{
+"x0": 873,
+"y0": 1117,
+"x1": 964,
+"y1": 1145,
+"text": "Impact",
+"score": 0.808
+},
+{
+"x0": 872,
+"y0": 1151,
+"x1": 1530,
+"y1": 1184,
+"text": "DoorDash first rolled out Claude Code to its engineering",
+"score": 0.917
+},
+{
+"x0": 123,
+"y0": 1181,
+"x1": 246,
+"y1": 1223,
+"text": "100%",
+"score": 0.765
+},
+{
+"x0": 437,
+"y0": 1176,
+"x1": 825,
+"y1": 1202,
+"text": "ClaudeCodeandClaudeCowork",
+"score": 0.91
+},
+{
+"x0": 873,
+"y0": 1188,
+"x1": 1542,
+"y1": 1221,
+"text": "team in 2025, and use spread quickly across the company.",
+"score": 0.943
+},
+{
+"x0": 435,
+"y0": 1210,
+"x1": 804,
+"y1": 1238,
+"text": "are available to every corporate",
+"score": 0.933
+},
+{
+"x0": 874,
+"y0": 1226,
+"x1": 1564,
+"y1": 1254,
+"text": "One engineer finished a code migration in three weeks that",
+"score": 0.915
+},
+{
+"x0": 435,
+"y0": 1242,
+"x1": 555,
+"y1": 1273,
+"text": "employee",
+"score": 0.843
+},
+{
+"x0": 874,
+"y0": 1261,
+"x1": 1558,
+"y1": 1290,
+"text": "would once have taken four engineers more than a quarter.",
+"score": 0.893
+},
+{
+"x0": 873,
+"y0": 1298,
+"x1": 1567,
+"y1": 1327,
+"text": "Launch timelines for major products have been cut by more",
+"score": 0.921
+},
+{
+"x0": 123,
+"y0": 1326,
+"x1": 272,
+"y1": 1377,
+"text": "7,000+",
+"score": 0.806
+},
+{
+"x0": 437,
+"y0": 1326,
+"x1": 703,
+"y1": 1353,
+"text": "MonthlyCoworkusers",
+"score": 0.906
+},
+{
+"x0": 873,
+"y0": 1333,
+"x1": 1489,
+"y1": 1364,
+"text": "than half. Designers and product managers now ship",
+"score": 0.909
+},
+{
+"x0": 873,
+"y0": 1369,
+"x1": 1482,
+"y1": 1400,
+"text": "production code alongside engineers, on an internal",
+"score": 0.945
+},
+{
+"x0": 874,
+"y0": 1407,
+"x1": 1506,
+"y1": 1437,
+"text": "platform that runs security-approved Claude sessions.",
+"score": 0.944
+},
+{
+"x0": 124,
+"y0": 1439,
+"x1": 253,
+"y1": 1480,
+"text": "50%+",
+"score": 0.743
+},
+{
+"x0": 435,
+"y0": 1434,
+"x1": 745,
+"y1": 1462,
+"text": "Launch timelines for major",
+"score": 0.863
+},
+{
+"x0": 435,
+"y0": 1466,
+"x1": 800,
+"y1": 1499,
+"text": "products cut by more than half",
+"score": 0.932
+},
+{
+"x0": 875,
+"y0": 1470,
+"x1": 1567,
+"y1": 1498,
+"text": "Claude Cowork followed, building on the widespread use of",
+"score": 0.911
+},
+{
+"x0": 873,
+"y0": 1505,
+"x1": 1555,
+"y1": 1535,
+"text": "Claude Code, and formalized with a company-wide rollout",
+"score": 0.917
+},
+{
+"x0": 872,
+"y0": 1542,
+"x1": 1486,
+"y1": 1572,
+"text": "in 2026. Use grew as employees connected Claude to",
+"score": 0.943
+},
+{
+"x0": 124,
+"y0": 1558,
+"x1": 276,
+"y1": 1588,
+"text": "Background",
+"score": 0.844
+},
+{
+"x0": 873,
+"y0": 1578,
+"x1": 1486,
+"y1": 1606,
+"text": "DoorDash's internal tools: weekly active users nearly",
+"score": 0.935
+},
+{
+"x0": 124,
+"y0": 1596,
+"x1": 760,
+"y1": 1622,
+"text": "DoorDash is one of the world's leading local commerce",
+"score": 0.907
+},
+{
+"x0": 874,
+"y0": 1614,
+"x1": 1574,
+"y1": 1642,
+"text": "doubled in the first month after rollout, and today more than",
+"score": 0.946
+},
+{
+"x0": 123,
+"y0": 1629,
+"x1": 798,
+"y1": 1661,
+"text": "platforms, connecting consumers with businesses in their",
+"score": 0.928
+},
+{
+"x0": 874,
+"y0": 1649,
+"x1": 1578,
+"y1": 1680,
+"text": "7,oo0 employees use Cowork every month-and almost half",
+"score": 0.927
+},
+{
+"x0": 125,
+"y0": 1669,
+"x1": 724,
+"y1": 1695,
+"text": "neighborhoods. An Anthropic customer since 2023,",
+"score": 0.888
+},
+{
+"x0": 874,
+"y0": 1687,
+"x1": 1033,
+"y1": 1717,
+"text": "of them daily.",
+"score": 0.878
+},
+{
+"x0": 123,
+"y0": 1702,
+"x1": 762,
+"y1": 1734,
+"text": "DoorDash uses Claude extensively across engineering,",
+"score": 0.915
+},
+{
+"x0": 126,
+"y0": 1742,
+"x1": 816,
+"y1": 1768,
+"text": "where coding is its biggest use, and knowledge work, where",
+"score": 0.935
+},
+{
+"x0": 123,
+"y0": 1775,
+"x1": 784,
+"y1": 1805,
+"text": "more than 7,oo0 employees now work in Claude Cowork",
+"score": 0.91
+},
+{
+"x0": 123,
+"y0": 1811,
+"x1": 281,
+"y1": 1841,
+"text": "every month.",
+"score": 0.876
+}
+]
+},
+"casestudy-internationalres.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 1322,
+"y0": 139,
+"x1": 1551,
+"y1": 167,
+"text": "Customersince2025",
+"score": 0.813
+},
+{
+"x0": 133,
+"y0": 196,
+"x1": 217,
+"y1": 224,
+"text": "RESCUE",
+"score": 0.833
+},
+{
+"x0": 121,
+"y0": 277,
+"x1": 1450,
+"y1": 362,
+"text": "Putting frontier Al behind frontline",
+"score": 0.886
+},
+{
+"x0": 123,
+"y0": 374,
+"x1": 1010,
+"y1": 456,
+"text": "humanitarian response",
+"score": 0.897
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.87
+},
+{
+"x0": 117,
+"y0": 607,
+"x1": 187,
+"y1": 658,
+"text": "8x",
+"score": 0.622
+},
+{
+"x0": 436,
+"y0": 606,
+"x1": 676,
+"y1": 636,
+"text": "Claude user growth1",
+"score": 0.927
+},
+{
+"x0": 937,
+"y0": 659,
+"x1": 1547,
+"y1": 700,
+"text": "\"What's now possible would've been",
+"score": 0.898
+},
+{
+"x0": 436,
+"y0": 713,
+"x1": 778,
+"y1": 742,
+"text": "People served in 2025 across",
+"score": 0.901
+},
+{
+"x0": 124,
+"y0": 720,
+"x1": 285,
+"y1": 758,
+"text": "20.5M+",
+"score": 0.848
+},
+{
+"x0": 953,
+"y0": 712,
+"x1": 1503,
+"y1": 748,
+"text": "unimaginable before Claude. We",
+"score": 0.913
+},
+{
+"x0": 435,
+"y0": 746,
+"x1": 587,
+"y1": 775,
+"text": "40 countries",
+"score": 0.904
+},
+{
+"x0": 951,
+"y0": 760,
+"x1": 1488,
+"y1": 799,
+"text": "simply didn't have access to this",
+"score": 0.912
+},
+{
+"x0": 950,
+"y0": 812,
+"x1": 1524,
+"y1": 847,
+"text": "level of real-time data and insight.",
+"score": 0.878
+},
+{
+"x0": 121,
+"y0": 835,
+"x1": 214,
+"y1": 878,
+"text": "464",
+"score": 0.627
+},
+{
+"x0": 436,
+"y0": 832,
+"x1": 791,
+"y1": 858,
+"text": "Staff hours returned per week",
+"score": 0.876
+},
+{
+"x0": 951,
+"y0": 890,
+"x1": 1502,
+"y1": 919,
+"text": "Katherine Rodrigues, Senior Director, Policy&",
+"score": 0.911
+},
+{
+"x0": 952,
+"y0": 923,
+"x1": 1485,
+"y1": 952,
+"text": "Planningat International RescueCommittee",
+"score": 0.909
+},
+{
+"x0": 123,
+"y0": 945,
+"x1": 277,
+"y1": 978,
+"text": "Background",
+"score": 0.875
+},
+{
+"x0": 123,
+"y0": 982,
+"x1": 773,
+"y1": 1011,
+"text": "The International Rescue Committee (IRC) is one of the",
+"score": 0.954
+},
+{
+"x0": 124,
+"y0": 1020,
+"x1": 783,
+"y1": 1048,
+"text": "world's largest humanitarian organizations, helping over",
+"score": 0.93
+},
+{
+"x0": 123,
+"y0": 1055,
+"x1": 818,
+"y1": 1085,
+"text": "20.5 million people in 2025 affected by conflict and disaster.",
+"score": 0.89
+},
+{
+"x0": 875,
+"y0": 1082,
+"x1": 1533,
+"y1": 1108,
+"text": "The IRC's malnutrition project offers another example of",
+"score": 0.935
+},
+{
+"x0": 125,
+"y0": 1093,
+"x1": 766,
+"y1": 1122,
+"text": "Operating across more than 40 countries, the IRC must",
+"score": 0.878
+},
+{
+"x0": 872,
+"y0": 1116,
+"x1": 1535,
+"y1": 1147,
+"text": "frontier intelligence put to work. Field teams photograph",
+"score": 0.946
+},
+{
+"x0": 122,
+"y0": 1128,
+"x1": 820,
+"y1": 1156,
+"text": "maximize the impact of every staff hour and dollar donated.",
+"score": 0.934
+},
+{
+"x0": 873,
+"y0": 1153,
+"x1": 1562,
+"y1": 1182,
+"text": "hard-copy records, and Claude will aggregate that data into",
+"score": 0.936
+},
+{
+"x0": 124,
+"y0": 1166,
+"x1": 788,
+"y1": 1192,
+"text": "In 2025, the IRC partnered with Claude for Nonprofits for",
+"score": 0.923
+},
+{
+"x0": 873,
+"y0": 1189,
+"x1": 1458,
+"y1": 1218,
+"text": "an unprecedented and clear picture of each child's",
+"score": 0.898
+},
+{
+"x0": 125,
+"y0": 1201,
+"x1": 688,
+"y1": 1227,
+"text": "discounted licenses to extend its impact with AI.",
+"score": 0.933
+},
+{
+"x0": 874,
+"y0": 1227,
+"x1": 1519,
+"y1": 1252,
+"text": "treatment status. The IRC anticipates that teams will be",
+"score": 0.941
+},
+{
+"x0": 121,
+"y0": 1262,
+"x1": 216,
+"y1": 1296,
+"text": "Impact",
+"score": 0.78
+},
+{
+"x0": 874,
+"y0": 1262,
+"x1": 1563,
+"y1": 1291,
+"text": "able to spot gaps in care at both the individual and program",
+"score": 0.92
+},
+{
+"x0": 123,
+"y0": 1302,
+"x1": 805,
+"y1": 1328,
+"text": "It has grown from a 300-user pilot to roughly 2,400 Claude",
+"score": 0.896
+},
+{
+"x0": 873,
+"y0": 1299,
+"x1": 1488,
+"y1": 1325,
+"text": "level and act on them. \"We're shifting from a reactive",
+"score": 0.895
+},
+{
+"x0": 123,
+"y0": 1338,
+"x1": 770,
+"y1": 1364,
+"text": "seats, on the way to all 10,000 staff with computers. The",
+"score": 0.915
+},
+{
+"x0": 872,
+"y0": 1332,
+"x1": 1576,
+"y1": 1366,
+"text": "system to anticipating which children are at risk of dropping",
+"score": 0.925
+},
+{
+"x0": 121,
+"y0": 1370,
+"x1": 819,
+"y1": 1405,
+"text": "partnership began with a focus on productivity: half of pilot",
+"score": 0.942
+},
+{
+"x0": 873,
+"y0": 1370,
+"x1": 1504,
+"y1": 1399,
+"text": "out of malnutrition treatment and intervening earlier,\"",
+"score": 0.939
+},
+{
+"x0": 123,
+"y0": 1409,
+"x1": 757,
+"y1": 1437,
+"text": "users reported saving four or more hours a month, and",
+"score": 0.919
+},
+{
+"x0": 872,
+"y0": 1406,
+"x1": 1056,
+"y1": 1436,
+"text": "said Rodrigues.",
+"score": 0.914
+},
+{
+"x0": 122,
+"y0": 1443,
+"x1": 728,
+"y1": 1478,
+"text": "program teams rebuilt entire processes-a portfolio",
+"score": 0.898
+},
+{
+"x0": 876,
+"y0": 1471,
+"x1": 1476,
+"y1": 1497,
+"text": "Claude has cut administrative overhead in business",
+"score": 0.887
+},
+{
+"x0": 123,
+"y0": 1481,
+"x1": 781,
+"y1": 1511,
+"text": "synthesis that once took a month of manual spreadsheet",
+"score": 0.901
+},
+{
+"x0": 123,
+"y0": 1514,
+"x1": 531,
+"y1": 1547,
+"text": "work is now available immediately.",
+"score": 0.926
+},
+{
+"x0": 876,
+"y0": 1508,
+"x1": 1560,
+"y1": 1533,
+"text": "development, reducing the time to conduct a country-wide",
+"score": 0.921
+},
+{
+"x0": 873,
+"y0": 1542,
+"x1": 1525,
+"y1": 1572,
+"text": "funding landscaping analysis from 1 week to a couple of",
+"score": 0.92
+},
+{
+"x0": 123,
+"y0": 1579,
+"x1": 781,
+"y1": 1610,
+"text": "Claude also gave staff real-time data on individual cases,",
+"score": 0.917
+},
+{
+"x0": 872,
+"y0": 1577,
+"x1": 1518,
+"y1": 1608,
+"text": "hours. In a survey of early pilot users, every respondent",
+"score": 0.93
+},
+{
+"x0": 124,
+"y0": 1618,
+"x1": 825,
+"y1": 1644,
+"text": "making new frontline work possible. The IRC's staff can now",
+"score": 0.943
+},
+{
+"x0": 873,
+"y0": 1613,
+"x1": 1498,
+"y1": 1644,
+"text": "reported that Claude was integrated into their normal",
+"score": 0.928
+},
+{
+"x0": 123,
+"y0": 1652,
+"x1": 810,
+"y1": 1683,
+"text": "spot emerging health issues that weren't readily detectable",
+"score": 0.906
+},
+{
+"x0": 875,
+"y0": 1652,
+"x1": 1497,
+"y1": 1678,
+"text": "workflow and saved them two to three hours per task.",
+"score": 0.92
+},
+{
+"x0": 121,
+"y0": 1688,
+"x1": 786,
+"y1": 1719,
+"text": "before-seasonal infection spikes, gaps in maternal care,",
+"score": 0.933
+},
+{
+"x0": 874,
+"y0": 1716,
+"x1": 1550,
+"y1": 1742,
+"text": "From the back office to the field, Claude is helping the IRC",
+"score": 0.922
+},
+{
+"x0": 122,
+"y0": 1725,
+"x1": 756,
+"y1": 1755,
+"text": "etc.and adjust services accordingly. Frontline health",
+"score": 0.961
+},
+{
+"x0": 873,
+"y0": 1749,
+"x1": 1519,
+"y1": 1780,
+"text": "deliver care, worldwide, to the people who need it most.",
+"score": 0.957
+},
+{
+"x0": 123,
+"y0": 1762,
+"x1": 821,
+"y1": 1790,
+"text": "teams in Africa used Claude to organize scattered field data,",
+"score": 0.917
+},
+{
+"x0": 124,
+"y0": 1799,
+"x1": 793,
+"y1": 1825,
+"text": "raising the share of key health indicators used in strategic",
+"score": 0.93
+},
+{
+"x0": 124,
+"y0": 1834,
+"x1": 786,
+"y1": 1863,
+"text": "planning from 20% to 100%. The new visibility is already",
+"score": 0.927
+},
+{
+"x0": 124,
+"y0": 1870,
+"x1": 802,
+"y1": 1899,
+"text": "changing care on the ground: from youth outreach around",
+"score": 0.918
+},
+{
+"x0": 122,
+"y0": 1906,
+"x1": 812,
+"y1": 1935,
+"text": "infection cases to real-time investigations of maternal care-",
+"score": 0.934
+},
+{
+"x0": 124,
+"y0": 1944,
+"x1": 327,
+"y1": 1971,
+"text": "seeking patterns.",
+"score": 0.864
+},
+{
+"x0": 122,
+"y0": 2102,
+"x1": 365,
+"y1": 2125,
+"text": "1. December 2025 to May 2026",
+"score": 0.84
+}
+]
+},
+"lillycasestudy1e.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 118,
+"y0": 78,
+"x1": 325,
+"y1": 198,
+"text": "Liley",
+"score": 0.53
+},
+{
+"x0": 1322,
+"y0": 139,
+"x1": 1550,
+"y1": 167,
+"text": "Customer since 2024",
+"score": 0.803
+},
+{
+"x0": 122,
+"y0": 280,
+"x1": 1366,
+"y1": 364,
+"text": "Bringing the most powerful tools",
+"score": 0.883
+},
+{
+"x0": 124,
+"y0": 377,
+"x1": 1050,
+"y1": 455,
+"text": "in science to every team",
+"score": 0.888
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.867
+},
+{
+"x0": 123,
+"y0": 608,
+"x1": 300,
+"y1": 658,
+"text": "50,000+",
+"score": 0.798
+},
+{
+"x0": 437,
+"y0": 608,
+"x1": 740,
+"y1": 635,
+"text": "Employeeswithaccessto",
+"score": 0.894
+},
+{
+"x0": 437,
+"y0": 641,
+"x1": 651,
+"y1": 668,
+"text": "ClaudeEnterprise",
+"score": 0.89
+},
+{
+"x0": 937,
+"y0": 657,
+"x1": 1558,
+"y1": 699,
+"text": "\"Science and technology have always",
+"score": 0.904
+},
+{
+"x0": 950,
+"y0": 707,
+"x1": 1467,
+"y1": 747,
+"text": "advanced together. So we gave",
+"score": 0.898
+},
+{
+"x0": 118,
+"y0": 723,
+"x1": 187,
+"y1": 775,
+"text": "5x",
+"score": 0.659
+},
+{
+"x0": 437,
+"y0": 723,
+"x1": 711,
+"y1": 750,
+"text": "Expansionsincerollout",
+"score": 0.933
+},
+{
+"x0": 956,
+"y0": 761,
+"x1": 1511,
+"y1": 791,
+"text": "Claude to our scientists first. Now",
+"score": 0.909
+},
+{
+"x0": 952,
+"y0": 808,
+"x1": 1524,
+"y1": 847,
+"text": "Claude is across the company, and",
+"score": 0.879
+},
+{
+"x0": 124,
+"y0": 836,
+"x1": 253,
+"y1": 877,
+"text": ">85%",
+"score": 0.671
+},
+{
+"x0": 437,
+"y0": 832,
+"x1": 757,
+"y1": 859,
+"text": "Employeesinkeyfunctions",
+"score": 0.896
+},
+{
+"x0": 434,
+"y0": 864,
+"x1": 768,
+"y1": 896,
+"text": "actively engage with Claude",
+"score": 0.902
+},
+{
+"x0": 951,
+"y0": 859,
+"x1": 1432,
+"y1": 897,
+"text": "we can't imagine going back.",
+"score": 0.924
+},
+{
+"x0": 947,
+"y0": 905,
+"x1": 1501,
+"y1": 952,
+"text": "Patients are waiting, so we can't.\"",
+"score": 0.901
+},
+{
+"x0": 124,
+"y0": 956,
+"x1": 276,
+"y1": 985,
+"text": "Background",
+"score": 0.894
+},
+{
+"x0": 123,
+"y0": 992,
+"x1": 808,
+"y1": 1021,
+"text": "Lilly is a medicine company turning science into healing to",
+"score": 0.893
+},
+{
+"x0": 953,
+"y0": 986,
+"x1": 1513,
+"y1": 1016,
+"text": "Diogo Rau,Executive Vice President and Chief",
+"score": 0.903
+},
+{
+"x0": 122,
+"y0": 1027,
+"x1": 808,
+"y1": 1058,
+"text": "make life better for people around the world. For 150 years,",
+"score": 0.931
+},
+{
+"x0": 951,
+"y0": 1020,
+"x1": 1492,
+"y1": 1049,
+"text": "Informationand Digital Officerat Eli Lillyand",
+"score": 0.888
+},
+{
+"x0": 950,
+"y0": 1051,
+"x1": 1071,
+"y1": 1086,
+"text": "Company",
+"score": 0.841
+},
+{
+"x0": 124,
+"y0": 1065,
+"x1": 769,
+"y1": 1094,
+"text": "Lilly has pioneered life-changing discoveries. Today, its",
+"score": 0.919
+},
+{
+"x0": 123,
+"y0": 1099,
+"x1": 797,
+"y1": 1130,
+"text": "medicines help tens of millions of people across the globe,",
+"score": 0.907
+},
+{
+"x0": 126,
+"y0": 1138,
+"x1": 746,
+"y1": 1164,
+"text": "with treatments for diabetes and obesity, Alzheimer's",
+"score": 0.949
+},
+{
+"x0": 123,
+"y0": 1172,
+"x1": 802,
+"y1": 1203,
+"text": "disease, immune system disorders, and cancer. Lilly began",
+"score": 0.938
+},
+{
+"x0": 123,
+"y0": 1208,
+"x1": 791,
+"y1": 1240,
+"text": "using Claude in 2024 through Amazon Bedrock, building",
+"score": 0.913
+},
+{
+"x0": 873,
+"y0": 1209,
+"x1": 1524,
+"y1": 1244,
+"text": "To support the company-wide rollout, Lilly's technology",
+"score": 0.907
+},
+{
+"x0": 125,
+"y0": 1246,
+"x1": 820,
+"y1": 1272,
+"text": "Anthropic's models into its internal AI platform and into the",
+"score": 0.908
+},
+{
+"x0": 874,
+"y0": 1246,
+"x1": 1518,
+"y1": 1277,
+"text": "organization built its own controls, then partnered with",
+"score": 0.922
+},
+{
+"x0": 123,
+"y0": 1281,
+"x1": 557,
+"y1": 1310,
+"text": "tools its developers use to write code.",
+"score": 0.933
+},
+{
+"x0": 874,
+"y0": 1283,
+"x1": 1495,
+"y1": 1314,
+"text": "Anthropic to shape the enterprise readiness roadmap",
+"score": 0.92
+},
+{
+"x0": 875,
+"y0": 1320,
+"x1": 1509,
+"y1": 1348,
+"text": "underpinning Claude Enterprise. That work includes a",
+"score": 0.942
+},
+{
+"x0": 121,
+"y0": 1343,
+"x1": 216,
+"y1": 1376,
+"text": "Impact",
+"score": 0.783
+},
+{
+"x0": 872,
+"y0": 1356,
+"x1": 1516,
+"y1": 1384,
+"text": "secure private connection, designed to let Claude reach",
+"score": 0.927
+},
+{
+"x0": 123,
+"y0": 1380,
+"x1": 766,
+"y1": 1409,
+"text": "In July 2025, Lilly rolled out Claude Enterprise to about",
+"score": 0.913
+},
+{
+"x0": 874,
+"y0": 1394,
+"x1": 1553,
+"y1": 1420,
+"text": "internal Lilly systems without exposing them to the public",
+"score": 0.935
+},
+{
+"x0": 123,
+"y0": 1417,
+"x1": 771,
+"y1": 1448,
+"text": "10,000 people, primarily in its research organization. By",
+"score": 0.931
+},
+{
+"x0": 873,
+"y0": 1430,
+"x1": 1559,
+"y1": 1456,
+"text": "internet, and data loss prevention hooks that audit the data",
+"score": 0.925
+},
+{
+"x0": 125,
+"y0": 1454,
+"x1": 758,
+"y1": 1483,
+"text": "April 2026, Lilly had made Claude Enterprise available",
+"score": 0.918
+},
+{
+"x0": 874,
+"y0": 1465,
+"x1": 1535,
+"y1": 1494,
+"text": "that passes through Claude. Lilly worked with Anthropic",
+"score": 0.895
+},
+{
+"x0": 123,
+"y0": 1490,
+"x1": 768,
+"y1": 1518,
+"text": "across its employee base, the first large pharmaceutical",
+"score": 0.945
+},
+{
+"x0": 873,
+"y0": 1500,
+"x1": 1487,
+"y1": 1530,
+"text": "engineers on the hooks, providing requirements and",
+"score": 0.921
+},
+{
+"x0": 123,
+"y0": 1523,
+"x1": 791,
+"y1": 1555,
+"text": "company to do so. Lilly has five functions that use Claude",
+"score": 0.93
+},
+{
+"x0": 873,
+"y0": 1535,
+"x1": 1574,
+"y1": 1566,
+"text": "helping Anthropic test them. The team also built an internal",
+"score": 0.928
+},
+{
+"x0": 122,
+"y0": 1559,
+"x1": 816,
+"y1": 1593,
+"text": "most-legal and compliance, technology, finance, oncology,",
+"score": 0.896
+},
+{
+"x0": 874,
+"y0": 1573,
+"x1": 1543,
+"y1": 1602,
+"text": "marketplace where teams publish skills and plugins, with",
+"score": 0.94
+},
+{
+"x0": 123,
+"y0": 1597,
+"x1": 821,
+"y1": 1625,
+"text": "and research. Within these functions, more than 85% of full-",
+"score": 0.917
+},
+{
+"x0": 874,
+"y0": 1609,
+"x1": 1501,
+"y1": 1639,
+"text": "Claude performing a first-pass review of submissions.",
+"score": 0.91
+},
+{
+"x0": 123,
+"y0": 1634,
+"x1": 653,
+"y1": 1664,
+"text": "time employees actively engage with Claude.",
+"score": 0.874
+},
+{
+"x0": 872,
+"y0": 1673,
+"x1": 1493,
+"y1": 1702,
+"text": "In October 2026, Lilly began piloting Claude Science,",
+"score": 0.917
+},
+{
+"x0": 123,
+"y0": 1698,
+"x1": 795,
+"y1": 1727,
+"text": "Lilly's early adopters in research are still finding new uses",
+"score": 0.923
+},
+{
+"x0": 875,
+"y0": 1710,
+"x1": 1574,
+"y1": 1739,
+"text": "Anthropic's workbench for scientists, across a wide group of",
+"score": 0.912
+},
+{
+"x0": 123,
+"y0": 1734,
+"x1": 747,
+"y1": 1762,
+"text": "for Claude. Biologists who once relied on spreadsheet",
+"score": 0.917
+},
+{
+"x0": 874,
+"y0": 1746,
+"x1": 1562,
+"y1": 1775,
+"text": "users. Lilly helped shape its enterprise controls in the same",
+"score": 0.909
+},
+{
+"x0": 123,
+"y0": 1772,
+"x1": 805,
+"y1": 1797,
+"text": "macros for routine data processing now build working web",
+"score": 0.92
+},
+{
+"x0": 874,
+"y0": 1780,
+"x1": 1530,
+"y1": 1811,
+"text": "way, providing requirements and helping Anthropic test",
+"score": 0.929
+},
+{
+"x0": 123,
+"y0": 1804,
+"x1": 777,
+"y1": 1836,
+"text": "apps with Claude in a couple of hours. Chemists can use",
+"score": 0.94
+},
+{
+"x0": 873,
+"y0": 1816,
+"x1": 1559,
+"y1": 1846,
+"text": "them. The two companies are building these tools together",
+"score": 0.914
+},
+{
+"x0": 124,
+"y0": 1842,
+"x1": 797,
+"y1": 1871,
+"text": "Claude to visualize complex data in real time, which helps",
+"score": 0.915
+},
+{
+"x0": 874,
+"y0": 1853,
+"x1": 1223,
+"y1": 1881,
+"text": "to help move science forward.",
+"score": 0.906
+},
+{
+"x0": 123,
+"y0": 1878,
+"x1": 808,
+"y1": 1906,
+"text": "them uncover new motifs and configurations of atoms that",
+"score": 0.924
+},
+{
+"x0": 126,
+"y0": 1917,
+"x1": 703,
+"y1": 1940,
+"text": "would have taken hours with traditional methods.",
+"score": 0.883
+}
+]
+},
+"mercadolibrecasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 256,
+"y0": 116,
+"x1": 450,
+"y1": 155,
+"text": "mercado",
+"score": 0.87
+},
+{
+"x0": 1323,
+"y0": 141,
+"x1": 1550,
+"y1": 167,
+"text": "Customer since2023",
+"score": 0.908
+},
+{
+"x0": 303,
+"y0": 151,
+"x1": 407,
+"y1": 199,
+"text": "libre",
+"score": 0.805
+},
+{
+"x0": 124,
+"y0": 280,
+"x1": 1135,
+"y1": 366,
+"text": "Transforming e-commerce",
+"score": 0.871
+},
+{
+"x0": 125,
+"y0": 377,
+"x1": 744,
+"y1": 445,
+"text": "in Latin America",
+"score": 0.858
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.865
+},
+{
+"x0": 124,
+"y0": 611,
+"x1": 273,
+"y1": 652,
+"text": ">100%",
+"score": 0.668
+},
+{
+"x0": 435,
+"y0": 605,
+"x1": 800,
+"y1": 637,
+"text": "Merged code up year over year",
+"score": 0.885
+},
+{
+"x0": 937,
+"y0": 634,
+"x1": 1546,
+"y1": 677,
+"text": "\"Productivity gains with AI have put",
+"score": 0.88
+},
+{
+"x0": 952,
+"y0": 690,
+"x1": 1515,
+"y1": 720,
+"text": "our most senior engineers back to",
+"score": 0.918
+},
+{
+"x0": 123,
+"y0": 718,
+"x1": 329,
+"y1": 765,
+"text": "500,000+",
+"score": 0.828
+},
+{
+"x0": 437,
+"y0": 714,
+"x1": 765,
+"y1": 740,
+"text": "Code submissions reviewed",
+"score": 0.926
+},
+{
+"x0": 950,
+"y0": 736,
+"x1": 1537,
+"y1": 774,
+"text": "building code, not just reviewing it.",
+"score": 0.907
+},
+{
+"x0": 435,
+"y0": 748,
+"x1": 821,
+"y1": 776,
+"text": "autonomously over the past year",
+"score": 0.877
+},
+{
+"x0": 954,
+"y0": 788,
+"x1": 1548,
+"y1": 821,
+"text": "ClaudeCowork now reaches31,000",
+"score": 0.854
+},
+{
+"x0": 121,
+"y0": 834,
+"x1": 225,
+"y1": 880,
+"text": "78%",
+"score": 0.745
+},
+{
+"x0": 435,
+"y0": 832,
+"x1": 731,
+"y1": 858,
+"text": "Non-techteams active in",
+"score": 0.867
+},
+{
+"x0": 953,
+"y0": 839,
+"x1": 1461,
+"y1": 875,
+"text": "employees-one of the largest",
+"score": 0.919
+},
+{
+"x0": 434,
+"y0": 863,
+"x1": 620,
+"y1": 895,
+"text": "Cowork weekly",
+"score": 0.849
+},
+{
+"x0": 951,
+"y0": 888,
+"x1": 1509,
+"y1": 927,
+"text": "enterprise deployments globally:\"",
+"score": 0.858
+},
+{
+"x0": 124,
+"y0": 956,
+"x1": 276,
+"y1": 985,
+"text": "Background",
+"score": 0.895
+},
+{
+"x0": 950,
+"y0": 962,
+"x1": 1131,
+"y1": 992,
+"text": "Mercado Libre",
+"score": 0.863
+},
+{
+"x0": 121,
+"y0": 990,
+"x1": 767,
+"y1": 1021,
+"text": "Mercado Libre is the leading e-commerce and financial",
+"score": 0.906
+},
+{
+"x0": 123,
+"y0": 1028,
+"x1": 826,
+"y1": 1057,
+"text": "technology company in Latin America, with operations in 18",
+"score": 0.927
+},
+{
+"x0": 123,
+"y0": 1062,
+"x1": 818,
+"y1": 1095,
+"text": "countries. It made its developers more productive by rolling",
+"score": 0.915
+},
+{
+"x0": 123,
+"y0": 1100,
+"x1": 791,
+"y1": 1129,
+"text": "out Claude Code across its engineering organization. The",
+"score": 0.932
+},
+{
+"x0": 873,
+"y0": 1092,
+"x1": 1530,
+"y1": 1120,
+"text": "now contributing code again. Mercado Libre's near-term",
+"score": 0.936
+},
+{
+"x0": 873,
+"y0": 1127,
+"x1": 1565,
+"y1": 1160,
+"text": "goal is for 90% of its coding to run autonomously, including",
+"score": 0.91
+},
+{
+"x0": 122,
+"y0": 1137,
+"x1": 813,
+"y1": 1168,
+"text": "goal was to help the team ship faster by shifting the upkeep",
+"score": 0.905
+},
+{
+"x0": 122,
+"y0": 1170,
+"x1": 753,
+"y1": 1204,
+"text": "of its infrastructure-version migrations, dependency",
+"score": 0.932
+},
+{
+"x0": 874,
+"y0": 1165,
+"x1": 1549,
+"y1": 1194,
+"text": "the full pull-request review process. It also plans to fold its",
+"score": 0.945
+},
+{
+"x0": 122,
+"y0": 1208,
+"x1": 789,
+"y1": 1239,
+"text": "patches, and test coverage across 40,000 microservices-",
+"score": 0.929
+},
+{
+"x0": 873,
+"y0": 1201,
+"x1": 1566,
+"y1": 1231,
+"text": "separate backend, frontend, and database roles into a single",
+"score": 0.92
+},
+{
+"x0": 872,
+"y0": 1235,
+"x1": 1340,
+"y1": 1267,
+"text": "builder role, with agents filing the gaps.",
+"score": 0.928
+},
+{
+"x0": 123,
+"y0": 1245,
+"x1": 274,
+"y1": 1272,
+"text": "onto Claude.",
+"score": 0.917
+},
+{
+"x0": 871,
+"y0": 1297,
+"x1": 1542,
+"y1": 1331,
+"text": "Mercado Libre then extended Claude to non-engineering",
+"score": 0.935
+},
+{
+"x0": 122,
+"y0": 1308,
+"x1": 216,
+"y1": 1339,
+"text": "Impact",
+"score": 0.828
+},
+{
+"x0": 123,
+"y0": 1346,
+"x1": 785,
+"y1": 1372,
+"text": "Mercado Libre evaluated multiple AI providers to find one",
+"score": 0.923
+},
+{
+"x0": 874,
+"y0": 1339,
+"x1": 1562,
+"y1": 1362,
+"text": "teams. Finance went first: within a month, most of the team",
+"score": 0.927
+},
+{
+"x0": 123,
+"y0": 1381,
+"x1": 759,
+"y1": 1409,
+"text": "that could autonomously handle more of its operational",
+"score": 0.937
+},
+{
+"x0": 873,
+"y0": 1374,
+"x1": 1570,
+"y1": 1400,
+"text": "had adopted Claude Cowork, using shared skills to generate",
+"score": 0.893
+},
+{
+"x0": 123,
+"y0": 1417,
+"x1": 821,
+"y1": 1445,
+"text": "burden and make its engineering team more effective. It uses",
+"score": 0.928
+},
+{
+"x0": 873,
+"y0": 1409,
+"x1": 1553,
+"y1": 1438,
+"text": "branded presentations in minutes-work that used to take",
+"score": 0.927
+},
+{
+"x0": 125,
+"y0": 1455,
+"x1": 803,
+"y1": 1481,
+"text": "Claude Code for its most demanding workloadscodebase",
+"score": 0.936
+},
+{
+"x0": 871,
+"y0": 1444,
+"x1": 1526,
+"y1": 1475,
+"text": "several people hours a week. Cowork also shortened the",
+"score": 0.923
+},
+{
+"x0": 125,
+"y0": 1489,
+"x1": 826,
+"y1": 1518,
+"text": "migrations, automated code review, and test generation-and",
+"score": 0.946
+},
+{
+"x0": 874,
+"y0": 1482,
+"x1": 1530,
+"y1": 1508,
+"text": "monthly financial close by a third and improved internal",
+"score": 0.951
+},
+{
+"x0": 123,
+"y0": 1525,
+"x1": 820,
+"y1": 1553,
+"text": "for individual developer productivity. Mercado Libre became",
+"score": 0.902
+},
+{
+"x0": 873,
+"y0": 1517,
+"x1": 1540,
+"y1": 1545,
+"text": "reporting. Finance can now preview the close on demand",
+"score": 0.907
+},
+{
+"x0": 123,
+"y0": 1561,
+"x1": 827,
+"y1": 1590,
+"text": "one of the earliest adopters in 2025; today 23,000+ developers",
+"score": 0.904
+},
+{
+"x0": 873,
+"y0": 1553,
+"x1": 1539,
+"y1": 1581,
+"text": "instead of waiting for month end, so the team spots shifts",
+"score": 0.889
+},
+{
+"x0": 124,
+"y0": 1599,
+"x1": 700,
+"y1": 1625,
+"text": "across the organization use it. Claude also runs the",
+"score": 0.891
+},
+{
+"x0": 872,
+"y0": 1589,
+"x1": 1559,
+"y1": 1617,
+"text": "like rising costs sooner and reacts faster. Because Claude is",
+"score": 0.93
+},
+{
+"x0": 124,
+"y0": 1634,
+"x1": 786,
+"y1": 1663,
+"text": "company's wide-scale autonomous changes: over the past",
+"score": 0.916
+},
+{
+"x0": 872,
+"y0": 1622,
+"x1": 1566,
+"y1": 1656,
+"text": "grounded in Mercado Libre's business context, it also drafts",
+"score": 0.929
+},
+{
+"x0": 123,
+"y0": 1667,
+"x1": 813,
+"y1": 1701,
+"text": "year, agents with human oversight have reviewed more than",
+"score": 0.941
+},
+{
+"x0": 874,
+"y0": 1663,
+"x1": 1514,
+"y1": 1689,
+"text": "the first explanations for why results moved, which the",
+"score": 0.922
+},
+{
+"x0": 122,
+"y0": 1706,
+"x1": 807,
+"y1": 1736,
+"text": "half a million code submissions and migrated roughly 9,o00",
+"score": 0.905
+},
+{
+"x0": 874,
+"y0": 1699,
+"x1": 1517,
+"y1": 1725,
+"text": "business and finance teams then validate. From there it",
+"score": 0.897
+},
+{
+"x0": 123,
+"y0": 1743,
+"x1": 444,
+"y1": 1771,
+"text": "services to newer platforms.",
+"score": 0.891
+},
+{
+"x0": 874,
+"y0": 1733,
+"x1": 1524,
+"y1": 1764,
+"text": "spread across marketing, HR, legal, compliance, and the",
+"score": 0.941
+},
+{
+"x0": 873,
+"y0": 1770,
+"x1": 1571,
+"y1": 1798,
+"text": "business and commercial teams, reaching more than 26,500",
+"score": 0.934
+},
+{
+"x0": 125,
+"y0": 1806,
+"x1": 780,
+"y1": 1835,
+"text": "The productivity gains are already significant: in Q2 2026,",
+"score": 0.884
+},
+{
+"x0": 871,
+"y0": 1803,
+"x1": 1552,
+"y1": 1839,
+"text": "people across these teams-78% of them now active every",
+"score": 0.933
+},
+{
+"x0": 122,
+"y0": 1841,
+"x1": 773,
+"y1": 1872,
+"text": "code submissions rose 110% year over year, merged code",
+"score": 0.94
+},
+{
+"x0": 874,
+"y0": 1842,
+"x1": 1489,
+"y1": 1870,
+"text": "week. Some procurement teams even built their own",
+"score": 0.936
+},
+{
+"x0": 122,
+"y0": 1877,
+"x1": 750,
+"y1": 1908,
+"text": "more than 100%, and deployments nearly 75%. Quality",
+"score": 0.93
+},
+{
+"x0": 123,
+"y0": 1916,
+"x1": 783,
+"y1": 1942,
+"text": "improved at the same time, with rollbacks down year over",
+"score": 0.936
+},
+{
+"x0": 122,
+"y0": 1950,
+"x1": 806,
+"y1": 1981,
+"text": "year. In 2025, about 40% of the code Mercado Libre shipped",
+"score": 0.916
+},
+{
+"x0": 873,
+"y0": 1950,
+"x1": 1570,
+"y1": 1979,
+"text": "-everything's automated, and we have dashboards built on",
+"score": 0.922
+},
+{
+"x0": 124,
+"y0": 1987,
+"x1": 753,
+"y1": 2016,
+"text": "to production was written by Claude and reviewed by a",
+"score": 0.947
+},
+{
+"x0": 872,
+"y0": 1986,
+"x1": 1495,
+"y1": 2016,
+"text": "Claude all over the place. Now we're redesigning core",
+"score": 0.911
+},
+{
+"x0": 123,
+"y0": 2023,
+"x1": 780,
+"y1": 2052,
+"text": "human engineer before release. By 2026, human-written",
+"score": 0.923
+},
+{
+"x0": 871,
+"y0": 2021,
+"x1": 1506,
+"y1": 2055,
+"text": "processes from scratch, AI-first-things people always",
+"score": 0.921
+},
+{
+"x0": 123,
+"y0": 2060,
+"x1": 795,
+"y1": 2088,
+"text": "code has become the exception. The change reshaped the",
+"score": 0.872
+},
+{
+"x0": 874,
+"y0": 2059,
+"x1": 1530,
+"y1": 2086,
+"text": "dreamed of but thought were impossible,\" said Maria Pia",
+"score": 0.882
+},
+{
+"x0": 125,
+"y0": 2095,
+"x1": 826,
+"y1": 2123,
+"text": "company's development team, with 30% of managerial roles",
+"score": 0.907
+},
+{
+"x0": 874,
+"y0": 2095,
+"x1": 1570,
+"y1": 2124,
+"text": "Garcia, Strategic Transformation Director at Mercado Libre.",
+"score": 0.931
+}
+]
+},
+"mozillacasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 111,
+"y0": 84,
+"x1": 439,
+"y1": 200,
+"text": "Mozillaα [3",
+"score": 0.742
+},
+{
+"x0": 1324,
+"y0": 141,
+"x1": 1551,
+"y1": 167,
+"text": "Customersince2025",
+"score": 0.903
+},
+{
+"x0": 124,
+"y0": 281,
+"x1": 1115,
+"y1": 360,
+"text": "Finding the vulnerabilities",
+"score": 0.895
+},
+{
+"x0": 123,
+"y0": 378,
+"x1": 797,
+"y1": 446,
+"text": "attackers haven't",
+"score": 0.835
+},
+{
+"x0": 179,
+"y0": 657,
+"x1": 1413,
+"y1": 718,
+"text": "\"We have many years of experience picking apart the",
+"score": 0.925
+},
+{
+"x0": 200,
+"y0": 732,
+"x1": 1531,
+"y1": 781,
+"text": "work of the world's best security researchers, and Mythos",
+"score": 0.935
+},
+{
+"x0": 198,
+"y0": 800,
+"x1": 1427,
+"y1": 852,
+"text": "Preview is every bit as capable. So far we've found no",
+"score": 0.907
+},
+{
+"x0": 199,
+"y0": 870,
+"x1": 1509,
+"y1": 923,
+"text": "category or complexity of vulnerability that humans can",
+"score": 0.923
+},
+{
+"x0": 202,
+"y0": 944,
+"x1": 797,
+"y1": 983,
+"text": "find that this model can't.",
+"score": 0.911
+},
+{
+"x0": 201,
+"y0": 1028,
+"x1": 793,
+"y1": 1057,
+"text": "BobbyHolley,ChiefTechnologyOfficeratFirefox",
+"score": 0.952
+},
+{
+"x0": 120,
+"y0": 1185,
+"x1": 218,
+"y1": 1216,
+"text": "Results",
+"score": 0.831
+},
+{
+"x0": 870,
+"y0": 1185,
+"x1": 962,
+"y1": 1216,
+"text": "Impact",
+"score": 0.795
+},
+{
+"x0": 870,
+"y0": 1223,
+"x1": 1506,
+"y1": 1250,
+"text": "Mozilla has long used advanced security techniques to",
+"score": 0.915
+},
+{
+"x0": 118,
+"y0": 1247,
+"x1": 181,
+"y1": 1294,
+"text": "22",
+"score": 0.666
+},
+{
+"x0": 434,
+"y0": 1244,
+"x1": 801,
+"y1": 1272,
+"text": "Vulnerabilities found by Claude",
+"score": 0.892
+},
+{
+"x0": 870,
+"y0": 1257,
+"x1": 1567,
+"y1": 1288,
+"text": "protect Firefox users, which is why Anthropic's Frontier Red",
+"score": 0.919
+},
+{
+"x0": 435,
+"y0": 1279,
+"x1": 764,
+"y1": 1305,
+"text": "Opus4.6,andresolvedasof",
+"score": 0.874
+},
+{
+"x0": 871,
+"y0": 1295,
+"x1": 1558,
+"y1": 1324,
+"text": "Team approached the company to put Claude to the test on",
+"score": 0.892
+},
+{
+"x0": 433,
+"y0": 1311,
+"x1": 563,
+"y1": 1338,
+"text": "Firefox 148",
+"score": 0.867
+},
+{
+"x0": 871,
+"y0": 1329,
+"x1": 1539,
+"y1": 1361,
+"text": "cyberdefense. In a two-week evaluation, Claude Opus 4.6",
+"score": 0.908
+},
+{
+"x0": 871,
+"y0": 1367,
+"x1": 1478,
+"y1": 1395,
+"text": "uncovered 22 previously unknown vulnerabilities in",
+"score": 0.921
+},
+{
+"x0": 118,
+"y0": 1396,
+"x1": 198,
+"y1": 1444,
+"text": "271",
+"score": 0.744
+},
+{
+"x0": 434,
+"y0": 1395,
+"x1": 801,
+"y1": 1421,
+"text": "Vulnerabilitiesfound byClaude",
+"score": 0.905
+},
+{
+"x0": 870,
+"y0": 1402,
+"x1": 1498,
+"y1": 1433,
+"text": "Firefox's most critical code-14 of them high-severity.",
+"score": 0.931
+},
+{
+"x0": 434,
+"y0": 1430,
+"x1": 817,
+"y1": 1456,
+"text": "Mythos Preview,and resolved as",
+"score": 0.921
+},
+{
+"x0": 871,
+"y0": 1440,
+"x1": 1535,
+"y1": 1469,
+"text": "Mozilla's engineers began landing fixes within hours and",
+"score": 0.908
+},
+{
+"x0": 433,
+"y0": 1462,
+"x1": 591,
+"y1": 1489,
+"text": "of Firefox150",
+"score": 0.877
+},
+{
+"x0": 871,
+"y0": 1474,
+"x1": 1511,
+"y1": 1505,
+"text": "shipped them in Firefox 148. Two months later, Mozilla",
+"score": 0.918
+},
+{
+"x0": 872,
+"y0": 1510,
+"x1": 1562,
+"y1": 1539,
+"text": "shipped fixes for an additional 271 vulnerabilities identified",
+"score": 0.926
+},
+{
+"x0": 121,
+"y0": 1552,
+"x1": 274,
+"y1": 1582,
+"text": "Background",
+"score": 0.833
+},
+{
+"x0": 873,
+"y0": 1549,
+"x1": 1191,
+"y1": 1576,
+"text": "by Claude Mythos Preview.",
+"score": 0.897
+},
+{
+"x0": 119,
+"y0": 1586,
+"x1": 784,
+"y1": 1619,
+"text": "Mozilla is the creator and maintainer of Firefox, a leading",
+"score": 0.908
+},
+{
+"x0": 870,
+"y0": 1610,
+"x1": 1556,
+"y1": 1640,
+"text": "For Mozilla, the asymmetry that has long favored attackers",
+"score": 0.954
+},
+{
+"x0": 121,
+"y0": 1622,
+"x1": 745,
+"y1": 1656,
+"text": "open-source browser used by hundreds of millions of",
+"score": 0.949
+},
+{
+"x0": 871,
+"y0": 1650,
+"x1": 1499,
+"y1": 1676,
+"text": "is starting to reverse: defects that once waited years to",
+"score": 0.925
+},
+{
+"x0": 120,
+"y0": 1659,
+"x1": 768,
+"y1": 1693,
+"text": "people globally. For more than two decades, Firefox has",
+"score": 0.94
+},
+{
+"x0": 871,
+"y0": 1683,
+"x1": 1507,
+"y1": 1713,
+"text": "surface can now be found and fixed individually by the",
+"score": 0.859
+},
+{
+"x0": 121,
+"y0": 1698,
+"x1": 745,
+"y1": 1726,
+"text": "been one of the most heavily scrutinized open-source",
+"score": 0.945
+},
+{
+"x0": 873,
+"y0": 1721,
+"x1": 1362,
+"y1": 1750,
+"text": "experienced defenders who own the code.",
+"score": 0.95
+},
+{
+"x0": 120,
+"y0": 1733,
+"x1": 777,
+"y1": 1764,
+"text": "codebases on the web. Its engineering team was an early",
+"score": 0.854
+},
+{
+"x0": 123,
+"y0": 1772,
+"x1": 800,
+"y1": 1797,
+"text": "adopter of Claude Code, which today is widely used across",
+"score": 0.908
+},
+{
+"x0": 870,
+"y0": 1782,
+"x1": 1548,
+"y1": 1812,
+"text": "\"We view these tools as clear evidence that large-scale, AI-",
+"score": 0.922
+},
+{
+"x0": 120,
+"y0": 1803,
+"x1": 359,
+"y1": 1837,
+"text": "Firefox engineering.",
+"score": 0.868
+},
+{
+"x0": 870,
+"y0": 1818,
+"x1": 1506,
+"y1": 1850,
+"text": "assisted analysis is a powerful new addition in security",
+"score": 0.952
+},
+{
+"x0": 872,
+"y0": 1854,
+"x1": 1568,
+"y1": 1886,
+"text": "engineers' toolbox. Firefox has undergone some of the most",
+"score": 0.926
+},
+{
+"x0": 871,
+"y0": 1892,
+"x1": 1490,
+"y1": 1921,
+"text": "extensive testing, static analysis, and regular security",
+"score": 0.928
+},
+{
+"x0": 872,
+"y0": 1930,
+"x1": 1519,
+"y1": 1956,
+"text": "review over decades. Despite this, the model was able to",
+"score": 0.898
+}
+]
+},
+"paypalcasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 204,
+"y0": 119,
+"x1": 421,
+"y1": 182,
+"text": "PayPal",
+"score": 0.852
+},
+{
+"x0": 1323,
+"y0": 139,
+"x1": 1551,
+"y1": 167,
+"text": "Customersince2025",
+"score": 0.895
+},
+{
+"x0": 119,
+"y0": 279,
+"x1": 1395,
+"y1": 365,
+"text": "Scaling Al for over 12K employees",
+"score": 0.878
+},
+{
+"x0": 122,
+"y0": 546,
+"x1": 219,
+"y1": 574,
+"text": "Results",
+"score": 0.745
+},
+{
+"x0": 122,
+"y0": 607,
+"x1": 291,
+"y1": 657,
+"text": "12,000+",
+"score": 0.825
+},
+{
+"x0": 436,
+"y0": 604,
+"x1": 752,
+"y1": 637,
+"text": "Claude Enterprise monthly",
+"score": 0.917
+},
+{
+"x0": 437,
+"y0": 642,
+"x1": 579,
+"y1": 666,
+"text": "activeusers",
+"score": 0.88
+},
+{
+"x0": 937,
+"y0": 657,
+"x1": 1480,
+"y1": 700,
+"text": "\"In 2025, we gave our employees",
+"score": 0.927
+},
+{
+"x0": 949,
+"y0": 708,
+"x1": 1507,
+"y1": 746,
+"text": "access to the leading AI tools and",
+"score": 0.924
+},
+{
+"x0": 122,
+"y0": 726,
+"x1": 271,
+"y1": 770,
+"text": "45 min",
+"score": 0.819
+},
+{
+"x0": 436,
+"y0": 723,
+"x1": 776,
+"y1": 749,
+"text": "Average time saved per sales",
+"score": 0.894
+},
+{
+"x0": 436,
+"y0": 758,
+"x1": 715,
+"y1": 784,
+"text": "team member per week",
+"score": 0.872
+},
+{
+"x0": 949,
+"y0": 758,
+"x1": 1544,
+"y1": 795,
+"text": "let the results speak for themselves.",
+"score": 0.912
+},
+{
+"x0": 953,
+"y0": 809,
+"x1": 1519,
+"y1": 843,
+"text": "What tells me Claude has become",
+"score": 0.92
+},
+{
+"x0": 123,
+"y0": 846,
+"x1": 277,
+"y1": 878,
+"text": "Background",
+"score": 0.884
+},
+{
+"x0": 951,
+"y0": 860,
+"x1": 1470,
+"y1": 896,
+"text": "a trusted collaborator at PayPal",
+"score": 0.903
+},
+{
+"x0": 125,
+"y0": 886,
+"x1": 806,
+"y1": 912,
+"text": "PayPal operates one of the world's largest digital payments",
+"score": 0.882
+},
+{
+"x0": 950,
+"y0": 909,
+"x1": 1475,
+"y1": 948,
+"text": "is that our people now turn to it",
+"score": 0.931
+},
+{
+"x0": 122,
+"y0": 920,
+"x1": 824,
+"y1": 948,
+"text": "networks, trusted by hundreds of millions of consumers and",
+"score": 0.912
+},
+{
+"x0": 123,
+"y0": 957,
+"x1": 792,
+"y1": 985,
+"text": "merchants. As a globally regulated financial institution, it",
+"score": 0.918
+},
+{
+"x0": 951,
+"y0": 961,
+"x1": 1414,
+"y1": 996,
+"text": "as an everyday thought and",
+"score": 0.867
+},
+{
+"x0": 123,
+"y0": 992,
+"x1": 745,
+"y1": 1021,
+"text": "builds and ships technology that meets a heightened,",
+"score": 0.918
+},
+{
+"x0": 953,
+"y0": 1011,
+"x1": 1269,
+"y1": 1047,
+"text": "execution partner.\"",
+"score": 0.876
+},
+{
+"x0": 126,
+"y0": 1030,
+"x1": 606,
+"y1": 1056,
+"text": "complex set of compliance requirements.",
+"score": 0.932
+},
+{
+"x0": 122,
+"y0": 1092,
+"x1": 217,
+"y1": 1123,
+"text": "Impact",
+"score": 0.802
+},
+{
+"x0": 952,
+"y0": 1087,
+"x1": 1446,
+"y1": 1116,
+"text": "AnshuBhardwaj,Chief AlTransformation",
+"score": 0.894
+},
+{
+"x0": 124,
+"y0": 1128,
+"x1": 783,
+"y1": 1156,
+"text": "Claude and other tools now enable how many of PayPal's",
+"score": 0.934
+},
+{
+"x0": 951,
+"y0": 1120,
+"x1": 1350,
+"y1": 1149,
+"text": "&Simplification Officer at PayPal",
+"score": 0.885
+},
+{
+"x0": 123,
+"y0": 1163,
+"x1": 736,
+"y1": 1194,
+"text": "employees work and the intelligence it delivers to its",
+"score": 0.942
+},
+{
+"x0": 124,
+"y0": 1203,
+"x1": 779,
+"y1": 1229,
+"text": "customers. More than 12,000 PayPal employees now use",
+"score": 0.923
+},
+{
+"x0": 124,
+"y0": 1236,
+"x1": 806,
+"y1": 1264,
+"text": "Claude across product, technology, and sales. Claude Code",
+"score": 0.922
+},
+{
+"x0": 121,
+"y0": 1271,
+"x1": 774,
+"y1": 1302,
+"text": "is among the most-used AI tools on its technology team.",
+"score": 0.894
+},
+{
+"x0": 874,
+"y0": 1277,
+"x1": 1493,
+"y1": 1308,
+"text": "Account management teams use AMOs (an Account",
+"score": 0.902
+},
+{
+"x0": 122,
+"y0": 1335,
+"x1": 773,
+"y1": 1366,
+"text": "Teams from PayPal's product organization can now self-",
+"score": 0.905
+},
+{
+"x0": 874,
+"y0": 1351,
+"x1": 1568,
+"y1": 1380,
+"text": "platform built on Claude, to get portfolio insights, merchant",
+"score": 0.92
+},
+{
+"x0": 121,
+"y0": 1371,
+"x1": 730,
+"y1": 1402,
+"text": "serve their product analysis and dashboard creation",
+"score": 0.906
+},
+{
+"x0": 873,
+"y0": 1387,
+"x1": 1520,
+"y1": 1416,
+"text": "health diagnostics, and pipeline intelligence in minutes",
+"score": 0.919
+},
+{
+"x0": 124,
+"y0": 1409,
+"x1": 828,
+"y1": 1438,
+"text": "through Claude. Its product team built a custom MCP server",
+"score": 0.897
+},
+{
+"x0": 871,
+"y0": 1422,
+"x1": 1474,
+"y1": 1452,
+"text": "instead of days. This AI-powered analytics platform",
+"score": 0.887
+},
+{
+"x0": 124,
+"y0": 1447,
+"x1": 711,
+"y1": 1473,
+"text": "for data queries and retrieval, reducing reliance on",
+"score": 0.916
+},
+{
+"x0": 873,
+"y0": 1458,
+"x1": 1553,
+"y1": 1489,
+"text": "replaces manual dashboarding with conversational access",
+"score": 0.914
+},
+{
+"x0": 125,
+"y0": 1483,
+"x1": 481,
+"y1": 1509,
+"text": "engineering and data analysts.",
+"score": 0.887
+},
+{
+"x0": 873,
+"y0": 1496,
+"x1": 1566,
+"y1": 1524,
+"text": "to live data. AMOS has cut report prep time to 5-10 minutes",
+"score": 0.92
+},
+{
+"x0": 874,
+"y0": 1531,
+"x1": 1512,
+"y1": 1560,
+"text": "and surfaces weekly merchant growth signals, some of",
+"score": 0.94
+},
+{
+"x0": 121,
+"y0": 1543,
+"x1": 819,
+"y1": 1574,
+"text": "Merchant underwriting, compliance review, and deal cycles",
+"score": 0.94
+},
+{
+"x0": 874,
+"y0": 1567,
+"x1": 1540,
+"y1": 1596,
+"text": "which were previously undetected. This frees up account",
+"score": 0.95
+},
+{
+"x0": 123,
+"y0": 1581,
+"x1": 819,
+"y1": 1610,
+"text": "are enhanced with Claude, increasing review efficiency and",
+"score": 0.932
+},
+{
+"x0": 871,
+"y0": 1602,
+"x1": 1418,
+"y1": 1633,
+"text": "managers to spend more time with merchants.",
+"score": 0.884
+},
+{
+"x0": 124,
+"y0": 1618,
+"x1": 749,
+"y1": 1647,
+"text": "consolidating data that were previously spread across",
+"score": 0.899
+},
+{
+"x0": 125,
+"y0": 1655,
+"x1": 824,
+"y1": 1681,
+"text": "multiple siloed tools. Reviews that once took hours now take",
+"score": 0.928
+},
+{
+"x0": 871,
+"y0": 1665,
+"x1": 1539,
+"y1": 1698,
+"text": "In addition, PayPal is a partner on Anthropic's AI Fluency",
+"score": 0.913
+},
+{
+"x0": 123,
+"y0": 1691,
+"x1": 763,
+"y1": 1717,
+"text": "a fraction of the time. Since August 2025, PayPal's sales",
+"score": 0.898
+},
+{
+"x0": 874,
+"y0": 1705,
+"x1": 1562,
+"y1": 1731,
+"text": "for Small Business course, which helps small business staff",
+"score": 0.918
+},
+{
+"x0": 122,
+"y0": 1725,
+"x1": 824,
+"y1": 1756,
+"text": "team has used a custom-built plugin specifically for pipeline",
+"score": 0.924
+},
+{
+"x0": 877,
+"y0": 1741,
+"x1": 1430,
+"y1": 1767,
+"text": "whether in customer interactions, back-office",
+"score": 0.924
+},
+{
+"x0": 872,
+"y0": 1775,
+"x1": 1574,
+"y1": 1806,
+"text": "management, supply chain operations, or leadership-build",
+"score": 0.916
+},
+{
+"x0": 124,
+"y0": 1798,
+"x1": 476,
+"y1": 1827,
+"text": "45 minutes per user per week.",
+"score": 0.908
+},
+{
+"x0": 872,
+"y0": 1809,
+"x1": 1209,
+"y1": 1842,
+"text": "practical collaboration skills.",
+"score": 0.908
+}
+]
+},
+"rakutencasestudy1e.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 124,
+"y0": 125,
+"x1": 378,
+"y1": 182,
+"text": "Rakuten",
+"score": 0.818
+},
+{
+"x0": 1322,
+"y0": 139,
+"x1": 1551,
+"y1": 167,
+"text": "Customer since 2024",
+"score": 0.824
+},
+{
+"x0": 121,
+"y0": 279,
+"x1": 1036,
+"y1": 369,
+"text": "Turning every employee",
+"score": 0.888
+},
+{
+"x0": 125,
+"y0": 377,
+"x1": 620,
+"y1": 445,
+"text": "into a builder",
+"score": 0.915
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.865
+},
+{
+"x0": 122,
+"y0": 610,
+"x1": 206,
+"y1": 653,
+"text": "70+",
+"score": 0.747
+},
+{
+"x0": 434,
+"y0": 605,
+"x1": 707,
+"y1": 636,
+"text": "Business units using Al",
+"score": 0.888
+},
+{
+"x0": 945,
+"y0": 658,
+"x1": 1466,
+"y1": 696,
+"text": "Agents like Claude Code shine",
+"score": 0.917
+},
+{
+"x0": 437,
+"y0": 715,
+"x1": 763,
+"y1": 741,
+"text": "Code accuracy delivered on",
+"score": 0.876
+},
+{
+"x0": 953,
+"y0": 708,
+"x1": 1416,
+"y1": 741,
+"text": "when we work with them to",
+"score": 0.874
+},
+{
+"x0": 123,
+"y0": 718,
+"x1": 263,
+"y1": 760,
+"text": "%6'66",
+"score": 0.79
+},
+{
+"x0": 436,
+"y0": 748,
+"x1": 767,
+"y1": 774,
+"text": "complex code modifications",
+"score": 0.841
+},
+{
+"x0": 953,
+"y0": 759,
+"x1": 1559,
+"y1": 792,
+"text": "minimize the cost of new innovation",
+"score": 0.9
+},
+{
+"x0": 954,
+"y0": 807,
+"x1": 1489,
+"y1": 846,
+"text": "一a quick transition from idea to",
+"score": 0.9
+},
+{
+"x0": 121,
+"y0": 832,
+"x1": 262,
+"y1": 880,
+"text": "7+ hrs",
+"score": 0.832
+},
+{
+"x0": 434,
+"y0": 827,
+"x1": 674,
+"y1": 862,
+"text": "Autonomous coding",
+"score": 0.891
+},
+{
+"x0": 950,
+"y0": 857,
+"x1": 1524,
+"y1": 899,
+"text": "production. Give a capable person",
+"score": 0.88
+},
+{
+"x0": 950,
+"y0": 905,
+"x1": 1525,
+"y1": 951,
+"text": "agents that hold context and taste,",
+"score": 0.929
+},
+{
+"x0": 122,
+"y0": 942,
+"x1": 355,
+"y1": 993,
+"text": "24>5 days",
+"score": 0.78
+},
+{
+"x0": 436,
+"y0": 940,
+"x1": 782,
+"y1": 968,
+"text": "Working days for new feature",
+"score": 0.94
+},
+{
+"x0": 953,
+"y0": 962,
+"x1": 1525,
+"y1": 991,
+"text": "and it lets hidden talent scale their",
+"score": 0.837
+},
+{
+"x0": 436,
+"y0": 973,
+"x1": 611,
+"y1": 999,
+"text": "time to market",
+"score": 0.848
+},
+{
+"x0": 951,
+"y0": 1006,
+"x1": 1371,
+"y1": 1048,
+"text": "potential 100 times over.\"",
+"score": 0.885
+},
+{
+"x0": 125,
+"y0": 1065,
+"x1": 276,
+"y1": 1092,
+"text": "Background",
+"score": 0.846
+},
+{
+"x0": 951,
+"y0": 1085,
+"x1": 1502,
+"y1": 1116,
+"text": "Yusuke Kaji, General Manager, Al for Business",
+"score": 0.891
+},
+{
+"x0": 124,
+"y0": 1102,
+"x1": 728,
+"y1": 1128,
+"text": "Rakuten Group is a global internet and e-commerce",
+"score": 0.895
+},
+{
+"x0": 953,
+"y0": 1121,
+"x1": 1086,
+"y1": 1145,
+"text": "atRakuten",
+"score": 0.883
+},
+{
+"x0": 124,
+"y0": 1209,
+"x1": 770,
+"y1": 1237,
+"text": "worldwide. In 2023, Rakuten launched a company-wide",
+"score": 0.934
+},
+{
+"x0": 125,
+"y0": 1246,
+"x1": 813,
+"y1": 1272,
+"text": "effort to build AI into every part of its business, an initiative",
+"score": 0.914
+},
+{
+"x0": 123,
+"y0": 1282,
+"x1": 798,
+"y1": 1308,
+"text": "it calls “AI-nization\" For its developers, this means AI that",
+"score": 0.907
+},
+{
+"x0": 873,
+"y0": 1278,
+"x1": 1532,
+"y1": 1307,
+"text": "Next, Rakuten deployed Claude Managed Agents across",
+"score": 0.937
+},
+{
+"x0": 124,
+"y0": 1317,
+"x1": 741,
+"y1": 1345,
+"text": "can build more ambitious products while holding the",
+"score": 0.942
+},
+{
+"x0": 873,
+"y0": 1313,
+"x1": 1552,
+"y1": 1344,
+"text": "the organization, with specialized agents in product, sales,",
+"score": 0.949
+},
+{
+"x0": 123,
+"y0": 1353,
+"x1": 700,
+"y1": 1383,
+"text": "company's high standards of quality and security.",
+"score": 0.906
+},
+{
+"x0": 875,
+"y0": 1352,
+"x1": 1499,
+"y1": 1378,
+"text": "marketing, and finance, each deployed within a week.",
+"score": 0.926
+},
+{
+"x0": 873,
+"y0": 1385,
+"x1": 1490,
+"y1": 1416,
+"text": "Employees give tasks to Claude in Slack or Microsoft",
+"score": 0.925
+},
+{
+"x0": 124,
+"y0": 1418,
+"x1": 215,
+"y1": 1446,
+"text": "Impact",
+"score": 0.853
+},
+{
+"x0": 874,
+"y0": 1423,
+"x1": 1507,
+"y1": 1452,
+"text": "Teams and receive finished work, from proposal decks",
+"score": 0.909
+},
+{
+"x0": 126,
+"y0": 1454,
+"x1": 674,
+"y1": 1480,
+"text": "With Claude Code, Rakuten's teams could code",
+"score": 0.922
+},
+{
+"x0": 874,
+"y0": 1460,
+"x1": 1553,
+"y1": 1489,
+"text": "and spreadsheets to working applications. Managers work",
+"score": 0.933
+},
+{
+"x0": 124,
+"y0": 1491,
+"x1": 715,
+"y1": 1516,
+"text": "autonomously for seven hours with limited human",
+"score": 0.915
+},
+{
+"x0": 874,
+"y0": 1495,
+"x1": 1484,
+"y1": 1523,
+"text": "alongside Claude to clear reviews and triage process",
+"score": 0.916
+},
+{
+"x0": 123,
+"y0": 1526,
+"x1": 717,
+"y1": 1555,
+"text": "guidance, working across complex, multi-language",
+"score": 0.946
+},
+{
+"x0": 873,
+"y0": 1530,
+"x1": 1487,
+"y1": 1558,
+"text": "bottlenecks. As Claude's capabilities have expanded,",
+"score": 0.94
+},
+{
+"x0": 123,
+"y0": 1561,
+"x1": 795,
+"y1": 1589,
+"text": "codebases at 99.9% accuracy. It has cut time to market for",
+"score": 0.902
+},
+{
+"x0": 873,
+"y0": 1567,
+"x1": 1535,
+"y1": 1595,
+"text": "Rakuten's agents have taken on more autonomy and now",
+"score": 0.918
+},
+{
+"x0": 124,
+"y0": 1599,
+"x1": 797,
+"y1": 1625,
+"text": "new features by more than 75%, and Rakuten's teams now",
+"score": 0.903
+},
+{
+"x0": 873,
+"y0": 1602,
+"x1": 1556,
+"y1": 1632,
+"text": "complete nuanced, long-running tasks overnight. Rakuten",
+"score": 0.923
+},
+{
+"x0": 123,
+"y0": 1633,
+"x1": 785,
+"y1": 1664,
+"text": "ship major releases every two weeks instead of quarterly.",
+"score": 0.95
+},
+{
+"x0": 871,
+"y0": 1639,
+"x1": 1535,
+"y1": 1669,
+"text": "measures every job on task completion and cost per task,",
+"score": 0.946
+},
+{
+"x0": 124,
+"y0": 1670,
+"x1": 752,
+"y1": 1699,
+"text": "As Claude Code has spread across the company, it has",
+"score": 0.923
+},
+{
+"x0": 873,
+"y0": 1676,
+"x1": 1516,
+"y1": 1705,
+"text": "routing each to the model where the capability justifies",
+"score": 0.892
+},
+{
+"x0": 124,
+"y0": 1708,
+"x1": 696,
+"y1": 1734,
+"text": "reshaped Rakuten's teams: roles once split across",
+"score": 0.909
+},
+{
+"x0": 876,
+"y0": 1714,
+"x1": 1562,
+"y1": 1737,
+"text": "the cost: smaller Claude models handle routine work, while",
+"score": 0.872
+},
+{
+"x0": 125,
+"y0": 1743,
+"x1": 726,
+"y1": 1772,
+"text": "engineering, design, and reliability have converged,",
+"score": 0.941
+},
+{
+"x0": 873,
+"y0": 1748,
+"x1": 1525,
+"y1": 1777,
+"text": "the most demanding tasks run on frontier models at full",
+"score": 0.891
+},
+{
+"x0": 122,
+"y0": 1777,
+"x1": 791,
+"y1": 1807,
+"text": "and generalists now take product development from idea",
+"score": 0.888
+},
+{
+"x0": 872,
+"y0": 1784,
+"x1": 1567,
+"y1": 1811,
+"text": "reasoning effort. “At the highest effort, Fable reflects on and",
+"score": 0.928
+},
+{
+"x0": 123,
+"y0": 1814,
+"x1": 304,
+"y1": 1844,
+"text": "to deployment.",
+"score": 0.899
+},
+{
+"x0": 872,
+"y0": 1817,
+"x1": 1517,
+"y1": 1850,
+"text": "validates its own work. For us, that's what makes highly",
+"score": 0.948
+},
+{
+"x0": 872,
+"y0": 1855,
+"x1": 1551,
+"y1": 1886,
+"text": "autonomous operations possible-the extra thinking pays",
+"score": 0.922
+},
+{
+"x0": 874,
+"y0": 1893,
+"x1": 1098,
+"y1": 1920,
+"text": "for itself, Kaji said.",
+"score": 0.901
+}
+]
+},
+"sapcasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 124,
+"y0": 125,
+"x1": 256,
+"y1": 195,
+"text": "SAP",
+"score": 0.747
+},
+{
+"x0": 1324,
+"y0": 142,
+"x1": 1549,
+"y1": 165,
+"text": "Customersince2023",
+"score": 0.872
+},
+{
+"x0": 123,
+"y0": 280,
+"x1": 1338,
+"y1": 362,
+"text": "Embedding frontier intelligence",
+"score": 0.917
+},
+{
+"x0": 124,
+"y0": 381,
+"x1": 1238,
+"y1": 455,
+"text": "in global commercial systems",
+"score": 0.935
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.868
+},
+{
+"x0": 123,
+"y0": 611,
+"x1": 247,
+"y1": 660,
+"text": "Up to",
+"score": 0.708
+},
+{
+"x0": 437,
+"y0": 608,
+"x1": 748,
+"y1": 635,
+"text": "Project delivery with Joule",
+"score": 0.899
+},
+{
+"x0": 435,
+"y0": 640,
+"x1": 622,
+"y1": 666,
+"text": "forConsultants",
+"score": 0.908
+},
+{
+"x0": 938,
+"y0": 657,
+"x1": 1430,
+"y1": 697,
+"text": "\"The Autonomous Enterprise",
+"score": 0.935
+},
+{
+"x0": 122,
+"y0": 668,
+"x1": 361,
+"y1": 711,
+"text": "14% faster",
+"score": 0.776
+},
+{
+"x0": 950,
+"y0": 708,
+"x1": 1435,
+"y1": 746,
+"text": "requires AI that understands",
+"score": 0.868
+},
+{
+"x0": 954,
+"y0": 761,
+"x1": 1557,
+"y1": 791,
+"text": "business context and acts within the",
+"score": 0.91
+},
+{
+"x0": 122,
+"y0": 775,
+"x1": 261,
+"y1": 820,
+"text": "25 hrs",
+"score": 0.761
+},
+{
+"x0": 435,
+"y0": 772,
+"x1": 812,
+"y1": 801,
+"text": "Saved per consultant per month",
+"score": 0.916
+},
+{
+"x0": 952,
+"y0": 812,
+"x1": 1517,
+"y1": 845,
+"text": "controls organizations depend on,",
+"score": 0.904
+},
+{
+"x0": 952,
+"y0": 859,
+"x1": 1502,
+"y1": 896,
+"text": "and our partnership with Claude",
+"score": 0.94
+},
+{
+"x0": 123,
+"y0": 887,
+"x1": 276,
+"y1": 920,
+"text": "Background",
+"score": 0.873
+},
+{
+"x0": 952,
+"y0": 906,
+"x1": 1469,
+"y1": 950,
+"text": "plays an important role in this.\"",
+"score": 0.9
+},
+{
+"x0": 123,
+"y0": 926,
+"x1": 725,
+"y1": 955,
+"text": "SAP is a global leader in enterprise applications and",
+"score": 0.942
+},
+{
+"x0": 122,
+"y0": 960,
+"x1": 779,
+"y1": 991,
+"text": "business AI, spanning finance, procurement, HR, supply",
+"score": 0.927
+},
+{
+"x0": 124,
+"y0": 999,
+"x1": 820,
+"y1": 1025,
+"text": "chain, and customer experience. Its vision for the agentic AI",
+"score": 0.939
+},
+{
+"x0": 953,
+"y0": 1001,
+"x1": 1321,
+"y1": 1027,
+"text": "ChristianKlein,CEOatSAPSE",
+"score": 0.912
+},
+{
+"x0": 124,
+"y0": 1034,
+"x1": 809,
+"y1": 1063,
+"text": "era is the Autonomous Enterprise-a new operating model",
+"score": 0.931
+},
+{
+"x0": 125,
+"y0": 1070,
+"x1": 821,
+"y1": 1099,
+"text": "where people set direction and policy, and AI executes work",
+"score": 0.916
+},
+{
+"x0": 122,
+"y0": 1105,
+"x1": 768,
+"y1": 1137,
+"text": "across the organization in a coordinated, governed way.",
+"score": 0.931
+},
+{
+"x0": 124,
+"y0": 1143,
+"x1": 800,
+"y1": 1171,
+"text": "Building the Autonomous Enterprise requires intelligence",
+"score": 0.906
+},
+{
+"x0": 875,
+"y0": 1159,
+"x1": 1561,
+"y1": 1185,
+"text": "\"SAP Joule for Consultants is built with SAP's authoritative",
+"score": 0.922
+},
+{
+"x0": 124,
+"y0": 1180,
+"x1": 822,
+"y1": 1206,
+"text": "that can reason over decades of deep business context while",
+"score": 0.917
+},
+{
+"x0": 873,
+"y0": 1195,
+"x1": 1449,
+"y1": 1225,
+"text": "knowledge base-spanning more than 25 million",
+"score": 0.909
+},
+{
+"x0": 124,
+"y0": 1215,
+"x1": 766,
+"y1": 1243,
+"text": "working within the governance and controls that SAP's",
+"score": 0.92
+},
+{
+"x0": 875,
+"y0": 1233,
+"x1": 1477,
+"y1": 1258,
+"text": "documents and12 terabytes of SAP expertisedata-",
+"score": 0.879
+},
+{
+"x0": 124,
+"y0": 1252,
+"x1": 383,
+"y1": 1279,
+"text": "customers depend on.",
+"score": 0.928
+},
+{
+"x0": 873,
+"y0": 1264,
+"x1": 1528,
+"y1": 1298,
+"text": "delivering clear, cited answers in seconds. By leveraging",
+"score": 0.949
+},
+{
+"x0": 874,
+"y0": 1303,
+"x1": 1573,
+"y1": 1331,
+"text": "models, such as Claude, we're able to scale this capability for",
+"score": 0.904
+},
+{
+"x0": 124,
+"y0": 1315,
+"x1": 215,
+"y1": 1343,
+"text": "Impact",
+"score": 0.854
+},
+{
+"x0": 872,
+"y0": 1337,
+"x1": 1563,
+"y1": 1371,
+"text": "SAP's global consulting ecosystem, supporting consultants",
+"score": 0.924
+},
+{
+"x0": 123,
+"y0": 1349,
+"x1": 800,
+"y1": 1380,
+"text": "SAP is advancing its vision by embedding models, such as",
+"score": 0.912
+},
+{
+"x0": 873,
+"y0": 1375,
+"x1": 1566,
+"y1": 1406,
+"text": "at every level and helping teams deliver higher-quality SAP",
+"score": 0.936
+},
+{
+"x0": 124,
+"y0": 1386,
+"x1": 764,
+"y1": 1415,
+"text": "Claude, in its Business AI Platform and AI engagement",
+"score": 0.929
+},
+{
+"x0": 873,
+"y0": 1411,
+"x1": 1562,
+"y1": 1443,
+"text": "projects up to 14% faster for customers,' said Sachin Kaura,",
+"score": 0.926
+},
+{
+"x0": 123,
+"y0": 1421,
+"x1": 775,
+"y1": 1452,
+"text": "layer, Joule. The Business AI Platform uses best-in-class",
+"score": 0.933
+},
+{
+"x0": 876,
+"y0": 1450,
+"x1": 1473,
+"y1": 1473,
+"text": "Chief Architect of SAP Joulefor Consultantsat SAP",
+"score": 0.891
+},
+{
+"x0": 123,
+"y0": 1459,
+"x1": 797,
+"y1": 1487,
+"text": "models, including Claude, to help customers make critical",
+"score": 0.915
+},
+{
+"x0": 122,
+"y0": 1494,
+"x1": 791,
+"y1": 1524,
+"text": "business decisions and implement agents. Joule enriches",
+"score": 0.917
+},
+{
+"x0": 874,
+"y0": 1486,
+"x1": 1019,
+"y1": 1510,
+"text": "Business AI.",
+"score": 0.778
+},
+{
+"x0": 121,
+"y0": 1528,
+"x1": 804,
+"y1": 1561,
+"text": "every query with deep business context, then routes to the",
+"score": 0.896
+},
+{
+"x0": 874,
+"y0": 1547,
+"x1": 1568,
+"y1": 1576,
+"text": "SAP's AI-enabled solution portfolio, including more than 50",
+"score": 0.915
+},
+{
+"x0": 124,
+"y0": 1568,
+"x1": 812,
+"y1": 1594,
+"text": "most suitable model-such as Claude-to plan and execute",
+"score": 0.882
+},
+{
+"x0": 874,
+"y0": 1583,
+"x1": 1486,
+"y1": 1611,
+"text": "domain-specific Joule Assistants and more than 200",
+"score": 0.916
+},
+{
+"x0": 122,
+"y0": 1602,
+"x1": 776,
+"y1": 1633,
+"text": "the task, connecting to internal and third-party systems",
+"score": 0.926
+},
+{
+"x0": 875,
+"y0": 1621,
+"x1": 1570,
+"y1": 1650,
+"text": "specialized agents, leverages Claude as part of its reasoning",
+"score": 0.942
+},
+{
+"x0": 124,
+"y0": 1639,
+"x1": 683,
+"y1": 1667,
+"text": "through the Model Context Protocol (MCP) and",
+"score": 0.91
+},
+{
+"x0": 874,
+"y0": 1658,
+"x1": 1553,
+"y1": 1684,
+"text": "and embedded agentic capabilities. These agents close the",
+"score": 0.905
+},
+{
+"x0": 125,
+"y0": 1677,
+"x1": 368,
+"y1": 1704,
+"text": "Agent2Agent (A2A).",
+"score": 0.849
+},
+{
+"x0": 873,
+"y0": 1691,
+"x1": 1507,
+"y1": 1722,
+"text": "books at quarter-end, answer complex employee leave",
+"score": 0.938
+},
+{
+"x0": 874,
+"y0": 1728,
+"x1": 1496,
+"y1": 1759,
+"text": "questions, and reroute supplier orders mid-shipment.",
+"score": 0.903
+},
+{
+"x0": 124,
+"y0": 1741,
+"x1": 694,
+"y1": 1767,
+"text": "Joule for Consultants is an agentic AIexpert that",
+"score": 0.903
+},
+{
+"x0": 123,
+"y0": 1776,
+"x1": 765,
+"y1": 1803,
+"text": "accelerates SAP cloud transformations through instant",
+"score": 0.913
+},
+{
+"x0": 121,
+"y0": 1810,
+"x1": 804,
+"y1": 1842,
+"text": "access to trusted SAP knowledge and saves consultants up",
+"score": 0.936
+},
+{
+"x0": 124,
+"y0": 1849,
+"x1": 773,
+"y1": 1875,
+"text": "to 1.5 hours per day. Those time-savings can translate to",
+"score": 0.926
+},
+{
+"x0": 123,
+"y0": 1884,
+"x1": 818,
+"y1": 1913,
+"text": "massive economic benefits, allowing consultants more time",
+"score": 0.913
+},
+{
+"x0": 123,
+"y0": 1921,
+"x1": 737,
+"y1": 1950,
+"text": "to advise clients, shape project plans, and solve more",
+"score": 0.909
+},
+{
+"x0": 123,
+"y0": 1958,
+"x1": 351,
+"y1": 1985,
+"text": "strategic problems.",
+"score": 0.943
+},
+{
+"x0": 123,
+"y0": 2103,
+"x1": 918,
+"y1": 2126,
+"text": "SAP beneficially owns less than1%of Anthropic's outstanding capital stock, on an as-converted basis.",
+"score": 0.924
+}
+]
+},
+"shopifycasestudy1c.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 200,
+"y0": 125,
+"x1": 427,
+"y1": 202,
+"text": " shopify",
+"score": 0.788
+},
+{
+"x0": 1322,
+"y0": 139,
+"x1": 1551,
+"y1": 167,
+"text": "Customer since 2024",
+"score": 0.801
+},
+{
+"x0": 124,
+"y0": 281,
+"x1": 1452,
+"y1": 360,
+"text": "Embedding intelligence for millions",
+"score": 0.906
+},
+{
+"x0": 127,
+"y0": 381,
+"x1": 1111,
+"y1": 443,
+"text": "of merchants with Claude",
+"score": 0.898
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.87
+},
+{
+"x0": 123,
+"y0": 610,
+"x1": 295,
+"y1": 653,
+"text": "Millions",
+"score": 0.849
+},
+{
+"x0": 435,
+"y0": 606,
+"x1": 713,
+"y1": 634,
+"text": "Merchants served by Al",
+"score": 0.894
+},
+{
+"x0": 944,
+"y0": 659,
+"x1": 1538,
+"y1": 698,
+"text": "\"Agents now work alongside people",
+"score": 0.904
+},
+{
+"x0": 436,
+"y0": 713,
+"x1": 753,
+"y1": 741,
+"text": "YoY increase in daily active",
+"score": 0.887
+},
+{
+"x0": 118,
+"y0": 715,
+"x1": 186,
+"y1": 766,
+"text": "3x",
+"score": 0.629
+},
+{
+"x0": 951,
+"y0": 708,
+"x1": 1511,
+"y1": 747,
+"text": "on real problems, turning anyone",
+"score": 0.916
+},
+{
+"x0": 434,
+"y0": 746,
+"x1": 819,
+"y1": 777,
+"text": "merchants using Sidekick (2026)",
+"score": 0.905
+},
+{
+"x0": 953,
+"y0": 757,
+"x1": 1572,
+"y1": 795,
+"text": "with an idea into a builder. Anthropic",
+"score": 0.899
+},
+{
+"x0": 949,
+"y0": 807,
+"x1": 1554,
+"y1": 849,
+"text": "is an important part of how we work",
+"score": 0.91
+},
+{
+"x0": 124,
+"y0": 833,
+"x1": 270,
+"y1": 882,
+"text": "7,500+",
+"score": 0.79
+},
+{
+"x0": 435,
+"y0": 832,
+"x1": 793,
+"y1": 861,
+"text": "Employees using Claude Code",
+"score": 0.872
+},
+{
+"x0": 434,
+"y0": 864,
+"x1": 613,
+"y1": 896,
+"text": "company-wide",
+"score": 0.849
+},
+{
+"x0": 951,
+"y0": 857,
+"x1": 1549,
+"y1": 898,
+"text": "at Shopify, and how we build for the",
+"score": 0.882
+},
+{
+"x0": 949,
+"y0": 906,
+"x1": 1494,
+"y1": 948,
+"text": "millions of merchants we serve\"",
+"score": 0.911
+},
+{
+"x0": 125,
+"y0": 956,
+"x1": 276,
+"y1": 985,
+"text": "Background",
+"score": 0.862
+},
+{
+"x0": 125,
+"y0": 992,
+"x1": 737,
+"y1": 1022,
+"text": "Shopify powers commerce for millions of businesses",
+"score": 0.928
+},
+{
+"x0": 950,
+"y0": 984,
+"x1": 1502,
+"y1": 1016,
+"text": "Tobi Lutke, Chief Executive Officer at Shopify",
+"score": 0.947
+},
+{
+"x0": 124,
+"y0": 1028,
+"x1": 757,
+"y1": 1056,
+"text": "worldwide, from first-time entrepreneurs to enterprise",
+"score": 0.946
+},
+{
+"x0": 123,
+"y0": 1063,
+"x1": 780,
+"y1": 1094,
+"text": "brands. The platform makes it simple for anyone to start,",
+"score": 0.915
+},
+{
+"x0": 123,
+"y0": 1102,
+"x1": 796,
+"y1": 1128,
+"text": "run, and grow a business through online stores, brick-and-",
+"score": 0.909
+},
+{
+"x0": 123,
+"y0": 1137,
+"x1": 649,
+"y1": 1165,
+"text": "mortar locations, and everything in between.",
+"score": 0.915
+},
+{
+"x0": 875,
+"y0": 1146,
+"x1": 1529,
+"y1": 1172,
+"text": "build sophisticated internal tools in minutes that used to",
+"score": 0.913
+},
+{
+"x0": 873,
+"y0": 1181,
+"x1": 1543,
+"y1": 1211,
+"text": "take days. “Everyone is way more eficient just from using",
+"score": 0.943
+},
+{
+"x0": 123,
+"y0": 1202,
+"x1": 215,
+"y1": 1230,
+"text": "Impact",
+"score": 0.824
+},
+{
+"x0": 875,
+"y0": 1219,
+"x1": 1535,
+"y1": 1244,
+"text": "these models, not just in terms of coding but also content",
+"score": 0.949
+},
+{
+"x0": 123,
+"y0": 1235,
+"x1": 799,
+"y1": 1266,
+"text": "Shopify built Sidekick, its AI commerce assistant, to make",
+"score": 0.906
+},
+{
+"x0": 874,
+"y0": 1252,
+"x1": 1506,
+"y1": 1282,
+"text": "creation, email writing, and countless other use cases,",
+"score": 0.933
+},
+{
+"x0": 122,
+"y0": 1272,
+"x1": 787,
+"y1": 1300,
+"text": "it easier for merchants of all sizes to get more done faster.",
+"score": 0.916
+},
+{
+"x0": 873,
+"y0": 1289,
+"x1": 1511,
+"y1": 1317,
+"text": "said Andrew McNamara, Vice President of Applied ML",
+"score": 0.907
+},
+{
+"x0": 124,
+"y0": 1309,
+"x1": 792,
+"y1": 1338,
+"text": "One of the models the company uses to power Sidekick is",
+"score": 0.9
+},
+{
+"x0": 872,
+"y0": 1322,
+"x1": 1001,
+"y1": 1358,
+"text": "at Shopify.",
+"score": 0.891
+},
+{
+"x0": 125,
+"y0": 1345,
+"x1": 822,
+"y1": 1373,
+"text": "Claude, thanks to its reliability and ability to reason through",
+"score": 0.931
+},
+{
+"x0": 123,
+"y0": 1379,
+"x1": 746,
+"y1": 1410,
+"text": "complex merchant problems in a fraction of a second.",
+"score": 0.94
+},
+{
+"x0": 874,
+"y0": 1390,
+"x1": 1494,
+"y1": 1419,
+"text": "Shopify is also an early access partner for Anthropic's",
+"score": 0.916
+},
+{
+"x0": 123,
+"y0": 1416,
+"x1": 797,
+"y1": 1446,
+"text": "Sidekick brings that intelligence to millions of merchants,",
+"score": 0.95
+},
+{
+"x0": 873,
+"y0": 1426,
+"x1": 1574,
+"y1": 1454,
+"text": "frontier models, including Claude Fable 5. Shopify evaluates",
+"score": 0.934
+},
+{
+"x0": 124,
+"y0": 1454,
+"x1": 808,
+"y1": 1483,
+"text": "helping them analyze their business, plan promotions, and",
+"score": 0.905
+},
+{
+"x0": 873,
+"y0": 1459,
+"x1": 1526,
+"y1": 1492,
+"text": "these models in its internal test environments and helps",
+"score": 0.934
+},
+{
+"x0": 123,
+"y0": 1492,
+"x1": 771,
+"y1": 1517,
+"text": "act on answers that once required an analyst. This helps",
+"score": 0.921
+},
+{
+"x0": 872,
+"y0": 1497,
+"x1": 1338,
+"y1": 1528,
+"text": "shape how they evolve before they ship.",
+"score": 0.885
+},
+{
+"x0": 122,
+"y0": 1525,
+"x1": 751,
+"y1": 1554,
+"text": "new merchants reach their first sale in days instead of",
+"score": 0.916
+},
+{
+"x0": 124,
+"y0": 1563,
+"x1": 775,
+"y1": 1589,
+"text": "weeks. Merchants are leaning in: daily active merchants",
+"score": 0.925
+},
+{
+"x0": 124,
+"y0": 1598,
+"x1": 809,
+"y1": 1627,
+"text": "using Sidekick more than tripled year over year, and nearly",
+"score": 0.934
+},
+{
+"x0": 122,
+"y0": 1634,
+"x1": 802,
+"y1": 1663,
+"text": "half of all Shopify Flow automations created in the quarter",
+"score": 0.933
+},
+{
+"x0": 124,
+"y0": 1668,
+"x1": 817,
+"y1": 1700,
+"text": "were built with Sidekick. Sidekick's capabilities have grown",
+"score": 0.924
+},
+{
+"x0": 123,
+"y0": 1704,
+"x1": 745,
+"y1": 1736,
+"text": "with each version of Claude, from Sonnet 3.5 through",
+"score": 0.927
+},
+{
+"x0": 125,
+"y0": 1744,
+"x1": 558,
+"y1": 1770,
+"text": "Anthropic's latest versions of Sonnet.",
+"score": 0.912
+},
+{
+"x0": 123,
+"y0": 1804,
+"x1": 783,
+"y1": 1835,
+"text": "Claude has also changed how the team at Shopify builds.",
+"score": 0.927
+},
+{
+"x0": 124,
+"y0": 1842,
+"x1": 794,
+"y1": 1870,
+"text": "Claude Code is available company-wide across more than",
+"score": 0.927
+},
+{
+"x0": 124,
+"y0": 1878,
+"x1": 803,
+"y1": 1906,
+"text": "7,500 employees. Reaching for Claude has become a reflex",
+"score": 0.91
+},
+{
+"x0": 123,
+"y0": 1915,
+"x1": 772,
+"y1": 1944,
+"text": "across the company: engineers and non-engineers alike",
+"score": 0.909
+}
+]
+},
+"travelerscasestudy1c.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 124,
+"y0": 142,
+"x1": 439,
+"y1": 190,
+"text": "TRAVELERSJ",
+"score": 0.774
+},
+{
+"x0": 1324,
+"y0": 141,
+"x1": 1550,
+"y1": 167,
+"text": "Customersince2024",
+"score": 0.917
+},
+{
+"x0": 124,
+"y0": 283,
+"x1": 1079,
+"y1": 361,
+"text": "Deepening risk expertise",
+"score": 0.931
+},
+{
+"x0": 124,
+"y0": 377,
+"x1": 532,
+"y1": 455,
+"text": "through Al",
+"score": 0.847
+},
+{
+"x0": 182,
+"y0": 658,
+"x1": 1511,
+"y1": 716,
+"text": "\"We strategically deploy AI across our business to deepen",
+"score": 0.933
+},
+{
+"x0": 199,
+"y0": 729,
+"x1": 1522,
+"y1": 784,
+"text": "our risk expertise, elevate experiences for our customers,",
+"score": 0.921
+},
+{
+"x0": 200,
+"y0": 799,
+"x1": 1296,
+"y1": 855,
+"text": "distribution partners and employees, and drive",
+"score": 0.922
+},
+{
+"x0": 200,
+"y0": 870,
+"x1": 1440,
+"y1": 925,
+"text": "productivity and eficiency. Our work with Anthropic",
+"score": 0.882
+},
+{
+"x0": 198,
+"y0": 939,
+"x1": 1439,
+"y1": 992,
+"text": "is an important part of that effort, and as our use of A",
+"score": 0.927
+},
+{
+"x0": 202,
+"y0": 1008,
+"x1": 1419,
+"y1": 1062,
+"text": "evolves, we expect the benefits of this partnership to",
+"score": 0.928
+},
+{
+"x0": 202,
+"y0": 1079,
+"x1": 709,
+"y1": 1129,
+"text": "compound over time.\"",
+"score": 0.853
+},
+{
+"x0": 202,
+"y0": 1168,
+"x1": 1087,
+"y1": 1198,
+"text": "Mojgan Lefebvre,EVP, Chief Technology&OperationsOfficer at Travelers",
+"score": 0.923
+},
+{
+"x0": 124,
+"y0": 1325,
+"x1": 219,
+"y1": 1353,
+"text": "Results",
+"score": 0.818
+},
+{
+"x0": 874,
+"y0": 1325,
+"x1": 965,
+"y1": 1356,
+"text": "Impact",
+"score": 0.823
+},
+{
+"x0": 875,
+"y0": 1363,
+"x1": 1564,
+"y1": 1392,
+"text": "Among other things, Travelers is integrating AI throughout",
+"score": 0.926
+},
+{
+"x0": 126,
+"y0": 1390,
+"x1": 364,
+"y1": 1434,
+"text": "Nearly 25K",
+"score": 0.832
+},
+{
+"x0": 436,
+"y0": 1382,
+"x1": 713,
+"y1": 1414,
+"text": "Employees with Claude",
+"score": 0.862
+},
+{
+"x0": 874,
+"y0": 1396,
+"x1": 1544,
+"y1": 1430,
+"text": "the software development lifecycle-spanning discovery,",
+"score": 0.905
+},
+{
+"x0": 437,
+"y0": 1420,
+"x1": 558,
+"y1": 1444,
+"text": "assistants",
+"score": 0.886
+},
+{
+"x0": 875,
+"y0": 1435,
+"x1": 1552,
+"y1": 1464,
+"text": "design, build, test and deployment. Claude supports faster",
+"score": 0.93
+},
+{
+"x0": 873,
+"y0": 1469,
+"x1": 1514,
+"y1": 1502,
+"text": "prototyping and smarter analysis across the enterprise.",
+"score": 0.936
+},
+{
+"x0": 435,
+"y0": 1501,
+"x1": 815,
+"y1": 1528,
+"text": "Reduction in time to merge code",
+"score": 0.878
+},
+{
+"x0": 122,
+"y0": 1506,
+"x1": 226,
+"y1": 1548,
+"text": "50%",
+"score": 0.648
+},
+{
+"x0": 874,
+"y0": 1505,
+"x1": 1503,
+"y1": 1536,
+"text": "Claude Code advances modern engineering practices,",
+"score": 0.933
+},
+{
+"x0": 872,
+"y0": 1541,
+"x1": 1527,
+"y1": 1572,
+"text": "including code generation and analysis, documentation,",
+"score": 0.927
+},
+{
+"x0": 875,
+"y0": 1579,
+"x1": 1469,
+"y1": 1608,
+"text": "and testing. Travelers teams are writing more code,",
+"score": 0.939
+},
+{
+"x0": 124,
+"y0": 1615,
+"x1": 276,
+"y1": 1648,
+"text": "Background",
+"score": 0.831
+},
+{
+"x0": 874,
+"y0": 1613,
+"x1": 1538,
+"y1": 1645,
+"text": "committing code more frequently, and merging code into",
+"score": 0.948
+},
+{
+"x0": 125,
+"y0": 1654,
+"x1": 709,
+"y1": 1683,
+"text": "Over the past decade, Travelers has developed the",
+"score": 0.911
+},
+{
+"x0": 874,
+"y0": 1650,
+"x1": 1226,
+"y1": 1679,
+"text": "Travelers' environment faster.",
+"score": 0.894
+},
+{
+"x0": 125,
+"y0": 1690,
+"x1": 797,
+"y1": 1718,
+"text": "competitive advantage of an innovation skill set. Now, it is",
+"score": 0.92
+},
+{
+"x0": 875,
+"y0": 1714,
+"x1": 1530,
+"y1": 1745,
+"text": "\"Our partnership with Anthropic is important to how we",
+"score": 0.923
+},
+{
+"x0": 122,
+"y0": 1724,
+"x1": 800,
+"y1": 1758,
+"text": "bringing all that hard-won know-how to deploy AI broadly",
+"score": 0.934
+},
+{
+"x0": 123,
+"y0": 1759,
+"x1": 726,
+"y1": 1795,
+"text": "and strategically across its business. “From the very",
+"score": 0.928
+},
+{
+"x0": 875,
+"y0": 1753,
+"x1": 1549,
+"y1": 1779,
+"text": "execute on AI at scale. We pair their leading assistants and",
+"score": 0.904
+},
+{
+"x0": 874,
+"y0": 1788,
+"x1": 1526,
+"y1": 1816,
+"text": "models with Travelers' proprietary data and expertise to",
+"score": 0.902
+},
+{
+"x0": 125,
+"y0": 1798,
+"x1": 692,
+"y1": 1827,
+"text": "beginning, we wanted to partner with leading AI",
+"score": 0.925
+},
+{
+"x0": 124,
+"y0": 1832,
+"x1": 781,
+"y1": 1864,
+"text": "organizations,' said Lefebvre. In January 2026, Travelers",
+"score": 0.898
+},
+{
+"x0": 875,
+"y0": 1859,
+"x1": 1172,
+"y1": 1887,
+"text": "Gorman, Chief AI Officer.",
+"score": 0.887
+},
+{
+"x0": 125,
+"y0": 1907,
+"x1": 796,
+"y1": 1936,
+"text": "analysts and product owners with Claude assistants. That",
+"score": 0.952
+},
+{
+"x0": 123,
+"y0": 1942,
+"x1": 816,
+"y1": 1973,
+"text": "access has since expanded to nearly 25,000 employees with",
+"score": 0.885
+},
+{
+"x0": 124,
+"y0": 1979,
+"x1": 355,
+"y1": 2009,
+"text": "meaningful impact.",
+"score": 0.936
+}
+]
+},
+"ustcasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 1325,
+"y0": 142,
+"x1": 1550,
+"y1": 165,
+"text": "Customersince2023",
+"score": 0.93
+},
+{
+"x0": 118,
+"y0": 165,
+"x1": 232,
+"y1": 223,
+"text": "ST",
+"score": 0.611
+},
+{
+"x0": 119,
+"y0": 282,
+"x1": 1309,
+"y1": 361,
+"text": "Strengthening the foundations",
+"score": 0.908
+},
+{
+"x0": 123,
+"y0": 376,
+"x1": 1023,
+"y1": 457,
+"text": "of global infrastructure",
+"score": 0.921
+},
+{
+"x0": 123,
+"y0": 547,
+"x1": 220,
+"y1": 575,
+"text": "Results",
+"score": 0.87
+},
+{
+"x0": 123,
+"y0": 609,
+"x1": 276,
+"y1": 657,
+"text": "20,000",
+"score": 0.726
+},
+{
+"x0": 436,
+"y0": 606,
+"x1": 785,
+"y1": 634,
+"text": "Associates training on Claude",
+"score": 0.92
+},
+{
+"x0": 436,
+"y0": 640,
+"x1": 562,
+"y1": 667,
+"text": "worldwide",
+"score": 0.895
+},
+{
+"x0": 939,
+"y0": 658,
+"x1": 1461,
+"y1": 696,
+"text": "\"Combining Claude with UST's",
+"score": 0.898
+},
+{
+"x0": 951,
+"y0": 708,
+"x1": 1543,
+"y1": 746,
+"text": "engineering and industry expertise",
+"score": 0.883
+},
+{
+"x0": 125,
+"y0": 728,
+"x1": 299,
+"y1": 768,
+"text": "50-70%",
+"score": 0.716
+},
+{
+"x0": 434,
+"y0": 722,
+"x1": 760,
+"y1": 750,
+"text": "Reduction in chip validation",
+"score": 0.923
+},
+{
+"x0": 435,
+"y0": 756,
+"x1": 559,
+"y1": 786,
+"text": "cycle time",
+"score": 0.88
+},
+{
+"x0": 948,
+"y0": 757,
+"x1": 1453,
+"y1": 799,
+"text": "lets us bring industry-specific",
+"score": 0.884
+},
+{
+"x0": 951,
+"y0": 809,
+"x1": 1558,
+"y1": 847,
+"text": "platforms to market that help clients",
+"score": 0.917
+},
+{
+"x0": 124,
+"y0": 844,
+"x1": 346,
+"y1": 891,
+"text": "4 → 2 days",
+"score": 0.792
+},
+{
+"x0": 436,
+"y0": 840,
+"x1": 804,
+"y1": 866,
+"text": "Standard validation turnaround",
+"score": 0.898
+},
+{
+"x0": 952,
+"y0": 854,
+"x1": 1476,
+"y1": 900,
+"text": "operationalize AI-led decisions",
+"score": 0.868
+},
+{
+"x0": 951,
+"y0": 910,
+"x1": 1288,
+"y1": 950,
+"text": "safely and securely\"",
+"score": 0.907
+},
+{
+"x0": 124,
+"y0": 956,
+"x1": 276,
+"y1": 985,
+"text": "Background",
+"score": 0.895
+},
+{
+"x0": 124,
+"y0": 992,
+"x1": 804,
+"y1": 1021,
+"text": "UST is a global digital transformation company that builds",
+"score": 0.879
+},
+{
+"x0": 952,
+"y0": 987,
+"x1": 1497,
+"y1": 1013,
+"text": "Krishna Sudheendra,Chief ExecutiveOfficer",
+"score": 0.906
+},
+{
+"x0": 950,
+"y0": 1018,
+"x1": 1034,
+"y1": 1046,
+"text": "at UST",
+"score": 0.804
+},
+{
+"x0": 123,
+"y0": 1028,
+"x1": 735,
+"y1": 1056,
+"text": "and runs technology for the world's banks, telecoms,",
+"score": 0.89
+},
+{
+"x0": 123,
+"y0": 1064,
+"x1": 823,
+"y1": 1092,
+"text": "healthcare organizations, and manufacturers. It works on its",
+"score": 0.93
+},
+{
+"x0": 126,
+"y0": 1102,
+"x1": 820,
+"y1": 1128,
+"text": "clients' hardest problems at the intersection of software and",
+"score": 0.895
+},
+{
+"x0": 124,
+"y0": 1136,
+"x1": 795,
+"y1": 1167,
+"text": "the physical world: silicon validation, network operations,",
+"score": 0.929
+},
+{
+"x0": 122,
+"y0": 1172,
+"x1": 783,
+"y1": 1203,
+"text": "and claims processing. In this work, reliability and safety",
+"score": 0.929
+},
+{
+"x0": 872,
+"y0": 1178,
+"x1": 1570,
+"y1": 1207,
+"text": "recommendation. In telecom, UsT IntelliOps uses Claude to",
+"score": 0.905
+},
+{
+"x0": 124,
+"y0": 1211,
+"x1": 778,
+"y1": 1237,
+"text": "have historically depended on manual test scripting and",
+"score": 0.927
+},
+{
+"x0": 873,
+"y0": 1212,
+"x1": 1507,
+"y1": 1245,
+"text": "predict cellular network failures and cut alert noise for",
+"score": 0.943
+},
+{
+"x0": 122,
+"y0": 1243,
+"x1": 825,
+"y1": 1275,
+"text": "specialist review. UST is putting Claude to work inside these",
+"score": 0.92
+},
+{
+"x0": 875,
+"y0": 1249,
+"x1": 1534,
+"y1": 1279,
+"text": "operations teams. In banking, UsT FinX embeds Claude-",
+"score": 0.92
+},
+{
+"x0": 125,
+"y0": 1283,
+"x1": 587,
+"y1": 1309,
+"text": "high-stakes engineering environments.",
+"score": 0.912
+},
+{
+"x0": 873,
+"y0": 1285,
+"x1": 1534,
+"y1": 1317,
+"text": "powered agents directly into bank operations: intelligent",
+"score": 0.89
+},
+{
+"x0": 874,
+"y0": 1323,
+"x1": 1559,
+"y1": 1352,
+"text": "case handling, servicing automation, and decision support.",
+"score": 0.965
+},
+{
+"x0": 122,
+"y0": 1344,
+"x1": 216,
+"y1": 1375,
+"text": "Impact",
+"score": 0.832
+},
+{
+"x0": 872,
+"y0": 1359,
+"x1": 1534,
+"y1": 1389,
+"text": "In each industry, UST pairs Claude with human approval",
+"score": 0.914
+},
+{
+"x0": 125,
+"y0": 1381,
+"x1": 818,
+"y1": 1410,
+"text": "UST proved Claude inside its own engineering organization",
+"score": 0.923
+},
+{
+"x0": 874,
+"y0": 1394,
+"x1": 1157,
+"y1": 1425,
+"text": "steps and audit controls.",
+"score": 0.925
+},
+{
+"x0": 123,
+"y0": 1417,
+"x1": 805,
+"y1": 1445,
+"text": "first. On UsT's hardware validation platform, Claude Code,",
+"score": 0.912
+},
+{
+"x0": 123,
+"y0": 1454,
+"x1": 757,
+"y1": 1483,
+"text": "running Opus 4.8, reads chip schematics directly, then",
+"score": 0.907
+},
+{
+"x0": 874,
+"y0": 1459,
+"x1": 1450,
+"y1": 1487,
+"text": "UST is training 20,000 of its engineers, architects,",
+"score": 0.934
+},
+{
+"x0": 122,
+"y0": 1488,
+"x1": 793,
+"y1": 1521,
+"text": "generates and runs regression tests to check downstream",
+"score": 0.892
+},
+{
+"x0": 873,
+"y0": 1494,
+"x1": 1560,
+"y1": 1524,
+"text": "consultants, and industry specialists on Claude worldwide,",
+"score": 0.944
+},
+{
+"x0": 125,
+"y0": 1527,
+"x1": 763,
+"y1": 1553,
+"text": "effects. Claude compares live equipment data against a",
+"score": 0.919
+},
+{
+"x0": 874,
+"y0": 1531,
+"x1": 1512,
+"y1": 1560,
+"text": "and building specialized teams to deploy Claude for its",
+"score": 0.892
+},
+{
+"x0": 124,
+"y0": 1560,
+"x1": 777,
+"y1": 1592,
+"text": "digital twin-a virtual replica of the hardware-flagging",
+"score": 0.895
+},
+{
+"x0": 874,
+"y0": 1567,
+"x1": 1522,
+"y1": 1595,
+"text": "clients. With this partnership, UST is bringing Claude to",
+"score": 0.929
+},
+{
+"x0": 123,
+"y0": 1596,
+"x1": 790,
+"y1": 1627,
+"text": "signal-integrity issues before they reach production. UsT",
+"score": 0.908
+},
+{
+"x0": 873,
+"y0": 1602,
+"x1": 1508,
+"y1": 1634,
+"text": "physical AI-intelligence built into the equipment and",
+"score": 0.93
+},
+{
+"x0": 121,
+"y0": 1633,
+"x1": 813,
+"y1": 1663,
+"text": "has cut chip validation cycle time by 50-70%, and its goal is",
+"score": 0.921
+},
+{
+"x0": 874,
+"y0": 1640,
+"x1": 1551,
+"y1": 1669,
+"text": "engineering processes that produce the things people use.",
+"score": 0.94
+},
+{
+"x0": 124,
+"y0": 1672,
+"x1": 495,
+"y1": 1698,
+"text": "to make its pipeline even faster.",
+"score": 0.909
+},
+{
+"x0": 124,
+"y0": 1735,
+"x1": 820,
+"y1": 1761,
+"text": "UsT now embeds Claude into the systems it builds and runs",
+"score": 0.902
+},
+{
+"x0": 122,
+"y0": 1770,
+"x1": 812,
+"y1": 1796,
+"text": "for clients. In healthcare, UsT CarePath uses Claude to turn",
+"score": 0.925
+},
+{
+"x0": 123,
+"y0": 1806,
+"x1": 776,
+"y1": 1835,
+"text": "scattered claims and care data into clear next steps, with",
+"score": 0.949
+},
+{
+"x0": 120,
+"y0": 1839,
+"x1": 635,
+"y1": 1874,
+"text": "human approval before any member-facing",
+"score": 0.907
+}
+]
+},
+"verizoncasestudy1d.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 126,
+"y0": 117,
+"x1": 379,
+"y1": 178,
+"text": "verizon",
+"score": 0.873
+},
+{
+"x0": 1325,
+"y0": 142,
+"x1": 1550,
+"y1": 168,
+"text": "Customersince2023",
+"score": 0.91
+},
+{
+"x0": 120,
+"y0": 274,
+"x1": 1096,
+"y1": 367,
+"text": "Rebuilding and defending",
+"score": 0.926
+},
+{
+"x0": 124,
+"y0": 377,
+"x1": 1121,
+"y1": 456,
+"text": "America's largest network",
+"score": 0.91
+},
+{
+"x0": 184,
+"y0": 660,
+"x1": 1476,
+"y1": 712,
+"text": "\"We started using Claude Code, and within a few weeks,",
+"score": 0.918
+},
+{
+"x0": 200,
+"y0": 725,
+"x1": 1439,
+"y1": 789,
+"text": "people across our technology team were working like",
+"score": 0.94
+},
+{
+"x0": 201,
+"y0": 803,
+"x1": 1479,
+"y1": 851,
+"text": "software developers. We have a mantra now: 'If you can",
+"score": 0.863
+},
+{
+"x0": 199,
+"y0": 869,
+"x1": 1480,
+"y1": 923,
+"text": "imagine it, Claude can code it for you: The enablement,",
+"score": 0.878
+},
+{
+"x0": 204,
+"y0": 941,
+"x1": 1524,
+"y1": 992,
+"text": "simplification, and efficiency we've achieved in just a few",
+"score": 0.916
+},
+{
+"x0": 200,
+"y0": 1008,
+"x1": 663,
+"y1": 1066,
+"text": "months is amazing:",
+"score": 0.815
+},
+{
+"x0": 205,
+"y0": 1099,
+"x1": 899,
+"y1": 1128,
+"text": "Yago Tenorio, SVP and Chief Technology Officer at Verizon",
+"score": 0.888
+},
+{
+"x0": 124,
+"y0": 1257,
+"x1": 219,
+"y1": 1285,
+"text": "Results",
+"score": 0.82
+},
+{
+"x0": 876,
+"y0": 1258,
+"x1": 964,
+"y1": 1286,
+"text": "Impact",
+"score": 0.77
+},
+{
+"x0": 875,
+"y0": 1292,
+"x1": 1543,
+"y1": 1321,
+"text": "Verizon became one of the first telecom companies to join",
+"score": 0.922
+},
+{
+"x0": 122,
+"y0": 1318,
+"x1": 299,
+"y1": 1368,
+"text": "33,000+",
+"score": 0.83
+},
+{
+"x0": 439,
+"y0": 1317,
+"x1": 770,
+"y1": 1343,
+"text": "EngineerswithClaudeCode",
+"score": 0.934
+},
+{
+"x0": 874,
+"y0": 1329,
+"x1": 1489,
+"y1": 1360,
+"text": "Project Glasswing to strengthen its network security.",
+"score": 0.896
+},
+{
+"x0": 876,
+"y0": 1366,
+"x1": 1539,
+"y1": 1393,
+"text": "Verizon partnered with Anthropic in May 2026 to test the",
+"score": 0.94
+},
+{
+"x0": 875,
+"y0": 1402,
+"x1": 1524,
+"y1": 1430,
+"text": "advanced artificial intelligence model Claude Mythos to",
+"score": 0.942
+},
+{
+"x0": 873,
+"y0": 1437,
+"x1": 1246,
+"y1": 1469,
+"text": "improve network cybersecurity.",
+"score": 0.921
+},
+{
+"x0": 125,
+"y0": 1488,
+"x1": 276,
+"y1": 1517,
+"text": "Background",
+"score": 0.82
+},
+{
+"x0": 127,
+"y0": 1526,
+"x1": 737,
+"y1": 1549,
+"text": "Verizon is one of the world's largest communications",
+"score": 0.892
+},
+{
+"x0": 125,
+"y0": 1559,
+"x1": 793,
+"y1": 1589,
+"text": "companies, operating America's largest wireless network.",
+"score": 0.937
+},
+{
+"x0": 124,
+"y0": 1593,
+"x1": 751,
+"y1": 1628,
+"text": "As part of its transformation into an Al-first company,",
+"score": 0.922
+},
+{
+"x0": 125,
+"y0": 1632,
+"x1": 793,
+"y1": 1660,
+"text": "Verizon evaluated coding tools for security, reliability and",
+"score": 0.924
+},
+{
+"x0": 125,
+"y0": 1669,
+"x1": 824,
+"y1": 1697,
+"text": "scale, and chose Claude Code for its technology and product",
+"score": 0.905
+},
+{
+"x0": 126,
+"y0": 1705,
+"x1": 770,
+"y1": 1733,
+"text": "organizations. Today, more than 33,000 engineers build",
+"score": 0.904
+},
+{
+"x0": 126,
+"y0": 1742,
+"x1": 340,
+"y1": 1768,
+"text": "with Claude Code.",
+"score": 0.854
+}
+]
+},
+"walmartcasestudy1f.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 130,
+"y0": 114,
+"x1": 442,
+"y1": 175,
+"text": "Walmart",
+"score": 0.741
+},
+{
+"x0": 1324,
+"y0": 141,
+"x1": 1550,
+"y1": 167,
+"text": "Customersince2024",
+"score": 0.915
+},
+{
+"x0": 120,
+"y0": 281,
+"x1": 1037,
+"y1": 365,
+"text": "Making shopping faster,",
+"score": 0.922
+},
+{
+"x0": 121,
+"y0": 377,
+"x1": 1102,
+"y1": 459,
+"text": "easier, and more personal",
+"score": 0.908
+},
+{
+"x0": 184,
+"y0": 659,
+"x1": 1410,
+"y1": 713,
+"text": "\"We're using AI to make shopping more intuitive and",
+"score": 0.928
+},
+{
+"x0": 202,
+"y0": 731,
+"x1": 1433,
+"y1": 782,
+"text": "engineering more productive. Agents like Claude are",
+"score": 0.913
+},
+{
+"x0": 201,
+"y0": 801,
+"x1": 1516,
+"y1": 853,
+"text": "helping us do both, from better understanding customer",
+"score": 0.927
+},
+{
+"x0": 198,
+"y0": 869,
+"x1": 1425,
+"y1": 923,
+"text": "intent to accelerating repeatable development work.\"",
+"score": 0.912
+},
+{
+"x0": 201,
+"y0": 958,
+"x1": 981,
+"y1": 988,
+"text": "Daniel Danker, EVP Al Acceleration, Product &Design at Walmart",
+"score": 0.898
+},
+{
+"x0": 123,
+"y0": 1117,
+"x1": 220,
+"y1": 1145,
+"text": "Results",
+"score": 0.868
+},
+{
+"x0": 873,
+"y0": 1117,
+"x1": 965,
+"y1": 1148,
+"text": "Impact",
+"score": 0.739
+},
+{
+"x0": 872,
+"y0": 1150,
+"x1": 1549,
+"y1": 1186,
+"text": "Anthropic's models-like Claude Sonnet 4.6-are helping",
+"score": 0.9
+},
+{
+"x0": 124,
+"y0": 1183,
+"x1": 264,
+"y1": 1221,
+"text": "110%+",
+"score": 0.801
+},
+{
+"x0": 437,
+"y0": 1176,
+"x1": 806,
+"y1": 1204,
+"text": "Growth in Sparky weekly active",
+"score": 0.902
+},
+{
+"x0": 875,
+"y0": 1190,
+"x1": 1555,
+"y1": 1218,
+"text": "Walmart create more intelligent, personalized experiences",
+"score": 0.94
+},
+{
+"x0": 435,
+"y0": 1210,
+"x1": 747,
+"y1": 1238,
+"text": "users quarter over quarter",
+"score": 0.916
+},
+{
+"x0": 874,
+"y0": 1226,
+"x1": 1502,
+"y1": 1253,
+"text": "that transform discovery and commerce as customers",
+"score": 0.934
+},
+{
+"x0": 874,
+"y0": 1259,
+"x1": 1453,
+"y1": 1292,
+"text": "express their needs and wants in their own words.",
+"score": 0.953
+},
+{
+"x0": 125,
+"y0": 1295,
+"x1": 254,
+"y1": 1340,
+"text": "~35%",
+"score": 0.696
+},
+{
+"x0": 436,
+"y0": 1294,
+"x1": 799,
+"y1": 1320,
+"text": "Increaseinaverageordervalue",
+"score": 0.891
+},
+{
+"x0": 875,
+"y0": 1298,
+"x1": 1570,
+"y1": 1327,
+"text": "Anthropic partnered with Walmart on Sparky, Walmart's AI",
+"score": 0.929
+},
+{
+"x0": 437,
+"y0": 1328,
+"x1": 820,
+"y1": 1354,
+"text": "viaSparkyvs.non-Sparkyorders",
+"score": 0.908
+},
+{
+"x0": 874,
+"y0": 1335,
+"x1": 1566,
+"y1": 1364,
+"text": "shopping agent. Sparky helps customers discover products,",
+"score": 0.941
+},
+{
+"x0": 875,
+"y0": 1371,
+"x1": 1567,
+"y1": 1400,
+"text": "compare items, and solve everyday needs, whether they are",
+"score": 0.933
+},
+{
+"x0": 433,
+"y0": 1406,
+"x1": 811,
+"y1": 1440,
+"text": "Increase in units sold via Sparky",
+"score": 0.955
+},
+{
+"x0": 122,
+"y0": 1414,
+"x1": 208,
+"y1": 1454,
+"text": "2x+",
+"score": 0.638
+},
+{
+"x0": 874,
+"y0": 1408,
+"x1": 1206,
+"y1": 1437,
+"text": "shopping online or in stores.",
+"score": 0.895
+},
+{
+"x0": 435,
+"y0": 1442,
+"x1": 681,
+"y1": 1474,
+"text": "quarter over quarter",
+"score": 0.829
+},
+{
+"x0": 875,
+"y0": 1470,
+"x1": 1567,
+"y1": 1500,
+"text": "Walmart's engineers work with Claude too. Claude is one of",
+"score": 0.939
+},
+{
+"x0": 875,
+"y0": 1507,
+"x1": 1530,
+"y1": 1535,
+"text": "the models that power WIBEY, the company's developer",
+"score": 0.922
+},
+{
+"x0": 124,
+"y0": 1533,
+"x1": 276,
+"y1": 1564,
+"text": "Background",
+"score": 0.87
+},
+{
+"x0": 874,
+"y0": 1541,
+"x1": 1570,
+"y1": 1573,
+"text": "productivity agent. WIBEY is used by its engineering teams",
+"score": 0.952
+},
+{
+"x0": 126,
+"y0": 1571,
+"x1": 747,
+"y1": 1597,
+"text": "Walmart is the world's largest retailer, with more than",
+"score": 0.936
+},
+{
+"x0": 873,
+"y0": 1577,
+"x1": 1465,
+"y1": 1609,
+"text": "to build, deploy, and operate technology-handing",
+"score": 0.938
+},
+{
+"x0": 123,
+"y0": 1604,
+"x1": 760,
+"y1": 1636,
+"text": "10,900 locations worldwide and a leading e-commerce",
+"score": 0.895
+},
+{
+"x0": 873,
+"y0": 1613,
+"x1": 1491,
+"y1": 1647,
+"text": "predictable, repeatable tasks to agents while keeping",
+"score": 0.943
+},
+{
+"x0": 124,
+"y0": 1641,
+"x1": 818,
+"y1": 1672,
+"text": "platform. For decades, Walmart has adopted transformative",
+"score": 0.917
+},
+{
+"x0": 873,
+"y0": 1650,
+"x1": 1369,
+"y1": 1681,
+"text": "human oversight and governance in place.",
+"score": 0.87
+},
+{
+"x0": 123,
+"y0": 1678,
+"x1": 786,
+"y1": 1709,
+"text": "technologies to realize its purpose of helping people save",
+"score": 0.94
+},
+{
+"x0": 123,
+"y0": 1714,
+"x1": 782,
+"y1": 1745,
+"text": "money and live better. The company takes a “people-led,",
+"score": 0.884
+},
+{
+"x0": 123,
+"y0": 1750,
+"x1": 792,
+"y1": 1781,
+"text": "tech-powered\" approach to AI-deeply understanding its",
+"score": 0.904
+},
+{
+"x0": 125,
+"y0": 1788,
+"x1": 796,
+"y1": 1814,
+"text": "customers and associates, then building solutions that are",
+"score": 0.935
+},
+{
+"x0": 124,
+"y0": 1823,
+"x1": 721,
+"y1": 1852,
+"text": "best positioned to help with what's most important.",
+"score": 0.913
+}
+]
+},
+"shybirdcasestudy1f.jpg": {
+"w": 1700,
+"h": 2200,
+"lines": [
+{
+"x0": 124,
+"y0": 124,
+"x1": 357,
+"y1": 160,
+"text": "SHYBIRD",
+"score": 0.754
+},
+{
+"x0": 124,
+"y0": 184,
+"x1": 764,
+"y1": 232,
+"text": "Turning insight into action for",
+"score": 0.883
+},
+{
+"x0": 917,
+"y0": 186,
+"x1": 1557,
+"y1": 223,
+"text": "\"Data and information aren't useful if you",
+"score": 0.876
+},
+{
+"x0": 124,
+"y0": 240,
+"x1": 712,
+"y1": 283,
+"text": "a neighborhood restaurant",
+"score": 0.894
+},
+{
+"x0": 929,
+"y0": 235,
+"x1": 1563,
+"y1": 271,
+"text": "don't have time or money-what's useful",
+"score": 0.926
+},
+{
+"x0": 929,
+"y0": 284,
+"x1": 1512,
+"y1": 317,
+"text": "is insight and action, and that's what I",
+"score": 0.917
+},
+{
+"x0": 124,
+"y0": 325,
+"x1": 724,
+"y1": 356,
+"text": "Shy Bird is an all-day rotisserie and cafe founded by",
+"score": 0.913
+},
+{
+"x0": 928,
+"y0": 328,
+"x1": 1401,
+"y1": 367,
+"text": "realized Claude could give us.\"",
+"score": 0.906
+},
+{
+"x0": 122,
+"y0": 398,
+"x1": 793,
+"y1": 425,
+"text": "has grown to three locations across the Boston area and is",
+"score": 0.911
+},
+{
+"x0": 930,
+"y0": 406,
+"x1": 1307,
+"y1": 434,
+"text": "Eli Feldman,Partner at Shy Bird",
+"score": 0.845
+},
+{
+"x0": 123,
+"y0": 434,
+"x1": 796,
+"y1": 460,
+"text": "known for its rotisserie chicken and house sauces. Brunch",
+"score": 0.932
+},
+{
+"x0": 124,
+"y0": 471,
+"x1": 795,
+"y1": 497,
+"text": "customers would often face long wait times and delays for",
+"score": 0.909
+},
+{
+"x0": 123,
+"y0": 506,
+"x1": 722,
+"y1": 535,
+"text": "one of its most popular locations near Fenway Park.",
+"score": 0.914
+},
+{
+"x0": 123,
+"y0": 542,
+"x1": 666,
+"y1": 568,
+"text": "Feldman, who had never written a line of code,",
+"score": 0.908
+},
+{
+"x0": 873,
+"y0": 541,
+"x1": 970,
+"y1": 569,
+"text": "Results",
+"score": 0.87
+},
+{
+"x0": 123,
+"y0": 577,
+"x1": 762,
+"y1": 608,
+"text": "photographed the kitchen, pulled sales and ticket data,",
+"score": 0.908
+},
+{
+"x0": 873,
+"y0": 603,
+"x1": 1004,
+"y1": 647,
+"text": "60%+",
+"score": 0.797
+},
+{
+"x0": 1112,
+"y0": 597,
+"x1": 1504,
+"y1": 630,
+"text": "Reduction in brunch ticket times,",
+"score": 0.913
+},
+{
+"x0": 124,
+"y0": 616,
+"x1": 759,
+"y1": 642,
+"text": "and gathered his cooks' observations, then shared it all",
+"score": 0.871
+},
+{
+"x0": 1114,
+"y0": 636,
+"x1": 1270,
+"y1": 660,
+"text": "to 12 minutes",
+"score": 0.857
+},
+{
+"x0": 125,
+"y0": 652,
+"x1": 275,
+"y1": 676,
+"text": "with Claude.",
+"score": 0.897
+},
+{
+"x0": 125,
+"y0": 715,
+"x1": 733,
+"y1": 741,
+"text": "The bottlenecks it found were hiding in plain sight: the",
+"score": 0.936
+},
+{
+"x0": 871,
+"y0": 720,
+"x1": 933,
+"y1": 764,
+"text": "60",
+"score": 0.655
+},
+{
+"x0": 1115,
+"y0": 719,
+"x1": 1504,
+"y1": 742,
+"text": "RestaurantsnowuseColette,the",
+"score": 0.941
+},
+{
+"x0": 123,
+"y0": 750,
+"x1": 820,
+"y1": 778,
+"text": "avocado puree that went on nearly every order sat out of reach,",
+"score": 0.908
+},
+{
+"x0": 1114,
+"y0": 750,
+"x1": 1540,
+"y1": 778,
+"text": "platform that Shy Bird's owners built",
+"score": 0.924
+},
+{
+"x0": 124,
+"y0": 784,
+"x1": 812,
+"y1": 817,
+"text": "while a pan of overnight oats-ordered a few times a morning",
+"score": 0.896
+},
+{
+"x0": 1115,
+"y0": 785,
+"x1": 1257,
+"y1": 809,
+"text": "withClaude",
+"score": 0.858
+},
+{
+"x0": 127,
+"y0": 824,
+"x1": 785,
+"y1": 850,
+"text": "held the best spot on the line. Feldman worked through a",
+"score": 0.936
+},
+{
+"x0": 124,
+"y0": 860,
+"x1": 816,
+"y1": 886,
+"text": "redesign of the kitchen line with his cooks and they rebuilt the",
+"score": 0.923
+},
+{
+"x0": 875,
+"y0": 873,
+"x1": 1079,
+"y1": 913,
+"text": "6 months",
+"score": 0.849
+},
+{
+"x0": 1114,
+"y0": 867,
+"x1": 1565,
+"y1": 896,
+"text": "Time for a Shy Bird server to become a",
+"score": 0.914
+},
+{
+"x0": 121,
+"y0": 894,
+"x1": 782,
+"y1": 924,
+"text": "stations together. Brunch ticket times fell 60%. Fixing their",
+"score": 0.948
+},
+{
+"x0": 1113,
+"y0": 899,
+"x1": 1562,
+"y1": 930,
+"text": "full-time back-end engineer at Colette",
+"score": 0.891
+},
+{
+"x0": 123,
+"y0": 932,
+"x1": 816,
+"y1": 959,
+"text": "own restaurant convinced Holden and Feldman that the same",
+"score": 0.899
+},
+{
+"x0": 123,
+"y0": 965,
+"x1": 821,
+"y1": 995,
+"text": "tools could help others. What began as Shy Bird's in-house tool",
+"score": 0.942
+},
+{
+"x0": 124,
+"y0": 1005,
+"x1": 798,
+"y1": 1031,
+"text": "has grown into Colette, an intelligence platform now used by",
+"score": 0.937
+},
+{
+"x0": 123,
+"y0": 1037,
+"x1": 502,
+"y1": 1070,
+"text": "60 restaurants across the country.",
+"score": 0.935
+},
+{
+"x0": 124,
+"y0": 1253,
+"x1": 250,
+"y1": 1306,
+"text": "KBF",
+"score": 0.642
+},
+{
+"x0": 918,
+"y0": 1286,
+"x1": 1475,
+"y1": 1323,
+"text": "\"Learning with Claude has been the",
+"score": 0.881
+},
+{
+"x0": 120,
+"y0": 1303,
+"x1": 256,
+"y1": 1326,
+"text": "DESIGN GALLERY",
+"score": 0.892
+},
+{
+"x0": 928,
+"y0": 1334,
+"x1": 1569,
+"y1": 1372,
+"text": "number one thing I rely on-it's been like",
+"score": 0.895
+},
+{
+"x0": 123,
+"y0": 1345,
+"x1": 685,
+"y1": 1395,
+"text": "Giving talented designers",
+"score": 0.874
+},
+{
+"x0": 928,
+"y0": 1383,
+"x1": 1519,
+"y1": 1418,
+"text": "having access to a level of intelligence",
+"score": 0.899
+},
+{
+"x0": 126,
+"y0": 1402,
+"x1": 435,
+"y1": 1441,
+"text": "time to create",
+"score": 0.871
+},
+{
+"x0": 928,
+"y0": 1428,
+"x1": 1558,
+"y1": 1468,
+"text": "you never would have been able to get in",
+"score": 0.91
+},
+{
+"x0": 123,
+"y0": 1487,
+"x1": 795,
+"y1": 1515,
+"text": "KBF Design Gallery is a family-owned interior design and",
+"score": 0.944
+},
+{
+"x0": 929,
+"y0": 1476,
+"x1": 1365,
+"y1": 1511,
+"text": "the same room with before.\"",
+"score": 0.918
+},
+{
+"x0": 124,
+"y0": 1524,
+"x1": 811,
+"y1": 1550,
+"text": "remodeling firm in Orlando, Florida, specializing in custom",
+"score": 0.923
+},
+{
+"x0": 123,
+"y0": 1559,
+"x1": 775,
+"y1": 1585,
+"text": "kitchen, bathroom, and whole-home renovations. When",
+"score": 0.95
+},
+{
+"x0": 928,
+"y0": 1563,
+"x1": 1550,
+"y1": 1599,
+"text": "Adam Vellequette, Co-Owner at KBF Design Gallery",
+"score": 0.945
+},
+{
+"x0": 124,
+"y0": 1596,
+"x1": 739,
+"y1": 1622,
+"text": "Adam Vellequette and his sister Ashley took over the",
+"score": 0.91
+},
+{
+"x0": 123,
+"y0": 1631,
+"x1": 809,
+"y1": 1660,
+"text": "business from their parents, they faced a common problem",
+"score": 0.909
+},
+{
+"x0": 122,
+"y0": 1667,
+"x1": 812,
+"y1": 1696,
+"text": "in the industry: talented designers buried in administrative",
+"score": 0.913
+},
+{
+"x0": 124,
+"y0": 1703,
+"x1": 780,
+"y1": 1731,
+"text": "work. Using Claude Code and Claude Cowork, KBF built",
+"score": 0.949
+},
+{
+"x0": 873,
+"y0": 1703,
+"x1": 970,
+"y1": 1731,
+"text": "Results",
+"score": 0.867
+},
+{
+"x0": 122,
+"y0": 1740,
+"x1": 732,
+"y1": 1769,
+"text": "custom tools for scheduling, design-to-construction",
+"score": 0.912
+},
+{
+"x0": 872,
+"y0": 1764,
+"x1": 1039,
+"y1": 1809,
+"text": "490 hrs",
+"score": 0.832
+},
+{
+"x0": 1096,
+"y0": 1761,
+"x1": 1573,
+"y1": 1792,
+"text": "Per year recovered for a single employee",
+"score": 0.928
+},
+{
+"x0": 121,
+"y0": 1775,
+"x1": 823,
+"y1": 1805,
+"text": "handoff validation, and contract scope writinggiving their",
+"score": 0.938
+},
+{
+"x0": 1099,
+"y0": 1795,
+"x1": 1518,
+"y1": 1823,
+"text": "一nearly a quarter of a working year",
+"score": 0.905
+},
+{
+"x0": 121,
+"y0": 1810,
+"x1": 771,
+"y1": 1841,
+"text": "lead designer back nearly a quarter of her working year,",
+"score": 0.961
+},
+{
+"x0": 124,
+"y0": 1847,
+"x1": 811,
+"y1": 1875,
+"text": "time she now spends on the design work that differentiates",
+"score": 0.906
+},
+{
+"x0": 870,
+"y0": 1880,
+"x1": 984,
+"y1": 1928,
+"text": "7 hrs",
+"score": 0.79
+},
+{
+"x0": 124,
+"y0": 1884,
+"x1": 823,
+"y1": 1913,
+"text": "the client experience. Since adopting Claude in 2025, a team",
+"score": 0.939
+},
+{
+"x0": 1096,
+"y0": 1877,
+"x1": 1516,
+"y1": 1908,
+"text": "Per project cut from contract scope",
+"score": 0.918
+},
+{
+"x0": 1092,
+"y0": 1906,
+"x1": 1186,
+"y1": 1946,
+"text": "writing",
+"score": 0.81
+},
+{
+"x0": 124,
+"y0": 1920,
+"x1": 744,
+"y1": 1949,
+"text": "of only 3 designers has grown the firm to 70 designed",
+"score": 0.899
+},
+{
+"x0": 123,
+"y0": 1956,
+"x1": 794,
+"y1": 1987,
+"text": "projects a year-and 32% growth in sales—leveraging the",
+"score": 0.934
+},
+{
+"x0": 122,
+"y0": 1992,
+"x1": 454,
+"y1": 2019,
+"text": "tools KBF built with Claude.",
+"score": 0.926
+},
+{
+"x0": 871,
+"y0": 1998,
+"x1": 931,
+"y1": 2043,
+"text": "70",
+"score": 0.666
+},
+{
+"x0": 1097,
+"y0": 1995,
+"x1": 1511,
+"y1": 2024,
+"text": "Projects designed annually with Al-",
+"score": 0.903
+},
+{
+"x0": 1098,
+"y0": 2030,
+"x1": 1560,
+"y1": 2056,
+"text": "assisted scheduling,handoffvalidation,",
+"score": 0.917
+},
+{
+"x0": 1099,
+"y0": 2064,
+"x1": 1400,
+"y1": 2087,
+"text": "andclientcommunication",
+"score": 0.916
+}
+]
+}
+}

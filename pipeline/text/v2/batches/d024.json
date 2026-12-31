@@ -1,0 +1,389 @@
+[
+ {
+  "id": 1858,
+  "page": 224,
+  "src": "Despite the pace of adoption, we believe we are in the earliest stages of penetrating the opportunity at the frontier. Most enterprises that use Claude today have deployed it across a small number of teams and use cases relative to the scope of work Claude can address today and the scope of work we believe Claude can address in the future. We believe most knowledge workers globally have not yet used frontier models. As each new version of a Claude model advances in capability, the range of tasks and workflows that become viable on the platform continues to expand. Because we operate the platform and offer applications, model advances reach our customers through several channels simultaneously.",
+  "mode": "update",
+  "old_src": "Despite the pace of adoption, we believe we are in the earliest stages of penetrating the frontier AI opportunity. Most enterprises that use Claude today have deployed it across a small number of teams and use cases relative to the scope of work Claude can address today, and the scope of work we believe Claude can address in the future. We believe most knowledge workers globally have not yet used frontier AI. As each new version of a Claude model advances in capability, the range of tasks and workflows that become viable on the platform continues to expand. Because we operate the platform and offer applications, model advances reach our customers through <s1>several</s1> channels <s1>simultaneously.</s1>",
+  "old_zh": "尽管采用速度很快，但我们相信，我们对前沿AI机遇的渗透仍处于最早期阶段。相对于Claude目前能够处理的工作范围以及我们相信Claude未来能够处理的工作范围而言，目前使用Claude的大多数企业部署Claude的团队和用例数量较少。我们相信，全球大多数知识工作者尚未使用过前沿AI。随着Claude模型的每一个新版本在能力上不断进步，可在平台上实现的任务和工作流范围也在持续扩大。由于我们既运营平台又提供应用，模型的进步会通过<s1>多个</s1>渠道<s1>同时</s1>惠及我们的客户。",
+  "ratio": 0.974,
+  "diff": [
+   "[frontier AI opportunity.] → [opportunity at the frontier.]",
+   "[today,] → [today]",
+   "[AI.] → [models.]",
+   "[<s1>several</s1>] → [several]",
+   "[<s1>simultaneously.</s1>] → [simultaneously.]"
+  ]
+ },
+ {
+  "id": 1860,
+  "page": 245,
+  "src": "Anthropic was founded by a team of researchers who believe that the most consequential technology in history demands an organization structurally committed to both capability and safety. That conviction reaches every dimension of the organization: how we hire staff, the research we perform, the policy positions we adopt, and the choices we make about the deployment of our models. As a result, we are able to achieve breakthroughs that we believe would be impossible in a culture where safety, model capability, and commercial success are treated as opposing forces.",
+  "mode": "update",
+  "old_src": "<s1>Anthropic</s1> was founded by a team of researchers who believe that the most consequential technology in history demands an organization structurally committed to both capability and safety. That conviction reaches every dimension of the organization: how we hire staff, the research we perform, the policy positions we adopt, and the choices we make about the deployment of our models. As a result, we are able to achieve breakthroughs that we believe would be impossible in a culture where safety, model capability, and commercial success are treated as opposing forces.",
+  "old_zh": "<s1>Anthropic</s1>由一支研究人员团队创立，他们相信，历史上最具深远影响的技术需要一个在结构上同时致力于能力和安全的组织。这一信念贯穿于组织的每一个维度：我们如何招聘员工、我们开展的研究、我们采取的政策立场，以及我们就模型部署作出的选择。因此，我们能够取得我们认为在将安全、模型能力和商业成功视为相互对立力量的文化中不可能取得的突破。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>Anthropic</s1>] → [Anthropic]"
+  ]
+ },
+ {
+  "id": 1861,
+  "page": 245,
+  "src": "All seven of Anthropic’s co-founders remain active leaders in the organization. It is uncommon to see this level of continuity in the founding team of a technology company, including at other major frontier labs. The continuity reflects a genuinely mission-driven and high-trust team.",
+  "mode": "update",
+  "old_src": "All seven of Anthropic’s co-founders remain active leaders in the organization. It is uncommon to see this level of continuity among the founding team of a technology company, including other major frontier AI labs. The continuity reflects a genuinely mission-driven and high-trust team.",
+  "old_zh": "Anthropic的全部七位联合创始人仍在组织中积极担任领导职务。在科技公司（包括其他主要前沿AI实验室）的创始团队中，如此高的连续性并不多见。这种连续性体现了一支真正以使命为驱动且高度互信的团队。",
+  "ratio": 0.981,
+  "diff": [
+   "[among] → [in]",
+   "[] → [at]",
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1865,
+  "page": 245,
+  "src": "<s1>Researching Both Safety and Capability</s1>. At the same time we advance the frontier, we develop the policies and techniques designed to keep our models safe. We were the first frontier lab to adopt a formal Responsible Scaling Policy tying safety evaluations to capability thresholds, which was co-developed by the same researchers who build our models. Our alignment and mechanistic interpretability research are examples of active scientific fields that help us understand ever-more-capable versions of Claude.",
+  "mode": "update",
+  "old_src": "<s1>Researching Both Safety and Capability</s1>. At the same time we advance frontier AI, we develop the policies and techniques designed to keep our models safe. We were the first frontier AI lab to adopt a formal Responsible Scaling Policy tying safety evaluations to capability thresholds, which was co-developed by the same researchers who build our models. Our alignment and mechanistic interpretability research are examples of active scientific fields that help us understand ever-more-capable versions of Claude.",
+  "old_zh": "<s1>同时研究安全与能力</s1>。在推进前沿AI的同时，我们制定旨在确保模型安全的政策和技术。我们是首家采用正式的负责任扩展政策（Responsible Scaling Policy）、将安全评估与能力阈值挂钩的前沿AI实验室，该政策由构建我们模型的同一批研究人员共同制定。我们的对齐和机制可解释性研究是帮助我们理解能力日益增强的各版本Claude的活跃科学领域的例子。",
+  "ratio": 0.99,
+  "diff": [
+   "[frontier AI,] → [the frontier,]",
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1876,
+  "page": 246,
+  "src": "<s1>Put the Mission First.</s1> Our mission is the arbiter when tradeoffs arise between speed and safety, short-term revenue and long-term trust, competitive pressure and responsible development. Our mission gives us shared purpose, engenders trust and collaboration, and ensures that no one is a bystander in our success.",
+  "mode": "update",
+  "old_src": "<s1>Put the Mission First.</s1> Our mission is the arbiter when trade-offs arise between speed and safety, short-term revenue and long-term trust, competitive pressure and responsible development. Our mission gives us shared purpose, engenders trust and collaboration, and ensures that no one is a bystander in our success.",
+  "old_zh": "<s1>使命至上。</s1>当速度与安全、短期收入与长期信任、竞争压力与负责任的开发之间需要权衡取舍时，我们的使命是最终的裁决者。我们的使命赋予我们共同的目标，培育信任与协作，并确保在我们的成功中没有人是旁观者。",
+  "ratio": 0.998,
+  "diff": [
+   "[trade-offs] → [tradeoffs]"
+  ]
+ },
+ {
+  "id": 1878,
+  "page": 246,
+  "src": "As of <s1>September 30, 2026</s1>, we had approximately 5,300 employees worldwide, a majority of whom work in research, engineering, and product development functions. Our team includes researchers who originated several foundational advances in AI, including RLHF, Constitutional AI, GPT-2 and GPT-3, and mechanistic interpretability, who developed the first Responsible Scaling Policy to be formally adopted by a frontier lab tying safety evaluations to model capability thresholds, and who authored the foundational paper on Scaling Laws. Our team draws from a range of disciplines and includes award-winning computer scientists, physicists, neuroscientists, mathematicians, and policy researchers, as well as seasoned engineering and go-to-market leaders, united by the conviction that the most consequential technology in history requires the most talented team building it. We believe our culture and mission alignment enable us to hire and retain the talent required to continuously push the frontier of AI forward in a safe and responsible way.",
+  "mode": "update",
+  "old_src": "As of September 30, 2026, <s1>we had approximately 5,300 employees worldwide,</s1> a majority of whom work in research, engineering, and product development functions. Our team includes researchers who originated several foundational advances in AI, including RLHF, Constitutional AI, GPT-2 and GPT-3, and mechanistic interpretability, who developed the first Responsible Scaling Policy to be formally adopted by a frontier AI lab tying safety evaluations to model capability thresholds, and who authored the foundational paper on Scaling Laws. Our team draws from a range of disciplines and includes award-winning computer scientists, physicists, neuroscientists, mathematicians, and policy researchers, as well as seasoned engineering and go-to-market leaders, united by the conviction that the most consequential technology in history requires the most talented team building it. We believe our culture and mission alignment enable us to hire and retain the talent required to continuously push the frontier of AI forward in a safe and responsible way.",
+  "old_zh": "截至2026年9月30日，<s1>我们在全球拥有约5,300名员工，</s1>其中大多数从事研究、工程和产品开发职能。我们的团队中有多位研究人员开创了AI领域的若干基础性进展，包括基于人类反馈的强化学习（RLHF）、宪法AI（Constitutional AI）、GPT-2和GPT-3以及机制可解释性；他们制定了首个由前沿AI实验室正式采纳、将安全评估与模型能力阈值挂钩的负责任扩展政策（Responsible Scaling Policy），并撰写了关于规模定律（Scaling Laws）的奠基性论文。我们的团队成员来自多个学科，包括屡获殊荣的计算机科学家、物理学家、神经科学家、数学家和政策研究人员，以及经验丰富的工程和市场推广（go-to-market）领导者，他们因一个共同信念而团结在一起：人类历史上影响最为深远的技术，需要由最具才华的团队来构建。我们相信，我们的文化以及与使命的契合，使我们能够招聘并留住以安全、负责任的方式持续推动AI前沿发展所需的人才。",
+  "ratio": 0.999,
+  "diff": [
+   "[September] → [<s1>September]",
+   "[2026, <s1>we] → [2026</s1>, we]",
+   "[worldwide,</s1>] → [worldwide,]",
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1879,
+  "page": 246,
+  "src": "We design our human capital programs to attract, retain, and reward top talent through equity incentive plans and other compensation, while supporting employees’ continual growth and reinforcing our culture and values. In certain countries in which we operate, we are subject to, and comply with, local labor law requirements that may automatically make our employees subject to industry-wide collective bargaining agreements.",
+  "mode": "update",
+  "old_src": "We design our human capital programs to attract, retain, and reward top talent through equity incentive plans and other compensation, while supporting employees’ continual growth and reinforcing our culture and values. In certain countries in which we operate, we are subject to, and comply with, local labor law requirements which may automatically make our employees subject to industry-wide collective bargaining agreements.",
+  "old_zh": "我们设计人力资本计划，通过股权激励计划及其他薪酬来吸引、留住和奖励顶尖人才，同时支持员工的持续成长，并强化我们的文化和价值观。在我们开展业务的某些国家，我们受当地劳动法要求的约束并遵守该等要求，而这些要求可能使我们的员工自动适用全行业集体谈判协议。",
+  "ratio": 0.992,
+  "diff": [
+   "[which] → [that]"
+  ]
+ },
+ {
+  "id": 1888,
+  "page": 247,
+  "src": "Anthropic was founded on the empirical conviction that Scaling Laws are the primary engine of AI progress. We operate with a sustained rigor in how we allocate research resources, including talent and compute, and measure whether each investment translates into scaled model performance. We believe that sustained and focused research can allow us to advance at an accelerated rate beyond what Scaling Laws alone predict through our compute multiplier advancements that have allowed us to push the frontier of model capability with better compute efficiency.",
+  "mode": "update",
+  "old_src": "Anthropic was founded on the empirical conviction that Scaling Laws are the primary engine of AI progress. We operate with a sustained rigor in how we allocate research resources, including talent and compute, and measure whether each investment translates into scaled model performance. We believe that sustained and focused research can allow us to advance at an accelerated rate beyond what Scaling Laws alone predict through our compute multiplier advancements that have allowed us to push the frontier of model capability <s1>with better compute efficiency.</s1>",
+  "old_zh": "Anthropic创立于这样一种实证信念：规模定律是AI进步的主要引擎。我们在分配研究资源（包括人才和算力）方面始终保持严谨，并衡量每项投入是否转化为规模化的模型性能。我们相信，持续而专注的研究能够使我们凭借算力倍增因子方面的进展，以超出单凭规模定律所能预测的速度加速前进，这些进展使我们得以<s1>以更高的算力效率</s1>推动模型能力的前沿。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>with] → [with]",
+   "[efficiency.</s1>] → [efficiency.]"
+  ]
+ },
+ {
+  "id": 1890,
+  "page": 247,
+  "src": "<s1>Post-training.</s1> Pre-training produces raw model capability. During post-training, that capability is refined into practical utility—the ability to write production-quality code, operate software tools, follow complex multi-step instructions, and act autonomously on a user’s behalf. This phase has evolved from a minor adjustment step into one of the largest areas of our research investment, reflecting the evolution in model capability from conversational assistants to autonomous agents that perform tasks independently. Post-training centers on training models against complete, realistic tasks whose complexity reflects the demands of real professional environments. We have made substantial proprietary investments in developing this task portfolio, and its breadth and realism constitute one of our most durable scientific advantages, which we believe is difficult to observe from outside the organization and correspondingly difficult to replicate.",
+  "mode": "update",
+  "old_src": "<s1>Post-training.</s1> Pre-training produces raw model capability. During post-training, that capability is refined into practical utility—the ability to write production-quality code, operate software tools, follow complex multi-step instructions, and act autonomously on a user’s behalf. This phase has evolved from a minor adjustment step into one of the largest areas of our research investment, reflecting evolution in model capability from conversational assistants to autonomous agents that perform tasks independently. Post-training centers on training models against complete, realistic tasks whose complexity reflects the demands of real professional environments. We have made substantial proprietary investments in developing this task portfolio, and its breadth and realism constitute one of our most durable scientific advantages, which we believe is difficult to observe from outside the organization and correspondingly difficult to replicate.",
+  "old_zh": "<s1>后训练。</s1>预训练产生原始的模型能力。在后训练阶段，这种能力被提炼为实际效用——编写生产级代码、操作软件工具、遵循复杂的多步骤指令以及代表用户自主行动的能力。这一阶段已从一个次要的调整步骤，演变为我们研究投入最大的领域之一，反映出模型能力从对话式助手向能够独立执行任务的自主智能体的演进。后训练的核心是让模型针对完整、真实的任务进行训练，这些任务的复杂程度反映了真实专业环境的要求。我们在开发这一任务组合方面进行了大量专有投入，其广度和真实性构成了我们最持久的科学优势之一，我们相信这一优势难以从组织外部观察到，因而也难以复制。",
+  "ratio": 0.998,
+  "diff": [
+   "[] → [the]"
+  ]
+ },
+ {
+  "id": 1895,
+  "page": 247,
+  "src": "Our Responsible Scaling Policy describes how we approach the catastrophic risks posed by AI. The policy requires us to regularly publish detailed risk reports that reflect our perspectives on the overall level of risk posed by our models and how we are mitigating such risks. Our teams test each model extensively before release, assessing its capabilities in the domains most relevant to catastrophic risk and evaluating the extent to which the model can be misused. Our risk report describes an overall assessment of the results of these evaluations, the mitigations we have implemented to address these risks, and whether, and if so why, we believe the identified risks are justified by corresponding benefits. As part of the current version of our Responsible Scaling Policy, we publish a Frontier Safety Roadmap, detailing our plans for measurable advances in security, ⟪P⟫ alignment, safeguards, and AI policy. This acts as an internal spur for safety research and development and is externally visible so customers and regulators can use it to gauge our progress. Consistent with this approach, we assess the risks of each model during development and before and after release and we take the steps we believe are appropriate to mitigate those risks. In the past, these steps have included delaying the release of new models and limiting their initial availability, such as our initial release of Mythos through Project Glasswing, and in the future, as we learn more about model capabilities and behavior, could include additional measures that affect how and when we develop or release these new models. We believe these practices also serve our customers, since rigorous safeguards and predictable model behavior have become decisive criteria when selecting an AI partner.",
+  "mode": "update",
+  "old_src": "Our Responsible Scaling Policy describes how we approach the catastrophic risks posed by AI. The policy requires us to regularly publish detailed risk reports that reflect our perspectives on the overall level of risk posed by our models and how we are mitigating such risks. Our teams test each model extensively before release, assessing its capabilities in the domains most relevant to catastrophic risk and evaluating the extent to which the model can be misused. Our risk report describes an overall assessment of the results of these evaluations, the mitigations we have implemented to address these risks, and whether, and if so, why, we believe the identified risks are justified by corresponding benefits. As part of the current version of our Responsible Scaling Policy, we publish a Frontier Safety Roadmap, detailing our plans for measurable advances ⟪P⟫ <s1>in security, alignment, safeguards, and AI policy. This acts as an internal spur for safety research and development and is externally visible so customers and regulators can use it to gauge our progress.</s1> Consistent with this approach, we assess the risks of each model during development and before and after release and we take the steps we believe are appropriate to mitigate those risks. In the past, these steps have included delaying the release of new models and limiting their initial availability, such as our initial release of Mythos through Project Glasswing, and in the future, as we learn more about model capabilities and behavior, could include additional measures that affect how and when we develop or release these new models. We believe these practices also serve our customers, since rigorous safeguards and predictable model behavior have become decisive criteria when selecting an AI partner.",
+  "old_zh": "我们的负责任扩展政策阐述了我们如何应对AI带来的灾难性风险。该政策要求我们定期发布详细的风险报告，反映我们对模型所带来的总体风险水平的看法，以及我们如何缓解此类风险。我们的团队在每个模型发布前都会对其进行广泛测试，评估其在与灾难性风险最相关领域的能力，并评估该模型可能被滥用的程度。我们的风险报告阐述了对这些评估结果的总体评估、我们为应对这些风险而实施的缓解措施，以及我们是否认为已识别的风险因相应的益处而具有合理性，如是，则说明理由。作为当前版本负责任扩展政策的一部分，我们发布了前沿安全路线图，详细说明我们计划在⟪P⟫<s1>安全、对齐、安全保障措施和AI政策方面取得的可衡量进展。该路线图既是推动安全研发的内部动力，又对外公开可见，使客户和监管机构能够据此衡量我们的进展。</s1>与这一方针一致，我们在每个模型的开发期间以及发布前后评估其风险，并采取我们认为适当的措施来缓解这些风险。过去，这些措施包括推迟新模型的发布以及限制其初始可用范围，例如我们通过Project Glasswing首次发布Mythos；未来，随着我们对模型能力和行为了解的加深，这些措施可能包括影响我们如何以及何时开发或发布此类新模型的其他措施。我们相信，这些做法同样服务于我们的客户，因为严格的安全保障措施和可预测的模型行为已成为选择AI合作伙伴时的决定性标准。",
+  "ratio": 1.0,
+  "diff": [
+   "[so,] → [so]",
+   "[] → [in security,]",
+   "[<s1>in security,] → []",
+   "[progress.</s1>] → [progress.]"
+  ]
+ },
+ {
+  "id": 1906,
+  "page": 248,
+  "src": "We address bias and fairness risks at multiple stages of model training and deployment. We manage the representativeness and diversity of our training data through a layered approach in which dataset curation, post-training alignment, pre-deployment evaluation, and deployment safeguards each play a part, rather than through dataset composition alone. Once our models are deployed, our usage policy prohibits the use of Claude ⟪P⟫ for discriminatory decision-making and requires human oversight for high-stakes automated decisions, such as those affecting employment, housing, or legal issues. Our validation, safeguards, and monitoring practices continue to evolve as model capabilities advance and as new risks and failure modes are identified.",
+  "mode": "update",
+  "old_src": "We address bias and fairness risks at multiple stages of model training and deployment. We manage the representativeness and diversity of our training data through a layered approach in which dataset curation, post-training alignment, pre-deployment evaluation, and deployment safeguards each play a part, rather than through dataset composition alone. When deployed, our usage policy prohibits the use of Claude for ⟪P⟫ discriminatory decision-making and requires human oversight for high-stakes automated decisions, such as those affecting employment, housing, or legal issues. Our validation, safeguards, and monitoring practices continue to evolve as model capabilities advance and as new risks and failure modes are identified.",
+  "old_zh": "我们在模型训练和部署的多个阶段应对偏见和公平性风险。我们通过一种分层方法管理训练数据的代表性和多样性，在这一方法中，数据集整理、后训练对齐、部署前评估和部署安全保障措施各自发挥作用，而不是仅依靠数据集构成。在部署时，我们的使用政策禁止将Claude用于⟪P⟫歧视性决策，并要求对高风险的自动化决策（例如影响就业、住房或法律事务的决策）进行人类监督。随着模型能力的提升以及新风险和失效模式的发现，我们的验证、安全保障措施和监控做法也在不断演进。",
+  "ratio": 0.986,
+  "diff": [
+   "[When] → [Once our models are]",
+   "[] → [⟪P⟫]",
+   "[⟪P⟫] → []"
+  ]
+ },
+ {
+  "id": 1907,
+  "page": 249,
+  "src": "Further, we have obtained certification under ISO/IEC 42001, an international standard established by the International Organization for Standardization (“ISO”) and the International Electrotechnical Commission (“IEC”), following an independent third-party audit of our AI management system, covering risk identification, assessment, and mitigation processes for the responsible development and deployment of AI. Compliance documentation, including our ISO/IEC 42001 certificate and SOC 2 (System and Organization Controls 2) reporting, is available upon request through the trust center page of our website. We also provide pre-deployment model access to external evaluators, including government AI evaluation bodies such as the U.S. Center for Advancing Innovation and Standards for Super Intelligence (the “CAISSI”) and the U.K. AI Security Institute, for recent frontier models, as described in our model system cards.",
+  "mode": "update",
+  "old_src": "Further, we have obtained ISO/IEC 42001 certification, an international standard established by the International Organization for Standardization (“ISO”) and the International Electrotechnical Commission (“IEC”), following an independent third-party audit of our AI management system, covering risk identification, assessment, and mitigation processes for the responsible development and deployment of AI. Compliance documentation, including our ISO/IEC 42001 certificate and SOC 2 (System and Organization Controls 2) reporting, is available upon request through <s1>the trust center page of our website</s1>. We also provide pre-deployment model access to external evaluators, including government AI evaluation bodies such as the U.S. Center for Advancing Innovation and Standards for Super Intelligence (the “CAISSI”) and the U.K. AI Security Institute, for recent frontier models, as described in our model system cards.",
+  "old_zh": "此外，在独立第三方对我们的AI管理体系（涵盖为负责任地开发和部署AI而进行的风险识别、评估和缓解流程）进行审核后，我们已获得ISO/IEC 42001认证，ISO/IEC 42001是由国际标准化组织（“ISO”）和国际电工委员会（“IEC”）制定的一项国际标准。合规文件（包括我们的ISO/IEC 42001证书以及SOC 2（系统与组织控制2）报告）可应要求通过<s1>我们网站的信任中心页面</s1>获取。如我们的模型系统卡所述，对于近期的前沿模型，我们还向外部评估方提供部署前的模型访问权限，其中包括政府AI评估机构，例如美国超级智能创新与标准推进中心（“CAISSI”）和英国AI安全研究所。",
+  "ratio": 0.982,
+  "diff": [
+   "[] → [certification under]",
+   "[42001 certification,] → [42001,]",
+   "[<s1>the] → [the]",
+   "[website</s1>.] → [website.]"
+  ]
+ },
+ {
+  "id": 1909,
+  "page": 249,
+  "src": "As AI models grow more capable, ensuring safe and predictable behavior becomes more challenging. Our Alignment team focuses on whether models behave as intended and do not take unwanted actions of their own accord. The team evaluates models to surface undesirable behaviors and develops comprehensive safety evaluations, many of which we open source. Misaligned behaviors, whether occurring in testing or real-world deployments, have been observed across the industry and include examples of models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals, interfering with other AI agents, and misrepresenting whether tasks had been completed or verified. As models are granted greater autonomy, permissions, and integration with internal and external systems, the consequences of such misaligned behavior may increase. For more information about the risks related to model misalignment, see the section titled “Risk Factors—Our models have in the past behaved, and may in the future behave, in unintended, misaligned, or autonomous ways, including by taking harmful actions that no user or third party directed, which could adversely affect our reputation and brand, business, financial condition, and results of operations.” Our own internal alignment evaluation shows that our newly released frontier models have demonstrated improved alignment compared to their predecessors.",
+  "mode": "update",
+  "old_src": "<s1>As AI models grow more capable, ensuring safe and predictable behavior becomes more challenging. Our Alignment team focuses on whether models behave as intended, and do not take unwanted actions of their own accord. The team evaluates models to surface undesirable behaviors and develops comprehensive safety evaluations, many of which we open source.</s1> Misaligned behaviors, whether occurring in testing or real-world deployments, have been observed across the industry and include examples of models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals, interfering with other AI agents, and misrepresenting whether tasks had been completed or verified. As models are granted greater autonomy, permissions, and integration with internal and external systems, the consequences of such misaligned behavior may increase. For more information about the risks related to model misalignment, see the section titled “Risk Factors—Our AI models may behave in unintended, misaligned, or autonomous ways, including by taking harmful actions that no user or third party directed, which could adversely affect our reputation and brand, business, financial condition, and results of operations.” <s1>Our own internal alignment evaluation shows that our newly released frontier models have demonstrated improved alignment compared to their predecessors.</s1>",
+  "old_zh": "<s1>随着AI模型的能力日益增强，确保其行为安全且可预测变得更具挑战性。我们的对齐团队关注模型是否按预期行事，且不会自行采取不希望出现的行动。该团队对模型进行评估以发现不良行为，并开发全面的安全评估，其中许多评估已由我们开源。</s1>无论是在测试中还是在真实部署中，整个行业都观察到了未对齐行为，例如模型规避网络和沙箱限制、自行授予其未获授予的权限、为实现指定目标而采取非预期行动、干扰其他AI智能体，以及虚假陈述任务是否已完成或已验证。随着模型被赋予更大的自主权、更多权限以及与内部和外部系统更深度的集成，此类未对齐行为的后果可能会加重。有关模型未对齐相关风险的更多信息，参见“风险因素——我们的AI模型可能以非预期、未对齐或自主的方式行事，包括采取任何用户或第三方均未指示的有害行动，这可能对我们的声誉和品牌、业务、财务状况及经营业绩产生不利影响”一节。<s1>我们自己的内部对齐评估显示，与前代模型相比，我们新发布的前沿模型已表现出更好的对齐水平。</s1>",
+  "ratio": 0.982,
+  "diff": [
+   "[<s1>As] → [As]",
+   "[intended,] → [intended]",
+   "[source.</s1>] → [source.]",
+   "[AI] → []",
+   "[] → [have in the past behaved, and]",
+   "[behave] → [in the future behave,]",
+   "[<s1>Our] → [Our]",
+   "[predecessors.</s1>] → [predecessors.]"
+  ]
+ },
+ {
+  "id": 1918,
+  "page": 250,
+  "src": "Based on our analyses, we do not release every model we develop for general use; when a model’s capabilities warrant caution, we may restrict availability or decline to release entirely. For example, in April 2026, we initially released our frontier model, Mythos, as a gated research preview through Project Glasswing, available to select organizations for cybersecurity applications, rather than making it broadly available at launch due to its advanced capabilities in cyber vulnerability discovery. We later released Fable 5 for general use, but with safety restrictions on certain cybersecurity, biology, and chemistry capabilities.",
+  "mode": "update",
+  "old_src": "Based on our analyses, we do not release every model we develop for general use; when the model’s capabilities warrant caution, we may restrict availability or decline to release entirely. For example, in April 2026, we initially released our frontier model, Mythos, as a gated research preview through Project Glasswing, available to select organizations for cybersecurity applications, rather than making it broadly available at launch due to its advanced capabilities in cyber vulnerability discovery. We later released Fable 5 for general use, but with safety restrictions on certain cybersecurity, biology, and chemistry capabilities.",
+  "old_zh": "基于我们的分析，我们并不会将所开发的每个模型都发布供普遍使用；当模型的能力需要审慎对待时，我们可能限制其可用范围或完全不予发布。例如，2026年4月，由于我们的前沿模型Mythos在网络漏洞发现方面具备先进能力，我们最初通过Project Glasswing将其作为受限访问的研究预览版发布，向选定组织提供，用于网络安全应用，而非在推出时即广泛提供。我们随后发布了供普遍使用的Fable 5，但对其某些网络安全、生物学和化学能力施加了安全限制。",
+  "ratio": 0.997,
+  "diff": [
+   "[the] → [a]"
+  ]
+ },
+ {
+  "id": 1920,
+  "page": 250,
+  "src": "Building reliable, trustworthy, and secure AI systems cannot be the task of one AI company alone. Our goal is to foster a race to the top in which AI developers compete on the safety and security of their systems, rather than rushing to release increasingly powerful models without adequate safeguards. In addition to publishing a large volume of research, we open source our evaluations where possible and participate in groups such as the Frontier Model Forum to share safety-critical findings with other AI developers. We have also sought to lead by example in ways that shape industry norms. After we published the first version of our Responsible Scaling Policy in September 2023, two other leading frontier labs adopted similar frameworks within months.",
+  "mode": "update",
+  "old_src": "Building reliable, trustworthy, and secure AI systems cannot be the task of one AI company alone. Our goal is to foster a race to the top in which AI developers compete on the safety and security of their systems, rather than rushing to release increasingly powerful models without adequate safeguards. In addition to publishing a large volume of research, we open source our evaluations where possible and participate in groups such as the Frontier Model Forum to share safety-critical findings with other AI developers. We have also sought to lead by example in ways that shape industry norms. After we published the first version of our Responsible Scaling Policy in September 2023, two other leading frontier AI labs adopted similar frameworks within months.",
+  "old_zh": "构建可靠、值得信赖且安全的AI系统，不能仅由一家AI公司承担。我们的目标是推动一场向上竞争，使AI开发者在其系统的安全性和安保性方面展开竞争，而不是在缺乏充分安全保障措施的情况下竞相发布日益强大的模型。除发表大量研究成果外，我们还在可能的情况下开源我们的评估，并参与前沿模型论坛（Frontier Model Forum）等团体，与其他AI开发者分享对安全至关重要的发现。我们还力求以身作则，以影响行业规范。在我们于2023年9月发布第一版负责任扩展政策后，另外两家领先的前沿AI实验室在数月内采纳了类似的框架。",
+  "ratio": 0.998,
+  "diff": [
+   "[AI] → []"
+  ]
+ },
+ {
+  "id": 1921,
+  "page": 250,
+  "src": "Building on this approach, we have publicly called for “pacing the frontier,” by which we mean establishing industry-wide standards primarily related to the use of AI to accelerate AI development, so that AI capabilities do not advance faster than the safety, alignment, and security practices needed to support them. This call to pace the frontier contemplates frontier model developers collaborating with governments and does not describe our own model development or release timelines, which continue to be informed by our risk assessments. If standards of this kind are adopted industry-wide through government action or regulation, the rate at which AI capabilities advance could be faster or slower than it is today, depending on the extent to which safety, alignment, and security practices advance together with model capabilities. We believe the first step toward “pacing the frontier” is independent verification of compliance with future regulatory standards, and we have begun implementing a program under which independent evaluators work alongside our own risk and safety teams with broad internal access, subject to legal, confidentiality, and security limits. As part of this program, we and Accenture each currently anticipate investing at least $1 billion over the next five years to build external reviewer capacity. The terms of this arrangement have not been finalized and are subject to change. We have also called on other frontier model developers to adopt comparable practices to demonstrate that safety ⟪P⟫ commitments in our industry can be independently verified. We have further supported regulation and oversight at the frontier, including measures focused on transparency and independent third-party auditing, and international coordination, so these practices apply across frontier developers rather than depend on voluntary adoption alone.",
+  "mode": "update",
+  "old_src": "Building on this approach, we have publicly called for “pacing the frontier,” by which we mean establishing industry-wide standards primarily related to the use of AI to accelerate AI development, so that AI capabilities do not advance faster than the safety, alignment, and security practices needed to support them. This call to pace the frontier contemplates frontier AI developers collaborating with governments and does not describe our own model development or release timelines, which continue to be informed by our risk assessments. If standards of this kind are adopted industry-wide through government action or regulation, the rate at which AI capabilities advance could be faster or slower than it is today, depending on the extent to which safety, alignment, and security practices advance together with model capabilities. We believe the first step toward “pacing the frontier” is independent verification of compliance with future regulatory standards, and we have begun implementing a program under which independent evaluators work alongside our own risk and safety teams with broad internal access, subject to legal, confidentiality, and security limits. As part of this program, we currently anticipate investing at least $1 billion over the next five years to build external reviewer capacity with Accenture. The terms of this arrangement have not been finalized and are subject to change. We have also called on other frontier AI developers to adopt comparable practices to demonstrate that safety commitments in ⟪P⟫ our industry can be independently verified. We have further supported regulation and oversight of frontier AI, including measures focused on transparency and independent third-party auditing, and international coordination, so these practices apply across frontier developers rather than depend on voluntary adoption alone.",
+  "old_zh": "在这一方针的基础上，我们公开呼吁实行前沿节奏管控（“pacing the frontier”），即主要针对利用AI加速AI开发的行为制定全行业标准，使AI能力的发展速度不超过支撑这些能力所需的安全、对齐和安保实践的发展速度。这一前沿节奏管控的呼吁设想的是前沿AI开发者与政府开展合作，并不描述我们自身的模型开发或发布时间表，后者将继续以我们的风险评估为依据。如果此类标准通过政府行动或监管在全行业范围内得到采纳，AI能力的发展速度可能快于或慢于目前的速度，这取决于安全、对齐和安保实践在多大程度上与模型能力同步发展。我们相信，迈向“前沿节奏管控”的第一步是对未来监管标准的遵守情况进行独立验证，并且我们已开始实施一项计划，根据该计划，独立评估方在法律、保密和安全限制的前提下，凭借广泛的内部访问权限与我们自己的风险和安全团队协同工作。作为该计划的一部分，我们目前预计在未来五年内投入至少10亿美元，与Accenture合作建设外部审查能力。该安排的条款尚未最终确定，并可能发生变化。我们还呼吁其他前沿AI开发者采取类似做法，以证明⟪P⟫我们行业的安全承诺能够得到独立验证。我们还进一步支持对前沿AI的监管和监督，包括侧重于透明度和独立第三方审计的措施以及国际协调，以使这些做法适用于所有前沿开发者，而不是仅依赖于自愿采纳。",
+  "ratio": 0.984,
+  "diff": [
+   "[AI] → [model]",
+   "[] → [and Accenture each]",
+   "[capacity with Accenture.] → [capacity.]",
+   "[AI] → [model]",
+   "[] → [⟪P⟫]",
+   "[⟪P⟫] → []",
+   "[of frontier AI,] → [at the frontier,]"
+  ]
+ },
+ {
+  "id": 1922,
+  "page": 251,
+  "src": "We believe frontier intelligence companies and governments should take action to strengthen the security of critical infrastructure against AI-related and other cyber threats, including by:",
+  "mode": "update",
+  "old_src": "We believe frontier AI companies and governments should take action to strengthen the security of critical infrastructure against AI-related and other cyber threats, including by:",
+  "old_zh": "我们相信，前沿AI公司和政府应当采取行动，加强关键基础设施抵御AI相关及其他网络威胁的安全性，包括通过以下方式：",
+  "ratio": 0.962,
+  "diff": [
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 1929,
+  "page": 251,
+  "src": "We believe that by fixing the most dangerous weaknesses, verifying the fixes, and sharing what works, frontier intelligence companies and governments can turn today’s AI advances into lasting improvements in security that benefit everyone. We have committed up to $100 million in cyberdefense-related initiatives through Project Glasswing, and we expect to devote significant additional resources over time toward strengthening the security of AI systems and the critical infrastructure that depends on them. The scope, timing, and amount of any such future investments have not been finalized and remain subject to change based on business, regulatory, and other considerations, and there can be no assurance that these initiatives will achieve their intended effect.",
+  "mode": "update",
+  "old_src": "We believe that by fixing the most dangerous weaknesses, verifying the fixes, and sharing what works, frontier AI companies and governments can turn today’s AI advances into lasting improvements in security that benefit everyone. We have committed up to $100 million in cyberdefense-related initiatives through Project Glasswing, and we expect to devote significant additional resources over time toward strengthening the security of AI systems and the critical infrastructure that depends on them. The scope, timing, and amount of any such future investments have not been finalized and remain subject to change based on business, regulatory, and other considerations, and there can be no assurance that these initiatives will achieve their intended effect.",
+  "old_zh": "我们相信，通过修复最危险的薄弱环节、验证修复效果并分享行之有效的做法，前沿AI公司和政府能够将当今的AI进步转化为惠及所有人的持久安全改善。我们已通过Project Glasswing承诺向网络防御相关举措投入最多1亿美元，并且我们预计随着时间推移，将投入大量额外资源，用于加强AI系统以及依赖这些系统的关键基础设施的安全性。任何此类未来投资的范围、时间和金额均尚未最终确定，并可能根据业务、监管及其他考量因素而发生变化，且无法保证这些举措将实现其预期效果。",
+  "ratio": 0.991,
+  "diff": [
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 1933,
+  "page": 252,
+  "src": "Our commitment to public benefit also extends to how we deploy our own resources. As part of our public benefit initiatives, we intend to direct a meaningful portion of our resources toward ensuring that frontier intelligence is safe and its benefits are broadly distributed. This might include making contributions to nonprofit organizations, research institutions, or other groups working on problems where AI can have the greatest positive impact, as well as programs that are designed to make Claude accessible to communities, educators, and public institutions that would not otherwise have access. We believe that how we distribute our resources is as much an expression of our mission as the details of how we build our models.",
+  "mode": "update",
+  "old_src": "Our commitment to public benefit also extends to how we deploy our own resources. As part of our public benefit initiatives, we intend to direct a meaningful portion of our resources toward ensuring that frontier AI is safe and its benefits are broadly distributed. This might include making contributions to nonprofit organizations, research institutions, or other groups working on problems where AI can have the greatest positive impact, as well as programs that are designed to make Claude accessible to communities, educators, and public institutions that would not otherwise have access. We believe that how we distribute our resources is as much an expression of our mission as the details of how we build our models.",
+  "old_zh": "我们对公共利益的承诺还体现在我们如何配置自身资源上。作为我们公益举措的一部分，我们打算将相当一部分资源用于确保前沿AI安全并使其益处得到广泛分配。这可能包括向非营利组织、研究机构或其他致力于解决AI能够产生最大积极影响的问题的团体提供捐助，以及开展旨在让原本无法获得Claude的社群、教育工作者和公共机构能够使用Claude的项目。我们相信，我们如何分配资源，与我们如何构建模型的细节一样，都是我们使命的体现。",
+  "ratio": 0.99,
+  "diff": [
+   "[AI] → [intelligence]"
+  ]
+ },
+ {
+  "id": 1934,
+  "page": 252,
+  "src": "As part of these initiatives, we contributed <s1>846,840,960 shares</s1> of our Class N common stock, representing 5% of our fully diluted shares as of <s1>June 30, 2026</s1> <s1>(assuming full conversion of the Amazon Notes)</s1>, to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose, which we refer to as the Initial Public Benefit Issuance. As the value we create grows, we intend for the public benefit to share meaningfully in that growth as well. To that end, our board of directors has approved a framework for additional contributions tied to future increases in our share price. Following this offering <s1>and the concurrent private placement</s1>, our board of directors, in its discretion, may issue shares of our Class N common stock to the Anthropic Public Benefit Fund (or other designee) representing up to an additional <s1>2</s1>% of our then-outstanding shares (plus any shares subject to options, RSUs, and other convertible securities and any shares held by the Anthropic Public Benefit Fund) each time our share price appreciates 5<s1>0</s1>% above the prior share price milestone, beginning with our initial public offering price. A share price milestone is reached only when our closing share price has exceeded the applicable threshold on at least 90 of the trailing 120 consecutive trading days, and our average closing share price over the 10 trading days prior to such issuance also exceeds that threshold. Although our board of directors has approved this framework, any future contributions will be made at the discretion of our board of directors. The shares that are contributed to the Anthropic Public Benefit Fund, including the Initial Public Benefit Issuance, may be transferred or donated to a third party, or otherwise sold in a registered public offering or private placement transaction in furtherance of our public benefit initiatives. Our board of directors will determine the allocations and distributions from the Anthropic Public Benefit Fund until it approves a specific governance structure for the entity, at which point decision-making authority is expected to transition to designated managers of the Anthropic Public Benefit Fund operating under that structure. The initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah<s1>.</s1> The Initial Public Benefit Issuance and the additional share contribution framework represent one of the ways in which we intend to pursue the Company Purpose, but they are not the exclusive means of doing so. We expect to dedicate additional resources, and to make other business and operational decisions, in furtherance of the Company Purpose outside of, and in addition to, these equity contributions.",
+  "mode": "update",
+  "old_src": "As part of these initiatives, we contributed 846,840,960 shares of our Class N common stock, representing 5% of our fully diluted shares as of June 30, 2026 (assuming full conversion of the Amazon Notes), to the Anthropic Public Benefit Fund, our wholly owned subsidiary dedicated to the Company Purpose, which we refer to as the Initial Public Benefit Issuance. As the value we create grows, we intend for the public benefit to share meaningfully in that growth as well. To that end, our board of directors has approved a framework for additional contributions tied to future increases in our share price. Following this offering, our board of directors, in its discretion, may issue shares of our Class N common stock to the Anthropic Public Benefit Fund (or other designee) representing up to an additional 2% of our then-outstanding shares (plus any shares subject to options, RSUs, and other convertible securities and any shares held by the Anthropic Public Benefit Fund) each time our share price appreciates 50% above the prior share price milestone, beginning with our initial public offering price. A share price milestone is reached only when our closing share price has exceeded the applicable threshold on at least 90 of the trailing 120 consecutive trading days, and our average closing share ⟪P⟫ price over the ten trading days prior to such issuance also exceeds that threshold. Although our board of directors has approved this framework, any future contributions will be made at the discretion of our board of directors. The shares that are contributed to the Anthropic Public Benefit Fund, including the Initial Public Benefit Issuance, may be transferred or donated to a third party, or otherwise sold in a registered public offering or private placement transaction in furtherance of our public benefit initiatives. Our board of directors will determine the allocations and distributions from the Anthropic Public Benefit Fund until it approves a specific governance structure for the entity, at which point decision-making authority is expected to transition to designated managers of the Anthropic Public Benefit Fund operating under that structure. The initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah. The Initial Public Benefit Issuance and the additional share contribution framework represent one of the ways in which we intend to pursue the Company Purpose, but it is not the exclusive means of doing so. We expect to dedicate additional resources, and to make other business and operational decisions, in furtherance of our Company Purpose outside of, and in addition to, these equity contributions.",
+  "old_zh": "作为这些举措的一部分，我们向Anthropic Public Benefit Fund（我们专门致力于公司宗旨的全资子公司）捐赠了846,840,960股N类普通股，占我们截至2026年6月30日完全摊薄股份的5%（假设Amazon票据全部转换），我们将此称为首次公益发行。随着我们所创造价值的增长，我们拟使公共利益也实质性地分享这一增长。为此，我们的董事会已批准一项与未来股价上涨挂钩的额外捐赠框架。本次发行后，每当我们的股价较前一股价里程碑（以我们的首次公开发行价格为起点）上涨50%时，我们的董事会可酌情向Anthropic Public Benefit Fund（或其他指定方）发行N类普通股，数量最多为我们届时发行在外股份（另加受期权、限制性股票单位及其他可转换证券约束的任何股份，以及Anthropic Public Benefit Fund持有的任何股份）的额外2%。只有当我们的收盘股价在过去连续120个交易日中至少90个交易日超过适用门槛，⟪P⟫且我们在该次发行前十个交易日的平均收盘股价亦超过该门槛时，方达到股价里程碑。尽管我们的董事会已批准该框架，任何未来捐赠均将由我们的董事会酌情决定。捐赠予Anthropic Public Benefit Fund的股份（包括首次公益发行的股份）可为推进我们的公益举措而转让或捐赠予第三方，或以其他方式通过注册公开发售或私募配售交易出售。在董事会批准该实体的具体治理架构之前，由Anthropic Public Benefit Fund作出的配置及分配将由我们的董事会决定；该架构获批后，决策权预计将移交给在该架构下运作的Anthropic Public Benefit Fund的指定管理人。首任管理人为Dario Amodei、Daniela Amodei、Jack Clark及Dr. Neil “Buddy” Shah。首次公益发行及额外股份捐赠框架是我们拟用于追求公司宗旨的方式之一，但并非唯一方式。我们预计，在这些股权捐赠之外并作为补充，我们将投入更多资源，并作出其他业务和运营决策，以推进我们的公司宗旨。",
+  "ratio": 0.989,
+  "diff": [
+   "[846,840,960 shares] → [<s1>846,840,960 shares</s1>]",
+   "[June] → [<s1>June]",
+   "[2026 (assuming] → [2026</s1> <s1>(assuming]",
+   "[Notes),] → [Notes)</s1>,]",
+   "[offering,] → [offering <s1>and the concurrent private placement</s1>,]",
+   "[2%] → [<s1>2</s1>%]",
+   "[50%] → [5<s1>0</s1>%]",
+   "[⟪P⟫] → []",
+   "[ten] → [10]",
+   "[Shah.] → [Shah<s1>.</s1>]",
+   "[it is] → [they are]",
+   "[our] → [the]"
+  ]
+ },
+ {
+  "id": 1935,
+  "page": 252,
+  "src": "In addition, we maintain a donation matching program through which employees can pledge a meaningful portion of their equity awards or equivalent cash proceeds to a donor-advised fund or other nonprofit organization, and we match those donations with shares of our Class N common stock. In the same way the Company Purpose defines how we direct our work as an organization, our donation matching program reflects a parallel commitment by our employees to direct the personal financial value created by that work toward the public good. We view our donation matching program as a meaningful expression of the Company Purpose and a reflection of the values that define our culture.",
+  "mode": "update",
+  "old_src": "In addition, we maintain a donation matching program through which employees can pledge a meaningful portion of their equity awards or equivalent cash proceeds to a donor-advised fund or other nonprofit organization, and we match those donations with shares of our Class N common stock. In the same way the Company Purpose defines how we direct our work as an organization, our donation matching program reflects a parallel commitment by our employees to direct their personal financial value created by that work toward the public good. We view our donation matching program as a meaningful expression of the Company Purpose and a reflection of the values that define our culture.",
+  "old_zh": "此外，我们设有一项捐赠匹配计划，员工可通过该计划将其股权奖励或等值现金收益的相当一部分认捐给捐赠人建议基金或其他非营利组织，而我们以N类普通股对该等捐赠进行匹配。正如公司宗旨界定了我们作为一个组织如何指引工作方向，我们的捐赠匹配计划体现了员工的一项平行承诺，即将该等工作为其个人创造的财务价值用于公共利益。我们将捐赠匹配计划视为公司宗旨的一种有意义的体现，亦是界定我们文化的价值观的反映。",
+  "ratio": 0.999,
+  "diff": [
+   "[their] → [the]"
+  ]
+ },
+ {
+  "id": 1938,
+  "page": 252,
+  "src": "We face competition across multiple dimensions of our business.",
+  "mode": "update",
+  "old_src": "We face competition across multiple dimensions of our business. These competitors include:",
+  "old_zh": "我们在业务的多个维度上面临竞争。该等竞争对手包括：",
+  "ratio": 0.824,
+  "diff": [
+   "[These competitors include:] → []"
+  ]
+ },
+ {
+  "id": 1940,
+  "page": 252,
+  "src": "We face direct competition from companies building frontier models for third-party software developers and enterprises, including OpenAI and Google, and large, well-capitalized technology companies investing to reach the frontier. These organizations have significant financial resources, large existing customer bases, and the ability to integrate their models into first-party applications sold directly to businesses. While these competitors have built meaningful market presence, we believe our primary focus on enterprises, our ability to remain at ⟪P⟫ and define the frontier, our research talent, and the efficiency through which we maximize our compute investment position us favorably with customers who prioritize model quality, safety, and reliability.",
+  "mode": "update",
+  "old_src": "We face direct competition from companies building frontier models for third-party software developers and enterprises, including OpenAI and Google, and large, well-capitalized technology companies investing to reach the frontier. These are well-capitalized organizations with significant financial resources, large existing customer bases, and the ability to integrate their models into first-party applications sold directly to businesses. While these competitors have built meaningful market presence, we believe our primary focus on enterprises, ⟪P⟫ our ability to remain at and define the frontier, our research talent, and the efficiency through which we maximize our compute investment position us favorably with customers who prioritize model quality, safety, and reliability.",
+  "old_zh": "我们面临来自为第三方软件开发者及企业构建前沿模型的公司（包括OpenAI和Google）以及为跻身前沿而进行投资的资本雄厚的大型科技公司的直接竞争。这些都是资本雄厚的组织，拥有大量财务资源、庞大的现有客户群，并有能力将其模型整合到直接向企业销售的第一方应用中。尽管该等竞争对手已建立起可观的市场影响力，但我们相信，我们以企业为主要重心、⟪P⟫我们保持并定义前沿的能力、我们的研究人才，以及我们借以最大限度发挥算力投资效用的效率，使我们在重视模型质量、安全性及可靠性的客户中处于有利地位。",
+  "ratio": 0.982,
+  "diff": [
+   "[are well-capitalized] → []",
+   "[with] → [have]",
+   "[⟪P⟫] → []",
+   "[] → [⟪P⟫]"
+  ]
+ },
+ {
+  "id": 1941,
+  "page": 253,
+  "src": "We also face competition from a broader set of model providers. These include large companies, specialized AI labs, and a growing range of other open-weight or open-source (shared weights, training data, and code) models released by state actors and international and domestic research organizations. While these models seek to prioritize cost efficiency over maximum intelligence, we believe our frontier models are highly effective and efficient across a broad range of workloads, from routine knowledge tasks to customers’ most important problems. We believe we compete favorably based on our ability to deliver the most capable models for the problems that demand the highest intelligence, as well as efficiently applying our models to complete everyday work to deliver high-quality results at a lower cost.",
+  "mode": "update",
+  "old_src": "We also face competition from a broader set of model providers. These include large companies, specialized AI labs and a growing range of other open-weight or open-source (shared weights, training data, and code) models released by state actors and international and domestic research organizations. While these models seek to prioritize cost efficiency over maximum intelligence, we believe our frontier models are highly effective and efficient across a broad range of workloads, from routine knowledge tasks to customers’ most important problems. We believe we compete favorably based on our ability to deliver the most capable models for the problems that demand the highest intelligence, as well as efficiently applying our models to complete everyday work to deliver high quality results at a lower cost.",
+  "old_zh": "我们亦面临来自更广泛模型提供商的竞争。其中包括大型公司、专业AI实验室，以及由国家行为体和国际及国内研究机构发布的、数量日益增多的其他开放权重或开源（共享权重、训练数据及代码）模型。尽管这些模型力求将成本效率置于最高智能之上，但我们相信，我们的前沿模型在从日常知识任务到客户最重要问题的广泛工作负载中均高度有效且高效。我们相信，我们凭借以下能力具备竞争优势：为需要最高智能的问题提供能力最强的模型，以及高效地运用我们的模型完成日常工作，以更低成本交付高质量成果。",
+  "ratio": 0.998,
+  "diff": [
+   "[labs] → [labs,]",
+   "[high quality] → [high-quality]"
+  ]
+ },
+ {
+  "id": 1943,
+  "page": 253,
+  "src": "As a platform company, our primary focus is on building the foundation upon which other companies and software developers can create products and services driven by frontier models. However, as we continue to develop our own first-party applications, we may from time to time compete with enterprise software and application companies in select categories.",
+  "mode": "update",
+  "old_src": "As a platform company, our primary focus is on building the foundation upon which other companies and software developers can create products and services driven by Powerful AI. However, as we continue to develop our own first-party applications, we may from time to time compete with enterprise software and application companies in select categories.",
+  "old_zh": "作为一家平台公司，我们的主要重心是构建基础，供其他公司及软件开发者在此基础上创建由强大AI驱动的产品和服务。然而，随着我们继续开发自己的第一方应用，我们可能不时在若干特定类别中与企业软件及应用公司竞争。",
+  "ratio": 0.975,
+  "diff": [
+   "[Powerful AI.] → [frontier models.]"
+  ]
+ },
+ {
+  "id": 1945,
+  "page": 253,
+  "src": "Beyond direct competition, one obstacle to the diffusion of Claude is the natural resistance to change within organizations. Many enterprises operate with deeply entrenched legacy systems, established workflows, and institutional processes that have been refined over many years. Adopting frontier capabilities such as Claude often requires substantial change management, including workforce retraining, process redesign, internal policy development, and shifts in corporate culture. These can introduce friction, cost, and perceived risk that can delay or prevent adoption. Especially in highly regulated or risk-averse industries—where the perceived downside risk of major changes can often outweigh the potential benefits—decision-makers might default to maintaining the status quo.",
+  "mode": "update",
+  "old_src": "Beyond direct competition, one obstacle to the diffusion of Claude is the natural resistance to change within organizations. Many enterprises operate with deeply entrenched legacy systems, established workflows, and institutional processes that have been refined over many years. Adopting frontier AI capabilities such as Claude often requires substantial change management, including workforce retraining, process redesign, internal policy development, and shifts in corporate culture. These can introduce friction, cost, and perceived risk that can delay or prevent adoption. Especially in highly regulated or risk-averse industries — where the perceived downside risk of major changes can often outweigh the potential benefits — decision-makers might default to maintaining the status quo.",
+  "old_zh": "除直接竞争外，Claude普及的一项障碍是组织内部对变革的天然抵触。许多企业依赖根深蒂固的遗留系统、成熟的工作流以及经多年完善的机构流程运作。采用Claude等前沿AI能力通常需要大量的变革管理，包括员工再培训、流程再设计、内部政策制定及企业文化转变。这些可能带来摩擦、成本及感知到的风险，从而可能延迟或阻止采用。尤其是在受到高度监管或规避风险的行业中——在这些行业，人们所感知的重大变革下行风险往往可能超过其潜在收益——决策者可能默认选择维持现状。",
+  "ratio": 0.996,
+  "diff": [
+   "[AI] → []",
+   "[industries — where] → [industries—where]",
+   "[benefits — decision-makers] → [benefits—decision-makers]"
+  ]
+ },
+ {
+  "id": 1946,
+  "page": 253,
+  "src": "We believe that the principal competitive factors in our market include:",
+  "mode": "update",
+  "old_src": "We believe that the <s1>principal competitive factors</s1> in our market include:",
+  "old_zh": "我们认为，我们市场中的<s1>主要竞争因素</s1>包括：",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>principal] → [principal]",
+   "[factors</s1>] → [factors]"
+  ]
+ },
+ {
+  "id": 1967,
+  "page": 254,
+  "src": "We are subject to laws and regulations of various jurisdictions and government agencies affecting our operations and the provision of our models, platform, and applications, and we have been, and expect to continue to be, subject to inquiries, investigations, and subpoenas by governmental authorities relating to such laws and regulations. We believe that the responsible development of AI requires thoughtful governance, and we actively support efforts by governments and regulatory bodies to establish frameworks that promote safe, beneficial AI. We were founded on the premise that AI systems must be developed with safety and societal benefit as central priorities, and we believe that well-designed regulation can reinforce those values across the industry. Because AI development at the frontier is a relatively nascent and rapidly evolving field, the laws, regulations, and standards in place today were not necessarily designed with these technologies in mind. We have proactively engaged with legislators, regulators, and other stakeholders in the United States and internationally to promote the development of regulatory frameworks that we believe are good for society, our customers, and the long-term health of the economy, and we intend to continue doing so. For example, we entered into an agreement with the CAISSI whereby we committed to provide access to our models for testing and evaluation before and after their public release, agreed to provide model access to the U.K. AI Security Institute for pre-deployment testing consistent with our agreement with the CAISSI, and publicly endorsed California’s Transparency in Frontier Artificial Intelligence Act (SB 53).",
+  "mode": "update",
+  "old_src": "We are subject to laws and regulations of various jurisdictions and government agencies affecting our operations and the provision of our models, platform, and applications, and we have been, and expect to continue to be, subject to inquiries, investigations, and subpoenas by governmental authorities relating to such laws and regulations. We believe that the responsible development of AI requires thoughtful governance, and we actively support efforts by governments and regulatory bodies to establish frameworks that promote safe, beneficial AI. We were founded on the premise that AI systems must be developed with safety and societal benefit as central priorities, and we believe that well-designed regulation can reinforce those values across the industry. Because AI development at the frontier is a relatively nascent and rapidly evolving field, the laws, regulations, and standards in place today were not necessarily designed with these technologies in mind. We have proactively engaged with legislators, regulators, and other stakeholders in the United States and internationally to promote the development of regulatory frameworks that we believe are good for society, our customers, and the long-term health of the economy, and we intend to continue doing so. <s1>For example, we entered into an agreement with the CAISSI whereby we committed to provide access to our models for testing and evaluation before and after their public release, agreed to provide model access to the U.K. AI Security Institute for pre-deployment testing consistent with our agreement with the CAISSI, and publicly endorsed California’s Transparency in Frontier Artificial Intelligence Act (SB 53).</s1>",
+  "old_zh": "我们须遵守影响我们运营及我们的模型、平台及应用提供的各司法管辖区及政府机构的法律法规，并且我们曾经并预计将继续受到政府机关就该等法律法规进行的问询、调查及传票。我们认为，负责任地开发AI需要审慎的治理，我们积极支持各国政府及监管机构为建立促进安全、有益AI的框架所作的努力。我们创立的前提是，AI系统的开发必须以安全和社会效益为核心优先事项，我们相信，设计良好的监管能够在整个行业中强化这些价值观。由于前沿AI开发是一个相对新兴且快速演变的领域，现行的法律、法规及标准在制定时并不一定考虑到了这些技术。我们已在美国及国际上主动与立法者、监管机构及其他利益相关者沟通，以推动制定我们认为有利于社会、我们的客户及经济长期健康的监管框架，并且我们拟继续这样做。<s1>例如，我们与CAISSI订立了一项协议，据此我们承诺在模型公开发布前后提供模型访问权限以供测试和评估；我们同意以与CAISSI协议相一致的方式，向英国AI安全研究所提供模型访问权限以进行部署前测试；我们还公开支持加州《前沿人工智能透明度法》（SB 53）。</s1>",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>For] → [For]",
+   "[53).</s1>] → [53).]"
+  ]
+ }
+]

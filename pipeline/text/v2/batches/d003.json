@@ -1,0 +1,821 @@
+[
+ {
+  "id": 265,
+  "page": 29,
+  "src": "The information disclosed through the foregoing channels could be deemed to be material information. As such, following the completion of this offering, we encourage investors, the media, and others to follow the channels listed above and to review the information disclosed through such channels. We are not incorporating any of the information in such channels into this prospectus.",
+  "mode": "update",
+  "old_src": "The information disclosed by the foregoing channels could be deemed to be material information. As such, following the completion of this offering, we encourage investors, the media, and others to follow the channels listed above and to review the information disclosed through such channels. We are not incorporating any of the information in such channels into this prospectus.",
+  "old_zh": "通过上述渠道披露的信息可能被视为重大信息。因此，本次发行完成后，我们鼓励投资者、媒体及其他人士关注上述渠道，并查阅通过该等渠道披露的信息。我们并未将该等渠道中的任何信息纳入本招股说明书。",
+  "ratio": 0.988,
+  "diff": [
+   "[by] → [through]"
+  ]
+ },
+ {
+  "id": 268,
+  "page": 29,
+  "src": "We were incorporated as a Delaware PBC in January 2021. Our principal executive offices are located at 548 Market Street, PMB 90375, San Francisco, California 94104, and our telephone number is (415) 326-6303. Our website address is www.anthropic.com. Information contained on, or that can be accessed through, our website does not constitute part of this prospectus and references to our website address in this prospectus are inactive textual references only. You should not consider information contained on our website to be part of this prospectus or rely on it in deciding whether to purchase shares of our Class A common stock.",
+  "mode": "update",
+  "old_src": "We were incorporated as a Delaware PBC in January 2021. Our principal executive offices are located at 548 Market Street, PMB 90375, San Francisco, California 94104, and our telephone number is (415) 326-6303. Our website address is www.anthropic.com. Information contained on, or that can be accessed through, our website does not constitute part of this prospectus and references to our website address in this prospectus are inactive textual references only. You should not consider information contained on our website to be part of this prospectus or in deciding whether to purchase shares of our Class A common stock.",
+  "old_zh": "我们于2021年1月注册成立为特拉华州PBC。我们的主要行政办公室位于548 Market Street, PMB 90375, San Francisco, California 94104，电话号码为(415) 326-6303。我们的网址为www.anthropic.com。我们网站上所载的或可通过我们网站访问的信息不构成本招股说明书的一部分，本招股说明书中对我们网址的提及仅为非活动文本引用。您不应将我们网站上所载的信息视为本招股说明书的一部分，亦不应在决定是否购买我们的A类普通股时考虑该等信息。",
+  "ratio": 0.991,
+  "diff": [
+   "[] → [rely on it]"
+  ]
+ },
+ {
+  "id": 269,
+  "page": 29,
+  "src": "“Anthropic,” our logo, and our other registered or common law trademarks, service marks, or trade names appearing in this prospectus are the property of Anthropic, PBC. Other trademarks and trade names referred to in this prospectus are the property of their respective owners. Solely for convenience, trademarks and trade names referred to in this prospectus may appear without the ® or ™ symbols, but such references are not intended to indicate, in any way, that we will not assert, to the fullest extent under applicable law, our rights, or the rights of any applicable licensor, to these trademarks and trade <s1>names</s1>.",
+  "mode": "update",
+  "old_src": "<s1>“Anthropic,” our logo, and our other registered or common law trademarks, service marks, or trade names appearing in this prospectus are the pro</s1>perty of Anthropic, PBC. Other trademarks and trade names referred to in this prospectus are the property of their respective owners. Solely for convenience, trademarks and trade names referred to in this prospectus may appear without the ® or ™ symbols, but such references are not intended to indicate, in any way, that we will not assert, to the fullest extent under applicable law, our rights, or the rights of any applicable licensor, to these trademarks and trade names.",
+  "old_zh": "<s1>“Anthropic”、我们的标志以及本招股说明书中出现的我们的其他注册商标或普通法商标、服务标志或商号，均为</s1>Anthropic, PBC的财产。本招股说明书中提及的其他商标和商号均为其各自所有者的财产。仅为方便起见，本招股说明书中提及的商标和商号可能未附有®或™符号，但该等提及无意以任何方式表明我们将不会在适用法律允许的最大范围内主张我们或任何适用许可方对该等商标和商号的权利。",
+  "ratio": 1.0,
+  "diff": [
+   "[<s1>“Anthropic,”] → [“Anthropic,”]",
+   "[pro</s1>perty] → [property]",
+   "[names.] → [<s1>names</s1>.]"
+  ]
+ },
+ {
+  "id": 272,
+  "page": 30,
+  "src": "956,351,354 shares",
+  "mode": "new"
+ },
+ {
+  "id": 274,
+  "page": 30,
+  "src": "23,648,646 shares",
+  "mode": "new"
+ },
+ {
+  "id": 276,
+  "page": 30,
+  "src": "147,000,000 shares",
+  "mode": "new"
+ },
+ {
+  "id": 277,
+  "page": 30,
+  "src": "Class N common stock sold in the concurrent private placement",
+  "mode": "new"
+ },
+ {
+  "id": 278,
+  "page": 30,
+  "src": "Immediately subsequent to the completion of this offering, and subject to certain conditions, Google LLC, NVIDIA Corporation, Advanced Micro Devices, Inc., Broadcom Inc., Micron Technology, Inc., Microsoft Corporation, and TSMC Partners, Ltd. will purchase, severally and not jointly, an aggregate of $26.0 billion of our Class N common stock from us in a private placement at a price per share equal to the initial public offering price. Based on the initial public offering price of $83.00 per share, Google LLC will purchase 120,481,927 shares of our Class N common stock for approximately $10.0 billion, NVIDIA Corporation (“NVIDIA”) will purchase 120,481,927 shares of our Class N common stock for approximately $10.0 billion, Advanced Micro Devices, Inc. (“AMD”) will purchase 30,120,481 shares of our Class N common stock for approximately $2.5 billion, Broadcom Inc. (“Broadcom”) will purchase 12,048,192 shares of our Class N common stock for approximately $1.0 billion, Micron Technology, Inc. (“Micron”) will purchase 12,048,192 shares of our Class N common stock for approximately $1.0 billion, Microsoft Corporation (“Microsoft”) will purchase 12,048,192 shares of our Class N common stock for approximately $1.0 billion, and TSMC Partners, Ltd. (“TSMC”) will purchase 6,024,096 shares of our Class N common stock for approximately $500 million.",
+  "mode": "new"
+ },
+ {
+  "id": 279,
+  "page": 30,
+  "src": "We will receive all of the proceeds from, and will not pay any underwriting discounts or commissions with respect to, the shares that are sold in the concurrent private placement. The sale of the shares in the concurrent private placement is contingent upon the completion of this offering and the satisfaction of certain conditions described in the section titled “Concurrent Private Placement.” The shares of Class N common stock sold in the concurrent private placement will not be registered in this offering, and will be “restricted securities” under the Securities Act and may be resold only pursuant to an effective registration statement or an available exemption from registration, including Rule 144, and certain of the purchasers may have registration rights as described under “Description of Capital Stock—Registration Rights.” These shares will not be subject to market standoff agreements with us or lock-up agreements with the underwriters. See the section titled “Shares Eligible for Future Sale—Concurrent Private Placement Shares” for additional information.",
+  "mode": "new",
+  "similar_old_src": "The foregoing table does not reflect any sales by the selling stockholders in this offering. Sales by the selling stockholders in this offering will cause the number of shares held by existing stockholders to be reduced to <s1>{{BLANK}}</s1> shares, or approximately <s1>{{BLANK}}</s1>% of the total number of shares of our Class A common stock outstanding after this offering, and will increase the number of shares held by new investors to <s1>{{BLANK}}</s1> shares, or approximately <s1>{{BLANK}}</s1>% of the total number of shares of our Class A common stock outstanding after this offering.",
+  "similar_old_zh": "上表未反映出售股东在本次发行中的任何出售。出售股东在本次发行中的出售将使现有股东所持股份数量减少至<s1>{{BLANK}}</s1>股，约占本次发行后我们发行在外的A类普通股总数的<s1>{{BLANK}}</s1>%，并将使新投资者所持股份数量增加至<s1>{{BLANK}}</s1>股，约占本次发行后我们发行在外的A类普通股总数的<s1>{{BLANK}}</s1>%。"
+ },
+ {
+  "id": 280,
+  "page": 30,
+  "src": "Class A common stock to be outstanding after this offering and the concurrent private placement",
+  "mode": "update",
+  "old_src": "Class A common stock to be outstanding after this offering",
+  "old_zh": "本次发行后将发行在外的A类普通股",
+  "ratio": 0.758,
+  "diff": [
+   "[] → [and the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 281,
+  "page": 30,
+  "src": "7,583,103,996 shares (or 7,730,103,996 shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares (or{{BLANK}}shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)",
+  "old_zh": "{{BLANK}}股（如承销商全额行使其购买额外A类普通股股份的选择权，则为{{BLANK}}股）",
+  "ratio": 0.842,
+  "diff": [
+   "[{{BLANK}}shares (or{{BLANK}}shares] → [7,583,103,996 shares (or 7,730,103,996 shares]"
+  ]
+ },
+ {
+  "id": 282,
+  "page": 30,
+  "src": "Class N common stock to be outstanding after this offering and the concurrent private placement",
+  "mode": "update",
+  "old_src": "Class N common stock to be outstanding after this offering",
+  "old_zh": "本次发行后将发行在外的N类普通股",
+  "ratio": 0.758,
+  "diff": [
+   "[] → [and the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 283,
+  "page": 30,
+  "src": "5,636,538,278 shares",
+  "mode": "new"
+ },
+ {
+  "id": 284,
+  "page": 31,
+  "src": "Class T common stock to be outstanding after this offering and the concurrent private placement",
+  "mode": "update",
+  "old_src": "Class T common stock to be outstanding after this offering",
+  "old_zh": "本次发行后将发行在外的T类普通股",
+  "ratio": 0.758,
+  "diff": [
+   "[] → [and the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 286,
+  "page": 31,
+  "src": "Class E common stock to be outstanding after this offering and the concurrent private placement",
+  "mode": "update",
+  "old_src": "Class E common stock to be outstanding after this offering",
+  "old_zh": "本次发行后将发行在外的E类普通股",
+  "ratio": 0.758,
+  "diff": [
+   "[] → [and the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 288,
+  "page": 31,
+  "src": "Class F common stock to be outstanding after this offering and the concurrent private placement",
+  "mode": "update",
+  "old_src": "Class F common stock to be outstanding after this offering",
+  "old_zh": "本次发行后将发行在外的F类普通股",
+  "ratio": 0.758,
+  "diff": [
+   "[] → [and the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 289,
+  "page": 31,
+  "src": "Class A, Class N, Class T, Class E, and Class F common stock to be outstanding after this offering and the concurrent private placement",
+  "mode": "update",
+  "old_src": "Class A, Class N, Class T, Class E, and Class F common stock to be outstanding after this offering",
+  "old_zh": "本次发行后将发行在外的A类、N类、T类、E类及F类普通股",
+  "ratio": 0.841,
+  "diff": [
+   "[] → [and the concurrent private placement]"
+  ]
+ },
+ {
+  "id": 290,
+  "page": 31,
+  "src": "13,219,642,276 shares (or 13,366,642,276 shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares (or{{BLANK}}shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)",
+  "old_zh": "{{BLANK}}股（如承销商全额行使其购买额外A类普通股股份的选择权，则为{{BLANK}}股）",
+  "ratio": 0.836,
+  "diff": [
+   "[{{BLANK}}shares (or{{BLANK}}shares] → [13,219,642,276 shares (or 13,366,642,276 shares]"
+  ]
+ },
+ {
+  "id": 292,
+  "page": 31,
+  "src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering and the sale of shares of our Class N common stock by us in the concurrent private placement will be approximately $104.8 billion (or approximately $117.0 billion if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the initial public offering price of $83.00 per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+  "mode": "update",
+  "old_src": "We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering will be approximately ${{BLANK}}(or approximately ${{BLANK}}if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus, and after deducting estimated underwriting discounts and commissions and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders.",
+  "old_zh": "按照每股{{BLANK}}美元的假定首次公开发行价格（即本招股说明书封面所载预计发行价格区间的中间值）计算，并扣除预计承销折扣及佣金以及由我们支付的预计发行费用后，我们估计本次发行中我们出售A类普通股股份的所得款项净额约为{{BLANK}}美元（如承销商全额行使购买额外A类普通股股份的选择权，则约为{{BLANK}}美元）。我们不会从出售股东出售A类普通股股份中获得任何所得款项。",
+  "ratio": 0.705,
+  "diff": [
+   "[] → [and the sale of shares of our Class N common stock by us in the concurrent private placement]",
+   "[${{BLANK}}(or] → [$104.8 billion (or]",
+   "[${{BLANK}}if] → [$117.0 billion if]",
+   "[assumed] → []",
+   "[${{BLANK}}per] → [$83.00 per]",
+   "[which is the midpoint of the estimated offering price range set forth on the cover page of this prospectus,] → []",
+   "[estimated] → []",
+   "[] → [(which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement)]"
+  ]
+ },
+ {
+  "id": 293,
+  "page": 31,
+  "src": "The principal purposes of this offering and the concurrent private placement are to increase our capitalization and financial flexibility, create a public market for our Class A common stock, facilitate an orderly distribution of shares for the selling stockholders, and enable access to the public equity markets for us and our stockholders. We intend to use the net proceeds from this offering and the concurrent private placement for general corporate purposes, including working capital, operating expenses, and capital expenditures, including investments in compute and infrastructure, as well as hiring and retention of highly skilled personnel. Additionally, we may use a portion of the net proceeds to acquire or invest in businesses, products, services, or technologies. However, we do not have agreements or commitments for any material acquisitions or investments at this time. We also intend to use a portion of the net proceeds to satisfy our anticipated tax withholding and remittance obligations related to the settlement of certain of our outstanding RSUs. See the section titled “Use of Proceeds” for more information.",
+  "mode": "update",
+  "old_src": "The principal purposes of this offering are to increase our capitalization and financial flexibility, create a public market for our Class A common stock, facilitate an orderly distribution of shares for the selling stockholders, and enable access to the public equity markets for us and our stockholders. We intend to use the net proceeds from this offering for general corporate purposes, including working capital, operating expenses, and capital expenditures, including investments in compute and infrastructure, as well as hiring and retention of highly skilled personnel. Additionally, we may use a portion of the net proceeds to acquire or invest in businesses, products, services, or technologies. However, we do not have agreements or commitments for any material acquisitions or investments at this time. We also intend to use a portion of the net proceeds to satisfy our anticipated tax withholding and remittance obligations related to the settlement of certain of our outstanding restricted stock units (“RSUs”). See the section titled “Use of Proceeds” for more information.",
+  "old_zh": "本次发行的主要目的是增强我们的资本实力和财务灵活性、为我们的A类普通股创建公开市场、便利出售股东有序分销股份，以及使我们和我们的股东能够进入公开股权市场。我们拟将本次发行的所得款项净额用于一般公司用途，包括营运资金、经营费用及资本支出（包括对算力及基础设施的投资），以及招聘和留用高技能人才。此外，我们可能将部分所得款项净额用于收购或投资业务、产品、服务或技术。然而，我们目前并无任何重大收购或投资的协议或承诺。我们亦拟将部分所得款项净额用于履行与结算若干尚未归属的限制性股票单位（“RSU”）相关的预期预扣及代缴税款义务。更多信息参见“所得款项用途”一节。",
+  "ratio": 0.955,
+  "diff": [
+   "[] → [and the concurrent private placement]",
+   "[] → [and the concurrent private placement]",
+   "[restricted stock units (“RSUs”).] → [RSUs.]"
+  ]
+ },
+ {
+  "id": 294,
+  "page": 32,
+  "src": "Proposed purchases by certain existing stockholders",
+  "mode": "new"
+ },
+ {
+  "id": 295,
+  "page": 32,
+  "src": "Certain members of our board of directors and entities affiliated or associated with them have indicated an interest in purchasing shares of our Class A common stock in this offering at the initial public offering price at an aggregate purchase price of up to $305 million. Because these indications of interest are not binding agreements or commitments to purchase, the underwriters could determine to sell more, fewer, or no shares to any of these individuals or entities and these individuals or entities could determine to purchase more, fewer, or no shares in this offering. The underwriters will receive the same underwriting discounts and commissions on shares of our Class A common stock purchased by these individuals or entities as they will from other shares of our Class A common stock sold to the public in this offering. Any shares purchased by these individuals or entities will be subject to lock-up restrictions described in the section titled “Shares Eligible for Future Sale.”",
+  "mode": "new"
+ },
+ {
+  "id": 296,
+  "page": 32,
+  "src": "Market standoff and lock-up agreements",
+  "mode": "new"
+ },
+ {
+  "id": 297,
+  "page": 32,
+  "src": "Our directors, officers, and the holders of substantially all of our capital stock and securities convertible into or exchangeable for our capital stock, representing an aggregate of approximately 15.5 billion shares of our Class A common stock (including shares issuable upon the conversion of our outstanding Class N common stock, upon the exercise or settlement of outstanding equity awards, and upon full conversion of outstanding convertible promissory notes), have entered into market standoff agreements with us or have entered into lock-up agreements with the underwriters that, subject to specified exceptions, restrict transfers of their shares for up to 180 days or, in the case of our co-founders and certain of our stockholders holding more than 0.5% of our fully diluted shares prior to this offering, up to 365 days after the date of this prospectus. Of these shares, 3.7 billion shares subject to the 180-day lock-up and market standoff period may become eligible for sale prior to the expiration of that period, including up to 10% of the aggregate number of lock-up securities held by our non-founder directors, officers, and current and former employees and consultants, which may be transferred or sold beginning on the first trading day of our Class A common stock. See the sections titled “Shares Eligible for Future Sale” and “Underwriting.”",
+  "mode": "new",
+  "similar_old_src": "As a result of these agreements and the provisions of our amended and restated investors’ rights agreement, dated as of May 28, 2026 (our “IRA”), as described further in the section titled “Description of Capital Stock—Registration Rights,” and subject to the provisions of Rule 144 or Rule 701 of the Securities Act, additional shares of our Class A common stock (including shares issuable upon conversion of our Class N common stock) will become available for sale in the public market at various times after the date of this offering, beginning on the first trading day following the date of this prospectus. See the section titled “Shares Eligible for Future Sale” for additional information.",
+  "similar_old_zh": "由于该等协议以及我们日期为2026年5月28日的经修订及重述的投资者权利协议（“IRA”）的规定（详见“股本说明—注册权”一节），并在遵守《证券法》第144条规则或第701条规则规定的前提下，额外的A类普通股股份（包括N类普通股转换后可发行的股份）将于本次发行日期后的不同时间可在公开市场出售，最早自本招股说明书日期后的首个交易日起。更多信息参见“未来可供出售的股份”一节。"
+ },
+ {
+  "id": 299,
+  "page": 32,
+  "src": "Shares of our Class A common stock are entitled to one vote per share. Shares of our Class N common stock have no voting rights, except as otherwise required by law. The share of our Class T common stock has no voting rights with respect to matters submitted to stockholders generally, except as set forth within our amended and restated certificate of incorporation, including with respect to the election of a majority of our board of directors or as required by law. The share of our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock as of the applicable record date on all matters submitted to a vote of stockholders generally, including the election of our directors other than the Class T directors. Shares of our Class E common stock will be entitled to one vote per share with respect to certain limited matters.",
+  "mode": "update",
+  "old_src": "Shares of our Class A common stock are entitled to one vote per share. Shares of our Class N common stock have no voting rights, except as otherwise required by law. The share of our Class T common stock has no voting rights with respect to matters submitted to stockholders generally, except as set forth within our amended and restated certificate of incorporation, including with respect to the election of a majority of our board of directors or as required by law. The share of our Class F common stock will be entitled to an aggregate number of votes that represents 50.1% of the total voting power of our outstanding shares as of the applicable record date on all matters submitted to a vote of stockholders generally, including the election of the directors other than the Class T directors. Shares of our Class E common stock will be entitled to one vote per share with respect to certain limited matters.",
+  "old_zh": "我们的A类普通股每股享有一票。除法律另有规定外，我们的N类普通股无表决权。我们的T类普通股（一股）对一般提交股东表决的事项不享有表决权，但我们经修订及重述的公司注册证书所载者（包括就选举董事会多数成员而言）或法律另有规定者除外。我们的F类普通股（一股）就一般提交股东表决的所有事项（包括选举T类董事以外的董事）将享有的合计投票数，相当于截至适用股权登记日我们发行在外股份总投票权的50.1%。我们的E类普通股就若干有限事项将享有每股一票。",
+  "ratio": 0.981,
+  "diff": [
+   "[represents] → [equals]",
+   "[] → [of capital stock]",
+   "[the] → [our]"
+  ]
+ },
+ {
+  "id": 301,
+  "page": 33,
+  "src": "Certain stockholders",
+  "mode": "new"
+ },
+ {
+  "id": 302,
+  "page": 33,
+  "src": "Following the completion of this offering and the concurrent private placement, based on 6,626,752,642 shares of our Class A common stock outstanding and 5,323,285,271 shares of Class N common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement (each as defined below)), Amazon.com, Inc. (together with its affiliates, “Amazon”) and Google LLC will hold 1,936,452,353 and 1,774,959,745 shares of our Class N common stock, respectively, representing 34.4% and 31.5% of our outstanding Class N common stock, respectively, and 14.6% and 13.4% of our outstanding capital stock, respectively. In addition, if the Amazon Notes (as defined below) were converted in full without giving effect to the ownership cap described in the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes—Outstanding Notes,” which Amazon has elected not to waive in connection with this offering, and assuming no other changes to the number of shares of our capital stock outstanding, Amazon would hold 3,484,128,662 shares of our Class N common stock, representing 48.5% of our outstanding Class N common stock and 23.6% of our outstanding capital stock.",
+  "mode": "new",
+  "similar_old_src": "The pro forma and pro forma as adjusted columns in the table above are based on <s1>{{BLANK}}</s1> shares of our Class A common stock, <s1>{{BLANK}}</s1> shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement), and exclude the following:",
+  "similar_old_zh": "上表中备考及经调整备考栏基于截至2026年9月30日发行在外的<s1>{{BLANK}}</s1>股A类普通股、<s1>{{BLANK}}</s1>股N类普通股、一股T类普通股及一股F类普通股（已使优先股转换、可转换票据转换、F类股份发行、首次公益发行及RSU结算生效），且不包括以下各项："
+ },
+ {
+  "id": 303,
+  "page": 33,
+  "src": "Risk factors",
+  "mode": "new"
+ },
+ {
+  "id": 305,
+  "page": 33,
+  "src": "Nasdaq trading symbol",
+  "mode": "new"
+ },
+ {
+  "id": 307,
+  "page": 33,
+  "src": "The number of shares of our Class A common stock, Class N common stock, Class T common stock, and Class F common stock that will be outstanding after this offering and the concurrent private placement is based on <s1>6,626,752,642</s1> shares of our Class A common stock, <s1>5,323,285,271</s1> shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding as of September 30, 2026, after giving effect to:",
+  "mode": "update",
+  "old_src": "The number of shares of our Class A common stock, Class N common stock, Class T common stock, and Class F common stock that will be outstanding after this offering is based on <s1>{{BLANK}}</s1> shares of our Class A common stock, <s1>{{BLANK}}</s1> shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding as of September 30, 2026, which reflects:",
+  "old_zh": "本次发行后将发行在外的A类普通股、N类普通股、T类普通股及F类普通股的股份数量，基于截至2026年9月30日发行在外的<s1>{{BLANK}}</s1>股A类普通股、<s1>{{BLANK}}</s1>股N类普通股、一股T类普通股及一股F类普通股，其反映了：",
+  "ratio": 0.877,
+  "diff": [
+   "[] → [and the concurrent private placement]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>6,626,752,642</s1>]",
+   "[<s1>{{BLANK}}</s1>] → [<s1>5,323,285,271</s1>]",
+   "[which reflects:] → [after giving effect to:]"
+  ]
+ },
+ {
+  "id": 308,
+  "page": 33,
+  "src": "the automatic conversion of (i) all 438,406,253 outstanding shares of our Series A, C-1, D-1, D-2, E-1, F-1, G-1, and H-1 redeemable convertible preferred stock into 4,408,209,450 shares of Class A common stock and (ii) all 414,987,790 outstanding shares of our Series B, C-2, D-3, E-2, E-3, E-4, E-5, F-2, G-2, G-3, G-4, H-2, H-3, and H-4 redeemable convertible preferred stock into 4,153,032,598 shares of Class N common stock, immediately prior to the completion of this offering pursuant to the terms of our amended and restated certificate of incorporation (collectively, the “Preferred Stock Conversion”);",
+  "mode": "update",
+  "old_src": "the automatic conversion of (i) all{{BLANK}}outstanding shares of our Series A, C-1, D-1, D-2, E-1, F-1, G-1, and H-1 redeemable convertible preferred stock into{{BLANK}}shares of Class A common stock and (ii) all{{BLANK}}outstanding shares of our Series B, C-2, D-3, E-2, E-3, E-4, E-5, F-2, G-2, G-3, G-4, H-2, H-3, and H-4 redeemable convertible preferred stock into{{BLANK}}shares of Class N common stock, immediately prior to the completion of this offering pursuant to the terms of our amended and restated certificate of incorporation (collectively, the “Preferred Stock Conversion”);",
+  "old_zh": "根据我们经修订及重述的公司注册证书的条款，紧接本次发行完成前，(i)我们全部{{BLANK}}股发行在外的A轮、C-1轮、D-1轮、D-2轮、E-1轮、F-1轮、G-1轮及H-1轮可赎回可转换优先股自动转换为{{BLANK}}股A类普通股，以及(ii)我们全部{{BLANK}}股发行在外的B轮、C-2轮、D-3轮、E-2轮、E-3轮、E-4轮、E-5轮、F-2轮、G-2轮、G-3轮、G-4轮、H-2轮、H-3轮及H-4轮可赎回可转换优先股自动转换为{{BLANK}}股N类普通股（统称“优先股转换”）；",
+  "ratio": 0.923,
+  "diff": [
+   "[all{{BLANK}}outstanding] → [all 438,406,253 outstanding]",
+   "[into{{BLANK}}shares] → [into 4,408,209,450 shares]",
+   "[all{{BLANK}}outstanding] → [all 414,987,790 outstanding]",
+   "[into{{BLANK}}shares] → [into 4,153,032,598 shares]"
+  ]
+ },
+ {
+  "id": 310,
+  "page": 33,
+  "src": "the conversion of $612.7 million in aggregate principal amount of our outstanding convertible promissory notes into 292,768,653 shares of Class N common stock immediately prior to the completion of this offering, representing the maximum number of shares issuable to Amazon Web Services, Inc. upon the completion of this offering without causing it to exceed the applicable ownership cap, calculated based on the Note Capitalization (as defined below) (the “Convertible Notes Conversion”);",
+  "mode": "update",
+  "old_src": "the conversion of ${{BLANK}}in aggregate principal amount of our outstanding convertible promissory notes into{{BLANK}}shares of Class N common stock immediately prior to the completion of this offering, representing shares issuable to Amazon Web Services, Inc. upon the completion of this offering without causing it to exceed the applicable ownership cap (the “Convertible Notes Conversion”);",
+  "old_zh": "紧接本次发行完成前，本金总额为{{BLANK}}美元的我们尚未偿还的可转换本票转换为{{BLANK}}股N类普通股，该等股份为本次发行完成时可向Amazon Web Services, Inc.发行且不会导致其超过适用持股上限的股份（“可转换票据转换”）；",
+  "ratio": 0.852,
+  "diff": [
+   "[${{BLANK}}in] → [$612.7 million in]",
+   "[into{{BLANK}}shares] → [into 292,768,653 shares]",
+   "[] → [the maximum number of]",
+   "[cap] → [cap, calculated based on the Note Capitalization (as defined below)]"
+  ]
+ },
+ {
+  "id": 312,
+  "page": 33,
+  "src": "the net issuance of 49,754,965 shares of Class A common stock subject to RSUs outstanding as of September 30, 2026, for which the service-based vesting condition will be satisfied as of November 19, ⟪P⟫ 2026 and the performance-based vesting condition was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part, after giving effect to the withholding of 51,578,975 shares of Class A common stock subject to such RSUs to satisfy the associated estimated tax withholding and remittance obligations (based upon the initial public offering price of $83.00 per share and an assumed 50.90% tax withholding rate) (the “RSU Settlement”).",
+  "mode": "update",
+  "old_src": "the net issuance of{{BLANK}}shares of Class A common stock subject to RSUs for which the service-based vesting condition was satisfied as of the date of this prospectus and the performance-based vesting condition will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part, after giving effect to the withholding of{{BLANK}}shares of Class A common stock subject to such RSUs to satisfy the associated estimated tax withholding and remittance obligations (based upon the assumed initial public offering price of ${{BLANK}}per share, which is the midpoint of the estimated ⟪P⟫ offering price range set forth on the cover page of this prospectus, and an assumed{{BLANK}}% tax withholding rate) (the “RSU Settlement”).",
+  "old_zh": "受RSU约束的{{BLANK}}股A类普通股的净额发行，该等RSU的基于服务的归属条件已于本招股说明书日期满足，而基于业绩的归属条件将于本招股说明书构成其一部分的注册声明生效时满足，且已考虑为履行相关预计预扣及代缴税款义务而预扣受该等RSU约束的{{BLANK}}股A类普通股的影响（按照每股{{BLANK}}美元的假定首次公开发行价格（即本招股说明书封面所载预计⟪P⟫发行价格区间的中间值）以及{{BLANK}}%的假定预扣税率计算）（“RSU结算”）。",
+  "ratio": 0.802,
+  "diff": [
+   "[of{{BLANK}}shares] → [of 49,754,965 shares]",
+   "[] → [outstanding as of September 30, 2026,]",
+   "[was] → [will be]",
+   "[the date of this prospectus] → [November 19, ⟪P⟫ 2026]",
+   "[will be] → [was]",
+   "[of{{BLANK}}shares] → [of 51,578,975 shares]",
+   "[assumed] → []",
+   "[${{BLANK}}per share, which is the midpoint of the estimated ⟪P⟫ offering price range set forth on the cover page of this prospectus,] → [$83.00 per share]",
+   "[assumed{{BLANK}}%] → [assumed 50.90%]"
+  ]
+ },
+ {
+  "id": 314,
+  "page": 34,
+  "src": "1,774,342,693 shares of our Class A common stock issuable upon the exercise of options to purchase shares of our Class A common stock outstanding as of September 30, 2026, with a weighted-average exercise price of $2.91 per share;",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares of our Class A common stock issuable upon the exercise of options to purchase shares of our Class A common stock outstanding as of September 30, 2026, with a weighted-average exercise price of ${{BLANK}}per share;",
+  "old_zh": "截至2026年9月30日尚未行使的可购买A类普通股的期权获行使后可发行的{{BLANK}}股A类普通股，其加权平均行权价为每股{{BLANK}}美元；",
+  "ratio": 0.919,
+  "diff": [
+   "[{{BLANK}}shares] → [1,774,342,693 shares]",
+   "[${{BLANK}}per] → [$2.91 per]"
+  ]
+ },
+ {
+  "id": 315,
+  "page": 34,
+  "src": "1,026,660,010 shares of our Class A common stock issuable upon the vesting and settlement of RSUs outstanding as of September 30, 2026, but for which (i) the service-based vesting condition will not be satisfied as of November 19, 2026 and (ii) the performance-based vesting condition, if applicable, was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part;",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares of our Class A common stock issuable upon the vesting and settlement of RSUs outstanding as of the date of this prospectus, but for which (i) the service-based vesting condition was not satisfied as of such date and (ii) the performance-based vesting condition, if applicable, will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part;",
+  "old_zh": "截至本招股说明书日期尚未归属的RSU归属及结算后可发行的{{BLANK}}股A类普通股，但该等RSU (i)截至该日期基于服务的归属条件尚未满足，且(ii)基于业绩的归属条件（如适用）将于本招股说明书构成其一部分的注册声明生效时满足；",
+  "ratio": 0.876,
+  "diff": [
+   "[{{BLANK}}shares] → [1,026,660,010 shares]",
+   "[the date of this prospectus,] → [September 30, 2026,]",
+   "[was] → [will]",
+   "[] → [be]",
+   "[such date] → [November 19, 2026]",
+   "[will be] → [was]"
+  ]
+ },
+ {
+  "id": 316,
+  "page": 34,
+  "src": "47,041,287 shares of our Class A common stock issuable upon the vesting and settlement of RSUs granted after September 30, 2026;",
+  "mode": "update",
+  "old_src": "As of September 30, 2026, we had outstanding{{BLANK}}shares of our Class A common stock issuable upon the vesting and settlement of RSUs under our 2021 Plan.",
+  "old_zh": "截至2026年9月30日，我们根据2021年计划拥有尚未归属的RSU，该等RSU归属及结算时可发行{{BLANK}}股A类普通股。",
+  "ratio": 0.688,
+  "diff": [
+   "[As of September 30, 2026, we had outstanding{{BLANK}}shares] → [47,041,287 shares]",
+   "[under our 2021 Plan.] → [granted after September 30, 2026;]"
+  ]
+ },
+ {
+  "id": 317,
+  "page": 34,
+  "src": "561,963 shares of our Class A common stock and 848,882 shares of our Class N common stock issued after September 30, 2026 in connection with our acquisitions of privately-held companies;",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares of our Class A common stock issued after September 30, 2026 in connection with our acquisitions of privately-held companies; and",
+  "old_zh": "2026年9月30日之后就我们收购非上市公司而发行的{{BLANK}}股A类普通股；以及",
+  "ratio": 0.794,
+  "diff": [
+   "[{{BLANK}}shares] → [561,963 shares]",
+   "[] → [common stock and 848,882 shares of our Class N]",
+   "[and] → []"
+  ]
+ },
+ {
+  "id": 318,
+  "page": 34,
+  "src": "1,920,580,692 shares of our Class A common stock reserved for future issuance under our 2026 Equity Incentive Plan (our “2026 Plan”), which became effective prior to the completion of this offering, plus up to 3,401,163,438 additional shares of our Class A common stock, with the actual number of additional shares reserved for future issuance under our 2026 Plan equal to the sum of: (i) effective as of the effective date of the 2026 Plan, the number of shares of our Class A common stock available for issuance pursuant to our Amended and Restated 2021 Stock Plan (our “2021 Plan”) immediately prior to the termination of our 2021 Plan, and (ii) as and when shares subject to awards previously granted under our 2021 Plan are forfeited, cancelled, or would have otherwise returned to our 2021 Plan had our 2021 Plan not terminated, the number of shares of our Class A common stock subject to such awards that, after the effective date of our 2026 Plan, would have returned to our 2021 Plan and become available for issuance pursuant to future awards under our 2021 Plan had our 2021 Plan not terminated;",
+  "mode": "new",
+  "similar_old_src": "{{BLANK}}shares of our Class A common stock reserved for future issuance under our 2021 Plan, which number of shares will be added to the shares of our Class A common stock to be reserved for future issuance under our 2026 Plan upon its effectiveness, at which time we will cease granting awards under our 2021 Plan; and",
+  "similar_old_zh": "为根据我们的2021年计划进行的未来发行而预留的{{BLANK}}股A类普通股，该等股份数量将在2026年计划生效时加入为根据2026年计划进行的未来发行而预留的A类普通股股份中，届时我们将停止根据2021年计划授予奖励；及"
+ },
+ {
+  "id": 319,
+  "page": 34,
+  "src": "128,038,713 shares of our Class A common stock reserved for future issuance under our 2026 Employee Stock Purchase Plan (our “ESPP”), which became effective prior to the completion of this offering;",
+  "mode": "update",
+  "old_src": "{{BLANK}}shares of our Class A common stock to be reserved for future issuance under our 2026 Employee Stock Purchase Plan (our “ESPP”), which will become effective prior to the completion of this offering.",
+  "old_zh": "根据我们的2026年员工股票购买计划（“ESPP”）将预留供未来发行的{{BLANK}}股A类普通股，该计划将于本次发行完成前生效。",
+  "ratio": 0.911,
+  "diff": [
+   "[{{BLANK}}shares] → [128,038,713 shares]",
+   "[to be] → []",
+   "[will become] → [became]",
+   "[offering.] → [offering;]"
+  ]
+ },
+ {
+  "id": 320,
+  "page": 34,
+  "src": "933,698,210 shares of our Class N common stock reserved for future issuance under our Donation Matching Plan (our “Donation Matching Plan”) as of September 30, 2026, which was amended and restated prior to the completion of this offering to provide that the maximum number of shares of Class N common stock reserved for future issuance shall equal: (i) 128,038,713 shares of our Class N common stock plus (ii) the number of shares of our Class N common stock equal to the total shares of Class N common stock available for issuance pursuant to our Donation Matching Plan immediately prior to the completion of this offering; of which 553,441,297 shares represent the maximum number of shares issuable as matching contributions on employee donations that may be made based on employee pledges on vested equity awards outstanding as of September 30, 2026, less the Matching Issuance (as defined below) (such total, the “Vested Matching Obligation”); and",
+  "mode": "new",
+  "similar_old_src": "{{BLANK}}shares of our Class A common stock reserved for future issuance under our Amended and Restated 2021 Stock Plan (our “2021 Plan”) as of September 30, 2026, which number of shares will be added to the shares of our Class A common stock to be reserved for future issuance under our 2026 Plan upon its effectiveness, at which time we will cease granting awards under our 2021 Plan; and",
+  "similar_old_zh": "截至2026年9月30日根据我们经修订及重述的2021年股票计划（“2021年计划”）预留供未来发行的{{BLANK}}股A类普通股，该等股份数量将于2026年计划生效时加入根据2026年计划将预留供未来发行的A类普通股股份中，届时我们将停止根据2021年计划授予奖励；以及"
+ },
+ {
+  "id": 321,
+  "page": 34,
+  "src": "27,991,850 shares of our Class N common stock that were issued after September 30, 2026 to match employee donations made under our Donation Matching Plan (the “Matching Issuance”).",
+  "mode": "new",
+  "similar_old_src": "{{BLANK}}shares of our Class A common stock issued after September 30, 2026 in connection with our acquisitions of privately-held companies; and",
+  "similar_old_zh": "2026年9月30日之后就我们收购非上市公司而发行的{{BLANK}}股A类普通股；以及"
+ },
+ {
+  "id": 322,
+  "page": 34,
+  "src": "Our 2026 Plan and ESPP each provide for an annual automatic increase in the number of shares of our Class A common stock reserved thereunder, and our 2026 Plan provides for increases to the number of shares that may be granted thereunder based on awards under our 2021 Plan that expire or are cancelled or forfeited, and shares under our 2021 Plan that are tendered to or withheld by us for payment of an exercise price or for ⟪P⟫ satisfying tax withholding obligations or are forfeited or otherwise repurchased by us, as more fully described in the section titled “Executive Compensation—Equity Plans.” In addition, the number of shares that may be issued under our Donation Matching Plan will be increased on the first day of each fiscal year beginning with our 2027 fiscal year and ending on (and including) the first day of our 2036 fiscal year, in an amount equal to the lesser of: (i) 1% of the total number of shares of our common stock (including only all classes of common stock issued by the company that carry economic rights) outstanding on the last day of the calendar month prior to the date of such automatic increase (calculated on an as-converted basis); and (ii) such number of shares determined by our board of directors.",
+  "mode": "update",
+  "old_src": "In addition, the number of shares that may be issued under our ESPP will be increased on the first day of each fiscal year beginning with our 2027 fiscal year and ending on (and including) the first day of our 2036 fiscal year, in an amount equal to the lesser of: (i) 1% of the total number of shares of our common stock (including only all classes of common stock issued by the company that carry economic rights) outstanding on the last day of the calendar month prior to the date of such automatic increase (calculated on an as-converted basis); and (ii) such number of shares determined by our board of directors.",
+  "old_zh": "此外，自我们的2027财政年度起至我们的2036财政年度第一天（含当日）止，根据我们的ESPP可发行的股份数量将于每个财政年度的第一天增加，增加数额为以下两者中的较少者：(i)在该次自动增加日期前一个日历月最后一天发行在外的我们普通股（仅包括本公司发行的、具有经济权利的所有类别普通股）总数的1%（按转换后基准计算）；及(ii)我们的董事会确定的股份数量。",
+  "ratio": 0.663,
+  "diff": [
+   "[] → [Our 2026 Plan and ESPP each provide for an annual automatic increase in the number of shares of our Class A common stock reserved thereunder, and our 2026 Plan provides for increases to the number of shares that may be granted thereunder based on awards under our 2021 Plan that expire or are cancelled or forfeited, and shares under our 2021 Plan that are tendered to or withheld by us for payment of an exercise price or for ⟪P⟫ satisfying tax withholding obligations or are forfeited or otherwise repurchased by us, as more fully described in the section titled “Executive Compensation—Equity Plans.”]",
+   "[ESPP] → [Donation Matching Plan]"
+  ]
+ },
+ {
+  "id": 324,
+  "page": -1,
+  "src": "Class A Common Stock (Outstanding)",
+  "mode": "update",
+  "old_src": "Class A Common Stock",
+  "old_zh": "A类普通股",
+  "ratio": 0.741,
+  "diff": [
+   "[] → [(Outstanding)]"
+  ]
+ },
+ {
+  "id": 325,
+  "page": -1,
+  "src": "Class N Common Stock (Outstanding)",
+  "mode": "update",
+  "old_src": "Class N Common Stock",
+  "old_zh": "N类普通股",
+  "ratio": 0.741,
+  "diff": [
+   "[] → [(Outstanding)]"
+  ]
+ },
+ {
+  "id": 329,
+  "page": -1,
+  "src": "(No Economic Rights) Class T and Class F Common Stock",
+  "mode": "new",
+  "similar_old_src": "Class F Common Stock",
+  "similar_old_zh": "F类普通股"
+ },
+ {
+  "id": 330,
+  "page": -1,
+  "src": "Historical",
+  "mode": "new"
+ },
+ {
+  "id": 336,
+  "page": -1,
+  "src": "Pro Forma Adjustments",
+  "mode": "new"
+ },
+ {
+  "id": 337,
+  "page": -1,
+  "src": "Preferred Stock Conversion",
+  "mode": "new",
+  "similar_old_src": "Pro forma adjustment to reflect the Preferred Stock Conversion",
+  "similar_old_zh": "反映优先股转换的备考调整"
+ },
+ {
+  "id": 338,
+  "page": -1,
+  "src": "Convertible Notes Conversion",
+  "mode": "update",
+  "old_src": "Pro forma adjustment to reflect the Convertible Notes Conversion",
+  "old_zh": "反映可转换票据转换的备考调整",
+  "ratio": 0.609,
+  "diff": [
+   "[Pro forma adjustment to reflect the] → []"
+  ]
+ },
+ {
+  "id": 339,
+  "page": -1,
+  "src": "RSU Settlement",
+  "mode": "new"
+ },
+ {
+  "id": 340,
+  "page": -1,
+  "src": "Class F Stock Issuance",
+  "mode": "new",
+  "similar_old_src": "the Class F Stock Issuance will occur immediately prior to the completion of this offering;",
+  "similar_old_zh": "F类股份发行将于紧接本次发行完成前进行；"
+ },
+ {
+  "id": 341,
+  "page": -1,
+  "src": "Class A common stock offered by us in this offering",
+  "mode": "update",
+  "old_src": "Class A common stock offered by us",
+  "old_zh": "我们发售的A类普通股",
+  "ratio": 0.8,
+  "diff": [
+   "[] → [in this offering]"
+  ]
+ },
+ {
+  "id": 342,
+  "page": -1,
+  "src": "Class N common stock issued in the concurrent private placement",
+  "mode": "new",
+  "similar_old_src": "{{BLANK}}shares of our Class A common stock issued after September 30, 2026 in connection with our acquisitions of privately-held companies; and",
+  "similar_old_zh": "2026年9月30日之后就我们收购非上市公司而发行的{{BLANK}}股A类普通股；以及"
+ },
+ {
+  "id": 343,
+  "page": -1,
+  "src": "Additional Adjustments",
+  "mode": "new"
+ },
+ {
+  "id": 344,
+  "page": -1,
+  "src": "RSUs granted after September 30, 2026",
+  "mode": "new",
+  "similar_old_src": "Pro forma net tangible book value per share as of September 30, 2026",
+  "similar_old_zh": "截至2026年9月30日每股备考有形账面净值"
+ },
+ {
+  "id": 345,
+  "page": -1,
+  "src": "Shares issued under treasury stock method<s1>(1)</s1>",
+  "mode": "new"
+ },
+ {
+  "id": 346,
+  "page": -1,
+  "src": "Rollover notes<s1>(2)</s1>",
+  "mode": "new"
+ },
+ {
+  "id": 347,
+  "page": -1,
+  "src": "Acquisition Issuances",
+  "mode": "new"
+ },
+ {
+  "id": 348,
+  "page": -1,
+  "src": "Acquisition holdback shares<s1>(3)</s1>",
+  "mode": "new"
+ },
+ {
+  "id": 349,
+  "page": -1,
+  "src": "Matching Issuance",
+  "mode": "new"
+ },
+ {
+  "id": 350,
+  "page": -1,
+  "src": "Vested Matching Obligation<s1>(4)</s1>",
+  "mode": "new"
+ },
+ {
+  "id": 351,
+  "page": -1,
+  "src": "Initial Public Benefit Issuance",
+  "mode": "new"
+ },
+ {
+  "id": 352,
+  "page": -1,
+  "src": "Reflects the net reduction in shares issuable upon exercise of outstanding stock options, which have a weighted-average exercise price of $2.91 per share, assuming aggregate exercise proceeds of approximately $5.2 billion are used to repurchase shares of Class A common stock at the initial public offering price of $83.00 per share.",
+  "mode": "new",
+  "similar_old_src": "{{BLANK}}shares of our Class A common stock issuable upon the exercise of options to purchase shares of our Class A common stock outstanding as of September 30, 2026, with a weighted-average exercise price of ${{BLANK}}per share;",
+  "similar_old_zh": "截至2026年9月30日尚未行使的可购买A类普通股的期权获行使后可发行的{{BLANK}}股A类普通股，其加权平均行权价为每股{{BLANK}}美元；"
+ },
+ {
+  "id": 353,
+  "page": -1,
+  "src": "For more information about the terms of our convertible promissory notes, see the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes—Outstanding Notes.”",
+  "mode": "update",
+  "old_src": "For a description of the conversion mechanics of the outstanding notes and the rights to future issuances of notes and Class N common stock, see the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes.”",
+  "old_zh": "有关未偿票据的转换机制以及未来发行票据及N类普通股的权利的说明，参见“管理层对财务状况及经营业绩的讨论与分析—流动性及资本资源—可转换票据”一节。",
+  "ratio": 0.71,
+  "diff": [
+   "[a description] → [more information about the terms]",
+   "[the conversion mechanics of the outstanding notes and the rights to future issuances of notes and Class N common stock,] → [our convertible promissory notes,]",
+   "[] → [Notes—Outstanding]"
+  ]
+ },
+ {
+  "id": 354,
+  "page": -1,
+  "src": "For more information about the terms of our acquisition holdback shares, see Note 15 to our consolidated financial statements included elsewhere in this prospectus.",
+  "mode": "update",
+  "old_src": "In the three months ended September 30, 2025, we recorded a <s1>$1.5 billion</s1> charge to settle the Bartz litigation. See Note 13 to our consolidated financial statements included elsewhere in this prospectus.",
+  "old_zh": "在截至2025年9月30日止三个月内，我们就Bartz诉讼的和解计提了<s1>15亿美元</s1>的费用。参见载于本招股说明书其他部分的我们合并财务报表附注13。",
+  "ratio": 0.605,
+  "diff": [
+   "[In] → [For more information about]",
+   "[three months ended September 30, 2025, we recorded a <s1>$1.5 billion</s1> charge to settle the Bartz litigation. See] → [terms of our acquisition holdback shares, see]",
+   "[13] → [15]"
+  ]
+ },
+ {
+  "id": 355,
+  "page": -1,
+  "src": "Of the total shares of our Class N common stock reserved for future issuance under our Donation Matching Plan, this figure represents the maximum number of shares issuable as matching contributions on employee donations that may be made based on employee pledges on vested equity awards outstanding as of September 30, 2026, less the Matching Issuance. In May 2024, our board of directors amended our Donation Matching Plan to change the match for new employees, generally from a 3-for-1 basis for up to 50% of an employee’s equity awards to a 1-for-1 basis for up to 25% of an employee’s initial equity award. Of the current and former employees whose pledges are attributed to these",
+  "mode": "new"
+ },
+ {
+  "id": 356,
+  "page": -1,
+  "src": "553,441,297 shares, the approximately 20% who joined Anthropic before May 31, 2024 account for 84% of these shares, and the approximately 80% who joined after that date account for 16% of these shares.",
+  "mode": "new"
+ },
+ {
+  "id": 363,
+  "page": -1,
+  "src": "the issuance of an aggregate of 313,253,007 shares of our Class N common stock upon the closing of the concurrent private placement, at the initial public offering price of $83.00 per share;",
+  "mode": "new",
+  "similar_old_src": "To the extent that the underwriters sell more than{{BLANK}}shares of Class A common stock, the underwriters have the option to purchase up to an additional{{BLANK}}shares of Class A common stock from Anthropic, PBC at the initial public offering price less the underwriting discount.",
+  "similar_old_zh": "如承销商出售超过{{BLANK}}股A类普通股，承销商有权选择以首次公开发行价格减去承销折扣的价格，向Anthropic, PBC额外购买最多{{BLANK}}股A类普通股。"
+ },
+ {
+  "id": 365,
+  "page": -1,
+  "src": "no exercise by the underwriters of their option to purchase up to an additional 147,000,000 shares of our Class A common stock from us in this offering.",
+  "mode": "update",
+  "old_src": "no exercise by the underwriters of their option to purchase up to an additional{{BLANK}}shares of our Class A common stock from us in this offering.",
+  "old_zh": "承销商未行使其在本次发行中向我们额外购买最多{{BLANK}}股A类普通股的选择权。",
+  "ratio": 0.927,
+  "diff": [
+   "[additional{{BLANK}}shares] → [additional 147,000,000 shares]"
+  ]
+ },
+ {
+  "id": 367,
+  "page": 36,
+  "src": "The following tables summarize our consolidated financial and other data. We have derived the summary consolidated statements of operations data for the years ended December 31, 2023, 2024, and 2025 from our audited consolidated financial statements included elsewhere in this prospectus. We have derived the summary consolidated statements of operations data for the nine months ended September 30, 2025 and 2026, and the summary consolidated balance sheet data as of September 30, 2026, from our unaudited interim consolidated financial statements included elsewhere in this prospectus. The summary consolidated financial data in this section are not intended to replace our consolidated financial statements and related notes and are qualified in their entirety by our consolidated financial statements and related notes included elsewhere in this prospectus. Our historical results are not necessarily indicative of the results that may be expected in the future and our results for the nine months ended September 30, 2026 are not necessarily indicative of the results that may be expected for the full year ending December 31, 2026 or any other period. The following summary consolidated financial and other data should be read in conjunction with the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and our consolidated financial statements and related notes thereto included elsewhere in this prospectus.",
+  "mode": "update",
+  "old_src": "The following tables summarize our consolidated financial and other data. We have derived the summary consolidated statements of operations data for the years ended December 31, 2023, 2024, and 2025 from our audited consolidated financial statements included elsewhere in this prospectus. We have derived the summary consolidated statements of operations data for the six months ended <s1>June 30, 2025 and 2026, and the summary consolidated balance sheet data as of June 30, 2026, from our unaudited interim consolidated financial statements included elsewhere in this prospectus.</s1> The summary consolidated financial data in this section are not intended to replace our consolidated financial statements and related notes and are qualified in their entirety by our consolidated financial statements and related notes included elsewhere in this prospectus. Our historical results are not necessarily indicative of the results that may be expected in the future and our results for the six months ended June 30, 2026 are not necessarily indicative of the results that may be expected for the full year ending December 31, 2026 or any other period. The following summary consolidated financial and other data should be read in conjunction with the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and our consolidated financial statements and related notes thereto included elsewhere in this prospectus.",
+  "old_zh": "下表概述了我们的合并财务及其他数据。截至2023年、2024年及2025年12月31日止年度的合并经营报表数据概要，摘自本招股说明书其他部分所载的经审计的合并财务报表。截至<s1>2025年及2026年6月30日止六个月的合并经营报表数据概要以及截至2026年6月30日的合并资产负债表数据概要，摘自本招股说明书其他部分所载的未经审计的中期合并财务报表。</s1>本节中的合并财务数据概要无意取代我们的合并财务报表及相关附注，且其全部内容均受本招股说明书其他部分所载的我们的合并财务报表及相关附注的限定。我们的历史业绩不一定预示未来可能取得的业绩，且我们截至2026年6月30日止六个月的业绩不一定预示截至2026年12月31日止全年或任何其他期间可能取得的业绩。以下合并财务及其他数据概要应与“管理层对财务状况及经营业绩的讨论与分析”一节以及本招股说明书其他部分所载的我们的合并财务报表及相关附注一并阅读。",
+  "ratio": 0.985,
+  "diff": [
+   "[six] → [nine]",
+   "[<s1>June] → [September]",
+   "[June] → [September]",
+   "[prospectus.</s1>] → [prospectus.]",
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 369,
+  "page": 36,
+  "src": "Includes stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $591 million and $3.3 billion for the nine months ended September 30, 2025 and 2026, respectively.",
+  "mode": "update",
+  "old_src": "Includes stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $286 million and $2.2 billion for the six months ended June 30, 2025 and 2026, respectively.",
+  "old_zh": "包括截至2023年、2024年及2025年12月31日止年度的股权激励费用分别为2,900万美元、1.92亿美元及12亿美元，以及截至2025年及2026年6月30日止六个月的股权激励费用分别为2.86亿美元及22亿美元。",
+  "ratio": 0.949,
+  "diff": [
+   "[$286] → [$591]",
+   "[$2.2] → [$3.3]",
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 370,
+  "page": 36,
+  "src": "Includes change in fair value of convertible notes, derivative liabilities, and simple agreements for future equity (“SAFEs”), which were $1.0 billion, $5.4 billion, and $34.3 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $20.1 billion and $94.3 billion for the nine months ended September 30, 2025 and 2026, respectively. These changes were primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods.",
+  "mode": "update",
+  "old_src": "Includes change in fair value of convertible notes, derivative liabilities, and simple agreements for future equity (“SAFEs”), which were $1.0 billion, $5.4 billion, and $34.3 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $10.9 billion and $72.4 billion for the six months ended June 30, 2025 and 2026, respectively. These changes were primarily driven by an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation during each of the respective periods.",
+  "old_zh": "包括可转换票据、衍生负债及未来股权简单协议（“SAFE”）的公允价值变动，截至2023年、2024年及2025年12月31日止年度分别为10亿美元、54亿美元及343亿美元，截至2025年及2026年6月30日止六个月分别为109亿美元及724亿美元。该等变动主要是由于我们的企业估值在各相应期间内上升，导致我们发行在外的可转换本票的公允价值增加。",
+  "ratio": 0.977,
+  "diff": [
+   "[$10.9] → [$20.1]",
+   "[$72.4] → [$94.3]",
+   "[six] → [nine]",
+   "[June] → [September]"
+  ]
+ },
+ {
+  "id": 372,
+  "page": 36,
+  "src": "Nine Months Ended September 30,",
+  "mode": "new"
+ },
+ {
+  "id": 393,
+  "page": 37,
+  "src": "The unaudited pro forma net loss per share and pro forma weighted-average number of shares used in computing pro forma net loss per share give effect to (i) the Preferred Stock Conversion, as if such conversion had occurred on January 1, 2025, (ii) the Convertible Notes Conversion, as if such conversion had occurred on January 1, 2025, (iii) the elimination of the change in fair value recognized on convertible promissory notes that converted into shares of our redeemable convertible preferred stock during the periods presented and that convert in the Convertible Notes Conversion, in each case as if such notes had converted on January 1, 2025, (iv) stock-based compensation expense related to RSUs for which the service-based vesting condition was satisfied or partially satisfied, and as if the performance-based condition had been satisfied on January 1, 2025, of $671 million and $7.5 billion for the year ended December 31, 2025 and the nine months ended September 30, 2026, respectively, (v) the net issuance of 43,150 and 16,775,835 shares of our Class A common stock upon the vesting and settlement of RSUs, for which the service-based vesting condition was satisfied, and as if the performance-based condition had been satisfied on January 1, 2025, for the year ended December 31, 2025 and the nine months ended September 30, 2026, respectively, and (vi) the filing and effectiveness of our amended and restated certificate of incorporation in Delaware that will become effective immediately prior to the completion of this offering. The pro forma weighted-average number of shares does not give effect to the Initial Public Benefit Issuance, as shares of our Class N common stock held by our wholly owned subsidiary are not considered outstanding for accounting purposes.",
+  "mode": "update",
+  "old_src": "The unaudited pro forma net loss per share and pro forma weighted-average number of shares used in computing pro forma net loss per share give effect to (i) the Preferred Stock Conversion, as if such conversion had occurred on January 1, 2025, (ii) the Convertible Notes Conversion, as if such conversion had occurred on January 1, 2025, (iii) stock-based compensation expense related to RSUs for which the service-based vesting condition was satisfied or partially satisfied, and as if the performance condition had been satisfied on January 1, 2025, of ${{BLANK}}and ${{BLANK}}for the year ended December 31, 2025 and the six months ended June 30, 2026, respectively, (iv) the net issuance of{{BLANK}}and{{BLANK}}shares of our Class A common stock upon the vesting and settlement of RSUs, for which the service-based vesting condition was satisfied, and as if the performance condition had been satisfied on January 1, 2025, for the year ended December 31, 2025 and the six months ended June 30, 2026, respectively, and (v) the filing and effectiveness of our amended and restated certificate of incorporation in Delaware that will become effective immediately prior to the completion of this offering. The pro forma weighted-average number of shares does not give effect to the Initial Public Benefit Issuance, as shares of our Class N common stock held by our wholly owned subsidiary are not considered outstanding for accounting purposes.",
+  "old_zh": "未经审计备考每股净亏损及计算备考每股净亏损所用的备考股份加权平均数反映了以下事项的影响：(i)优先股转换，假设该转换已于2025年1月1日发生；(ii)可转换票据转换，假设该转换已于2025年1月1日发生；(iii)与已满足或部分满足基于服务的归属条件的RSU相关的股权激励费用（并假设业绩条件已于2025年1月1日满足），截至2025年12月31日止年度及截至2026年6月30日止六个月分别为{{BLANK}}美元和{{BLANK}}美元；(iv)在已满足基于服务的归属条件的RSU归属及结算后（并假设业绩条件已于2025年1月1日满足），截至2025年12月31日止年度及截至2026年6月30日止六个月分别净额发行{{BLANK}}股和{{BLANK}}股A类普通股；以及(v)我们将于紧接本次发行完成前生效的经修订及重述的公司注册证书在特拉华州的提交及生效。备考股份加权平均数并未反映首次公益发行的影响，因为由我们的全资子公司持有的N类普通股股份在会计上不被视为发行在外。",
+  "ratio": 0.864,
+  "diff": [
+   "[] → [the elimination of the change in fair value recognized on convertible promissory notes that converted into shares of our redeemable convertible preferred stock during the periods presented and that convert in the Convertible Notes Conversion, in each case as if such notes had converted on January 1, 2025, (iv)]",
+   "[performance] → [performance-based]",
+   "[${{BLANK}}and ${{BLANK}}for] → [$671 million and $7.5 billion for]",
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[(iv)] → [(v)]",
+   "[of{{BLANK}}and{{BLANK}}shares] → [of 43,150 and 16,775,835 shares]",
+   "[performance] → [performance-based]",
+   "[six] → [nine]",
+   "[June] → [September]",
+   "[(v)] → [(vi)]"
+  ]
+ },
+ {
+  "id": 394,
+  "page": 37,
+  "src": "As of September 30, 2026, unrecognized stock-based compensation expense not reflected in pro forma net loss per share was $24.1 billion related to RSUs for which the service-based vesting condition was not satisfied, and which is expected to be recognized over a weighted-average period of approximately 2.0 years, and $2.1 billion related to our other outstanding equity awards, which is expected to be recognized over a weighted-average period of approximately 1.4 years.",
+  "mode": "update",
+  "old_src": "As of{{BLANK}}, 2026, unrecognized stock-based compensation expense not reflected in pro forma net loss per share was ${{BLANK}}related to RSUs for which the service-based vesting condition was not satisfied, and which is expected to be recognized over a weighted-average period of approximately{{BLANK}}years, and ${{BLANK}}related to our other outstanding equity awards, which is expected to be recognized over a weighted-average period of approximately{{BLANK}}years.",
+  "old_zh": "截至2026年{{BLANK}}，未反映在备考每股净亏损中的未确认股权激励费用为：与尚未满足基于服务的归属条件的RSU相关的{{BLANK}}美元，预计将在约{{BLANK}}年的加权平均期间内确认；以及与我们其他尚未行使/尚未归属的股权奖励相关的{{BLANK}}美元，预计将在约{{BLANK}}年的加权平均期间内确认。",
+  "ratio": 0.901,
+  "diff": [
+   "[of{{BLANK}},] → [of September 30,]",
+   "[${{BLANK}}related] → [$24.1 billion related]",
+   "[approximately{{BLANK}}years,] → [approximately 2.0 years,]",
+   "[${{BLANK}}related] → [$2.1 billion related]",
+   "[approximately{{BLANK}}years.] → [approximately 1.4 years.]"
+  ]
+ },
+ {
+  "id": 397,
+  "page": 37,
+  "src": "Nine Months Ended September 30, 2026",
+  "mode": "new",
+  "similar_old_src": "Historical net tangible book value per share as of September 30, 2026",
+  "similar_old_zh": "截至2026年9月30日每股历史有形账面净值"
+ },
+ {
+  "id": 400,
+  "page": 37,
+  "src": "Pro forma adjustment to record stock-based compensation expense related to RSUs for which the performance-based vesting condition was satisfied upon the effectiveness of the registration statement of which this prospectus forms a part",
+  "mode": "update",
+  "old_src": "Pro forma adjustment to record stock-based compensation expense related to RSUs for which the performance-based vesting condition will be satisfied upon the effectiveness of the registration statement of which this prospectus forms a part",
+  "old_zh": "确认与基于业绩的归属条件将于本招股说明书构成其一部分的注册声明生效时满足的RSU相关的股权激励费用的备考调整",
+  "ratio": 0.983,
+  "diff": [
+   "[will be] → [was]"
+  ]
+ },
+ {
+  "id": 401,
+  "page": 37,
+  "src": "Pro forma adjustment to eliminate the change in fair value recognized related to convertible promissory notes",
+  "mode": "update",
+  "old_src": "Pro forma adjustment to eliminate the change in fair value recognized related to the Convertible Notes Conversion",
+  "old_zh": "消除与可转换票据转换相关的已确认公允价值变动的备考调整",
+  "ratio": 0.865,
+  "diff": [
+   "[the Convertible Notes Conversion] → [convertible promissory notes]"
+  ]
+ },
+ {
+  "id": 414,
+  "page": 37,
+  "src": "Working capital<s1>(3)</s1>",
+  "mode": "new"
+ },
+ {
+  "id": 420,
+  "page": 38,
+  "src": "The pro forma column in the consolidated balance sheet gives effect to (i) the Preferred Stock Conversion, as if such conversion had occurred on September 30, 2026, (ii) the Convertible Notes Conversion, as if such conversion had occurred on September 30, 2026, (iii) the Class F Stock Issuance, as if it had occurred on September 30, 2026, (iv) an increase to additional paid-in capital and accumulated deficit related to stock-based compensation expense of $14.7 billion related to RSUs subject to the RSU Settlement, reflecting modifications of such RSUs subsequent to September 30, 2026 at modification-date fair values based on the initial public offering price of $83.00 per share, and (v) the filing and effectiveness of our amended and restated certificate of incorporation in Delaware that will become effective immediately prior to the completion of this offering.",
+  "mode": "update",
+  "old_src": "The pro forma column in the consolidated balance sheet gives effect to (i) the Preferred Stock Conversion, as if such conversion had occurred on June 30, 2026, (ii) the Convertible Notes Conversion, as if such conversion had occurred on June 30, 2026, (iii) the Class F Stock Issuance, as if it had occurred on June 30, 2026, (iv) an increase to additional paid-in capital and accumulated deficit related to stock-based compensation of ${{BLANK}}related to RSUs subject to the RSU Settlement, and (v) the filing and effectiveness of our amended and restated certificate of incorporation in Delaware that will become effective immediately prior to the completion of this offering.",
+  "old_zh": "合并资产负债表中的备考栏反映了以下事项的影响：(i)优先股转换，假设该转换已于2026年6月30日发生；(ii)可转换票据转换，假设该转换已于2026年6月30日发生；(iii)F类股份发行，假设其已于2026年6月30日发生；(iv)与受RSU结算约束的RSU相关的股权激励导致额外实收资本及累计亏损增加{{BLANK}}美元；以及(v)我们将于紧接本次发行完成前生效的经修订及重述的公司注册证书在特拉华州的提交及生效。",
+  "ratio": 0.851,
+  "diff": [
+   "[June] → [September]",
+   "[June] → [September]",
+   "[June] → [September]",
+   "[] → [expense]",
+   "[${{BLANK}}related] → [$14.7 billion related]",
+   "[] → [reflecting modifications of such RSUs subsequent to September 30, 2026 at modification-date fair values based on the initial public offering price of $83.00 per share,]"
+  ]
+ }
+]
