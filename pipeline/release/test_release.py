@@ -194,7 +194,7 @@ class Preview(unittest.TestCase):
             md = f.read()
         parts = preview.split(md)
         self.assertEqual("".join(parts), md)
-        self.assertLess(max(len(p.encode()) for p in parts), 400_000)
+        self.assertLess(max(len(json.dumps(p)) for p in parts), 400_000)
 
     def test_embeds_local_images(self):
         with tempfile.TemporaryDirectory() as d:

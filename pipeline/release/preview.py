@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from download import PAGE_MARK, ROOT, data_uri, read  # noqa: E402
 
 MARK = "<!-- s1-preview -->"  # 找回同一条评论用
-LIMIT = 300_000  # GitHub 接口一次最多收 400KB
+LIMIT = 150_000  # GitHub 接口一次最多收 400KB，汉字按转义后的长度算，是原来的两倍
 STYLE = """body{max-width:900px;margin:0 auto;padding:24px 16px;font:16px/1.6 -apple-system,"Segoe UI","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#1f2328;background:#fff;overflow-wrap:break-word}
 h1,h2{border-bottom:1px solid #d1d9e0;padding-bottom:.3em}h1,h2,h3,h4{line-height:1.25;margin:24px 0 16px}a{color:#0969da}
 img{max-width:100%}blockquote{margin:0 0 16px;padding:0 1em;color:#59636e;border-left:.25em solid #d1d9e0}
