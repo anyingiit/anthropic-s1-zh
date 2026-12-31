@@ -33,15 +33,15 @@
     }
   },
   "translation": {
-    "version": "2.0.0",
-    "released": "2026-12-30",
+    "version": "2.0.1",
+    "released": "2026-12-31",
     "language": "zh-Hans",
     "based_on_source_accession": "0001628280-26-074944",
     "official": false,
     "files": {
       "html": {
         "path": "translation/Anthropic S-1 中文译文.html",
-        "sha256": "d4b81ae96d6b38476aebb0f4ce0788be5495c6a251432205d36a1e8c70f218ae",
+        "sha256": "712afb046f7693f435eab4abe5663b7e482794c6a7ed3c8b441ce5044d6d9180",
         "note": "保留原版绝对定位排版；图片引用 ../source/…_files/，并叠加可复制的中文文字层"
       },
       "markdown": {
@@ -72,9 +72,13 @@
         "N1": 1,
         "N2": 53,
         "N5": 1,
-        "N6": 99
+        "N6": 99,
+        "N7": 1,
+        "S1": 2073,
+        "S2": 292,
+        "S3": 5
       },
-      "overlap_check": "check_overlap.js：字距 +0em 与 +0.02em 均为 0 处"
+      "overlap_check": "v2.0.0：check_overlap.js 字距 +0em 与 +0.02em 均为 0 处；v2.0.1 放宽行距后待复查"
     },
     "process": "文本：与 v1 原文逐条比对，未变的 2,738 条沿用 v1 译文；新增或改动的 1,205 条分 36 批，每批初译 → 一审（rev1）→ 二审（rev2，对抗式复核）→ 全文术语一致性检查（consist）；图片：有改动的 26 张初译 → 一审 → 终审。均由多个 AI 代理完成，未经人工逐句校对。",
     "review_records": "docs/审校记录/（v2.0.0 在 docs/审校记录/v2.0.0/）；v1.1.0 外部审校处理结果见 docs/v1.1.0/",
@@ -107,6 +111,11 @@
           },
           "layout_changes_v1_1_1": 7
         }
+      },
+      {
+        "version": "2.0.0",
+        "released": "2026-12-30",
+        "git_commit": "d63f58b"
       }
     ]
   },
@@ -121,7 +130,7 @@
   "translator": "Claude（Anthropic）多代理流水线；维护者 winshyon（GitHub @anyingiit）",
   "build": {
     "script": "pipeline/build.sh",
-    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 于 2026-10-27、v1.1.1 于 2026-10-30、v2.0.0 于 2026-12-30 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
+    "reproducible": "以本仓库内容运行 pipeline/build.sh 重建的译文 HTML/MD 与发布版逐字节一致（v1.0.0、v1.1.0 于 2026-10-27、v1.1.1 于 2026-10-30、v2.0.0 于 2026-12-30、v2.0.1 于 2026-12-31 验证）；图片重新渲染需 Noto Serif/Sans SC 字体，见 pipeline/README.md"
   },
   "previous_sources": [
     {
