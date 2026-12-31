@@ -40,24 +40,21 @@ docs/版型对照/  上面的逐页对照图：缩小版与高清版，由 pipel
 pipeline/      重建译文所需的全部脚本、提示词与中间数据（v1 数据在各 v1/ 子目录，见 pipeline/README.md）
 ```
 
-## 在线阅读与下载（v2.0.1）
+## 在线阅读与下载
 
 不想克隆仓库的话，直接用下面的链接：
 
 | 形式 | 链接 | 说明 |
 |---|---|---|
 | 在线阅读 | <https://douseful.eu.org/translations/anthropic-s1/> | 分章阅读，可在重排版和原版版式之间切换；页面顶部的版本条可切换到历史版本 |
-| 完整 HTML（19.0 MB） | [anthropic-s1-zh-unofficial-v2.0.1.html](https://douseful.eu.org/translations/anthropic-s1/v2.0.1/files/anthropic-s1-zh-unofficial-v2.0.1.html) | 原版版式，单个文件，图片内嵌，下载后可离线打开 |
-| PDF（15.1 MB，431 页） | [anthropic-s1-zh-unofficial-v2.0.1.pdf](https://douseful.eu.org/translations/anthropic-s1/v2.0.1/files/anthropic-s1-zh-unofficial-v2.0.1.pdf) | 与原文 429 页逐页对应，首尾各加 1 页标题页和译者声明，带章节书签 |
-
-SHA-256：HTML `35ccbb107ec11dee4fab2e870874c76b4caecc60d4f236c7b0400a88679d78ad`，PDF `50603b1196a6fe995bc801375a4d9302fbd3bae58f244f38d3d87bd1fa7f9b44`。
+| 完整 HTML、PDF | 在线阅读页里各版本的下载链接；v2.0.2 起也附在[最新 Release](https://github.com/anyingiit/anthropic-s1-zh/releases/latest) | 原版版式。HTML 是单个文件，可离线打开；PDF 与原文逐页对应，带章节书签。校验和见 Release 附件 `SHA256SUMS` |
 
 ## 在仓库里阅读
 
 - 版式版：克隆仓库后用浏览器打开 `translation/Anthropic S-1 中文译文.html`。它引用 `../source/` 下的原图，请保持仓库目录结构不变（在 GitHub 网页上点开只会看到源代码）。
 - 纯文本版：`translation/Anthropic S-1 中文译文.md`，可在 GitHub 网页上直接阅读。
 
-> 文件名里的“S-1”是 v1 留下的，为了不让已有链接失效没有改名；文件内容是 **v2.0.1，依据 424B4 最终版**（封面写明 Form 424B4、每股发行价 83.00 美元，共 429 页）。
+> 文件名里的“S-1”是 v1 留下的，为了不让已有链接失效没有改名；文件内容**依据 424B4 最终版**（封面写明 Form 424B4、每股发行价 83.00 美元，共 429 页）。
 
 ## 获取
 
@@ -73,7 +70,9 @@ git clone https://github.com/anyingiit/anthropic-s1-zh.git
 
 1. 修改译文：编辑 `pipeline/text/v2/rev2/dNNN.json`（终审稿，优先级最高）或在 `pipeline/text/v2/consist/` 增加 `vNN.fix.json`（覆盖前面所有来源；批量替换可仿照 `pipeline/text/v1/fixes/` 写规则生成）；不属于翻译单元的文字与版式问题在 `pipeline/text/postfix.py`、`pipeline/text/fix_layout.py` 中处理；术语改 `pipeline/text/glossary/GLOSSARY.md`。
 2. 运行 `pipeline/build.sh` 重建 `translation/`，用 `git diff`（看 MD 的变化）检查。
-3. 按语义化版本递增版本号，同时更新 `metadata.json`（版本、日期、sha256）与 `CHANGELOG.md`，打 tag `vX.Y.Z`。
+3. 按语义化版本递增版本号，更新三处：`metadata.json`（版本、日期、sha256，以及一句话说明 `summary`）、`CHANGELOG.md`（新增 `## [X.Y.Z] - 日期` 一节，Release 说明就取这一节）、本页「版本信息」的译文版本。运行 `python3 pipeline/release/check.py`，漏改或对不上会指出来。
    - 修订：错译、措辞、格式修正 → PATCH（1.0.1）
    - 术语表的系统性调整、新增章节译文 → MINOR（1.1.0）
    - 原文更新（提交号变化）→ MAJOR（如 2.0.0），旧原文移入 `source/archive/`，在 `source/` 存入新原文、记录其采集时间
+4. 开 PR，检查通过后合并。合并后 `.github/workflows/release.yml` 自动打 tag、生成单文件 HTML 和 PDF、发布 Release，**不用手动打 tag 或填 Release**；版本号没变就不发布。没有自动发布时看仓库的 Actions 页；任务根本没启动多半是账户的 Actions 额度用完（Settings → Billing）。
+5. 上线博客：在 [leo-blog](https://github.com/anyingiit/leo-blog) 运行 `python3 tools/s1-import/sync.py vX.Y.Z`，它按这个 tag 导入译文和 Release 附件；开 PR 看过预览再合并。本仓库是译文唯一的来源，不要在博客里直接改译文。
