@@ -8,6 +8,7 @@
 - README 精简为简介、阅读与下载、翻译说明、版本信息、目录结构和获取，补上原文权利归属；其余内容移到 `docs/阅读与下载.md`、`docs/原文与版本.md`、`docs/维护与发版.md`。
 
 ### 新增
+- MIT 许可证和 `docs/版权说明.md`：MIT 只覆盖维护者自己的工具、文档和翻译工作，不覆盖招股说明书原文、图片和商标；补上 `pipeline/text/fonts/` 里 Gelasio 字体的许可文本。
 - README 顶部的版型对照图：原版与译版 429 页逐页并排，附生成脚本 `pipeline/compare/`。
 - 重叠检查 `check_overlap.js` 默认在 Chromium 和 WebKit（≈Safari）里都查，字体固定用仓库里的 `pipeline/text/check-fonts`，Playwright 版本由 `package.json` 锁定；新增 CI（`.github/workflows/check.yml`）在每次改动译文时运行，并反向验证在 v1.1.0 上查得出已知的 3 处。
 - 原文 PDF 压缩版（13.7MB）作为 v1.0.0 Release 附件，`metadata.json` 与 README 记录下载地址和校验和。

@@ -17,7 +17,7 @@ Anthropic, PBC 首次公开发行最终版招股说明书（Form 424B4，2026-11
 
 - **非官方译文**，仅供参考，与 Anthropic 没有关联。如有出入，以 [SEC 网站上的英文原文](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)为准。
 - 由 AI 多代理流水线翻译和审校，**未经人工逐句校对**，不构成任何投资建议。
-- 原文及其中文字、图表、商标的权利归 Anthropic, PBC 及相应权利人所有。
+- 原文及其中文字、图表、商标的权利归 Anthropic, PBC 及相应权利人所有。维护者自己的工具、文档和翻译工作按 [MIT](LICENSE) 许可，范围见[版权说明](docs/版权说明.md)。
 
 ## 版本信息
 
